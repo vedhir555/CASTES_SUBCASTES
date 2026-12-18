@@ -3,7 +3,7 @@
   "state": "Telangana",
   "last_updated": "2026-12-17",
   "total_root_castes": 242,
-  "total_entries": 484,
+  "total_entries": 564,
   "categories": {
     "General": "Open/unreserved",
     "SEBC": "Socially & Educationally Backward Classes (OBC)",
@@ -45,7 +45,128 @@
       "regions": [
         "Telangana"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "brahmin_oc__vaidiki",
+          "name": "Vaidiki",
+          "name_gu": "Vaidiki",
+          "name_te": "వైదిక"
+        },
+        {
+          "id": "brahmin_oc__niyogi",
+          "name": "Niyogi",
+          "name_gu": "Niyogi",
+          "name_te": "నియోగి"
+        },
+        {
+          "id": "brahmin_oc__deshastha",
+          "name": "Deshastha",
+          "name_gu": "Deshastha",
+          "name_te": "దేశస్థ"
+        },
+        {
+          "id": "brahmin_oc__dravida",
+          "name": "Dravida",
+          "name_gu": "Dravida",
+          "name_te": "ద్రావిడ"
+        },
+        {
+          "id": "brahmin_oc__golkonda_vyapari",
+          "name": "Golkonda Vyapari",
+          "name_gu": "Golkonda Vyapari",
+          "name_te": "గోల్కొండ వ్యాపారి"
+        },
+        {
+          "id": "brahmin_oc__velanati",
+          "name": "Velanati",
+          "name_gu": "Velanati",
+          "name_te": "వెలనాటి"
+        },
+        {
+          "id": "brahmin_oc__veginati",
+          "name": "Veginati",
+          "name_gu": "Veginati",
+          "name_te": "వేగినాటి"
+        },
+        {
+          "id": "brahmin_oc__telaganya",
+          "name": "Telaganya",
+          "name_gu": "Telaganya",
+          "name_te": "తెలగాణ్య"
+        },
+        {
+          "id": "brahmin_oc__mulukanadu",
+          "name": "Mulukanadu",
+          "name_gu": "Mulukanadu",
+          "name_te": "ములకనాడు"
+        },
+        {
+          "id": "brahmin_oc__aruvela",
+          "name": "Aruvela",
+          "name_gu": "Aruvela",
+          "name_te": "ఆరువేల"
+        },
+        {
+          "id": "brahmin_oc__pakanati",
+          "name": "Pakanati",
+          "name_gu": "Pakanati",
+          "name_te": "పాకనాటి"
+        },
+        {
+          "id": "brahmin_oc__prathamasaki",
+          "name": "Prathamasaki",
+          "name_gu": "Prathamasaki",
+          "name_te": "ప్రథమశాఖి"
+        },
+        {
+          "id": "brahmin_oc__kasalanadu",
+          "name": "Kasalanadu",
+          "name_gu": "Kasalanadu",
+          "name_te": "కాసలనాడు"
+        },
+        {
+          "id": "brahmin_oc__konaseema",
+          "name": "Konaseema",
+          "name_gu": "Konaseema",
+          "name_te": "కోనసీమ"
+        },
+        {
+          "id": "brahmin_oc__aradhya",
+          "name": "Aradhya",
+          "name_gu": "Aradhya",
+          "name_te": "ఆరాధ్య"
+        },
+        {
+          "id": "brahmin_oc__nandavarikulu",
+          "name": "Nandavarikulu",
+          "name_gu": "Nandavarikulu",
+          "name_te": "నందవరీకులు"
+        },
+        {
+          "id": "brahmin_oc__pesalavayalu",
+          "name": "Pesalavayalu",
+          "name_gu": "Pesalavayalu",
+          "name_te": "పెసలవాయలు"
+        },
+        {
+          "id": "brahmin_oc__pranganadu",
+          "name": "Pranganadu",
+          "name_gu": "Pranganadu",
+          "name_te": "ప్రాంగనాడు"
+        },
+        {
+          "id": "brahmin_oc__perur_dravida",
+          "name": "Perur Dravida",
+          "name_gu": "Perur Dravida",
+          "name_te": "పేరూరు ద్రావిడ"
+        },
+        {
+          "id": "brahmin_oc__arama_dravida",
+          "name": "Arama Dravida",
+          "name_gu": "Arama Dravida",
+          "name_te": "అరామ ద్రావిడ"
+        }
+      ],
       "name_te": "బ్రాహ్మణ"
     },
     {
@@ -83,7 +204,38 @@
       "regions": [
         "Telangana"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "jain_oc__digambar",
+          "name": "Digambar",
+          "name_gu": "Digambar",
+          "name_te": "దిగంబర"
+        },
+        {
+          "id": "jain_oc__shwetambar",
+          "name": "Shwetambar",
+          "name_gu": "Shwetambar",
+          "name_te": "శ్వేతాంబర"
+        },
+        {
+          "id": "jain_oc__murtipujak",
+          "name": "Murtipujak",
+          "name_gu": "Murtipujak",
+          "name_te": "మూర్తిపూజక్"
+        },
+        {
+          "id": "jain_oc__sthanakvasi",
+          "name": "Sthanakvasi",
+          "name_gu": "Sthanakvasi",
+          "name_te": "స్థానకవాసి"
+        },
+        {
+          "id": "jain_oc__terapanthi",
+          "name": "Terapanthi",
+          "name_gu": "Terapanthi",
+          "name_te": "తేరాపంథి"
+        }
+      ],
       "name_te": "జైన్"
     },
     {
@@ -97,7 +249,86 @@
       "regions": [
         "Telangana"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kamma_oc__pedda_kamma",
+          "name": "Pedda Kamma",
+          "name_gu": "Pedda Kamma",
+          "name_te": "పెద్ద కమ్మ"
+        },
+        {
+          "id": "kamma_oc__gampa",
+          "name": "Gampa",
+          "name_gu": "Gampa",
+          "name_te": "గంప"
+        },
+        {
+          "id": "kamma_oc__godajati",
+          "name": "Godajati",
+          "name_gu": "Godajati",
+          "name_te": "గోదాజాతి"
+        },
+        {
+          "id": "kamma_oc__bangaru",
+          "name": "Bangaru",
+          "name_gu": "Bangaru",
+          "name_te": "బంగారు"
+        },
+        {
+          "id": "kamma_oc__illuvellani",
+          "name": "Illuvellani",
+          "name_gu": "Illuvellani",
+          "name_te": "ఇల్లువెళ్లని"
+        },
+        {
+          "id": "kamma_oc__gandikota",
+          "name": "Gandikota",
+          "name_gu": "Gandikota",
+          "name_te": "గండికోట"
+        },
+        {
+          "id": "kamma_oc__godavari",
+          "name": "Godavari",
+          "name_gu": "Godavari",
+          "name_te": "గోదావరి"
+        },
+        {
+          "id": "kamma_oc__kavali",
+          "name": "Kavali",
+          "name_gu": "Kavali",
+          "name_te": "కావలి"
+        },
+        {
+          "id": "kamma_oc__vaduga",
+          "name": "Vaduga",
+          "name_gu": "Vaduga",
+          "name_te": "వడుగ"
+        },
+        {
+          "id": "kamma_oc__chinna",
+          "name": "Chinna",
+          "name_gu": "Chinna",
+          "name_te": "చిన్న"
+        },
+        {
+          "id": "kamma_oc__kavitis",
+          "name": "Kavitis",
+          "name_gu": "Kavitis",
+          "name_te": "కవితీస్"
+        },
+        {
+          "id": "kamma_oc__eradis",
+          "name": "Eradis",
+          "name_gu": "Eradis",
+          "name_te": "ఎరడీస్"
+        },
+        {
+          "id": "kamma_oc__rachas",
+          "name": "Rachas",
+          "name_gu": "Rachas",
+          "name_te": "రాచాస్"
+        }
+      ],
       "name_te": "కమ్మ"
     },
     {
@@ -111,7 +342,32 @@
       "regions": [
         "Telangana"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kapu_oc__telaga",
+          "name": "Telaga",
+          "name_gu": "Telaga",
+          "name_te": "తెలగ"
+        },
+        {
+          "id": "kapu_oc__ontari",
+          "name": "Ontari",
+          "name_gu": "Ontari",
+          "name_te": "ఒంటరి"
+        },
+        {
+          "id": "kapu_oc__balija",
+          "name": "Balija",
+          "name_gu": "Balija",
+          "name_te": "బలిజ"
+        },
+        {
+          "id": "kapu_oc__turpu_kapu",
+          "name": "Turpu Kapu",
+          "name_gu": "Turpu Kapu",
+          "name_te": "తూర్పు కాపు"
+        }
+      ],
       "name_te": "కాపు"
     },
     {
@@ -139,7 +395,32 @@
       "regions": [
         "Telangana"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "komati_oc__gavara_komati",
+          "name": "Gavara Komati",
+          "name_gu": "Gavara Komati",
+          "name_te": "గవర కోమటి"
+        },
+        {
+          "id": "komati_oc__kalinga_komati",
+          "name": "Kalinga Komati",
+          "name_gu": "Kalinga Komati",
+          "name_te": "కళింగ కోమటి"
+        },
+        {
+          "id": "komati_oc__thrivarnika_komati",
+          "name": "Thrivarnika Komati",
+          "name_gu": "Thrivarnika Komati",
+          "name_te": "త్రివర్ణిక కోమటి"
+        },
+        {
+          "id": "komati_oc__beri_komati",
+          "name": "Beri Komati",
+          "name_gu": "Beri Komati",
+          "name_te": "బేరి కోమటి"
+        }
+      ],
       "name_te": "కోమటి"
     },
     {
@@ -153,7 +434,20 @@
       "regions": [
         "Telangana"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kshatriya_oc__suryavamsha",
+          "name": "Suryavamsha",
+          "name_gu": "Suryavamsha",
+          "name_te": "సూర్యవంశ"
+        },
+        {
+          "id": "kshatriya_oc__chandravamsha",
+          "name": "Chandravamsha",
+          "name_gu": "Chandravamsha",
+          "name_te": "చంద్రవంశ"
+        }
+      ],
       "name_te": "క్షత్రియ"
     },
     {
@@ -165,7 +459,56 @@
       "regions": [
         "Telangana"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "lingayat_oc__jangama",
+          "name": "Jangama",
+          "name_gu": "Jangama",
+          "name_te": "జంగమ"
+        },
+        {
+          "id": "lingayat_oc__panchamasali",
+          "name": "Panchamasali",
+          "name_gu": "Panchamasali",
+          "name_te": "పంచమసాలి"
+        },
+        {
+          "id": "lingayat_oc__banajiga",
+          "name": "Banajiga",
+          "name_gu": "Banajiga",
+          "name_te": "బణజిగ"
+        },
+        {
+          "id": "lingayat_oc__ganiga",
+          "name": "Ganiga",
+          "name_gu": "Ganiga",
+          "name_te": "గాణిగ"
+        },
+        {
+          "id": "lingayat_oc__sadar",
+          "name": "Sadar",
+          "name_gu": "Sadar",
+          "name_te": "సాదర్"
+        },
+        {
+          "id": "lingayat_oc__nonaba",
+          "name": "Nonaba",
+          "name_gu": "Nonaba",
+          "name_te": "నొణబ"
+        },
+        {
+          "id": "lingayat_oc__reddi_lingayat",
+          "name": "Reddi Lingayat",
+          "name_gu": "Reddi Lingayat",
+          "name_te": "రెడ్డి లింగాయత్"
+        },
+        {
+          "id": "lingayat_oc__goud_lingayat",
+          "name": "Goud Lingayat",
+          "name_gu": "Goud Lingayat",
+          "name_te": "గౌడ లింగాయత్"
+        }
+      ],
       "name_te": "లింగాయత్"
     },
     {
@@ -177,7 +520,26 @@
       "regions": [
         "Telangana"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "marwadi_oc__agarwal",
+          "name": "Agarwal",
+          "name_gu": "Agarwal",
+          "name_te": "అగర్వాల్"
+        },
+        {
+          "id": "marwadi_oc__maheshwari",
+          "name": "Maheshwari",
+          "name_gu": "Maheshwari",
+          "name_te": "మహేశ్వరి"
+        },
+        {
+          "id": "marwadi_oc__oswal",
+          "name": "Oswal",
+          "name_gu": "Oswal",
+          "name_te": "ఓస్వాల్"
+        }
+      ],
       "name_te": "మార్వాడీ"
     },
     {
@@ -191,7 +553,68 @@
       "regions": [
         "Telangana"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "muslim_other_than_bc_e_oc__syed",
+          "name": "Syed",
+          "name_gu": "Syed",
+          "name_te": "సయ్యద్"
+        },
+        {
+          "id": "muslim_other_than_bc_e_oc__mughal",
+          "name": "Mughal",
+          "name_gu": "Mughal",
+          "name_te": "మొఘల్"
+        },
+        {
+          "id": "muslim_other_than_bc_e_oc__pathan",
+          "name": "Pathan",
+          "name_gu": "Pathan",
+          "name_te": "పఠాన్"
+        },
+        {
+          "id": "muslim_other_than_bc_e_oc__irani",
+          "name": "Irani",
+          "name_gu": "Irani",
+          "name_te": "ఇరానీ"
+        },
+        {
+          "id": "muslim_other_than_bc_e_oc__arab",
+          "name": "Arab",
+          "name_gu": "Arab",
+          "name_te": "అరబ్"
+        },
+        {
+          "id": "muslim_other_than_bc_e_oc__bohra",
+          "name": "Bohra",
+          "name_gu": "Bohra",
+          "name_te": "బోహ్రా"
+        },
+        {
+          "id": "muslim_other_than_bc_e_oc__khoja_shia_imami_ismaili",
+          "name": "Khoja (Shia Imami Ismaili)",
+          "name_gu": "Khoja (Shia Imami Ismaili)",
+          "name_te": "ఖోజా"
+        },
+        {
+          "id": "muslim_other_than_bc_e_oc__cutchi_memon",
+          "name": "Cutchi Memon",
+          "name_gu": "Cutchi Memon",
+          "name_te": "కచ్చి మెమన్"
+        },
+        {
+          "id": "muslim_other_than_bc_e_oc__jamayat",
+          "name": "Jamayat",
+          "name_gu": "Jamayat",
+          "name_te": "జమాయత్"
+        },
+        {
+          "id": "muslim_other_than_bc_e_oc__navayat",
+          "name": "Navayat",
+          "name_gu": "Navayat",
+          "name_te": "నవాయత్"
+        }
+      ],
       "name_te": "ముస్లిం (BC-E కాకుండా)"
     },
     {
@@ -215,7 +638,32 @@
       "regions": [
         "Telangana"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "reddy_oc__panta",
+          "name": "Panta",
+          "name_gu": "Panta",
+          "name_te": "పంట"
+        },
+        {
+          "id": "reddy_oc__pakanati",
+          "name": "Pakanati",
+          "name_gu": "Pakanati",
+          "name_te": "పాకనాటి"
+        },
+        {
+          "id": "reddy_oc__oruganti",
+          "name": "Oruganti",
+          "name_gu": "Oruganti",
+          "name_te": "ఒరుగంటి"
+        },
+        {
+          "id": "reddy_oc__motati",
+          "name": "Motati",
+          "name_gu": "Motati",
+          "name_te": "మోటాటి"
+        }
+      ],
       "name_te": "రెడ్డి"
     },
     {
@@ -251,7 +699,32 @@
       "regions": [
         "Telangana"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "velama_oc__padmanayaka",
+          "name": "Padmanayaka",
+          "name_gu": "Padmanayaka",
+          "name_te": "పద్మనాయక"
+        },
+        {
+          "id": "velama_oc__adi",
+          "name": "Adi",
+          "name_gu": "Adi",
+          "name_te": "ఆది"
+        },
+        {
+          "id": "velama_oc__koppula",
+          "name": "Koppula",
+          "name_gu": "Koppula",
+          "name_te": "కొప్పుల"
+        },
+        {
+          "id": "velama_oc__polinati",
+          "name": "Polinati",
+          "name_gu": "Polinati",
+          "name_te": "పొలినాటి"
+        }
+      ],
       "name_te": "వెలమ"
     },
     {
@@ -4572,7 +5045,10 @@
         "Turka Sakala",
         "Turaka Chakali",
         "Tulukka Vannan",
-        "Muslim Rajakas"
+        "Muslim Rajakas",
+        "Tsakalas",
+        "Sakalas",
+        "Chakalas"
       ],
       "regions": [
         "Telangana"
@@ -4607,6 +5083,24 @@
           "name": "Muslim Rajakas",
           "name_gu": "Muslim Rajakas",
           "name_te": "ముస్లిం రజక"
+        },
+        {
+          "id": "dhobi_muslim_bce__tsakalas",
+          "name": "Tsakalas",
+          "name_gu": "Tsakalas",
+          "name_te": "త్సకలాస్"
+        },
+        {
+          "id": "dhobi_muslim_bce__sakalas",
+          "name": "Sakalas",
+          "name_gu": "Sakalas",
+          "name_te": "సాకలాస్"
+        },
+        {
+          "id": "dhobi_muslim_bce__chakalas",
+          "name": "Chakalas",
+          "name_gu": "Chakalas",
+          "name_te": "చాకలాస్"
         }
       ],
       "bc_group": "BC-E",
