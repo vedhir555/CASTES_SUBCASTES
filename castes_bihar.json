@@ -1,0 +1,3952 @@
+{
+  "version": "1.0",
+  "state": "Bihar",
+  "last_updated": "2026-12-18",
+  "total_root_castes": 215,
+  "total_entries": 399,
+  "categories": {
+    "General": "Unreserved / upper castes (7 official survey castes plus supplementary communities marked supplementary:true)",
+    "BC": "Backward Classes (BC-2)",
+    "EBC": "Extremely Backward Classes (BC-1)",
+    "SC": "Scheduled Caste",
+    "ST": "Scheduled Tribe"
+  },
+  "castes": [
+    {
+      "id": "brahmin_gen",
+      "name": "Brahmin",
+      "name_gu": "Brahmin",
+      "name_hi": "ब्राह्मण",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_gen__maithil",
+          "name": "Maithil",
+          "name_gu": "Maithil",
+          "name_hi": "मैथिल"
+        },
+        {
+          "id": "brahmin_gen__kanyakubja",
+          "name": "Kanyakubja",
+          "name_gu": "Kanyakubja",
+          "name_hi": "कान्यकुब्ज"
+        },
+        {
+          "id": "brahmin_gen__saryupareen",
+          "name": "Saryupareen",
+          "name_gu": "Saryupareen",
+          "name_hi": "सरयूपारीण"
+        },
+        {
+          "id": "brahmin_gen__sakaldwipi",
+          "name": "Sakaldwipi",
+          "name_gu": "Sakaldwipi",
+          "name_hi": "शाकद्वीपी"
+        },
+        {
+          "id": "brahmin_gen__sanadhya",
+          "name": "Sanadhya",
+          "name_gu": "Sanadhya",
+          "name_hi": "सनाढ्य"
+        },
+        {
+          "id": "brahmin_gen__jijhotia",
+          "name": "Jijhotia",
+          "name_gu": "Jijhotia",
+          "name_hi": "जिझौतिया"
+        },
+        {
+          "id": "brahmin_gen__gaur",
+          "name": "Gaur",
+          "name_gu": "Gaur",
+          "name_hi": "गौड़"
+        },
+        {
+          "id": "brahmin_gen__saraswat",
+          "name": "Saraswat",
+          "name_gu": "Saraswat",
+          "name_hi": "सारस्वत"
+        },
+        {
+          "id": "brahmin_gen__shrotriya_maithil",
+          "name": "Shrotriya (Maithil)",
+          "name_gu": "Shrotriya (Maithil)",
+          "name_hi": "श्रोत्रिय"
+        },
+        {
+          "id": "brahmin_gen__yogya_maithil",
+          "name": "Yogya (Maithil)",
+          "name_gu": "Yogya (Maithil)",
+          "name_hi": "योग्य"
+        },
+        {
+          "id": "brahmin_gen__panjibaddha_maithil",
+          "name": "Panjibaddha (Maithil)",
+          "name_gu": "Panjibaddha (Maithil)",
+          "name_hi": "पंजीबद्ध"
+        },
+        {
+          "id": "brahmin_gen__jaiwar_maithil",
+          "name": "Jaiwar (Maithil)",
+          "name_gu": "Jaiwar (Maithil)",
+          "name_hi": "जयवार"
+        },
+        {
+          "id": "brahmin_gen__dakaut_mahabrahmin",
+          "name": "Dakaut (Mahabrahmin)",
+          "name_gu": "Dakaut (Mahabrahmin)",
+          "name_hi": "दकौत"
+        }
+      ]
+    },
+    {
+      "id": "rajput_gen",
+      "name": "Rajput",
+      "name_gu": "Rajput",
+      "name_hi": "राजपूत",
+      "category": "General",
+      "also_known_as": [
+        "Kshatriya",
+        "Thakur"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "rajput_gen__ujjainiya",
+          "name": "Ujjainiya",
+          "name_gu": "Ujjainiya",
+          "name_hi": "उज्जैनिया"
+        },
+        {
+          "id": "rajput_gen__gandhavaria",
+          "name": "Gandhavaria",
+          "name_gu": "Gandhavaria",
+          "name_hi": "गंधवरिया"
+        },
+        {
+          "id": "rajput_gen__gaharwal",
+          "name": "Gaharwal",
+          "name_gu": "Gaharwal",
+          "name_hi": "गहरवाल"
+        },
+        {
+          "id": "rajput_gen__lohtamia",
+          "name": "Lohtamia",
+          "name_gu": "Lohtamia",
+          "name_hi": "लोहतमिया"
+        },
+        {
+          "id": "rajput_gen__chandela",
+          "name": "Chandela",
+          "name_gu": "Chandela",
+          "name_hi": "चंदेला"
+        },
+        {
+          "id": "rajput_gen__sengar",
+          "name": "Sengar",
+          "name_gu": "Sengar",
+          "name_hi": "सेंगर"
+        },
+        {
+          "id": "rajput_gen__chauhan",
+          "name": "Chauhan",
+          "name_gu": "Chauhan",
+          "name_hi": "चौहान"
+        },
+        {
+          "id": "rajput_gen__solanki",
+          "name": "Solanki",
+          "name_gu": "Solanki",
+          "name_hi": "सोलंकी"
+        },
+        {
+          "id": "rajput_gen__kachwaha",
+          "name": "Kachwaha",
+          "name_gu": "Kachwaha",
+          "name_hi": "कछवाहा"
+        },
+        {
+          "id": "rajput_gen__tomar",
+          "name": "Tomar",
+          "name_gu": "Tomar",
+          "name_hi": "तोमर"
+        },
+        {
+          "id": "rajput_gen__surwar",
+          "name": "Surwar",
+          "name_gu": "Surwar",
+          "name_hi": "सुरवार"
+        },
+        {
+          "id": "rajput_gen__rathore",
+          "name": "Rathore",
+          "name_gu": "Rathore",
+          "name_hi": "राठौर"
+        },
+        {
+          "id": "rajput_gen__bisen",
+          "name": "Bisen",
+          "name_gu": "Bisen",
+          "name_hi": "बिसेन"
+        }
+      ]
+    },
+    {
+      "id": "bhumihar_gen",
+      "name": "Bhumihar",
+      "name_gu": "Bhumihar",
+      "name_hi": "भूमिहार",
+      "category": "General",
+      "also_known_as": [
+        "Bhumihar Brahmin"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "bhumihar_gen__gautam",
+          "name": "Gautam",
+          "name_gu": "Gautam",
+          "name_hi": "गौतम"
+        },
+        {
+          "id": "bhumihar_gen__donwar",
+          "name": "Donwar",
+          "name_gu": "Donwar",
+          "name_hi": "दोनवार"
+        },
+        {
+          "id": "bhumihar_gen__kinwar",
+          "name": "Kinwar",
+          "name_gu": "Kinwar",
+          "name_hi": "किनवार"
+        },
+        {
+          "id": "bhumihar_gen__sakarwar",
+          "name": "Sakarwar",
+          "name_gu": "Sakarwar",
+          "name_hi": "सकरवार"
+        },
+        {
+          "id": "bhumihar_gen__kaushik",
+          "name": "Kaushik",
+          "name_gu": "Kaushik",
+          "name_hi": "कौशिक"
+        },
+        {
+          "id": "bhumihar_gen__bharadwaj",
+          "name": "Bharadwaj",
+          "name_gu": "Bharadwaj",
+          "name_hi": "भारद्वाज"
+        },
+        {
+          "id": "bhumihar_gen__sonwar",
+          "name": "Sonwar",
+          "name_gu": "Sonwar",
+          "name_hi": "सोनवार"
+        },
+        {
+          "id": "bhumihar_gen__kolaha",
+          "name": "Kolaha",
+          "name_gu": "Kolaha",
+          "name_hi": "कोलहा"
+        }
+      ]
+    },
+    {
+      "id": "kayastha_gen",
+      "name": "Kayastha",
+      "name_gu": "Kayastha",
+      "name_hi": "कायस्थ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "kayastha_gen__srivastava",
+          "name": "Srivastava",
+          "name_gu": "Srivastava",
+          "name_hi": "श्रीवास्तव"
+        },
+        {
+          "id": "kayastha_gen__ambashtha",
+          "name": "Ambashtha",
+          "name_gu": "Ambashtha",
+          "name_hi": "अम्बष्ठ"
+        },
+        {
+          "id": "kayastha_gen__maithil_karna",
+          "name": "Maithil Karna",
+          "name_gu": "Maithil Karna",
+          "name_hi": "मैथिल कर्ण"
+        },
+        {
+          "id": "kayastha_gen__mathur",
+          "name": "Mathur",
+          "name_gu": "Mathur",
+          "name_hi": "माथुर"
+        },
+        {
+          "id": "kayastha_gen__saxena",
+          "name": "Saxena",
+          "name_gu": "Saxena",
+          "name_hi": "सक्सेना"
+        },
+        {
+          "id": "kayastha_gen__nigam",
+          "name": "Nigam",
+          "name_gu": "Nigam",
+          "name_hi": "निगम"
+        },
+        {
+          "id": "kayastha_gen__kulshreshtha",
+          "name": "Kulshreshtha",
+          "name_gu": "Kulshreshtha",
+          "name_hi": "कुलश्रेष्ठ"
+        },
+        {
+          "id": "kayastha_gen__bhatnagar",
+          "name": "Bhatnagar",
+          "name_gu": "Bhatnagar",
+          "name_hi": "भटनागर"
+        },
+        {
+          "id": "kayastha_gen__asthana",
+          "name": "Asthana",
+          "name_gu": "Asthana",
+          "name_hi": "अस्थाना"
+        },
+        {
+          "id": "kayastha_gen__suryadhwaj",
+          "name": "Suryadhwaj",
+          "name_gu": "Suryadhwaj",
+          "name_hi": "सूर्यध्वज"
+        },
+        {
+          "id": "kayastha_gen__gaur_kayastha",
+          "name": "Gaur Kayastha",
+          "name_gu": "Gaur Kayastha",
+          "name_hi": "गौड़ कायस्थ"
+        },
+        {
+          "id": "kayastha_gen__valmik_kayastha",
+          "name": "Valmik Kayastha",
+          "name_gu": "Valmik Kayastha",
+          "name_hi": "वाल्मीक कायस्थ"
+        }
+      ]
+    },
+    {
+      "id": "sheikh_muslim_gen",
+      "name": "Sheikh (Muslim)",
+      "name_gu": "Sheikh (Muslim)",
+      "name_hi": "शेख (मुस्लिम)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "sheikh_muslim_gen__siddiqui",
+          "name": "Siddiqui",
+          "name_gu": "Siddiqui",
+          "name_hi": "सिद्दीकी"
+        },
+        {
+          "id": "sheikh_muslim_gen__faruqi",
+          "name": "Faruqi",
+          "name_gu": "Faruqi",
+          "name_hi": "फारूकी"
+        },
+        {
+          "id": "sheikh_muslim_gen__usmani",
+          "name": "Usmani",
+          "name_gu": "Usmani",
+          "name_hi": "उस्मानी"
+        },
+        {
+          "id": "sheikh_muslim_gen__alvi",
+          "name": "Alvi",
+          "name_gu": "Alvi",
+          "name_hi": "अलवी"
+        },
+        {
+          "id": "sheikh_muslim_gen__abbasi",
+          "name": "Abbasi",
+          "name_gu": "Abbasi",
+          "name_hi": "अब्बासी"
+        }
+      ]
+    },
+    {
+      "id": "pathan_muslim_gen",
+      "name": "Pathan (Muslim)",
+      "name_gu": "Pathan (Muslim)",
+      "name_hi": "पठान (मुस्लिम)",
+      "category": "General",
+      "also_known_as": [
+        "Khan"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "pathan_muslim_gen__yusufzai",
+          "name": "Yusufzai",
+          "name_gu": "Yusufzai",
+          "name_hi": "यूसुफ़ज़ई"
+        },
+        {
+          "id": "pathan_muslim_gen__afridi",
+          "name": "Afridi",
+          "name_gu": "Afridi",
+          "name_hi": "अफ़रीदी"
+        },
+        {
+          "id": "pathan_muslim_gen__lodi",
+          "name": "Lodi",
+          "name_gu": "Lodi",
+          "name_hi": "लोदी"
+        },
+        {
+          "id": "pathan_muslim_gen__durrani",
+          "name": "Durrani",
+          "name_gu": "Durrani",
+          "name_hi": "दुर्रानी"
+        }
+      ]
+    },
+    {
+      "id": "syed_muslim_gen",
+      "name": "Syed (Muslim)",
+      "name_gu": "Syed (Muslim)",
+      "name_hi": "सैयद (मुस्लिम)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "syed_muslim_gen__hasani",
+          "name": "Hasani",
+          "name_gu": "Hasani",
+          "name_hi": "हसनी"
+        },
+        {
+          "id": "syed_muslim_gen__husaini",
+          "name": "Husaini",
+          "name_gu": "Husaini",
+          "name_hi": "हुसैनी"
+        }
+      ]
+    },
+    {
+      "id": "khatri_gen",
+      "name": "Khatri",
+      "name_gu": "Khatri",
+      "name_hi": "खत्री",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "marwari_gen",
+      "name": "Marwari",
+      "name_gu": "Marwari",
+      "name_hi": "मारवाड़ी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "marwari_gen__agarwal",
+          "name": "Agarwal",
+          "name_gu": "Agarwal",
+          "name_hi": "अग्रवाल"
+        },
+        {
+          "id": "marwari_gen__maheshwari",
+          "name": "Maheshwari",
+          "name_gu": "Maheshwari",
+          "name_hi": "माहेश्वरी"
+        },
+        {
+          "id": "marwari_gen__oswal",
+          "name": "Oswal",
+          "name_gu": "Oswal",
+          "name_hi": "ओसवाल"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "punjabi_gen",
+      "name": "Punjabi",
+      "name_gu": "Punjabi",
+      "name_hi": "पंजाबी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "sindhi_gen",
+      "name": "Sindhi",
+      "name_gu": "Sindhi",
+      "name_hi": "सिंधी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "gujarati_gen",
+      "name": "Gujarati",
+      "name_gu": "Gujarati",
+      "name_hi": "गुजराती",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "bengali_gen",
+      "name": "Bengali",
+      "name_gu": "Bengali",
+      "name_hi": "बंगाली",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "jain_gen",
+      "name": "Jain",
+      "name_gu": "Jain",
+      "name_hi": "जैन",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "jain_gen__digambar",
+          "name": "Digambar",
+          "name_gu": "Digambar",
+          "name_hi": "दिगंबर"
+        },
+        {
+          "id": "jain_gen__shwetambar",
+          "name": "Shwetambar",
+          "name_gu": "Shwetambar",
+          "name_hi": "श्वेतांबर"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "sikh_gen",
+      "name": "Sikh",
+      "name_gu": "Sikh",
+      "name_hi": "सिख",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "buddhist_gen",
+      "name": "Buddhist",
+      "name_gu": "Buddhist",
+      "name_hi": "बौद्ध",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "christian_other_than_bc_sc_origin_gen",
+      "name": "Christian (other than BC/SC origin)",
+      "name_gu": "Christian (other than BC/SC origin)",
+      "name_hi": "ईसाई (अन्य)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "kurmi_bc",
+      "name": "Kurmi",
+      "name_gu": "Kurmi",
+      "name_hi": "कुर्मी",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "kurmi_bc__awadhiya",
+          "name": "Awadhiya",
+          "name_gu": "Awadhiya",
+          "name_hi": "अवधिया"
+        },
+        {
+          "id": "kurmi_bc__ghamaila",
+          "name": "Ghamaila",
+          "name_gu": "Ghamaila",
+          "name_hi": "घमैला"
+        },
+        {
+          "id": "kurmi_bc__kochaisa",
+          "name": "Kochaisa",
+          "name_gu": "Kochaisa",
+          "name_hi": "कोचैसा"
+        }
+      ],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "kushwaha_koeri_bc",
+      "name": "Kushwaha (Koeri)",
+      "name_gu": "Kushwaha (Koeri)",
+      "name_hi": "कुशवाहा (कोईरी)",
+      "category": "BC",
+      "also_known_as": [
+        "Koeri"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "kushwaha_koeri_bc__maurya",
+          "name": "Maurya",
+          "name_gu": "Maurya",
+          "name_hi": "मौर्य"
+        },
+        {
+          "id": "kushwaha_koeri_bc__kachhi",
+          "name": "Kachhi",
+          "name_gu": "Kachhi",
+          "name_hi": "कछी"
+        },
+        {
+          "id": "kushwaha_koeri_bc__murao",
+          "name": "Murao",
+          "name_gu": "Murao",
+          "name_hi": "मुराव"
+        }
+      ],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "yadav_bc",
+      "name": "Yadav",
+      "name_gu": "Yadav",
+      "name_hi": "यादव",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "yadav_bc__gwala",
+          "name": "Gwala",
+          "name_gu": "Gwala",
+          "name_hi": "ग्वाला"
+        },
+        {
+          "id": "yadav_bc__ahir",
+          "name": "Ahir",
+          "name_gu": "Ahir",
+          "name_hi": "अहीर"
+        },
+        {
+          "id": "yadav_bc__gora",
+          "name": "Gora",
+          "name_gu": "Gora",
+          "name_hi": "गोरा"
+        },
+        {
+          "id": "yadav_bc__ghasi",
+          "name": "Ghasi",
+          "name_gu": "Ghasi",
+          "name_hi": "घासी"
+        },
+        {
+          "id": "yadav_bc__mehar",
+          "name": "Mehar",
+          "name_gu": "Mehar",
+          "name_hi": "मेहर"
+        },
+        {
+          "id": "yadav_bc__sadgop",
+          "name": "Sadgop",
+          "name_gu": "Sadgop",
+          "name_hi": "सदगोप"
+        },
+        {
+          "id": "yadav_bc__laxminarayan_gola",
+          "name": "Laxminarayan Gola",
+          "name_gu": "Laxminarayan Gola",
+          "name_hi": "लक्ष्मी नारायण गोला"
+        },
+        {
+          "id": "yadav_bc__kishnaut",
+          "name": "Kishnaut",
+          "name_gu": "Kishnaut",
+          "name_hi": "कृष्णौत"
+        },
+        {
+          "id": "yadav_bc__majhraut",
+          "name": "Majhraut",
+          "name_gu": "Majhraut",
+          "name_hi": "मझरौट"
+        },
+        {
+          "id": "yadav_bc__kannaujia",
+          "name": "Kannaujia",
+          "name_gu": "Kannaujia",
+          "name_hi": "कन्नौजिया"
+        },
+        {
+          "id": "yadav_bc__goria",
+          "name": "Goria",
+          "name_gu": "Goria",
+          "name_hi": "गोरिया"
+        },
+        {
+          "id": "yadav_bc__ghosi",
+          "name": "Ghosi",
+          "name_gu": "Ghosi",
+          "name_hi": "घोसी"
+        },
+        {
+          "id": "yadav_bc__dhadhor",
+          "name": "Dhadhor",
+          "name_gu": "Dhadhor",
+          "name_hi": "धड़ोर"
+        }
+      ],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "bania_bc",
+      "name": "Bania",
+      "name_gu": "Bania",
+      "name_hi": "बनिया",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "bania_bc__surhi",
+          "name": "Surhi",
+          "name_gu": "Surhi",
+          "name_hi": "सूढ़ी"
+        },
+        {
+          "id": "bania_bc__modak_mayra",
+          "name": "Modak/Mayra",
+          "name_gu": "Modak/Mayra",
+          "name_hi": "मोदक/मयरा"
+        },
+        {
+          "id": "bania_bc__roniyar",
+          "name": "Roniyar",
+          "name_gu": "Roniyar",
+          "name_hi": "रौनियार"
+        },
+        {
+          "id": "bania_bc__pansari",
+          "name": "Pansari",
+          "name_gu": "Pansari",
+          "name_hi": "पंसारी"
+        },
+        {
+          "id": "bania_bc__modi",
+          "name": "Modi",
+          "name_gu": "Modi",
+          "name_hi": "मोदी"
+        },
+        {
+          "id": "bania_bc__kasera",
+          "name": "Kasera",
+          "name_gu": "Kasera",
+          "name_hi": "कसेरा"
+        },
+        {
+          "id": "bania_bc__kesarwani",
+          "name": "Kesarwani",
+          "name_gu": "Kesarwani",
+          "name_hi": "केशरवानी"
+        },
+        {
+          "id": "bania_bc__thathera",
+          "name": "Thathera",
+          "name_gu": "Thathera",
+          "name_hi": "ठठेरा"
+        },
+        {
+          "id": "bania_bc__kalwar",
+          "name": "Kalwar",
+          "name_gu": "Kalwar",
+          "name_hi": "कलवार"
+        },
+        {
+          "id": "bania_bc__kamlapuri_vaishya",
+          "name": "Kamlapuri Vaishya",
+          "name_gu": "Kamlapuri Vaishya",
+          "name_hi": "कमलापुरी वैश्य"
+        },
+        {
+          "id": "bania_bc__mahuri_vaishya",
+          "name": "Mahuri Vaishya",
+          "name_gu": "Mahuri Vaishya",
+          "name_hi": "माहुरी वैश्य"
+        },
+        {
+          "id": "bania_bc__bangi_vaishya",
+          "name": "Bangi Vaishya",
+          "name_gu": "Bangi Vaishya",
+          "name_hi": "बंगी वैश्य"
+        },
+        {
+          "id": "bania_bc__barnwal",
+          "name": "Barnwal",
+          "name_gu": "Barnwal",
+          "name_hi": "बर्नवाल"
+        },
+        {
+          "id": "bania_bc__agrahari",
+          "name": "Agrahari",
+          "name_gu": "Agrahari",
+          "name_hi": "अग्रहरी"
+        },
+        {
+          "id": "bania_bc__vaishya_poddar",
+          "name": "Vaishya Poddar",
+          "name_gu": "Vaishya Poddar",
+          "name_hi": "वैश्य पोद्दार"
+        },
+        {
+          "id": "bania_bc__kasaudhan",
+          "name": "Kasaudhan",
+          "name_gu": "Kasaudhan",
+          "name_hi": "कसौधन"
+        },
+        {
+          "id": "bania_bc__gandhbanik",
+          "name": "Gandhbanik",
+          "name_gu": "Gandhbanik",
+          "name_hi": "गंधबनिक"
+        },
+        {
+          "id": "bania_bc__batham_vaishya",
+          "name": "Batham Vaishya",
+          "name_gu": "Batham Vaishya",
+          "name_hi": "बाथम वैश्य"
+        },
+        {
+          "id": "bania_bc__goldar",
+          "name": "Goldar",
+          "name_gu": "Goldar",
+          "name_hi": "गोलदार"
+        }
+      ],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "sonar_bc",
+      "name": "Sonar",
+      "name_gu": "Sonar",
+      "name_hi": "सोनार",
+      "category": "BC",
+      "also_known_as": [
+        "Swarnkar"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "goswami_bc",
+      "name": "Goswami",
+      "name_gu": "Goswami",
+      "name_hi": "गोस्वामी",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "goswami_bc__sanyasi",
+          "name": "Sanyasi",
+          "name_gu": "Sanyasi",
+          "name_hi": "सन्यासी"
+        },
+        {
+          "id": "goswami_bc__atith",
+          "name": "Atith",
+          "name_gu": "Atith",
+          "name_hi": "अतिथ"
+        },
+        {
+          "id": "goswami_bc__gosai",
+          "name": "Gosai",
+          "name_gu": "Gosai",
+          "name_hi": "गोसाईं"
+        },
+        {
+          "id": "goswami_bc__jati_yati",
+          "name": "Jati/Yati",
+          "name_gu": "Jati/Yati",
+          "name_hi": "जति/यति"
+        }
+      ],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "jogi_bc",
+      "name": "Jogi",
+      "name_gu": "Jogi",
+      "name_hi": "जोगी",
+      "category": "BC",
+      "also_known_as": [
+        "Jugi"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "ghatwar_bc",
+      "name": "Ghatwar",
+      "name_gu": "Ghatwar",
+      "name_hi": "घटवार",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "gaddi_bc",
+      "name": "Gaddi",
+      "name_gu": "Gaddi",
+      "name_hi": "गद्दी",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "kagzi_bc",
+      "name": "Kagzi",
+      "name_gu": "Kagzi",
+      "name_hi": "कागजी",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "sukiyar_bc",
+      "name": "Sukiyar",
+      "name_gu": "Sukiyar",
+      "name_hi": "सुकियार",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "jadupatiya_bc",
+      "name": "Jadupatiya",
+      "name_gu": "Jadupatiya",
+      "name_hi": "जडुपतिया",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "chanau_bc",
+      "name": "Chanau",
+      "name_gu": "Chanau",
+      "name_hi": "चनउ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "christian_harijan_origin_bc",
+      "name": "Christian (Harijan origin)",
+      "name_gu": "Christian (Harijan origin)",
+      "name_hi": "ईसाई धर्मावलंबी (हरिजन)",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "christian_other_backward_class_origin_bc",
+      "name": "Christian (Other Backward Class origin)",
+      "name_gu": "Christian (Other Backward Class origin)",
+      "name_hi": "ईसाई धर्मावलंबी (अन्य पिछड़ी जाति)",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "sutradhar_bc",
+      "name": "Sutradhar",
+      "name_gu": "Sutradhar",
+      "name_hi": "सूत्रधार",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "shivhari_bc",
+      "name": "Shivhari",
+      "name_gu": "Shivhari",
+      "name_hi": "शिवहरी",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "rautia_bc",
+      "name": "Rautia",
+      "name_gu": "Rautia",
+      "name_hi": "रौतिया",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "malik_muslim_bc",
+      "name": "Malik (Muslim)",
+      "name_gu": "Malik (Muslim)",
+      "name_hi": "मलिक (मुस्लिम)",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "jat_hindu_bc",
+      "name": "Jat (Hindu)",
+      "name_gu": "Jat (Hindu)",
+      "name_hi": "जट (हिन्दू)",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Saharsa",
+        "Supaul",
+        "Madhepura",
+        "Araria"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "jat_muslim_bc",
+      "name": "Jat (Muslim)",
+      "name_gu": "Jat (Muslim)",
+      "name_hi": "जट (मुस्लिम)",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Madhubani",
+        "Darbhanga",
+        "Sitamarhi",
+        "Khagaria",
+        "Araria"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "bhat_hindu_bc",
+      "name": "Bhat (Hindu)",
+      "name_gu": "Bhat (Hindu)",
+      "name_hi": "भाट / भट / ब्रह्मभट्ट / राजभट (हिन्दू)",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "bhat_hindu_bc__bhatt",
+          "name": "Bhatt",
+          "name_gu": "Bhatt",
+          "name_hi": "भट्ट"
+        },
+        {
+          "id": "bhat_hindu_bc__brahmabhatt",
+          "name": "Brahmabhatt",
+          "name_gu": "Brahmabhatt",
+          "name_hi": "ब्रह्मभट्ट"
+        },
+        {
+          "id": "bhat_hindu_bc__rajbhat",
+          "name": "Rajbhat",
+          "name_gu": "Rajbhat",
+          "name_hi": "राजभट"
+        }
+      ],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "sainthwar_bc",
+      "name": "Sainthwar",
+      "name_gu": "Sainthwar",
+      "name_hi": "सैंथवार",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "kosta_bc",
+      "name": "Kosta",
+      "name_gu": "Kosta",
+      "name_hi": "कोस्ता",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "darzi_hindu_bc",
+      "name": "Darzi (Hindu)",
+      "name_gu": "Darzi (Hindu)",
+      "name_hi": "दर्जी (हिन्दू)",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "golwara_bc",
+      "name": "Golwara",
+      "name_gu": "Golwara",
+      "name_hi": "गोलवारा",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "donwar_bc",
+      "name": "Donwar",
+      "name_gu": "Donwar",
+      "name_hi": "दोनवार",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Madhubani",
+        "Supaul"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "rajbanshi_bc",
+      "name": "Rajbanshi",
+      "name_gu": "Rajbanshi",
+      "name_hi": "राजवंशी",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "rajbanshi_bc__rishia",
+          "name": "Rishia",
+          "name_gu": "Rishia",
+          "name_hi": "ऋषिया"
+        },
+        {
+          "id": "rajbanshi_bc__desia",
+          "name": "Desia",
+          "name_gu": "Desia",
+          "name_hi": "देसिया"
+        },
+        {
+          "id": "rajbanshi_bc__polia",
+          "name": "Polia",
+          "name_gu": "Polia",
+          "name_hi": "पोलिया"
+        }
+      ],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "bhat_muslim_bc",
+      "name": "Bhat (Muslim)",
+      "name_gu": "Bhat (Muslim)",
+      "name_hi": "भाट (मुस्लिम)",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "surjapuri_muslim_bc",
+      "name": "Surjapuri Muslim",
+      "name_gu": "Surjapuri Muslim",
+      "name_hi": "सुरजापुरी मुस्लिम",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Purnia",
+        "Katihar",
+        "Kishanganj",
+        "Araria"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-2"
+    },
+    {
+      "id": "nalband_muslim_ebc",
+      "name": "Nalband (Muslim)",
+      "name_gu": "Nalband (Muslim)",
+      "name_hi": "नालबंद (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "madaria_muslim_ebc",
+      "name": "Madaria (Muslim)",
+      "name_gu": "Madaria (Muslim)",
+      "name_hi": "मडरिया (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Sanhaula block (Bhagalpur)",
+        "Dhoraiya block (Banka)"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "aghori_ebc",
+      "name": "Aghori",
+      "name_gu": "Aghori",
+      "name_hi": "अघोरी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "adrakhi_ebc",
+      "name": "Adrakhi",
+      "name_gu": "Adrakhi",
+      "name_hi": "अदरखी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "abdal_muslim_ebc",
+      "name": "Abdal (Muslim)",
+      "name_gu": "Abdal (Muslim)",
+      "name_hi": "अबदल (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "amat_ebc",
+      "name": "Amat",
+      "name_gu": "Amat",
+      "name_hi": "अमात",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "awadh_bania_ebc",
+      "name": "Awadh Bania",
+      "name_gu": "Awadh Bania",
+      "name_hi": "अवध बनिया",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "idrisi_darzi_muslim_ebc",
+      "name": "Idrisi / Darzi (Muslim)",
+      "name_gu": "Idrisi / Darzi (Muslim)",
+      "name_hi": "इदरीसी या दर्जी (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "idrisi_darzi_muslim_ebc__darzi",
+          "name": "Darzi",
+          "name_gu": "Darzi",
+          "name_hi": "दर्जी"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "itfarosh_muslim_ebc",
+      "name": "Itfarosh (Muslim)",
+      "name_gu": "Itfarosh (Muslim)",
+      "name_hi": "ईंटफरोश (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "itfarosh_muslim_ebc__gadheri",
+          "name": "Gadheri",
+          "name_gu": "Gadheri",
+          "name_hi": "गदहेड़ी"
+        },
+        {
+          "id": "itfarosh_muslim_ebc__itpaj_ibrahimi",
+          "name": "Itpaj Ibrahimi",
+          "name_gu": "Itpaj Ibrahimi",
+          "name_hi": "ईंटपज इब्राहिमी"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "kapariya_ebc",
+      "name": "Kapariya",
+      "name_gu": "Kapariya",
+      "name_hi": "कपरिया",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "kamar_ebc",
+      "name": "Kamar",
+      "name_gu": "Kamar",
+      "name_hi": "कमार",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "kamar_ebc__lohar",
+          "name": "Lohar",
+          "name_gu": "Lohar",
+          "name_hi": "लोहार"
+        },
+        {
+          "id": "kamar_ebc__karmakar",
+          "name": "Karmakar",
+          "name_gu": "Karmakar",
+          "name_hi": "कर्मकार"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "kalandar_ebc",
+      "name": "Kalandar",
+      "name_gu": "Kalandar",
+      "name_hi": "कलन्दर",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "kanu_ebc",
+      "name": "Kanu",
+      "name_gu": "Kanu",
+      "name_hi": "कानू",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "kadar_ebc",
+      "name": "Kadar",
+      "name_gu": "Kadar",
+      "name_hi": "कादर",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "kulhaiya_ebc",
+      "name": "Kulhaiya",
+      "name_gu": "Kulhaiya",
+      "name_hi": "कुल्हैया",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "kewat_ebc",
+      "name": "Kewat",
+      "name_gu": "Kewat",
+      "name_hi": "केवट",
+      "category": "EBC",
+      "also_known_as": [
+        "Kaut"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "kewart_ebc",
+      "name": "Kewart",
+      "name_gu": "Kewart",
+      "name_hi": "केवर्त",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "koch_ebc",
+      "name": "Koch",
+      "name_gu": "Koch",
+      "name_hi": "कोच",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "kaura_ebc",
+      "name": "Kaura",
+      "name_gu": "Kaura",
+      "name_hi": "कौरा",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "khatwa_ebc",
+      "name": "Khatwa",
+      "name_gu": "Khatwa",
+      "name_hi": "खटवा",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "khatik_ebc",
+      "name": "Khatik",
+      "name_gu": "Khatik",
+      "name_hi": "खटिक",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "khatauri_ebc",
+      "name": "Khatauri",
+      "name_gu": "Khatauri",
+      "name_hi": "खतौरी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "khelta_ebc",
+      "name": "Khelta",
+      "name_gu": "Khelta",
+      "name_hi": "खेलटा",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "khangar_ebc",
+      "name": "Khangar",
+      "name_gu": "Khangar",
+      "name_hi": "खंगर",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "gulgulia_ebc",
+      "name": "Gulgulia",
+      "name_gu": "Gulgulia",
+      "name_hi": "गुलगुलिया",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "godi_chhavi_ebc",
+      "name": "Godi (Chhavi)",
+      "name_gu": "Godi (Chhavi)",
+      "name_hi": "गोड़ी (छावी)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "gangai_ganesh_ebc",
+      "name": "Gangai (Ganesh)",
+      "name_gu": "Gangai (Ganesh)",
+      "name_hi": "गंगई (गणेश)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "gangota_ebc",
+      "name": "Gangota",
+      "name_gu": "Gangota",
+      "name_hi": "गंगोता",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "gandharv_ebc",
+      "name": "Gandharv",
+      "name_gu": "Gandharv",
+      "name_hi": "गंधर्व",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "chapota_ebc",
+      "name": "Chapota",
+      "name_gu": "Chapota",
+      "name_hi": "चपोता",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "chandravanshi_ebc",
+      "name": "Chandravanshi",
+      "name_gu": "Chandravanshi",
+      "name_hi": "चन्द्रवंशी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "chandravanshi_ebc__kahar",
+          "name": "Kahar",
+          "name_gu": "Kahar",
+          "name_hi": "कहार"
+        },
+        {
+          "id": "chandravanshi_ebc__kamkar",
+          "name": "Kamkar",
+          "name_gu": "Kamkar",
+          "name_hi": "कमकर"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "chay_ebc",
+      "name": "Chay",
+      "name_gu": "Chay",
+      "name_hi": "चांय",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "cheek_muslim_ebc",
+      "name": "Cheek (Muslim)",
+      "name_gu": "Cheek (Muslim)",
+      "name_hi": "चीक (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "churihar_muslim_ebc",
+      "name": "Churihar (Muslim)",
+      "name_gu": "Churihar (Muslim)",
+      "name_hi": "चुड़ीहार (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "chhipi_ebc",
+      "name": "Chhipi",
+      "name_gu": "Chhipi",
+      "name_hi": "छीपी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "jaga_ebc",
+      "name": "Jaga",
+      "name_gu": "Jaga",
+      "name_hi": "जागा",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "tikulhar_ebc",
+      "name": "Tikulhar",
+      "name_gu": "Tikulhar",
+      "name_hi": "टिकुलहार",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "dafali_muslim_ebc",
+      "name": "Dafali (Muslim)",
+      "name_gu": "Dafali (Muslim)",
+      "name_hi": "डफाली (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "dhekaru_ebc",
+      "name": "Dhekaru",
+      "name_gu": "Dhekaru",
+      "name_hi": "ढेकारु",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "tamaria_ebc",
+      "name": "Tamaria",
+      "name_gu": "Tamaria",
+      "name_hi": "तमरिया",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "tili_ebc",
+      "name": "Tili",
+      "name_gu": "Tili",
+      "name_hi": "तिली",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "tiyar_ebc",
+      "name": "Tiyar",
+      "name_gu": "Tiyar",
+      "name_hi": "तियर",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "turha_ebc",
+      "name": "Turha",
+      "name_gu": "Turha",
+      "name_hi": "तुरहा",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "teli_ebc",
+      "name": "Teli",
+      "name_gu": "Teli",
+      "name_hi": "तेली",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "teli_ebc__sahu",
+          "name": "Sahu",
+          "name_gu": "Sahu",
+          "name_hi": "साहू"
+        },
+        {
+          "id": "teli_ebc__rathore",
+          "name": "Rathore",
+          "name_gu": "Rathore",
+          "name_hi": "राठौर"
+        },
+        {
+          "id": "teli_ebc__tailik",
+          "name": "Tailik",
+          "name_gu": "Tailik",
+          "name_hi": "तैलिक"
+        },
+        {
+          "id": "teli_ebc__roshandaar_muslim_teli",
+          "name": "Roshandaar (Muslim Teli)",
+          "name_gu": "Roshandaar (Muslim Teli)",
+          "name_hi": "रौशनदार"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "devhar_ebc",
+      "name": "Devhar",
+      "name_gu": "Devhar",
+      "name_hi": "देवहार",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "dhanwar_ebc",
+      "name": "Dhanwar",
+      "name_gu": "Dhanwar",
+      "name_hi": "धनवार",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "dhanuk_ebc",
+      "name": "Dhanuk",
+      "name_gu": "Dhanuk",
+      "name_hi": "धानुक",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "dhamin_ebc",
+      "name": "Dhamin",
+      "name_gu": "Dhamin",
+      "name_hi": "धामिन",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "dhimar_ebc",
+      "name": "Dhimar",
+      "name_gu": "Dhimar",
+      "name_hi": "धीमर",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "dhunia_muslim_ebc",
+      "name": "Dhunia (Muslim)",
+      "name_gu": "Dhunia (Muslim)",
+      "name_hi": "धुनिया (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "dhobi_muslim_ebc",
+      "name": "Dhobi (Muslim)",
+      "name_gu": "Dhobi (Muslim)",
+      "name_hi": "धोबी (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "nat_muslim_ebc",
+      "name": "Nat (Muslim)",
+      "name_gu": "Nat (Muslim)",
+      "name_hi": "नट (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "nai_ebc",
+      "name": "Nai",
+      "name_gu": "Nai",
+      "name_hi": "नाई",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "nai_ebc__hajjam",
+          "name": "Hajjam",
+          "name_gu": "Hajjam",
+          "name_hi": "हज्जाम"
+        },
+        {
+          "id": "nai_ebc__thakur",
+          "name": "Thakur",
+          "name_gu": "Thakur",
+          "name_hi": "ठाकुर"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "nagar_ebc",
+      "name": "Nagar",
+      "name_gu": "Nagar",
+      "name_hi": "नागर",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "namashudra_ebc",
+      "name": "Namashudra",
+      "name_gu": "Namashudra",
+      "name_hi": "नामशूद्र",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "noniya_ebc",
+      "name": "Noniya",
+      "name_gu": "Noniya",
+      "name_hi": "नोनिया",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "pamariya_muslim_ebc",
+      "name": "Pamariya (Muslim)",
+      "name_gu": "Pamariya (Muslim)",
+      "name_hi": "पमरिया (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "pargha_ebc",
+      "name": "Pargha",
+      "name_gu": "Pargha",
+      "name_hi": "परघा",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "prajapati_ebc",
+      "name": "Prajapati",
+      "name_gu": "Prajapati",
+      "name_hi": "प्रजापति",
+      "category": "EBC",
+      "also_known_as": [
+        "Kumhar"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "pradhan_ebc",
+      "name": "Pradhan",
+      "name_gu": "Pradhan",
+      "name_hi": "प्रधान",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "pandi_ebc",
+      "name": "Pandi",
+      "name_gu": "Pandi",
+      "name_hi": "पाण्डी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "pal_ebc",
+      "name": "Pal",
+      "name_gu": "Pal",
+      "name_hi": "पाल",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "pal_ebc__bhedihar",
+          "name": "Bhedihar",
+          "name_gu": "Bhedihar",
+          "name_hi": "भेड़िहार"
+        },
+        {
+          "id": "pal_ebc__gaderi",
+          "name": "Gaderi",
+          "name_gu": "Gaderi",
+          "name_hi": "गड़ेरी"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "pinganiya_ebc",
+      "name": "Pinganiya",
+      "name_gu": "Pinganiya",
+      "name_hi": "पिनगनिया",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "pairgha_parihar_ebc",
+      "name": "Pairgha / Parihar",
+      "name_gu": "Pairgha / Parihar",
+      "name_hi": "पैरघा / परिहार",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "bakkho_muslim_ebc",
+      "name": "Bakkho (Muslim)",
+      "name_gu": "Bakkho (Muslim)",
+      "name_hi": "बक्खो (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "badhai_ebc",
+      "name": "Badhai",
+      "name_gu": "Badhai",
+      "name_hi": "बढ़ई",
+      "category": "EBC",
+      "also_known_as": [
+        "Barhai"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "barai_tamoli_ebc",
+      "name": "Barai, Tamoli",
+      "name_gu": "Barai, Tamoli",
+      "name_hi": "बरई, तमोली",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "barai_tamoli_ebc__chaurasia",
+          "name": "Chaurasia",
+          "name_gu": "Chaurasia",
+          "name_hi": "चौरसिया"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "bagdi_ebc",
+      "name": "Bagdi",
+      "name_gu": "Bagdi",
+      "name_hi": "बागदी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "bari_ebc",
+      "name": "Bari",
+      "name_gu": "Bari",
+      "name_hi": "बारी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "bind_ebc",
+      "name": "Bind",
+      "name_gu": "Bind",
+      "name_hi": "बिन्द",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "beldar_ebc",
+      "name": "Beldar",
+      "name_gu": "Beldar",
+      "name_hi": "बेलदार",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "bhatiyara_muslim_ebc",
+      "name": "Bhatiyara (Muslim)",
+      "name_gu": "Bhatiyara (Muslim)",
+      "name_hi": "भठियारा (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "bhar_ebc",
+      "name": "Bhar",
+      "name_gu": "Bhar",
+      "name_hi": "भार",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "bhaskar_ebc",
+      "name": "Bhaskar",
+      "name_gu": "Bhaskar",
+      "name_hi": "भास्कर",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "bhuiyar_ebc",
+      "name": "Bhuiyar",
+      "name_gu": "Bhuiyar",
+      "name_hi": "भूईंयार",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "majhwar_ebc",
+      "name": "Majhwar",
+      "name_gu": "Majhwar",
+      "name_hi": "मझवार",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "madar_ebc",
+      "name": "Madar",
+      "name_gu": "Madar",
+      "name_hi": "मदार",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "madari_muslim_ebc",
+      "name": "Madari (Muslim)",
+      "name_gu": "Madari (Muslim)",
+      "name_hi": "मदारी (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "mallah_ebc",
+      "name": "Mallah",
+      "name_gu": "Mallah",
+      "name_hi": "मल्लाह",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "mallah_ebc__nishad",
+          "name": "Nishad",
+          "name_gu": "Nishad",
+          "name_hi": "निषाद"
+        },
+        {
+          "id": "mallah_ebc__kewat",
+          "name": "Kewat",
+          "name_gu": "Kewat",
+          "name_hi": "केवट"
+        },
+        {
+          "id": "mallah_ebc__jalkshatriya",
+          "name": "Jalkshatriya",
+          "name_gu": "Jalkshatriya",
+          "name_hi": "जलक्षत्रीय"
+        },
+        {
+          "id": "mallah_ebc__sahani",
+          "name": "Sahani",
+          "name_gu": "Sahani",
+          "name_hi": "सहनी"
+        },
+        {
+          "id": "mallah_ebc__dhimak",
+          "name": "Dhimak",
+          "name_gu": "Dhimak",
+          "name_hi": "धीमक"
+        },
+        {
+          "id": "mallah_ebc__karabak",
+          "name": "Karabak",
+          "name_gu": "Karabak",
+          "name_hi": "करबक"
+        },
+        {
+          "id": "mallah_ebc__machhuara",
+          "name": "Machhuara",
+          "name_gu": "Machhuara",
+          "name_hi": "मछुआरा"
+        },
+        {
+          "id": "mallah_ebc__been",
+          "name": "Been",
+          "name_gu": "Been",
+          "name_hi": "बीन"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "malar_malhor_ebc",
+      "name": "Malar (Malhor)",
+      "name_gu": "Malar (Malhor)",
+      "name_hi": "मलार (मालहोर)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "mali_ebc",
+      "name": "Mali",
+      "name_gu": "Mali",
+      "name_hi": "माली",
+      "category": "EBC",
+      "also_known_as": [
+        "Malakar"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "mangar_ebc",
+      "name": "Mangar",
+      "name_gu": "Mangar",
+      "name_hi": "मांगर",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "markande_ebc",
+      "name": "Markande",
+      "name_gu": "Markande",
+      "name_hi": "मारकण्डे",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "miriyasin_muslim_ebc",
+      "name": "Miriyasin (Muslim)",
+      "name_gu": "Miriyasin (Muslim)",
+      "name_hi": "मिरियासीन (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "mukeri_muslim_ebc",
+      "name": "Mukeri (Muslim)",
+      "name_gu": "Mukeri (Muslim)",
+      "name_hi": "मुकेरी (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "mehtar_muslim_ebc",
+      "name": "Mehtar (Muslim)",
+      "name_gu": "Mehtar (Muslim)",
+      "name_hi": "मेहतर (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "mehtar_muslim_ebc__lalbegiya",
+          "name": "Lalbegiya",
+          "name_gu": "Lalbegiya",
+          "name_hi": "लालबेगिया"
+        },
+        {
+          "id": "mehtar_muslim_ebc__halalkhor",
+          "name": "Halalkhor",
+          "name_gu": "Halalkhor",
+          "name_hi": "हलालखोर"
+        },
+        {
+          "id": "mehtar_muslim_ebc__bhangi",
+          "name": "Bhangi",
+          "name_gu": "Bhangi",
+          "name_hi": "भंगी"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "momin_muslim_ebc",
+      "name": "Momin (Muslim)",
+      "name_gu": "Momin (Muslim)",
+      "name_hi": "मोमिन (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "momin_muslim_ebc__julaha",
+          "name": "Julaha",
+          "name_gu": "Julaha",
+          "name_hi": "जुलाहा"
+        },
+        {
+          "id": "momin_muslim_ebc__ansari",
+          "name": "Ansari",
+          "name_gu": "Ansari",
+          "name_hi": "अंसारी"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "morshikar_muslim_ebc",
+      "name": "Morshikar (Muslim)",
+      "name_gu": "Morshikar (Muslim)",
+      "name_hi": "मोरशिकार (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "moriyari_ebc",
+      "name": "Moriyari",
+      "name_gu": "Moriyari",
+      "name_hi": "मोरियारी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "maulik_ebc",
+      "name": "Maulik",
+      "name_gu": "Maulik",
+      "name_hi": "मौलिक",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "rajdhobi_ebc",
+      "name": "Rajdhobi",
+      "name_gu": "Rajdhobi",
+      "name_hi": "राजधोबी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "rajbhar_ebc",
+      "name": "Rajbhar",
+      "name_gu": "Rajbhar",
+      "name_hi": "राजभर",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "rayeen_or_kunjra_muslim_ebc",
+      "name": "Rayeen or Kunjra (Muslim)",
+      "name_gu": "Rayeen or Kunjra (Muslim)",
+      "name_hi": "राईन या कुंजरा (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "rayeen_or_kunjra_muslim_ebc__kunjra",
+          "name": "Kunjra",
+          "name_gu": "Kunjra",
+          "name_hi": "कुंजरा"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "rangrez_muslim_ebc",
+      "name": "Rangrez (Muslim)",
+      "name_gu": "Rangrez (Muslim)",
+      "name_hi": "रंगरेज (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "rangwa_ebc",
+      "name": "Rangwa",
+      "name_gu": "Rangwa",
+      "name_hi": "रंगवा",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "laheri_ebc",
+      "name": "Laheri",
+      "name_gu": "Laheri",
+      "name_hi": "लहेरी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "vanpar_ebc",
+      "name": "Vanpar",
+      "name_gu": "Vanpar",
+      "name_hi": "वनपर",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "shershahbadi_ebc",
+      "name": "Shershahbadi",
+      "name_gu": "Shershahbadi",
+      "name_hi": "शेरशाहबादी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "sai_fakir_diwan_madar_muslim_ebc",
+      "name": "Sai / Fakir / Diwan / Madar (Muslim)",
+      "name_gu": "Sai / Fakir / Diwan / Madar (Muslim)",
+      "name_hi": "साईं / फकीर / दीवान / मदार (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "sai_fakir_diwan_madar_muslim_ebc__fakir",
+          "name": "Fakir",
+          "name_gu": "Fakir",
+          "name_hi": "फकीर"
+        },
+        {
+          "id": "sai_fakir_diwan_madar_muslim_ebc__diwan",
+          "name": "Diwan",
+          "name_gu": "Diwan",
+          "name_hi": "दीवान"
+        },
+        {
+          "id": "sai_fakir_diwan_madar_muslim_ebc__madar",
+          "name": "Madar",
+          "name_gu": "Madar",
+          "name_hi": "मदार"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "sekhra_ebc",
+      "name": "Sekhra",
+      "name_gu": "Sekhra",
+      "name_hi": "सेखड़ा",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "saikalgar_muslim_ebc",
+      "name": "Saikalgar (Muslim)",
+      "name_gu": "Saikalgar (Muslim)",
+      "name_hi": "सैकलगर (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "saikalgar_muslim_ebc__sikligar",
+          "name": "Sikligar",
+          "name_gu": "Sikligar",
+          "name_hi": "सिकलीगर"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "soyar_ebc",
+      "name": "Soyar",
+      "name_gu": "Soyar",
+      "name_hi": "सोयर",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "santrash_ebc",
+      "name": "Santrash",
+      "name_gu": "Santrash",
+      "name_hi": "संतराश",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Nawada"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "haluwai_ebc",
+      "name": "Haluwai",
+      "name_gu": "Haluwai",
+      "name_hi": "हलुवाई",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "haluwai_ebc__maddheshiya",
+          "name": "Maddheshiya",
+          "name_gu": "Maddheshiya",
+          "name_hi": "मद्धेशिया"
+        },
+        {
+          "id": "haluwai_ebc__modanwal",
+          "name": "Modanwal",
+          "name_gu": "Modanwal",
+          "name_hi": "मोदनवाल"
+        },
+        {
+          "id": "haluwai_ebc__kandu",
+          "name": "Kandu",
+          "name_gu": "Kandu",
+          "name_hi": "कान्दू"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "sindhuria_bania_ebc",
+      "name": "Sindhuria Bania",
+      "name_gu": "Sindhuria Bania",
+      "name_hi": "सिंदुरिया बनिया",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "sindhuria_bania_ebc__kaithal_vaishya",
+          "name": "Kaithal Vaishya",
+          "name_gu": "Kaithal Vaishya",
+          "name_hi": "कैथल वैश्य"
+        },
+        {
+          "id": "sindhuria_bania_ebc__kathbania",
+          "name": "Kathbania",
+          "name_gu": "Kathbania",
+          "name_hi": "कथबनिया"
+        }
+      ],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "kasab_qasai_muslim_ebc",
+      "name": "Kasab / Qasai (Muslim)",
+      "name_gu": "Kasab / Qasai (Muslim)",
+      "name_hi": "कसाब (कसाई) (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [
+        "Qasai"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "thakurai_muslim_ebc",
+      "name": "Thakurai (Muslim)",
+      "name_gu": "Thakurai (Muslim)",
+      "name_hi": "ठकुराई (मुस्लिम)",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "patwa_ebc",
+      "name": "Patwa",
+      "name_gu": "Patwa",
+      "name_hi": "पटवा",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "sauta_ebc",
+      "name": "Sauta",
+      "name_gu": "Sauta",
+      "name_hi": "सौता",
+      "category": "EBC",
+      "also_known_as": [
+        "Sota"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "dangi_ebc",
+      "name": "Dangi",
+      "name_gu": "Dangi",
+      "name_hi": "दांगी",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "samri_vaishya_ebc",
+      "name": "Samri Vaishya",
+      "name_gu": "Samri Vaishya",
+      "name_hi": "सामरी वैश्य",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "pahira_ebc",
+      "name": "Pahira",
+      "name_gu": "Pahira",
+      "name_hi": "पहिरा",
+      "category": "EBC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "lohar_ebc",
+      "name": "Lohar",
+      "name_gu": "Lohar",
+      "name_hi": "लोहार",
+      "category": "EBC",
+      "also_known_as": [
+        "Lohra",
+        "Lohara"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "tanti_tatwa_ebc",
+      "name": "Tanti (Tatwa)",
+      "name_gu": "Tanti (Tatwa)",
+      "name_hi": "तांती (ततवा)",
+      "category": "EBC",
+      "also_known_as": [
+        "Tanti",
+        "Tatwa",
+        "Tati",
+        "Tatin"
+      ],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [],
+      "bc_group": "BC-1"
+    },
+    {
+      "id": "bantar_sc",
+      "name": "Bantar",
+      "name_gu": "Bantar",
+      "name_hi": "बन्तार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bauri_sc",
+      "name": "Bauri",
+      "name_gu": "Bauri",
+      "name_hi": "बौरी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhogta_sc",
+      "name": "Bhogta",
+      "name_gu": "Bhogta",
+      "name_hi": "भोगता",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhuiya_sc",
+      "name": "Bhuiya",
+      "name_gu": "Bhuiya",
+      "name_hi": "भुईया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chamar_mochi_ravidas_sc",
+      "name": "Chamar / Mochi / Ravidas",
+      "name_gu": "Chamar / Mochi / Ravidas",
+      "name_hi": "चमार / मोची / रविदास",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "chamar_mochi_ravidas_sc__mochi",
+          "name": "Mochi",
+          "name_gu": "Mochi",
+          "name_hi": "मोची"
+        },
+        {
+          "id": "chamar_mochi_ravidas_sc__ravidas",
+          "name": "Ravidas",
+          "name_gu": "Ravidas",
+          "name_hi": "रविदास"
+        },
+        {
+          "id": "chamar_mochi_ravidas_sc__rohidas",
+          "name": "Rohidas",
+          "name_gu": "Rohidas",
+          "name_hi": "रोहिदास"
+        },
+        {
+          "id": "chamar_mochi_ravidas_sc__charmakar",
+          "name": "Charmakar",
+          "name_gu": "Charmakar",
+          "name_hi": "चर्मकार"
+        },
+        {
+          "id": "chamar_mochi_ravidas_sc__jatav",
+          "name": "Jatav",
+          "name_gu": "Jatav",
+          "name_hi": "जाटव"
+        },
+        {
+          "id": "chamar_mochi_ravidas_sc__dhusia",
+          "name": "Dhusia",
+          "name_gu": "Dhusia",
+          "name_hi": "धुसिया"
+        },
+        {
+          "id": "chamar_mochi_ravidas_sc__ahirwar",
+          "name": "Ahirwar",
+          "name_gu": "Ahirwar",
+          "name_hi": "अहिरवार"
+        },
+        {
+          "id": "chamar_mochi_ravidas_sc__ramdasia",
+          "name": "Ramdasia",
+          "name_gu": "Ramdasia",
+          "name_hi": "रामदासिया"
+        },
+        {
+          "id": "chamar_mochi_ravidas_sc__raigar",
+          "name": "Raigar",
+          "name_gu": "Raigar",
+          "name_hi": "रैगर"
+        }
+      ]
+    },
+    {
+      "id": "chaupal_sc",
+      "name": "Chaupal",
+      "name_gu": "Chaupal",
+      "name_hi": "चौपाल",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dabgar_sc",
+      "name": "Dabgar",
+      "name_gu": "Dabgar",
+      "name_hi": "दबगर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhobi_hindu_sc",
+      "name": "Dhobi (Hindu)",
+      "name_gu": "Dhobi (Hindu)",
+      "name_hi": "धोबी (हिन्दू)",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "dhobi_hindu_sc__rajak",
+          "name": "Rajak",
+          "name_gu": "Rajak",
+          "name_hi": "रजक"
+        }
+      ]
+    },
+    {
+      "id": "dom_sc",
+      "name": "Dom",
+      "name_gu": "Dom",
+      "name_hi": "डोम",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "dom_sc__dhangad",
+          "name": "Dhangad",
+          "name_gu": "Dhangad",
+          "name_hi": "धनगड़"
+        },
+        {
+          "id": "dom_sc__bansphor",
+          "name": "Bansphor",
+          "name_gu": "Bansphor",
+          "name_hi": "बांसफोड़"
+        },
+        {
+          "id": "dom_sc__dharikar",
+          "name": "Dharikar",
+          "name_gu": "Dharikar",
+          "name_hi": "धाड़ीकर"
+        },
+        {
+          "id": "dom_sc__dharkar",
+          "name": "Dharkar",
+          "name_gu": "Dharkar",
+          "name_hi": "धरकार"
+        },
+        {
+          "id": "dom_sc__domra",
+          "name": "Domra",
+          "name_gu": "Domra",
+          "name_hi": "डोमरा"
+        }
+      ]
+    },
+    {
+      "id": "dusadh_sc",
+      "name": "Dusadh",
+      "name_gu": "Dusadh",
+      "name_hi": "दुसाध",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "dusadh_sc__dhari",
+          "name": "Dhari",
+          "name_gu": "Dhari",
+          "name_hi": "धारी"
+        },
+        {
+          "id": "dusadh_sc__dharhi",
+          "name": "Dharhi",
+          "name_gu": "Dharhi",
+          "name_hi": "धरही"
+        },
+        {
+          "id": "dusadh_sc__paswan",
+          "name": "Paswan",
+          "name_gu": "Paswan",
+          "name_hi": "पासवान"
+        }
+      ]
+    },
+    {
+      "id": "ghasi_sc",
+      "name": "Ghasi",
+      "name_gu": "Ghasi",
+      "name_hi": "घासी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "halalkhor_hindu_sc",
+      "name": "Halalkhor (Hindu)",
+      "name_gu": "Halalkhor (Hindu)",
+      "name_hi": "हलालखोर (हिन्दू)",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "hari_mehtar_bhangi_hindu_sc",
+      "name": "Hari / Mehtar / Bhangi (Hindu)",
+      "name_gu": "Hari / Mehtar / Bhangi (Hindu)",
+      "name_hi": "हरी / मेहतर / भंगी (हिन्दू)",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "hari_mehtar_bhangi_hindu_sc__mehtar",
+          "name": "Mehtar",
+          "name_gu": "Mehtar",
+          "name_hi": "मेहतर"
+        },
+        {
+          "id": "hari_mehtar_bhangi_hindu_sc__bhangi",
+          "name": "Bhangi",
+          "name_gu": "Bhangi",
+          "name_hi": "भंगी"
+        }
+      ]
+    },
+    {
+      "id": "kanjar_sc",
+      "name": "Kanjar",
+      "name_gu": "Kanjar",
+      "name_hi": "कंजर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kurariar_sc",
+      "name": "Kurariar",
+      "name_gu": "Kurariar",
+      "name_hi": "कुरारियार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "lalbegi_sc",
+      "name": "Lalbegi",
+      "name_gu": "Lalbegi",
+      "name_hi": "लालबेगी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "musahar_sc",
+      "name": "Musahar",
+      "name_gu": "Musahar",
+      "name_hi": "मुसहर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "musahar_sc__manjhi",
+          "name": "Manjhi",
+          "name_gu": "Manjhi",
+          "name_hi": "मांझी"
+        },
+        {
+          "id": "musahar_sc__magahiya",
+          "name": "Magahiya",
+          "name_gu": "Magahiya",
+          "name_hi": "मगहिया"
+        },
+        {
+          "id": "musahar_sc__tirhutiya",
+          "name": "Tirhutiya",
+          "name_gu": "Tirhutiya",
+          "name_hi": "तिरहुतिया"
+        }
+      ]
+    },
+    {
+      "id": "nat_hindu_sc",
+      "name": "Nat (Hindu)",
+      "name_gu": "Nat (Hindu)",
+      "name_hi": "नट (हिन्दू)",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pan_sawasi_panar_sc",
+      "name": "Pan / Sawasi / Panar",
+      "name_gu": "Pan / Sawasi / Panar",
+      "name_hi": "पान / सवासी / पानर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "pan_sawasi_panar_sc__sawasi",
+          "name": "Sawasi",
+          "name_gu": "Sawasi",
+          "name_hi": "सवासी"
+        },
+        {
+          "id": "pan_sawasi_panar_sc__panar",
+          "name": "Panar",
+          "name_gu": "Panar",
+          "name_hi": "पानर"
+        }
+      ]
+    },
+    {
+      "id": "pasi_sc",
+      "name": "Pasi",
+      "name_gu": "Pasi",
+      "name_hi": "पासी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rajwar_sc",
+      "name": "Rajwar",
+      "name_gu": "Rajwar",
+      "name_hi": "रजवार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "turi_sc",
+      "name": "Turi",
+      "name_gu": "Turi",
+      "name_hi": "तुरी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "asur_agaria_st",
+      "name": "Asur / Agaria",
+      "name_gu": "Asur / Agaria",
+      "name_hi": "असुर / अगरिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "asur_agaria_st__agaria",
+          "name": "Agaria",
+          "name_gu": "Agaria",
+          "name_hi": "अगरिया"
+        }
+      ]
+    },
+    {
+      "id": "baiga_st",
+      "name": "Baiga",
+      "name_gu": "Baiga",
+      "name_hi": "बैगा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "banjara_st",
+      "name": "Banjara",
+      "name_gu": "Banjara",
+      "name_hi": "बनजारा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bathudi_st",
+      "name": "Bathudi",
+      "name_gu": "Bathudi",
+      "name_hi": "बथुडी",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bedia_st",
+      "name": "Bedia",
+      "name_gu": "Bedia",
+      "name_hi": "बेदिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "binjhia_st",
+      "name": "Binjhia",
+      "name_gu": "Binjhia",
+      "name_hi": "बिंझिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "birhor_st",
+      "name": "Birhor",
+      "name_gu": "Birhor",
+      "name_hi": "बिरहोर",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "birjia_st",
+      "name": "Birjia",
+      "name_gu": "Birjia",
+      "name_hi": "बिरजिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chero_st",
+      "name": "Chero",
+      "name_gu": "Chero",
+      "name_hi": "चेरो",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chik_baraik_st",
+      "name": "Chik Baraik",
+      "name_gu": "Chik Baraik",
+      "name_hi": "चिक बराइक",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gond_st",
+      "name": "Gond",
+      "name_gu": "Gond",
+      "name_hi": "गोंड",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gorait_st",
+      "name": "Gorait",
+      "name_gu": "Gorait",
+      "name_hi": "गोड़ाईत",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "ho_st",
+      "name": "Ho",
+      "name_gu": "Ho",
+      "name_hi": "हो",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "karmali_st",
+      "name": "Karmali",
+      "name_gu": "Karmali",
+      "name_hi": "करमाली",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kharia_st",
+      "name": "Kharia",
+      "name_gu": "Kharia",
+      "name_hi": "खरिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "kharia_st__dhelki_kharia",
+          "name": "Dhelki Kharia",
+          "name_gu": "Dhelki Kharia",
+          "name_hi": "ढेलकी खरिया"
+        },
+        {
+          "id": "kharia_st__dudh_kharia",
+          "name": "Dudh Kharia",
+          "name_gu": "Dudh Kharia",
+          "name_hi": "दूध खरिया"
+        },
+        {
+          "id": "kharia_st__hill_kharia",
+          "name": "Hill Kharia",
+          "name_gu": "Hill Kharia",
+          "name_hi": "हिल खरिया"
+        }
+      ]
+    },
+    {
+      "id": "kharwar_st",
+      "name": "Kharwar",
+      "name_gu": "Kharwar",
+      "name_hi": "खरवार",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khond_st",
+      "name": "Khond",
+      "name_gu": "Khond",
+      "name_hi": "खोंड",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kisan_nagesia_st",
+      "name": "Kisan / Nagesia",
+      "name_gu": "Kisan / Nagesia",
+      "name_hi": "किसान / नागेसिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "kisan_nagesia_st__nagesia",
+          "name": "Nagesia",
+          "name_gu": "Nagesia",
+          "name_hi": "नागेसिया"
+        }
+      ]
+    },
+    {
+      "id": "kora_st",
+      "name": "Kora",
+      "name_gu": "Kora",
+      "name_hi": "कोरा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "kora_st__mudi_kora",
+          "name": "Mudi-Kora",
+          "name_gu": "Mudi-Kora",
+          "name_hi": "मुडी-कोरा"
+        }
+      ]
+    },
+    {
+      "id": "korwa_st",
+      "name": "Korwa",
+      "name_gu": "Korwa",
+      "name_hi": "कोरवा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "lohra_st",
+      "name": "Lohra",
+      "name_gu": "Lohra",
+      "name_hi": "लोहरा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "lohra_st__lohara",
+          "name": "Lohara",
+          "name_gu": "Lohara",
+          "name_hi": "लोहारा"
+        }
+      ]
+    },
+    {
+      "id": "mahli_st",
+      "name": "Mahli",
+      "name_gu": "Mahli",
+      "name_hi": "माहली",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mal_paharia_st",
+      "name": "Mal Paharia",
+      "name_gu": "Mal Paharia",
+      "name_hi": "माल पहाड़िया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "mal_paharia_st__kumarbhag_paharia",
+          "name": "Kumarbhag Paharia",
+          "name_gu": "Kumarbhag Paharia",
+          "name_hi": "कुमारभाग पहाड़िया"
+        }
+      ]
+    },
+    {
+      "id": "munda_st",
+      "name": "Munda",
+      "name_gu": "Munda",
+      "name_hi": "मुंडा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "munda_st__patar",
+          "name": "Patar",
+          "name_gu": "Patar",
+          "name_hi": "पातार"
+        }
+      ]
+    },
+    {
+      "id": "oraon_st",
+      "name": "Oraon",
+      "name_gu": "Oraon",
+      "name_hi": "उरांव",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": [
+        {
+          "id": "oraon_st__dhangar",
+          "name": "Dhangar",
+          "name_gu": "Dhangar",
+          "name_hi": "धांगड़"
+        }
+      ]
+    },
+    {
+      "id": "parhaiya_st",
+      "name": "Parhaiya",
+      "name_gu": "Parhaiya",
+      "name_hi": "परहया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "santhal_st",
+      "name": "Santhal",
+      "name_gu": "Santhal",
+      "name_hi": "संथाल",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sauria_paharia_st",
+      "name": "Sauria Paharia",
+      "name_gu": "Sauria Paharia",
+      "name_hi": "सौरिया पहाड़िया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "savar_st",
+      "name": "Savar",
+      "name_gu": "Savar",
+      "name_hi": "सवर",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "tharu_st",
+      "name": "Tharu",
+      "name_gu": "Tharu",
+      "name_hi": "थारु",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kawar_st",
+      "name": "Kawar",
+      "name_gu": "Kawar",
+      "name_hi": "कवार",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kol_st",
+      "name": "Kol",
+      "name_gu": "Kol",
+      "name_hi": "कोल",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Bihar"
+      ],
+      "subcastes": []
+    }
+  ],
+  "source_notes": {
+    "official": "Root castes and categories follow the 2023 Bihar caste survey (215 codes). The survey merges sub-castes into one code, so subcastes are NOT official.",
+    "sourced_not_official": "Brahmin, Kayastha, Rajput, Bhumihar, Yadav, Kurmi, Kushwaha, Mallah, Musahar, Teli, Chamar, Sheikh, Syed, Pathan subcastes come from Wikipedia and published sources. Rajput/Bhumihar entries are mostly clans or gotras.",
+    "needs_native_check": "All name_hi values are transliterations and need a native Hindi check.",
+    "known_gap": "EBC has 114 root entries vs 113 official codes; one entry may be a duplicate or belong to BC."
+  }
+}
