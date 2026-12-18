@@ -1,0 +1,6589 @@
+{
+ "state": "Madhya Pradesh",
+ "state_hi": "मध्य प्रदेश",
+ "categories": [
+  "General",
+  "SC",
+  "ST",
+  "OBC",
+  "DNT"
+ ],
+ "entries": [
+  {
+   "id": "mp_0001",
+   "name": "Audhelia",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0002",
+   "name": "Bagri",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE",
+   "note": "Excluding Rajput, Thakur sub-castes among Bagri, Bagdi"
+  },
+  {
+   "id": "mp_0003",
+   "name": "Bagdi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0002",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0004",
+   "name": "Bahna",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0005",
+   "name": "Bahana",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0004",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0006",
+   "name": "Balahi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0007",
+   "name": "Balai",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0006",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0008",
+   "name": "Banchada",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0009",
+   "name": "Barahar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0010",
+   "name": "Basod",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0009",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0011",
+   "name": "Bargunda",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0012",
+   "name": "Basor",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0013",
+   "name": "Burud",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0012",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0014",
+   "name": "Bansor",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0012",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0015",
+   "name": "Bansodi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0012",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0016",
+   "name": "Bansphor",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0012",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0017",
+   "name": "Basar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0012",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0018",
+   "name": "Bedia",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0019",
+   "name": "Beldar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0020",
+   "name": "Sunkar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0019",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0021",
+   "name": "Bhangi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0022",
+   "name": "Mehtar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0021",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0023",
+   "name": "Balmik",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0021",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0024",
+   "name": "Lalbegi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0021",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0025",
+   "name": "Dharkar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0021",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0026",
+   "name": "Bhanumati",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0027",
+   "name": "Chadar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0028",
+   "name": "Chamar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0029",
+   "name": "Chamari",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0030",
+   "name": "Bairwa",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0031",
+   "name": "Bhambi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0032",
+   "name": "Jatav",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0033",
+   "name": "Mochi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0034",
+   "name": "Regar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0035",
+   "name": "Nona",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0036",
+   "name": "Rohidas",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0037",
+   "name": "Ramnami",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0038",
+   "name": "Satnami",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0039",
+   "name": "Surjyabanshi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0040",
+   "name": "Surjyaramnami",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0041",
+   "name": "Ahirwar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0042",
+   "name": "Chamar Mangan",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0043",
+   "name": "Raidas",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0044",
+   "name": "Suryavanshi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0045",
+   "name": "Choudhary",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0028",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0046",
+   "name": "Chidar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0047",
+   "name": "Chikwa",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0048",
+   "name": "Chikvi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0047",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0049",
+   "name": "Chitar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0050",
+   "name": "Dahait",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0051",
+   "name": "Dahayat",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0050",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0052",
+   "name": "Dahat",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0050",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0053",
+   "name": "Dewar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0054",
+   "name": "Dhanuk",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0055",
+   "name": "Dhed",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0056",
+   "name": "Dher",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0055",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0057",
+   "name": "Dhobi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE",
+   "note": "Only in Bhopal, Raisen and Sehore districts"
+  },
+  {
+   "id": "mp_0058",
+   "name": "Dohor",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0059",
+   "name": "Dom",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0060",
+   "name": "Dumar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0059",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0061",
+   "name": "Dome",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0059",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0062",
+   "name": "Domar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0059",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0063",
+   "name": "Doris",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0059",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0064",
+   "name": "Ganda",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0065",
+   "name": "Gandi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0064",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0066",
+   "name": "Ghasi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0067",
+   "name": "Ghasia",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0066",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0068",
+   "name": "Holiya",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0069",
+   "name": "Kanjar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0070",
+   "name": "Katia",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0071",
+   "name": "Patharia",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0070",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0072",
+   "name": "Khangar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0073",
+   "name": "Kanera",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0072",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0074",
+   "name": "Mirdha",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0072",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0075",
+   "name": "Khatik",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0076",
+   "name": "Koli",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0077",
+   "name": "Kori",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0076",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0078",
+   "name": "Kotwal",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE",
+   "note": "Only in Bhind, Dhar, Dewas, Guna, Gwalior, Indore, Jhabua, Khargone, Mandsaur, Morena, Rajgarh, Ratlam, Shajapur, Shivpuri, Ujjain, Vidisha"
+  },
+  {
+   "id": "mp_0079",
+   "name": "Kuchbandhia",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0080",
+   "name": "Kumhar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE",
+   "note": "Only in Chhatarpur, Datia, Panna, Rewa, Satna, Shahdol, Sidhi, Tikamgarh"
+  },
+  {
+   "id": "mp_0081",
+   "name": "Mahar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0082",
+   "name": "Mehra",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0081",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0083",
+   "name": "Mehar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0081",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0084",
+   "name": "Mahara",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0081",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0085",
+   "name": "Mang",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0086",
+   "name": "Mang Garodi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0085",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0087",
+   "name": "Mang Garudi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0085",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0088",
+   "name": "Dankhni Mang",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0085",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0089",
+   "name": "Mang Mahasi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0085",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0090",
+   "name": "Madari",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0085",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0091",
+   "name": "Garudi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0085",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0092",
+   "name": "Radhe Mang",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0085",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0093",
+   "name": "Meghwal",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0094",
+   "name": "Moghia",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0095",
+   "name": "Muskhan",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0096",
+   "name": "Nat",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0097",
+   "name": "Kalbelia",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0096",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0098",
+   "name": "Sapera",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0096",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0099",
+   "name": "Navdigar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0096",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0100",
+   "name": "Kubutar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0096",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0101",
+   "name": "Pardhi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE",
+   "note": "Only in Bhind, Dhar, Dewas, Guna, Gwalior, Indore, Jhabua, Khargone, Mandsaur, Morena, Rajgarh, Ratlam, Shajapur, Shivpuri, Ujjain, Vidisha"
+  },
+  {
+   "id": "mp_0102",
+   "name": "Pasi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0103",
+   "name": "Rujjhar",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0104",
+   "name": "Sansi",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0105",
+   "name": "Sansia",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": "mp_0104",
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0106",
+   "name": "Sargara",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0107",
+   "name": "Silawat",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0108",
+   "name": "Zamral",
+   "name_hi": "",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (SC) Order via Wikipedia/MoSJE"
+  },
+  {
+   "id": "mp_0109",
+   "name": "Agariya",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0110",
+   "name": "Andh",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0111",
+   "name": "Baiga",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0112",
+   "name": "Bhaina",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0113",
+   "name": "Bharia Bhumia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0114",
+   "name": "Bhuinhar Bhumia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0113",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0115",
+   "name": "Bhumiya",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0113",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0116",
+   "name": "Bharia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0113",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0117",
+   "name": "Paliha",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0113",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0118",
+   "name": "Pando",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0113",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0119",
+   "name": "Bhattra",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0120",
+   "name": "Bhil",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0121",
+   "name": "Bhilala",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0120",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0122",
+   "name": "Barela",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0120",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0123",
+   "name": "Patelia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0120",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0124",
+   "name": "Bhil Meena",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0125",
+   "name": "Bhunjia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0126",
+   "name": "Biar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0127",
+   "name": "Biyar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0126",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0128",
+   "name": "Binjhwar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0129",
+   "name": "Birhul",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0130",
+   "name": "Birhor",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0129",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0131",
+   "name": "Damor",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0132",
+   "name": "Damaria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0131",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0133",
+   "name": "Dhanwar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0134",
+   "name": "Gadaba",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0135",
+   "name": "Gadba",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0134",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0136",
+   "name": "Gond",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0137",
+   "name": "Arakh",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0138",
+   "name": "Arrakh",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0139",
+   "name": "Agaria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0140",
+   "name": "Asur",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0141",
+   "name": "Badi Maria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0142",
+   "name": "Bada Maria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0143",
+   "name": "Bhatola",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0144",
+   "name": "Bhimma",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0145",
+   "name": "Bhuta",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0146",
+   "name": "Koilabhuta",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0147",
+   "name": "Koliabhuti",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0148",
+   "name": "Bhar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0149",
+   "name": "Bisonhorn Maria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0150",
+   "name": "Chota Maria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0151",
+   "name": "Dandami Maria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0152",
+   "name": "Dhuru",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0153",
+   "name": "Dhurwa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0154",
+   "name": "Dhoba",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0155",
+   "name": "Dhulia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0156",
+   "name": "Dorla",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0157",
+   "name": "Gaiki",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0158",
+   "name": "Gatta",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0159",
+   "name": "Gatti",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0160",
+   "name": "Gaita",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0161",
+   "name": "Gond Gowari",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0162",
+   "name": "Hill Maria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0163",
+   "name": "Kandra",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0164",
+   "name": "Kalanga",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0165",
+   "name": "Khatola",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0166",
+   "name": "Koitar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0167",
+   "name": "Koya",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0168",
+   "name": "Khirwar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0169",
+   "name": "Khirwara",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0170",
+   "name": "Kucha Maria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0171",
+   "name": "Kuchaki Maria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0172",
+   "name": "Madia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0173",
+   "name": "Maria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0174",
+   "name": "Mana",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0175",
+   "name": "Mannewar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0176",
+   "name": "Moghya",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0177",
+   "name": "Mogia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0178",
+   "name": "Monghya",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0179",
+   "name": "Mudia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0180",
+   "name": "Muria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0181",
+   "name": "Nagarchi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0182",
+   "name": "Nagwanshi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0183",
+   "name": "Ojha",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0184",
+   "name": "Raj",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0185",
+   "name": "Sonjhari Jhareka",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0186",
+   "name": "Thatia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0187",
+   "name": "Thotya",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0188",
+   "name": "Wade Maria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0189",
+   "name": "Vade Maria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0190",
+   "name": "Daroi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0136",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0191",
+   "name": "Halba",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0192",
+   "name": "Halbi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0191",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0193",
+   "name": "Kamar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0194",
+   "name": "Karku",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0195",
+   "name": "Kawar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0196",
+   "name": "Kanwar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0195",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0197",
+   "name": "Kaur",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0195",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0198",
+   "name": "Cherwa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0195",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0199",
+   "name": "Rathia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0195",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0200",
+   "name": "Tanwar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0195",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0201",
+   "name": "Chattri",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0195",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0202",
+   "name": "Khairwar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0203",
+   "name": "Kondar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0202",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0204",
+   "name": "Korwar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0202",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0205",
+   "name": "Kharia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0206",
+   "name": "Kondh",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0207",
+   "name": "Khond",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0206",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0208",
+   "name": "Kandh",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0206",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0209",
+   "name": "Kol",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0210",
+   "name": "Kolam",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0211",
+   "name": "Korku",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0212",
+   "name": "Bopchi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0211",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0213",
+   "name": "Mouasi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0211",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0214",
+   "name": "Nihal",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0211",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0215",
+   "name": "Nahul",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0211",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0216",
+   "name": "Bondhi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0211",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0217",
+   "name": "Bondeya",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0211",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0218",
+   "name": "Korwa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0219",
+   "name": "Kodaku",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0218",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0220",
+   "name": "Majhi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0221",
+   "name": "Majhwar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0222",
+   "name": "Mawasi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0223",
+   "name": "Munda",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0224",
+   "name": "Nagesia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0225",
+   "name": "Nagasia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0224",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0226",
+   "name": "Oraon",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0227",
+   "name": "Dhanka",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0226",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0228",
+   "name": "Dhangad",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0226",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0229",
+   "name": "Panika",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)",
+   "note": "Only in Chhatarpur, Datia, Panna, Rewa, Satna, Shahdol, Sidhi, Tikamgarh"
+  },
+  {
+   "id": "mp_0230",
+   "name": "Pao",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0231",
+   "name": "Pardhan",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0232",
+   "name": "Pathari",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0231",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0233",
+   "name": "Saroti",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0231",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0234",
+   "name": "Pardhi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)",
+   "note": "Only in Chhatarpur, Datia, Panna, Rewa, Satna, Shahdol, Sidhi, Tikamgarh districts; tahsils of Betul; Patan tahsil, Sihora and Majholi blocks of Jabalpur; Katni (Murwara) and Vijayraghogarh tahsils, Bahoriband and Dhimarkheda blocks of Katni; Hoshangabad, Babai, Sohagpur, Pipariya, Bankhedi tahsils and Kesla block of Hoshangabad; Narsinghpur district; Harsud tahsil of Khandwa"
+  },
+  {
+   "id": "mp_0235",
+   "name": "Bahelia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0234",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0236",
+   "name": "Bahellia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0234",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0237",
+   "name": "Chita Pardhi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0234",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0238",
+   "name": "Langoli Pardhi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0234",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0239",
+   "name": "Phans Pardhi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0234",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0240",
+   "name": "Shikari",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0234",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0241",
+   "name": "Takankar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0234",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0242",
+   "name": "Takia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0234",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0243",
+   "name": "Parja",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0244",
+   "name": "Sahariya",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0245",
+   "name": "Saharia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0244",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0246",
+   "name": "Seharia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0244",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0247",
+   "name": "Sehria",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0244",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0248",
+   "name": "Sosia",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0244",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0249",
+   "name": "Sor",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0244",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0250",
+   "name": "Saonta",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0251",
+   "name": "Saunta",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0250",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0252",
+   "name": "Saur",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0253",
+   "name": "Suar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0252",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0254",
+   "name": "Sawar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0255",
+   "name": "Sawara",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "mp_0254",
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0256",
+   "name": "Sonr",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (ST) Order via Wikipedia (43 tribes)"
+  },
+  {
+   "id": "mp_0257",
+   "name": "Ahir",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0258",
+   "name": "Brajwasi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0259",
+   "name": "Gawali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0260",
+   "name": "Goli",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0261",
+   "name": "Lingayat-Gaoli",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0262",
+   "name": "Gowari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0263",
+   "name": "Gwari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0264",
+   "name": "Gowra",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0265",
+   "name": "Gawari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0266",
+   "name": "Gwara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0267",
+   "name": "Jadav",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0268",
+   "name": "Yadav",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0269",
+   "name": "Raut",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0270",
+   "name": "Thethwar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0271",
+   "name": "Gop",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0272",
+   "name": "Gopal",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0273",
+   "name": "Bargahi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0274",
+   "name": "Bargah",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0257",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0275",
+   "name": "Asara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0276",
+   "name": "Bairagi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0277",
+   "name": "Banjara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0278",
+   "name": "Kachiriwala Banjara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0279",
+   "name": "Laman Banjara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0280",
+   "name": "Bamania Banjara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0281",
+   "name": "Laman",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0282",
+   "name": "Lambani",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0283",
+   "name": "Banjari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0284",
+   "name": "Mathura",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0285",
+   "name": "Mathura Labhan",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0286",
+   "name": "Mathura Banjari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0287",
+   "name": "Navi Banjara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0288",
+   "name": "Jogi Banjara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0289",
+   "name": "Nayak",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0290",
+   "name": "Nayakada",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0291",
+   "name": "Lambana",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0292",
+   "name": "Lambara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0293",
+   "name": "Lambhani",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0294",
+   "name": "Labhana",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0295",
+   "name": "Laban",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0296",
+   "name": "Labana",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0297",
+   "name": "Lamne",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0298",
+   "name": "Dhuriya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0277",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0299",
+   "name": "Barai",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0300",
+   "name": "Waarai",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0299",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0301",
+   "name": "Wari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0299",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0302",
+   "name": "Chaurasia",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0299",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0303",
+   "name": "Tamoli",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0299",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0304",
+   "name": "Tamboli",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0299",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0305",
+   "name": "Kumavatt",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0299",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0306",
+   "name": "Kumavat",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0299",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0307",
+   "name": "Bari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0299",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0308",
+   "name": "Barhai",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0309",
+   "name": "Sutar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0308",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0310",
+   "name": "Suthar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0308",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0311",
+   "name": "Kunder",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0308",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0312",
+   "name": "Vishwakarma",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0308",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0313",
+   "name": "Vasudev",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0314",
+   "name": "Basudeva",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0313",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0315",
+   "name": "Basudev",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0313",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0316",
+   "name": "Vasudeva",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0313",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0317",
+   "name": "Harvola",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0313",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0318",
+   "name": "Kapdia",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0313",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0319",
+   "name": "Kapdi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0313",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0320",
+   "name": "Gondhli",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0313",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0321",
+   "name": "Badhbhuja",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0322",
+   "name": "Bhunjwa",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0321",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0323",
+   "name": "Bhurji",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0321",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0324",
+   "name": "Dhuri",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0321",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0325",
+   "name": "Dhoori",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0321",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0326",
+   "name": "Bhat",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0327",
+   "name": "Charan",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0326",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0328",
+   "name": "Charahm",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0326",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0329",
+   "name": "Sawli",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0326",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0330",
+   "name": "Sutiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0326",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0331",
+   "name": "Rav",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0326",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0332",
+   "name": "Jasondhi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0326",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0333",
+   "name": "Maru-Sonia",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0326",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0334",
+   "name": "Chippa",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0335",
+   "name": "Chhipa",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0334",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0336",
+   "name": "Bhavsar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0334",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0337",
+   "name": "Nilgar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0334",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0338",
+   "name": "Jingar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0334",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0339",
+   "name": "Nirali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0334",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0340",
+   "name": "Ramgari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0334",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0341",
+   "name": "Rangari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0334",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0342",
+   "name": "Rangrez",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0334",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0343",
+   "name": "Rangarej",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0334",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0344",
+   "name": "Rangraz",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0334",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0345",
+   "name": "Rangredh",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0334",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0346",
+   "name": "Chippa-Sindhi-Khatri",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0334",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0347",
+   "name": "Dhimar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP",
+   "note": "Kir excluded in Bhopal, Raisen and Sehore districts"
+  },
+  {
+   "id": "mp_0348",
+   "name": "Dhimer",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0349",
+   "name": "Bhoi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0350",
+   "name": "Kahar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0351",
+   "name": "Kahra",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0352",
+   "name": "Dhiwar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0353",
+   "name": "Mallah",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0354",
+   "name": "Nawda",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0355",
+   "name": "Navda",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0356",
+   "name": "Turaha",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0357",
+   "name": "Kewat",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0358",
+   "name": "Rackwar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0359",
+   "name": "Raikwar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0360",
+   "name": "Kir",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0361",
+   "name": "Britiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0362",
+   "name": "Vritiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0363",
+   "name": "Sondhiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0347",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0364",
+   "name": "Powar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0365",
+   "name": "Bhoyar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0364",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0366",
+   "name": "Bhoyaar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0364",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0367",
+   "name": "Panwar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0364",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0368",
+   "name": "Bhurtiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0369",
+   "name": "Bhutiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0368",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0370",
+   "name": "Bhatiyara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0371",
+   "name": "Chunkar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0372",
+   "name": "Chungar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0371",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0373",
+   "name": "Choongar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0371",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0374",
+   "name": "Kulbandhiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0371",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0375",
+   "name": "Rajgir",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0371",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0376",
+   "name": "Chitari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0377",
+   "name": "Darji",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0378",
+   "name": "Cheepi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0377",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0379",
+   "name": "Chhipi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0377",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0380",
+   "name": "Chipi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0377",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0381",
+   "name": "Shipi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0377",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0382",
+   "name": "Mavi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0377",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0383",
+   "name": "Namdev",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0377",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0384",
+   "name": "Dhobi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP",
+   "note": "Excluding Bhopal, Raisen and Sehore districts (where listed as SC)"
+  },
+  {
+   "id": "mp_0385",
+   "name": "Deshwali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP",
+   "note": "Mewati excludes Sironj tehsil of Vidisha"
+  },
+  {
+   "id": "mp_0386",
+   "name": "Mewati",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0385",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0387",
+   "name": "Mina (Rawat) Deshwali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0385",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0388",
+   "name": "Kirar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0389",
+   "name": "Kirad",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0388",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0390",
+   "name": "Dhakar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0388",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0391",
+   "name": "Dhakad",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0388",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0392",
+   "name": "Gadariya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0393",
+   "name": "Dhangar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0394",
+   "name": "Kurmar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0395",
+   "name": "Hatgar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0396",
+   "name": "Hatkar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0397",
+   "name": "Haatkaar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0398",
+   "name": "Gaadri",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0399",
+   "name": "Gadaria",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0400",
+   "name": "Gari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0401",
+   "name": "Gayari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0402",
+   "name": "Dhariya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0403",
+   "name": "Dhoshi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0404",
+   "name": "Pal",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0405",
+   "name": "Baghele",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0392",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0406",
+   "name": "Kadere",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0407",
+   "name": "Kadore",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0406",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0408",
+   "name": "Dhunkar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0406",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0409",
+   "name": "Dhuniya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0406",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0410",
+   "name": "Dhanka",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0406",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0411",
+   "name": "Koshta",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0412",
+   "name": "Kosta",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0413",
+   "name": "Kosti",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0414",
+   "name": "Koshti",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0415",
+   "name": "Devangan",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0416",
+   "name": "Dewang",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0417",
+   "name": "Salwidewang",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0418",
+   "name": "Mala",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0419",
+   "name": "Padamhali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0420",
+   "name": "Pademsali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0421",
+   "name": "Sali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0422",
+   "name": "Sutsali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0423",
+   "name": "Salwar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0424",
+   "name": "Salewar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0425",
+   "name": "Jendra",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0426",
+   "name": "Jandra",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0427",
+   "name": "Koskati",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0428",
+   "name": "Grahwal",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0429",
+   "name": "Garhewal",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0430",
+   "name": "Garewar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0431",
+   "name": "Garwar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0411",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0432",
+   "name": "Dholi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0433",
+   "name": "Dafaali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0432",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0434",
+   "name": "Dufali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0432",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0435",
+   "name": "Gusai",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0436",
+   "name": "Gosai",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0435",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0437",
+   "name": "Gosain",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0435",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0438",
+   "name": "Gurav",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0435",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0439",
+   "name": "Guraw",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0435",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0440",
+   "name": "Gosaib",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0435",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0441",
+   "name": "Goswami",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0435",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0442",
+   "name": "Gowsami",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0435",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0443",
+   "name": "Gurjar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0444",
+   "name": "Goojar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0443",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0445",
+   "name": "Lohar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0446",
+   "name": "Luhar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0445",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0447",
+   "name": "Lohpita",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0445",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0448",
+   "name": "Gadoley",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0445",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0449",
+   "name": "Gadela",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0445",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0450",
+   "name": "Lohpata",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0445",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0451",
+   "name": "Lohpeta",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0445",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0452",
+   "name": "Vishwakarma",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0445",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0453",
+   "name": "Hunga Lohar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0445",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0454",
+   "name": "Garola",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0445",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0455",
+   "name": "Garpagari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0456",
+   "name": "Joginath",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0455",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0457",
+   "name": "Nathjogi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0455",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0458",
+   "name": "Sonar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0459",
+   "name": "Sunar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0458",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0460",
+   "name": "Swarnakar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0458",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0461",
+   "name": "Jhhari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0458",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0462",
+   "name": "Jhhadi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0458",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0463",
+   "name": "Awedhiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0458",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0464",
+   "name": "Audhiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0458",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0465",
+   "name": "Kachhi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0466",
+   "name": "Kushwaha",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0465",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0467",
+   "name": "Koshwaha",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0465",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0468",
+   "name": "Maurya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0465",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0469",
+   "name": "Koyari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0465",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0470",
+   "name": "Koiri",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0465",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0471",
+   "name": "Shakya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0465",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0472",
+   "name": "Murai",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0465",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0473",
+   "name": "Panara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0465",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0474",
+   "name": "Panahara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0465",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0475",
+   "name": "Sonkar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0465",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0476",
+   "name": "Mali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0477",
+   "name": "Saini",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0476",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0478",
+   "name": "Marar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0476",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0479",
+   "name": "Lakhera",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0480",
+   "name": "Lakher",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0479",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0481",
+   "name": "Kachera",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0479",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0482",
+   "name": "Kacher",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0479",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0483",
+   "name": "Thathara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0484",
+   "name": "Thatera",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0483",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0485",
+   "name": "Kasar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0483",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0486",
+   "name": "Kasera",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0483",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0487",
+   "name": "Tamera",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0483",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0488",
+   "name": "Tambatkar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0483",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0489",
+   "name": "Tamrakar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0483",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0490",
+   "name": "Tamer",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0483",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0491",
+   "name": "Khatiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0492",
+   "name": "Khati",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0491",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0493",
+   "name": "Kumhar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP",
+   "note": "Excluding Chhatarpur, Datia, Panna, Tikamgarh, Satna, Rewa, Sidhi and Shahdol districts"
+  },
+  {
+   "id": "mp_0494",
+   "name": "Prajapati",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0493",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0495",
+   "name": "Kumbhar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0493",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0496",
+   "name": "Kurmi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0497",
+   "name": "Kurmar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0498",
+   "name": "Kurami",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0499",
+   "name": "Kunbi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0500",
+   "name": "Patidar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0501",
+   "name": "Kulami",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0502",
+   "name": "Kulmi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0503",
+   "name": "Kulambi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0504",
+   "name": "Gavel",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0505",
+   "name": "Gabhel",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0506",
+   "name": "Kurmavanshi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0507",
+   "name": "Chandrakar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0508",
+   "name": "Chandra Nahu",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0509",
+   "name": "Kumbhi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0510",
+   "name": "Gamel",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0511",
+   "name": "Sirvi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0496",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0512",
+   "name": "Karmariya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0513",
+   "name": "Kalar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0514",
+   "name": "Kalal",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0513",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0515",
+   "name": "Kalota",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0516",
+   "name": "Kolta",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0515",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0517",
+   "name": "Koltta",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0515",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0518",
+   "name": "Kalotha",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0515",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0519",
+   "name": "Loniya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0520",
+   "name": "Luniya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0521",
+   "name": "Lonia",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0522",
+   "name": "Lunia",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0523",
+   "name": "Odh",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0524",
+   "name": "Odhe",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0525",
+   "name": "Odhiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0526",
+   "name": "Ode",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0527",
+   "name": "Odiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0528",
+   "name": "Naaniya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0529",
+   "name": "Muraha",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0530",
+   "name": "Muraaha",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0531",
+   "name": "Mudaha",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0532",
+   "name": "Nunia",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0533",
+   "name": "Nonia",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0519",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0534",
+   "name": "Nai",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0535",
+   "name": "Sein",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0534",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0536",
+   "name": "Savita",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0534",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0537",
+   "name": "Shrivas",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0534",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0538",
+   "name": "Mhali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0534",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0539",
+   "name": "Navhi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0534",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0540",
+   "name": "Navi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0534",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0541",
+   "name": "Nayata",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0542",
+   "name": "Nayada",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0541",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0543",
+   "name": "Patka",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0544",
+   "name": "Patki",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0543",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0545",
+   "name": "Patwa",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0543",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0546",
+   "name": "Lodhi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0547",
+   "name": "Lodha",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0546",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0548",
+   "name": "Lodh",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0546",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0549",
+   "name": "Sikligar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0550",
+   "name": "Teli",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0551",
+   "name": "Rathore",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0550",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0552",
+   "name": "Sahu",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0550",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0553",
+   "name": "Tarha",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0554",
+   "name": "Tirwali",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0553",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0555",
+   "name": "Waddar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0553",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0556",
+   "name": "Kasabi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0557",
+   "name": "Kisbi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0556",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0558",
+   "name": "Rautiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0559",
+   "name": "Rotiya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0558",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0560",
+   "name": "Mankar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0561",
+   "name": "Kotwar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP",
+   "note": "Excluding Bhind, Dhar, Dewas, Guna, Gwalior, Indore, Jhabua, Khargone, Mandsaur, Morena, Rajgarh, Ratlam, Shajapur, Shivpuri, Ujjain, Vidisha"
+  },
+  {
+   "id": "mp_0562",
+   "name": "Kutwar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0561",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0563",
+   "name": "Kotwal",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0561",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0564",
+   "name": "Bharood",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0565",
+   "name": "Raghwi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0566",
+   "name": "Raghavi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0565",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0567",
+   "name": "Saiees",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0568",
+   "name": "Sahees",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0567",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0569",
+   "name": "Sayees",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0567",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0570",
+   "name": "Kharol",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0571",
+   "name": "Dangi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0572",
+   "name": "Meru",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0573",
+   "name": "Mer",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0572",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0574",
+   "name": "Scheduled Castes who have embraced Christianity",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP",
+   "note": "Central list entry 58"
+  },
+  {
+   "id": "mp_0575",
+   "name": "Ghoshi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0576",
+   "name": "Pinjara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP",
+   "note": "Hindu"
+  },
+  {
+   "id": "mp_0577",
+   "name": "Rajwar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0578",
+   "name": "Panika",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP",
+   "note": "Except Chhatarpur, Datia, Panna, Rewa, Satna, Shahdol, Sidhi, Tikamgarh (ST there)"
+  },
+  {
+   "id": "mp_0579",
+   "name": "Agharia",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0580",
+   "name": "Sodhi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0581",
+   "name": "Sodi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0580",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0582",
+   "name": "Sundi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0580",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0583",
+   "name": "Sondi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0580",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0584",
+   "name": "Khairuwa",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0585",
+   "name": "Islamic Groups",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "NCBC Central List for MP",
+   "note": "Central list entry 59 (27 communities)"
+  },
+  {
+   "id": "mp_0586",
+   "name": "Rangrej",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0587",
+   "name": "Bhisthi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0588",
+   "name": "Bhishti-Abbasi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0587",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0589",
+   "name": "Chippa",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0590",
+   "name": "Chhipa",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0589",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0591",
+   "name": "Hela",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0592",
+   "name": "Bhatiyara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0593",
+   "name": "Dhobi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0594",
+   "name": "Mewati",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0595",
+   "name": "Meo",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0594",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0596",
+   "name": "Pinjara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0597",
+   "name": "Naddaf",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0596",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0598",
+   "name": "Fakir",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0596",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0599",
+   "name": "Faquir",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0596",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0600",
+   "name": "Behna",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0596",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0601",
+   "name": "Dhuniya",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0596",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0602",
+   "name": "Dhunkar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0596",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0603",
+   "name": "Mansoori",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0596",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0604",
+   "name": "Kunjara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0605",
+   "name": "Raine",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0604",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0606",
+   "name": "Manihar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0607",
+   "name": "Kasai",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0608",
+   "name": "Kasab",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0607",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0609",
+   "name": "Kassab",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0607",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0610",
+   "name": "Qussab",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0607",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0611",
+   "name": "Qassab-Qurreshi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0607",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0612",
+   "name": "Mirasi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0613",
+   "name": "Barhai",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0614",
+   "name": "Carpenter",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0613",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0615",
+   "name": "Hajjam",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0616",
+   "name": "Nai",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0615",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0617",
+   "name": "Salmani",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0615",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0618",
+   "name": "Julaha",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0619",
+   "name": "Julaha-Momin",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0618",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0620",
+   "name": "Julaha-Ansari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0618",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0621",
+   "name": "Momin-Ansari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0618",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0622",
+   "name": "Luhar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0623",
+   "name": "Saifi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0622",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0624",
+   "name": "Nagauri Luhar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0622",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0625",
+   "name": "Multani Luhar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0622",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0626",
+   "name": "Tadavi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0627",
+   "name": "Banjara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0628",
+   "name": "Mukeri",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0627",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0629",
+   "name": "Makrani",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0627",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0630",
+   "name": "Mochi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0631",
+   "name": "Teli",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0632",
+   "name": "Nayata",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0631",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0633",
+   "name": "Pindari",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0631",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0634",
+   "name": "Pindara",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0631",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0635",
+   "name": "Kalaigar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0636",
+   "name": "Pemdi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0637",
+   "name": "Nalband",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0638",
+   "name": "Mirdha",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0639",
+   "name": "Nat",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0640",
+   "name": "Niyargar",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0641",
+   "name": "Niyargar-Multani",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0640",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0642",
+   "name": "Niyaria",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0640",
+   "source": "NCBC Central List for MP"
+  },
+  {
+   "id": "mp_0643",
+   "name": "Gaddi",
+   "name_hi": "",
+   "category": "OBC",
+   "parent_id": "mp_0585",
+   "source": "NCBC Central List for MP",
+   "note": "Islamic Group"
+  },
+  {
+   "id": "mp_0644",
+   "name": "Bagri",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": null,
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0645",
+   "name": "Bagdi",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0644",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0646",
+   "name": "Banchhada",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": null,
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0647",
+   "name": "Bedia",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": null,
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0648",
+   "name": "Bhantu",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": null,
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)",
+   "note": "Verify against official MP DNT list"
+  },
+  {
+   "id": "mp_0649",
+   "name": "Kanjar",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": null,
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0650",
+   "name": "Kuchbandhia",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": null,
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0651",
+   "name": "Nat",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": null,
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0652",
+   "name": "Kalbelia",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0651",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0653",
+   "name": "Sapera",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0651",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0654",
+   "name": "Navdigar",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0651",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0655",
+   "name": "Kubutar",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0651",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0656",
+   "name": "Pardhi",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": null,
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0657",
+   "name": "Bahelia",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0656",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0658",
+   "name": "Chita Pardhi",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0656",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0659",
+   "name": "Langoli Pardhi",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0656",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0660",
+   "name": "Phans Pardhi",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0656",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0661",
+   "name": "Shikari",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0656",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0662",
+   "name": "Takankar",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0656",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0663",
+   "name": "Takia",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0656",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0664",
+   "name": "Sansi",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": null,
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0665",
+   "name": "Sansia",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0664",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0666",
+   "name": "Sikligar",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": null,
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0667",
+   "name": "Banjara",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": null,
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0668",
+   "name": "Laman",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0667",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0669",
+   "name": "Lambani",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0667",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0670",
+   "name": "Banjari",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0667",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0671",
+   "name": "Mathura",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0667",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0672",
+   "name": "Labhana",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0667",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0673",
+   "name": "Gadia Lohar",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": null,
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)",
+   "note": "Verify against official MP DNT list"
+  },
+  {
+   "id": "mp_0674",
+   "name": "Gadulia Lohar",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0673",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0675",
+   "name": "Gadola",
+   "name_hi": "",
+   "category": "DNT",
+   "parent_id": "mp_0673",
+   "source": "Partial: attested communities only (MP lists 51; full list not obtained)"
+  },
+  {
+   "id": "mp_0676",
+   "name": "Brahmin",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled, unverified",
+   "note": "Compiled; no official list exists for General category"
+  },
+  {
+   "id": "mp_0677",
+   "name": "Gaur",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0678",
+   "name": "Sanadhya",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0679",
+   "name": "Saryupareen",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0680",
+   "name": "Kanyakubja",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0681",
+   "name": "Kanaujia",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0682",
+   "name": "Maithil",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0683",
+   "name": "Audichya",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0684",
+   "name": "Narmadiya",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0685",
+   "name": "Jijhotiya",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0686",
+   "name": "Nagar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0687",
+   "name": "Shrimali",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0688",
+   "name": "Malviya",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0689",
+   "name": "Bhargava",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0690",
+   "name": "Dadhich",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0691",
+   "name": "Paliwal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0692",
+   "name": "Saraswat",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0693",
+   "name": "Pushkarna",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0694",
+   "name": "Deshastha",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0695",
+   "name": "Karhade",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0696",
+   "name": "Chitpavan",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0697",
+   "name": "Dakshinatya",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0698",
+   "name": "Gujarati Brahmin",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0699",
+   "name": "Kashmiri Pandit",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0700",
+   "name": "Utkal Brahmin",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0701",
+   "name": "Bengali Brahmin",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0676",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0702",
+   "name": "Rajput",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled, unverified",
+   "note": "Compiled (clans); no official list"
+  },
+  {
+   "id": "mp_0703",
+   "name": "Tomar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0704",
+   "name": "Parmar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0705",
+   "name": "Panwar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0706",
+   "name": "Chauhan",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0707",
+   "name": "Sisodia",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0708",
+   "name": "Rathore",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0709",
+   "name": "Kachhwaha",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0710",
+   "name": "Bundela",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0711",
+   "name": "Baghel",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0712",
+   "name": "Bhadauria",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0713",
+   "name": "Sikarwar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0714",
+   "name": "Solanki",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0715",
+   "name": "Chandel",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0716",
+   "name": "Jadon",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0717",
+   "name": "Jhala",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0718",
+   "name": "Hada",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0719",
+   "name": "Rajawat",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0720",
+   "name": "Shekhawat",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0721",
+   "name": "Raghuvanshi",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0722",
+   "name": "Sengar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0723",
+   "name": "Bais",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0724",
+   "name": "Kalchuri",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0725",
+   "name": "Gahlot",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0726",
+   "name": "Tanwar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0727",
+   "name": "Gaur Rajput",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0728",
+   "name": "Kaurav",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0729",
+   "name": "Bhal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0730",
+   "name": "Gaharwar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0731",
+   "name": "Parihar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0702",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0732",
+   "name": "Kayastha",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled, unverified",
+   "note": "Compiled; no official list"
+  },
+  {
+   "id": "mp_0733",
+   "name": "Shrivastava",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0732",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0734",
+   "name": "Mathur",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0732",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0735",
+   "name": "Saxena",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0732",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0736",
+   "name": "Gaur Kayastha",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0732",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0737",
+   "name": "Nigam",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0732",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0738",
+   "name": "Ambastha",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0732",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0739",
+   "name": "Suryadhwaj",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0732",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0740",
+   "name": "Bhatnagar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0732",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0741",
+   "name": "Karan",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0732",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0742",
+   "name": "Kulshreshtha",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0732",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0743",
+   "name": "Asthana",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0732",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0744",
+   "name": "Baniya (Vaishya)",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled, unverified",
+   "note": "Compiled; no official list"
+  },
+  {
+   "id": "mp_0745",
+   "name": "Agrawal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0746",
+   "name": "Maheshwari",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0747",
+   "name": "Oswal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0748",
+   "name": "Porwal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0749",
+   "name": "Khandelwal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0750",
+   "name": "Golapurab",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0751",
+   "name": "Gahoi",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0752",
+   "name": "Parwar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0753",
+   "name": "Jaiswal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0754",
+   "name": "Umre",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0755",
+   "name": "Barnwal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0756",
+   "name": "Kasarwani",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0757",
+   "name": "Rastogi",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0758",
+   "name": "Ayodhyavasi",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0759",
+   "name": "Dhusar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0760",
+   "name": "Lad Vaishya",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0744",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0761",
+   "name": "Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled, unverified",
+   "note": "Compiled; no official list"
+  },
+  {
+   "id": "mp_0762",
+   "name": "Digambar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0763",
+   "name": "Shwetambar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0764",
+   "name": "Sthanakvasi",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0765",
+   "name": "Terapanthi",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0766",
+   "name": "Porwal Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0767",
+   "name": "Parwar Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0768",
+   "name": "Golapurab Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0769",
+   "name": "Golalare",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0770",
+   "name": "Bagherwal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0771",
+   "name": "Humad",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0772",
+   "name": "Khandelwal Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0773",
+   "name": "Oswal Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0774",
+   "name": "Saitwal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0775",
+   "name": "Charnagare",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0776",
+   "name": "Samaiya",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0777",
+   "name": "Asati",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0778",
+   "name": "Agrawal Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0761",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0779",
+   "name": "Maratha",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled, unverified",
+   "note": "Compiled; Kunbi is OBC (see OBC list)"
+  },
+  {
+   "id": "mp_0780",
+   "name": "Jadhav",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0779",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0781",
+   "name": "Pawar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0779",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0782",
+   "name": "Bhosale",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0779",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0783",
+   "name": "Shinde",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0779",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0784",
+   "name": "Holkar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0779",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0785",
+   "name": "Gaikwad",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0779",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0786",
+   "name": "More",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0779",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0787",
+   "name": "Chavan",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0779",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0788",
+   "name": "Deshmukh",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0779",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0789",
+   "name": "Patil",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0779",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0790",
+   "name": "Ghorpade",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0779",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0791",
+   "name": "Nimbalkar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0779",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0792",
+   "name": "Sindhi",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled, unverified",
+   "note": "Compiled"
+  },
+  {
+   "id": "mp_0793",
+   "name": "Lohana",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0792",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0794",
+   "name": "Bhatia",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0792",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0795",
+   "name": "Amil",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0792",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0796",
+   "name": "Sahiti",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0792",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0797",
+   "name": "Punjabi / Sikh",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled, unverified",
+   "note": "Compiled"
+  },
+  {
+   "id": "mp_0798",
+   "name": "Khatri",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0797",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0799",
+   "name": "Arora",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0797",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0800",
+   "name": "Sikh Jat",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0797",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0801",
+   "name": "Ramgarhia",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0797",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0802",
+   "name": "Sahni",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0797",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0803",
+   "name": "Chopra",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0797",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0804",
+   "name": "Muslim (General)",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled, unverified",
+   "note": "Compiled; many Muslim groups are in OBC list"
+  },
+  {
+   "id": "mp_0805",
+   "name": "Sheikh",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0804",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0806",
+   "name": "Syed",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0804",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0807",
+   "name": "Pathan",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0804",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0808",
+   "name": "Mughal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0804",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0809",
+   "name": "Bohra",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0804",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0810",
+   "name": "Khoja",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0804",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0811",
+   "name": "Memon",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0804",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0812",
+   "name": "Christian",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled, unverified",
+   "note": "Compiled"
+  },
+  {
+   "id": "mp_0813",
+   "name": "Catholic",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0812",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0814",
+   "name": "Protestant",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "mp_0812",
+   "source": "Compiled, unverified"
+  },
+  {
+   "id": "mp_0815",
+   "name": "Parsi",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled, unverified",
+   "note": "Compiled"
+  }
+ ]
+}
