@@ -1,0 +1,2595 @@
+{
+  "version": "1.0",
+  "state": "Himachal Pradesh",
+  "last_updated": "2026-12-18",
+  "total_root_castes": 132,
+  "total_entries": 268,
+  "categories": {
+    "SC": "Scheduled Castes of Himachal Pradesh (Constitution (Scheduled Castes) Order, 1950, HP part). The page I fetched listed 56 numbered entries.",
+    "ST": "Scheduled Tribes of Himachal Pradesh (Constitution (Scheduled Tribes) Order, 1950, Part V): 10 numbered entries.",
+    "OBC": "Other Backward Classes in Himachal Pradesh, from a copy of the central OBC list for HP (55 numbered entries, 3 marked deleted, leaving 52).",
+    "General": "Unreserved / open category (no official list; supplementary:true)."
+  },
+  "source_notes": {
+    "sc": "Taken from the legitquest copy of the Constitution (Scheduled Castes) Order, 1950, Himachal Pradesh part. Entries with several names use the first as the caste name and the rest as also_known_as. Chamar's listed names are also subcastes. Verify the count against socialjustice.gov.in before certificate use.",
+    "st": "Taken from the legitquest copy of the Constitution (Scheduled Tribes) Order, 1950, Part V. Gaddi and Gujjar carry footnotes in that copy (area restriction removed by Act 10 of 2003). Beta/Beda and Domba/Gara/Zoba were inserted by that Act.",
+    "obc": "Taken from a 2016 blog copy of the central OBC list for Himachal Pradesh. The HP state OBC list was not found and may differ. Entries marked 'Deleted' in the source are left out.",
+    "general": "Brahmin gotras, Rajput grades and clans, Sood clans, Mahajan groups, Sunar groups (Tank, Mair), Ghirath and Kumhar and Thathiar divisions come from the hpgeneralstudies.com caste article and Wikipedia pages on Rajputs in Himachal Pradesh, Kanet, Ghirth. They are not an official list. The Brahmin list is not exhaustive.",
+    "needs_native_check": "name_hi values for roots are my own transliterations and need a native Hindi check. name_hi for subcastes is empty.",
+    "no_source_found": "No public source lists divisions for most SC, ST and OBC castes. They have no subcastes rather than invented ones. Use a free-text 'Other' field in the app.",
+    "gaddi": "Gaddi groups and clans come from Wikipedia, indianetzone, a University of Edinburgh Himalaya journal article and a core.ac.uk study. Some are caste groups inside the Gaddi community, not clans.",
+    "rajput_clans": "Jaswal, Siba/Sibaia, Guleria, Dadwal, Jamwal, Chambial, Suketia, Sibial come from the Wikipedia Katoch page; Parmar from Rajputs in Himachal Pradesh.",
+    "hattee": "Hattee (Trans-Giri, Sirmaur) was given ST status in 2023 (Constitution (Scheduled Tribes) Order (Fourth Amendment) Act, 2022, per Wikipedia). Sub-groups from the same page.",
+    "not_covered": "Most Kanet, Rathi and Rana clans, Khatri clans, and migrant communities are not listed because no public source I could fetch names them. Sunar is not in the OBC list I found, so it is under General."
+  },
+  "castes": [
+    {
+      "id": "ad_dharmi_sc",
+      "name": "Ad Dharmi",
+      "name_gu": "Ad Dharmi",
+      "name_hi": "आदि धर्मी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "badhi_sc",
+      "name": "Badhi",
+      "name_gu": "Badhi",
+      "name_hi": "बढ़ी",
+      "category": "SC",
+      "also_known_as": [
+        "Nagalu"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "balmiki_sc",
+      "name": "Balmiki",
+      "name_gu": "Balmiki",
+      "name_hi": "वाल्मीकि",
+      "category": "SC",
+      "also_known_as": [
+        "Bhangi",
+        "Chuhra",
+        "Chura",
+        "Chuhre"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bandhela_sc",
+      "name": "Bandhela",
+      "name_gu": "Bandhela",
+      "name_hi": "बंधेला",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bangali_sc",
+      "name": "Bangali",
+      "name_gu": "Bangali",
+      "name_hi": "बंगाली",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "banjara_sc",
+      "name": "Banjara",
+      "name_gu": "Banjara",
+      "name_hi": "बंजारा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bansi_sc",
+      "name": "Bansi",
+      "name_gu": "Bansi",
+      "name_hi": "बंसी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "barad_sc",
+      "name": "Barad",
+      "name_gu": "Barad",
+      "name_hi": "बराड़",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "barar_sc",
+      "name": "Barar",
+      "name_gu": "Barar",
+      "name_hi": "बरार",
+      "category": "SC",
+      "also_known_as": [
+        "Burar",
+        "Berar"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "batwal_sc",
+      "name": "Batwal",
+      "name_gu": "Batwal",
+      "name_hi": "बटवाल",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bauria_sc",
+      "name": "Bauria",
+      "name_gu": "Bauria",
+      "name_hi": "बावरिया",
+      "category": "SC",
+      "also_known_as": [
+        "Bawaria"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bazigar_sc",
+      "name": "Bazigar",
+      "name_gu": "Bazigar",
+      "name_hi": "बाजीगर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhanjra_sc",
+      "name": "Bhanjra",
+      "name_gu": "Bhanjra",
+      "name_hi": "भंजरा",
+      "category": "SC",
+      "also_known_as": [
+        "Bhanjre"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chamar_sc",
+      "name": "Chamar",
+      "name_gu": "Chamar",
+      "name_hi": "चमार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "chamar_sc__jatia_chamar",
+          "name": "Jatia Chamar",
+          "name_gu": "Jatia Chamar",
+          "name_hi": ""
+        },
+        {
+          "id": "chamar_sc__rehgar",
+          "name": "Rehgar",
+          "name_gu": "Rehgar",
+          "name_hi": ""
+        },
+        {
+          "id": "chamar_sc__raigar",
+          "name": "Raigar",
+          "name_gu": "Raigar",
+          "name_hi": ""
+        },
+        {
+          "id": "chamar_sc__ramdasi",
+          "name": "Ramdasi",
+          "name_gu": "Ramdasi",
+          "name_hi": ""
+        },
+        {
+          "id": "chamar_sc__ravidasi",
+          "name": "Ravidasi",
+          "name_gu": "Ravidasi",
+          "name_hi": ""
+        },
+        {
+          "id": "chamar_sc__ramdasia",
+          "name": "Ramdasia",
+          "name_gu": "Ramdasia",
+          "name_hi": ""
+        },
+        {
+          "id": "chamar_sc__mochi",
+          "name": "Mochi",
+          "name_gu": "Mochi",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "chanal_sc",
+      "name": "Chanal",
+      "name_gu": "Chanal",
+      "name_hi": "चनाल",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chhimbe_dhobi_sc",
+      "name": "Chhimbe Dhobi",
+      "name_gu": "Chhimbe Dhobi",
+      "name_hi": "छिम्बे धोबी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dagi_sc",
+      "name": "Dagi",
+      "name_gu": "Dagi",
+      "name_hi": "डागी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "darain_sc",
+      "name": "Darain",
+      "name_gu": "Darain",
+      "name_hi": "दराईं",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "darai_sc",
+      "name": "Darai",
+      "name_gu": "Darai",
+      "name_hi": "दराई",
+      "category": "SC",
+      "also_known_as": [
+        "Daryai"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "daule_sc",
+      "name": "Daule",
+      "name_gu": "Daule",
+      "name_hi": "दौले",
+      "category": "SC",
+      "also_known_as": [
+        "Deole"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhaki_sc",
+      "name": "Dhaki",
+      "name_gu": "Dhaki",
+      "name_hi": "ढाकी",
+      "category": "SC",
+      "also_known_as": [
+        "Toori"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhanak_sc",
+      "name": "Dhanak",
+      "name_gu": "Dhanak",
+      "name_hi": "धानक",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhaogri_sc",
+      "name": "Dhaogri",
+      "name_gu": "Dhaogri",
+      "name_hi": "धौगरी",
+      "category": "SC",
+      "also_known_as": [
+        "Dhuai"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhogri_sc",
+      "name": "Dhogri",
+      "name_gu": "Dhogri",
+      "name_hi": "धोगरी",
+      "category": "SC",
+      "also_known_as": [
+        "Dhangri",
+        "Siggi"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "doom_sc",
+      "name": "Doom",
+      "name_gu": "Doom",
+      "name_hi": "डूम",
+      "category": "SC",
+      "also_known_as": [
+        "Doomna",
+        "Dumna",
+        "Dumne",
+        "Mahasha"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "doom_sc__dumne",
+          "name": "Dumne",
+          "name_gu": "Dumne",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "gagra_sc",
+      "name": "Gagra",
+      "name_gu": "Gagra",
+      "name_hi": "गगरा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gandhila_sc",
+      "name": "Gandhila",
+      "name_gu": "Gandhila",
+      "name_hi": "गंधिला",
+      "category": "SC",
+      "also_known_as": [
+        "Gandil",
+        "Gondola"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "hali_sc",
+      "name": "Hali",
+      "name_gu": "Hali",
+      "name_hi": "हाली",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "hali_sc__sippi_converted_hali",
+          "name": "Sippi-converted Hali",
+          "name_gu": "Sippi-converted Hali",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "hesi_sc",
+      "name": "Hesi",
+      "name_gu": "Hesi",
+      "name_hi": "हेसी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "jogi_sc",
+      "name": "Jogi",
+      "name_gu": "Jogi",
+      "name_hi": "जोगी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "julaha_sc",
+      "name": "Julaha",
+      "name_gu": "Julaha",
+      "name_hi": "जुलाहा",
+      "category": "SC",
+      "also_known_as": [
+        "Julahe",
+        "Kabirpanthi",
+        "Keer"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kamoh_sc",
+      "name": "Kamoh",
+      "name_gu": "Kamoh",
+      "name_hi": "कमोह",
+      "category": "SC",
+      "also_known_as": [
+        "Dagoli"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "karoack_sc",
+      "name": "Karoack",
+      "name_gu": "Karoack",
+      "name_hi": "करोक",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khatik_sc",
+      "name": "Khatik",
+      "name_gu": "Khatik",
+      "name_hi": "खटीक",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kori_sc",
+      "name": "Kori",
+      "name_gu": "Kori",
+      "name_hi": "कोरी",
+      "category": "SC",
+      "also_known_as": [
+        "Koli",
+        "Suchhe"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "lohar_sc",
+      "name": "Lohar",
+      "name_gu": "Lohar",
+      "name_hi": "लोहार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "marija_sc",
+      "name": "Marija",
+      "name_gu": "Marija",
+      "name_hi": "मरीजा",
+      "category": "SC",
+      "also_known_as": [
+        "Marecha"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mazhabi_sc",
+      "name": "Mazhabi",
+      "name_gu": "Mazhabi",
+      "name_hi": "मज़हबी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "megh_sc",
+      "name": "Megh",
+      "name_gu": "Megh",
+      "name_hi": "मेघ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nat_sc",
+      "name": "Nat",
+      "name_gu": "Nat",
+      "name_hi": "नट",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "od_sc",
+      "name": "Od",
+      "name_gu": "Od",
+      "name_hi": "ओड",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pasi_sc",
+      "name": "Pasi",
+      "name_gu": "Pasi",
+      "name_hi": "पासी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "perna_sc",
+      "name": "Perna",
+      "name_gu": "Perna",
+      "name_hi": "पेरना",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "phrera_sc",
+      "name": "Phrera",
+      "name_gu": "Phrera",
+      "name_hi": "फरेरा",
+      "category": "SC",
+      "also_known_as": [
+        "Pherera"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rehar_sc",
+      "name": "Rehar",
+      "name_gu": "Rehar",
+      "name_hi": "रेहर",
+      "category": "SC",
+      "also_known_as": [
+        "Rehara"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sanhai_sc",
+      "name": "Sanhai",
+      "name_gu": "Sanhai",
+      "name_hi": "सनहाई",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sanhal_sc",
+      "name": "Sanhal",
+      "name_gu": "Sanhal",
+      "name_hi": "सनहाल",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sansi_sc",
+      "name": "Sansi",
+      "name_gu": "Sansi",
+      "name_hi": "सांसी",
+      "category": "SC",
+      "also_known_as": [
+        "Bhedkut",
+        "Manesh"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sansoi_sc",
+      "name": "Sansoi",
+      "name_gu": "Sansoi",
+      "name_hi": "सन्सोई",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sapela_sc",
+      "name": "Sapela",
+      "name_gu": "Sapela",
+      "name_hi": "सपेला",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sarde_sc",
+      "name": "Sarde",
+      "name_gu": "Sarde",
+      "name_hi": "सरदे",
+      "category": "SC",
+      "also_known_as": [
+        "Sarera",
+        "Sarare",
+        "Siryare",
+        "Sarehde"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sikligar_sc",
+      "name": "Sikligar",
+      "name_gu": "Sikligar",
+      "name_hi": "सिकलीगर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sipi_sc",
+      "name": "Sipi",
+      "name_gu": "Sipi",
+      "name_hi": "सिपी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sirkiband_sc",
+      "name": "Sirkiband",
+      "name_gu": "Sirkiband",
+      "name_hi": "सिरकीबंद",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "teli_sc",
+      "name": "Teli",
+      "name_gu": "Teli",
+      "name_hi": "तेली",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "thathiar_sc",
+      "name": "Thathiar",
+      "name_gu": "Thathiar",
+      "name_hi": "ठठियार",
+      "category": "SC",
+      "also_known_as": [
+        "Thathera"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "thathiar_sc__mehta",
+          "name": "Mehta",
+          "name_gu": "Mehta",
+          "name_hi": ""
+        },
+        {
+          "id": "thathiar_sc__wadhvan",
+          "name": "Wadhvan",
+          "name_gu": "Wadhvan",
+          "name_hi": ""
+        },
+        {
+          "id": "thathiar_sc__uppal",
+          "name": "Uppal",
+          "name_gu": "Uppal",
+          "name_hi": ""
+        },
+        {
+          "id": "thathiar_sc__chadha",
+          "name": "Chadha",
+          "name_gu": "Chadha",
+          "name_hi": ""
+        },
+        {
+          "id": "thathiar_sc__varma",
+          "name": "Varma",
+          "name_gu": "Varma",
+          "name_hi": ""
+        },
+        {
+          "id": "thathiar_sc__anand",
+          "name": "Anand",
+          "name_gu": "Anand",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "bhot_st",
+      "name": "Bhot",
+      "name_gu": "Bhot",
+      "name_hi": "भोट",
+      "category": "ST",
+      "also_known_as": [
+        "Bodh"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gaddi_st",
+      "name": "Gaddi",
+      "name_gu": "Gaddi",
+      "name_hi": "गद्दी",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "gaddi_st__gaddi_brahmin",
+          "name": "Gaddi Brahmin",
+          "name_gu": "Gaddi Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__gaddi_rajput",
+          "name": "Gaddi Rajput",
+          "name_gu": "Gaddi Rajput",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__gaddi_thakur",
+          "name": "Gaddi Thakur",
+          "name_gu": "Gaddi Thakur",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__gaddi_khatri",
+          "name": "Gaddi Khatri",
+          "name_gu": "Gaddi Khatri",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__rathi",
+          "name": "Rathi",
+          "name_gu": "Rathi",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__rana",
+          "name": "Rana",
+          "name_gu": "Rana",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__dhangar",
+          "name": "Dhangar",
+          "name_gu": "Dhangar",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__raihalu",
+          "name": "Raihalu",
+          "name_gu": "Raihalu",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__gharati",
+          "name": "Gharati",
+          "name_gu": "Gharati",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__sahnu",
+          "name": "Sahnu",
+          "name_gu": "Sahnu",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__singran",
+          "name": "Singran",
+          "name_gu": "Singran",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__buketa",
+          "name": "Buketa",
+          "name_gu": "Buketa",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__jhenjanu",
+          "name": "Jhenjanu",
+          "name_gu": "Jhenjanu",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__tutan",
+          "name": "Tutan",
+          "name_gu": "Tutan",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__delkan",
+          "name": "Delkan",
+          "name_gu": "Delkan",
+          "name_hi": ""
+        },
+        {
+          "id": "gaddi_st__jurgu",
+          "name": "Jurgu",
+          "name_gu": "Jurgu",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "gujjar_st",
+      "name": "Gujjar",
+      "name_gu": "Gujjar",
+      "name_hi": "गुज्जर",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "jad_st",
+      "name": "Jad",
+      "name_gu": "Jad",
+      "name_hi": "जाड",
+      "category": "ST",
+      "also_known_as": [
+        "Lamba",
+        "Khampa"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kanaura_st",
+      "name": "Kanaura",
+      "name_gu": "Kanaura",
+      "name_hi": "कनौरा",
+      "category": "ST",
+      "also_known_as": [
+        "Kinnara"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "lahaula_st",
+      "name": "Lahaula",
+      "name_gu": "Lahaula",
+      "name_hi": "लाहौला",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pangwala_st",
+      "name": "Pangwala",
+      "name_gu": "Pangwala",
+      "name_hi": "पंगवाला",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "swangla_st",
+      "name": "Swangla",
+      "name_gu": "Swangla",
+      "name_hi": "स्वांगला",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "beta_st",
+      "name": "Beta",
+      "name_gu": "Beta",
+      "name_hi": "बेटा",
+      "category": "ST",
+      "also_known_as": [
+        "Beda"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "domba_st",
+      "name": "Domba",
+      "name_gu": "Domba",
+      "name_hi": "डोम्बा",
+      "category": "ST",
+      "also_known_as": [
+        "Gara",
+        "Zoba"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "hattee_st",
+      "name": "Hattee",
+      "name_gu": "Hattee",
+      "name_hi": "हाटी",
+      "category": "ST",
+      "also_known_as": [
+        "Hatti"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "hattee_st__giri_paar_hatti",
+          "name": "Giri Paar Hatti",
+          "name_gu": "Giri Paar Hatti",
+          "name_hi": ""
+        },
+        {
+          "id": "hattee_st__jaunsar_hatti",
+          "name": "Jaunsar Hatti",
+          "name_gu": "Jaunsar Hatti",
+          "name_hi": ""
+        },
+        {
+          "id": "hattee_st__bhat",
+          "name": "Bhat",
+          "name_gu": "Bhat",
+          "name_hi": ""
+        },
+        {
+          "id": "hattee_st__khasa",
+          "name": "Khasa",
+          "name_gu": "Khasa",
+          "name_hi": ""
+        },
+        {
+          "id": "hattee_st__badhoi",
+          "name": "Badhoi",
+          "name_gu": "Badhoi",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "aheri_obc",
+      "name": "Aheri",
+      "name_gu": "Aheri",
+      "name_hi": "अहेरी",
+      "category": "OBC",
+      "also_known_as": [
+        "Ahori",
+        "Heri",
+        "Naik",
+        "Thori",
+        "Turi"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "ard_pop_obc",
+      "name": "Ard Pop",
+      "name_gu": "Ard Pop",
+      "name_hi": "अर्द पोप",
+      "category": "OBC",
+      "also_known_as": [
+        "Popo Brahman"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bahti_obc",
+      "name": "Bahti",
+      "name_gu": "Bahti",
+      "name_hi": "बहती",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bata_obc",
+      "name": "Bata",
+      "name_gu": "Bata",
+      "name_hi": "बाटा",
+      "category": "OBC",
+      "also_known_as": [
+        "Hensi",
+        "Hesi"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bagria_obc",
+      "name": "Bagria",
+      "name_gu": "Bagria",
+      "name_hi": "बागड़िया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "batoerha_obc",
+      "name": "Batoerha",
+      "name_gu": "Batoerha",
+      "name_hi": "बटोएरहा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "baragi_obc",
+      "name": "Baragi",
+      "name_gu": "Baragi",
+      "name_hi": "बैरागी",
+      "category": "OBC",
+      "also_known_as": [
+        "Bairagi"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bharbunha_obc",
+      "name": "Bharbunha",
+      "name_gu": "Bharbunha",
+      "name_hi": "भड़भूँजा",
+      "category": "OBC",
+      "also_known_as": [
+        "Bharbhuja",
+        "Bharbhunja"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhat_obc",
+      "name": "Bhat",
+      "name_gu": "Bhat",
+      "name_hi": "भाट",
+      "category": "OBC",
+      "also_known_as": [
+        "Bhatta",
+        "Darpi"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhuhalia_obc",
+      "name": "Bhuhalia",
+      "name_gu": "Bhuhalia",
+      "name_hi": "भुहालिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chang_obc",
+      "name": "Chang",
+      "name_gu": "Chang",
+      "name_hi": "चांग",
+      "category": "OBC",
+      "also_known_as": [
+        "Chahang"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "changar_obc",
+      "name": "Changar",
+      "name_gu": "Changar",
+      "name_hi": "चंगर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chirimar_obc",
+      "name": "Chirimar",
+      "name_gu": "Chirimar",
+      "name_hi": "चिड़ीमार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhimer_obc",
+      "name": "Dhimer",
+      "name_gu": "Dhimer",
+      "name_hi": "धीमर",
+      "category": "OBC",
+      "also_known_as": [
+        "Dhimar",
+        "Dhiwar"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhosali_obc",
+      "name": "Dhosali",
+      "name_gu": "Dhosali",
+      "name_hi": "धोसली",
+      "category": "OBC",
+      "also_known_as": [
+        "Dosal"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "daiya_obc",
+      "name": "Daiya",
+      "name_gu": "Daiya",
+      "name_hi": "दैया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "faquir_obc",
+      "name": "Faquir",
+      "name_gu": "Faquir",
+      "name_hi": "फकीर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "ghirath_obc",
+      "name": "Ghirath",
+      "name_gu": "Ghirath",
+      "name_hi": "घिरथ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "ghirath_obc__chaudhary",
+          "name": "Chaudhary",
+          "name_gu": "Chaudhary",
+          "name_hi": ""
+        },
+        {
+          "id": "ghirath_obc__chang",
+          "name": "Chang",
+          "name_gu": "Chang",
+          "name_hi": ""
+        },
+        {
+          "id": "ghirath_obc__bhati",
+          "name": "Bhati",
+          "name_gu": "Bhati",
+          "name_hi": ""
+        },
+        {
+          "id": "ghirath_obc__kaundal",
+          "name": "Kaundal",
+          "name_gu": "Kaundal",
+          "name_hi": ""
+        },
+        {
+          "id": "ghirath_obc__bhardwaj",
+          "name": "Bhardwaj",
+          "name_gu": "Bhardwaj",
+          "name_hi": ""
+        },
+        {
+          "id": "ghirath_obc__bhattlu",
+          "name": "Bhattlu",
+          "name_gu": "Bhattlu",
+          "name_hi": ""
+        },
+        {
+          "id": "ghirath_obc__badial",
+          "name": "Badial",
+          "name_gu": "Badial",
+          "name_hi": ""
+        },
+        {
+          "id": "ghirath_obc__pathari",
+          "name": "Pathari",
+          "name_gu": "Pathari",
+          "name_hi": ""
+        },
+        {
+          "id": "ghirath_obc__chhabru",
+          "name": "Chhabru",
+          "name_gu": "Chhabru",
+          "name_hi": ""
+        },
+        {
+          "id": "ghirath_obc__reru",
+          "name": "Reru",
+          "name_gu": "Reru",
+          "name_hi": ""
+        },
+        {
+          "id": "ghirath_obc__chhora",
+          "name": "Chhora",
+          "name_gu": "Chhora",
+          "name_hi": ""
+        }
+      ],
+      "note": "Listed as 'Ghirath including Chang and Bhati'"
+    },
+    {
+      "id": "ghasi_obc",
+      "name": "Ghasi",
+      "name_gu": "Ghasi",
+      "name_hi": "घसी",
+      "category": "OBC",
+      "also_known_as": [
+        "Ghasiara",
+        "Ghosia"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gorkha_obc",
+      "name": "Gorkha",
+      "name_gu": "Gorkha",
+      "name_hi": "गोरखा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "ghai_obc",
+      "name": "Ghai",
+      "name_gu": "Ghai",
+      "name_hi": "घई",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gowala_obc",
+      "name": "Gowala",
+      "name_gu": "Gowala",
+      "name_hi": "ग्वाला",
+      "category": "OBC",
+      "also_known_as": [
+        "Gwala"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gadaria_obc",
+      "name": "Gadaria",
+      "name_gu": "Gadaria",
+      "name_hi": "गडरिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gawaria_obc",
+      "name": "Gawaria",
+      "name_gu": "Gawaria",
+      "name_hi": "गवारिया",
+      "category": "OBC",
+      "also_known_as": [
+        "Gauria",
+        "Gwar"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "hajam_obc",
+      "name": "Hajam",
+      "name_gu": "Hajam",
+      "name_hi": "हज्जाम",
+      "category": "OBC",
+      "also_known_as": [
+        "Nai"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhinwar_obc",
+      "name": "Dhinwar",
+      "name_gu": "Dhinwar",
+      "name_hi": "धींवर",
+      "category": "OBC",
+      "also_known_as": [
+        "Jhinwar",
+        "Jheewar",
+        "Jhiwar",
+        "Jheur",
+        "Jheer"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "keshap_rajput_obc",
+      "name": "Keshap Rajput",
+      "name_gu": "Keshap Rajput",
+      "name_hi": "कश्यप राजपूत",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kahar_obc",
+      "name": "Kahar",
+      "name_gu": "Kahar",
+      "name_hi": "कहार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kumhar_obc",
+      "name": "Kumhar",
+      "name_gu": "Kumhar",
+      "name_hi": "कुम्हार",
+      "category": "OBC",
+      "also_known_as": [
+        "Prajapati",
+        "Kumbar",
+        "Ghumar",
+        "Ghumhar"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kumhar_obc__shandil",
+          "name": "Shandil",
+          "name_gu": "Shandil",
+          "name_hi": ""
+        },
+        {
+          "id": "kumhar_obc__kashab",
+          "name": "Kashab",
+          "name_gu": "Kashab",
+          "name_hi": ""
+        },
+        {
+          "id": "kumhar_obc__bharapdariye",
+          "name": "Bharapdariye",
+          "name_gu": "Bharapdariye",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "kangehra_obc",
+      "name": "Kangehra",
+      "name_gu": "Kangehra",
+      "name_hi": "कंगेहरा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kanjar_obc",
+      "name": "Kanjar",
+      "name_gu": "Kanjar",
+      "name_hi": "कंजर",
+      "category": "OBC",
+      "also_known_as": [
+        "Kanchan"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kurmi_obc",
+      "name": "Kurmi",
+      "name_gu": "Kurmi",
+      "name_hi": "कुर्मी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "labana_obc",
+      "name": "Labana",
+      "name_gu": "Labana",
+      "name_hi": "लबाना",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mahatam_obc",
+      "name": "Mahatam",
+      "name_gu": "Mahatam",
+      "name_hi": "महातम",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "madari_obc",
+      "name": "Madari",
+      "name_gu": "Madari",
+      "name_hi": "मदारी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mirasi_obc",
+      "name": "Mirasi",
+      "name_gu": "Mirasi",
+      "name_hi": "मिरासी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mallah_obc",
+      "name": "Mallah",
+      "name_gu": "Mallah",
+      "name_hi": "मल्लाह",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mehra_obc",
+      "name": "Mehra",
+      "name_gu": "Mehra",
+      "name_hi": "मेहरा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nai_kuleen_brahman_obc",
+      "name": "Nai (Kuleen Brahman)",
+      "name_gu": "Nai (Kuleen Brahman)",
+      "name_hi": "नाई (कुलीन ब्राह्मण)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nalband_obc",
+      "name": "Nalband",
+      "name_gu": "Nalband",
+      "name_hi": "नालबंद",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nar_obc",
+      "name": "Nar",
+      "name_gu": "Nar",
+      "name_hi": "नार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pinja_obc",
+      "name": "Pinja",
+      "name_gu": "Pinja",
+      "name_hi": "पिंजा",
+      "category": "OBC",
+      "also_known_as": [
+        "Penja",
+        "Panja",
+        "Nadaf",
+        "Nadaaf"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rechband_obc",
+      "name": "Rechband",
+      "name_gu": "Rechband",
+      "name_hi": "रेचबंद",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "soi_obc",
+      "name": "Soi",
+      "name_gu": "Soi",
+      "name_hi": "सोई",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "thawin_obc",
+      "name": "Thawin",
+      "name_gu": "Thawin",
+      "name_hi": "थावीन",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "julaha_obc",
+      "name": "Julaha",
+      "name_gu": "Julaha",
+      "name_hi": "जुलाहा",
+      "category": "OBC",
+      "also_known_as": [
+        "Ansari"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "note": "Other than those included in the SC list"
+    },
+    {
+      "id": "tarkhan_obc",
+      "name": "Tarkhan",
+      "name_gu": "Tarkhan",
+      "name_hi": "तरखान",
+      "category": "OBC",
+      "also_known_as": [
+        "Badhai",
+        "Ramgarhi",
+        "Dhiman",
+        "Vishwakarma"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "note": "Excluding Lohar"
+    },
+    {
+      "id": "pumba_obc",
+      "name": "Pumba",
+      "name_gu": "Pumba",
+      "name_hi": "पुम्बा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "hadi_obc",
+      "name": "Hadi",
+      "name_gu": "Hadi",
+      "name_hi": "हाड़ी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "saini_obc",
+      "name": "Saini",
+      "name_gu": "Saini",
+      "name_hi": "सैनी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "choharka_obc",
+      "name": "Choharka",
+      "name_gu": "Choharka",
+      "name_hi": "चोहारका",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "note": "Other than SC and ST, residing in 12 Gram Panchayats of Choharghati, Mandi district"
+    },
+    {
+      "id": "bangahalia_obc",
+      "name": "Bangahalia",
+      "name_gu": "Bangahalia",
+      "name_hi": "बंगाहलिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "note": "Residing since time immemorial in Chhota Bhangal and Bara Bhangal, Kangra district"
+    },
+    {
+      "id": "brahmin_gen",
+      "name": "Brahmin",
+      "name_gu": "Brahmin",
+      "name_hi": "ब्राह्मण",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_gen__brahmauri_brahmin",
+          "name": "Brahmauri Brahmin",
+          "name_gu": "Brahmauri Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__bhat_brahmin",
+          "name": "Bhat Brahmin",
+          "name_gu": "Bhat Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__gaddi_brahmin",
+          "name": "Gaddi Brahmin",
+          "name_gu": "Gaddi Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__bari_brahmin",
+          "name": "Bari Brahmin",
+          "name_gu": "Bari Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__pujari",
+          "name": "Pujari",
+          "name_gu": "Pujari",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__purohit",
+          "name": "Purohit",
+          "name_gu": "Purohit",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__kani",
+          "name": "Kani",
+          "name_gu": "Kani",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__sarswat",
+          "name": "Sarswat",
+          "name_gu": "Sarswat",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__gauda",
+          "name": "Gauda",
+          "name_gu": "Gauda",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__vatsya",
+          "name": "Vatsya",
+          "name_gu": "Vatsya",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__upamanyu",
+          "name": "Upamanyu",
+          "name_gu": "Upamanyu",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__attri",
+          "name": "Attri",
+          "name_gu": "Attri",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__shandilya",
+          "name": "Shandilya",
+          "name_gu": "Shandilya",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__garga",
+          "name": "Garga",
+          "name_gu": "Garga",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__prashar",
+          "name": "Prashar",
+          "name_gu": "Prashar",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__gautam",
+          "name": "Gautam",
+          "name_gu": "Gautam",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__vatsa",
+          "name": "Vatsa",
+          "name_gu": "Vatsa",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__sankhyayan",
+          "name": "Sankhyayan",
+          "name_gu": "Sankhyayan",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__vatsyayan",
+          "name": "Vatsyayan",
+          "name_gu": "Vatsyayan",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__upadhyaya",
+          "name": "Upadhyaya",
+          "name_gu": "Upadhyaya",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__awasthi_sukla",
+          "name": "Awasthi Sukla",
+          "name_gu": "Awasthi Sukla",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__pathak",
+          "name": "Pathak",
+          "name_gu": "Pathak",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__vashistha",
+          "name": "Vashistha",
+          "name_gu": "Vashistha",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__kaushal",
+          "name": "Kaushal",
+          "name_gu": "Kaushal",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__kashyap",
+          "name": "Kashyap",
+          "name_gu": "Kashyap",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_gen__bhardwaj",
+          "name": "Bhardwaj",
+          "name_gu": "Bhardwaj",
+          "name_hi": ""
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "rajput_gen",
+      "name": "Rajput",
+      "name_gu": "Rajput",
+      "name_hi": "राजपूत",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "rajput_gen__raja",
+          "name": "Raja",
+          "name_gu": "Raja",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__rajput",
+          "name": "Rajput",
+          "name_gu": "Rajput",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__mian",
+          "name": "Mian",
+          "name_gu": "Mian",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__thakur",
+          "name": "Thakur",
+          "name_gu": "Thakur",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__rana_first_grade",
+          "name": "Rana (first grade)",
+          "name_gu": "Rana (first grade)",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__rana_second_grade",
+          "name": "Rana (second grade)",
+          "name_gu": "Rana (second grade)",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__rathi",
+          "name": "Rathi",
+          "name_gu": "Rathi",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__katoch",
+          "name": "Katoch",
+          "name_gu": "Katoch",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__chandel",
+          "name": "Chandel",
+          "name_gu": "Chandel",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__pathania",
+          "name": "Pathania",
+          "name_gu": "Pathania",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__mushana",
+          "name": "Mushana",
+          "name_gu": "Mushana",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__bhati",
+          "name": "Bhati",
+          "name_gu": "Bhati",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__chauhan",
+          "name": "Chauhan",
+          "name_gu": "Chauhan",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__tomar",
+          "name": "Tomar",
+          "name_gu": "Tomar",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__jaswal",
+          "name": "Jaswal",
+          "name_gu": "Jaswal",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__sibaia",
+          "name": "Sibaia",
+          "name_gu": "Sibaia",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__guleria",
+          "name": "Guleria",
+          "name_gu": "Guleria",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__dadwal",
+          "name": "Dadwal",
+          "name_gu": "Dadwal",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__jamwal",
+          "name": "Jamwal",
+          "name_gu": "Jamwal",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__chambial",
+          "name": "Chambial",
+          "name_gu": "Chambial",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__suketia",
+          "name": "Suketia",
+          "name_gu": "Suketia",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__sibial",
+          "name": "Sibial",
+          "name_gu": "Sibial",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_gen__parmar",
+          "name": "Parmar",
+          "name_gu": "Parmar",
+          "name_hi": ""
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "kanet_gen",
+      "name": "Kanet",
+      "name_gu": "Kanet",
+      "name_hi": "कनेत",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kanet_gen__mukhiya",
+          "name": "Mukhiya",
+          "name_gu": "Mukhiya",
+          "name_hi": ""
+        },
+        {
+          "id": "kanet_gen__ranot_kaundal_rajput",
+          "name": "Ranot Kaundal Rajput",
+          "name_gu": "Ranot Kaundal Rajput",
+          "name_hi": ""
+        },
+        {
+          "id": "kanet_gen__thohnu",
+          "name": "Thohnu",
+          "name_gu": "Thohnu",
+          "name_hi": ""
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "mahajan_gen",
+      "name": "Mahajan",
+      "name_gu": "Mahajan",
+      "name_hi": "महाजन",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "mahajan_gen__khatri",
+          "name": "Khatri",
+          "name_gu": "Khatri",
+          "name_hi": ""
+        },
+        {
+          "id": "mahajan_gen__kayastha",
+          "name": "Kayastha",
+          "name_gu": "Kayastha",
+          "name_hi": ""
+        },
+        {
+          "id": "mahajan_gen__baniya",
+          "name": "Baniya",
+          "name_gu": "Baniya",
+          "name_hi": ""
+        },
+        {
+          "id": "mahajan_gen__shah",
+          "name": "Shah",
+          "name_gu": "Shah",
+          "name_hi": ""
+        },
+        {
+          "id": "mahajan_gen__sahukar",
+          "name": "Sahukar",
+          "name_gu": "Sahukar",
+          "name_hi": ""
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "sood_gen",
+      "name": "Sood",
+      "name_gu": "Sood",
+      "name_hi": "सूद",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "sood_gen__butel",
+          "name": "Butel",
+          "name_gu": "Butel",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__gupta",
+          "name": "Gupta",
+          "name_gu": "Gupta",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__chimre",
+          "name": "Chimre",
+          "name_gu": "Chimre",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__bante",
+          "name": "Bante",
+          "name_gu": "Bante",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__bagle",
+          "name": "Bagle",
+          "name_gu": "Bagle",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__mahdudiye",
+          "name": "Mahdudiye",
+          "name_gu": "Mahdudiye",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__parkhoee",
+          "name": "Parkhoee",
+          "name_gu": "Parkhoee",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__chab",
+          "name": "Chab",
+          "name_gu": "Chab",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__kodel",
+          "name": "Kodel",
+          "name_gu": "Kodel",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__wahi",
+          "name": "Wahi",
+          "name_gu": "Wahi",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__kalander",
+          "name": "Kalander",
+          "name_gu": "Kalander",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__baddhu",
+          "name": "Baddhu",
+          "name_gu": "Baddhu",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__baggha",
+          "name": "Baggha",
+          "name_gu": "Baggha",
+          "name_hi": ""
+        },
+        {
+          "id": "sood_gen__augarh",
+          "name": "Augarh",
+          "name_gu": "Augarh",
+          "name_hi": ""
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "sunar_gen",
+      "name": "Sunar",
+      "name_gu": "Sunar",
+      "name_hi": "सुनार",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "sunar_gen__tank",
+          "name": "Tank",
+          "name_gu": "Tank",
+          "name_hi": ""
+        },
+        {
+          "id": "sunar_gen__mair",
+          "name": "Mair",
+          "name_gu": "Mair",
+          "name_hi": ""
+        },
+        {
+          "id": "sunar_gen__soni",
+          "name": "Soni",
+          "name_gu": "Soni",
+          "name_hi": ""
+        },
+        {
+          "id": "sunar_gen__kapila",
+          "name": "Kapila",
+          "name_gu": "Kapila",
+          "name_hi": ""
+        },
+        {
+          "id": "sunar_gen__jargar",
+          "name": "Jargar",
+          "name_gu": "Jargar",
+          "name_hi": ""
+        },
+        {
+          "id": "sunar_gen__zargar",
+          "name": "Zargar",
+          "name_gu": "Zargar",
+          "name_hi": ""
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "acharaj_gen",
+      "name": "Acharaj",
+      "name_gu": "Acharaj",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "acharaj_gen__charaj",
+          "name": "Charaj",
+          "name_gu": "Charaj",
+          "name_hi": ""
+        },
+        {
+          "id": "acharaj_gen__sanyasi",
+          "name": "Sanyasi",
+          "name_gu": "Sanyasi",
+          "name_hi": ""
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "battarha_gen",
+      "name": "Battarha",
+      "name_gu": "Battarha",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "battarha_gen__mistri",
+          "name": "Mistri",
+          "name_gu": "Mistri",
+          "name_hi": ""
+        },
+        {
+          "id": "battarha_gen__rajgir",
+          "name": "Rajgir",
+          "name_gu": "Rajgir",
+          "name_hi": ""
+        },
+        {
+          "id": "battarha_gen__raj",
+          "name": "Raj",
+          "name_gu": "Raj",
+          "name_hi": ""
+        },
+        {
+          "id": "battarha_gen__sangatrash",
+          "name": "Sangatrash",
+          "name_gu": "Sangatrash",
+          "name_hi": ""
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "turi_gen",
+      "name": "Turi",
+      "name_gu": "Turi",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "turi_gen__dayal",
+          "name": "Dayal",
+          "name_gu": "Dayal",
+          "name_hi": ""
+        },
+        {
+          "id": "turi_gen__dhakis",
+          "name": "Dhakis",
+          "name_gu": "Dhakis",
+          "name_hi": ""
+        },
+        {
+          "id": "turi_gen__bajgir",
+          "name": "Bajgir",
+          "name_gu": "Bajgir",
+          "name_hi": ""
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "rathi_gen",
+      "name": "Rathi",
+      "name_gu": "Rathi",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "rana_gen",
+      "name": "Rana",
+      "name_gu": "Rana",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "khatri_gen",
+      "name": "Khatri",
+      "name_gu": "Khatri",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "thakur_gen",
+      "name": "Thakur",
+      "name_gu": "Thakur",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    }
+  ]
+}
