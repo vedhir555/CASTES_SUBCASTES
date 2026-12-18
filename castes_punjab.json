@@ -1,0 +1,5712 @@
+{
+  "version": "1.0",
+  "state": "Punjab",
+  "last_updated": "2026-12-18",
+  "total_root_castes": 127,
+  "total_entries": 798,
+  "categories": {
+    "General": "Unreserved / open category (no official list; supplementary:true)",
+    "BC": "Backward Classes (Punjab state list; also the central OBC list for Punjab)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950, Punjab)"
+  },
+  "source_notes": {
+    "official": "SC follows the 39 castes in the Punjab SC list (census 2011 handbook). BC follows the Punjab state backward classes list (welfare dept, 74 numbered entries; merged entries below). Punjab has no Scheduled Tribes.",
+    "sourced_not_official": "General castes and their subcastes come from Wikipedia and census glossaries. Jat Sikh entries are clans (gotras), not subcastes. Government lists give synonyms, not true subcastes.",
+    "needs_native_check": "All name_pa (Gurmukhi) values are my transliterations and need a native Punjabi check.",
+    "known_gap": "BC list rebuilt from three copies because the welfare page was blocked: file has 72 BC roots vs 74 numbered entries (Hajjam/Nai and Chang/Ghirath were merged; Bhar and Mochi come from the central OBC list). Check against the official PDF before launch.",
+    "clans": "Jat Sikh, Khatri, Arora, Agarwal (Bania), Kamboj, Tarkhan, Labana and Mohyal entries are clans or gotras. They are kept because people use them to say who they are.",
+    "kamboj": "Kamboj gotras come from the kambojsociety.com directory (248 records, with its 52 Bawan / 84 Chaurasi labels left out). Similar spellings are not proof that families are related.",
+    "no_source_found": "No public source lists divisions for Mazhabi, Ad Dharmi, Sood, Ahluwalia, Kayastha, Lohar, Kumhar, Nai, Arain, Gujjar and most other SC and BC castes. They stay without subcastes rather than invented ones. Use the app's free-text 'Other' option to collect them from users."
+  },
+  "castes": [
+    {
+      "id": "jat_sikh_gen",
+      "name": "Jat Sikh",
+      "name_gu": "Jat Sikh",
+      "name_pa": "ਜੱਟ ਸਿੱਖ",
+      "category": "General",
+      "also_known_as": [
+        "Jatt Sikh"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "jat_sikh_gen__sidhu",
+          "name": "Sidhu",
+          "name_gu": "Sidhu",
+          "name_pa": "ਸਿੱਧੂ"
+        },
+        {
+          "id": "jat_sikh_gen__brar",
+          "name": "Brar",
+          "name_gu": "Brar",
+          "name_pa": "ਬਰਾੜ"
+        },
+        {
+          "id": "jat_sikh_gen__sandhu",
+          "name": "Sandhu",
+          "name_gu": "Sandhu",
+          "name_pa": "ਸੰਧੂ"
+        },
+        {
+          "id": "jat_sikh_gen__gill",
+          "name": "Gill",
+          "name_gu": "Gill",
+          "name_pa": "ਗਿੱਲ"
+        },
+        {
+          "id": "jat_sikh_gen__dhillon",
+          "name": "Dhillon",
+          "name_gu": "Dhillon",
+          "name_pa": "ਢਿੱਲੋਂ"
+        },
+        {
+          "id": "jat_sikh_gen__cheema",
+          "name": "Cheema",
+          "name_gu": "Cheema",
+          "name_pa": "ਚੀਮਾ"
+        },
+        {
+          "id": "jat_sikh_gen__bhullar",
+          "name": "Bhullar",
+          "name_gu": "Bhullar",
+          "name_pa": "ਭੁੱਲਰ"
+        },
+        {
+          "id": "jat_sikh_gen__grewal",
+          "name": "Grewal",
+          "name_gu": "Grewal",
+          "name_pa": "ਗਰੇਵਾਲ"
+        },
+        {
+          "id": "jat_sikh_gen__randhawa",
+          "name": "Randhawa",
+          "name_gu": "Randhawa",
+          "name_pa": "ਰੰਧਾਵਾ"
+        },
+        {
+          "id": "jat_sikh_gen__sekhon",
+          "name": "Sekhon",
+          "name_gu": "Sekhon",
+          "name_pa": "ਸੇਖੋਂ"
+        },
+        {
+          "id": "jat_sikh_gen__aulakh",
+          "name": "Aulakh",
+          "name_gu": "Aulakh",
+          "name_pa": "ਔਲਖ"
+        },
+        {
+          "id": "jat_sikh_gen__virk",
+          "name": "Virk",
+          "name_gu": "Virk",
+          "name_pa": "ਵਿਰਕ"
+        },
+        {
+          "id": "jat_sikh_gen__mann",
+          "name": "Mann",
+          "name_gu": "Mann",
+          "name_pa": "ਮਾਨ"
+        },
+        {
+          "id": "jat_sikh_gen__dhaliwal",
+          "name": "Dhaliwal",
+          "name_gu": "Dhaliwal",
+          "name_pa": "ਧਾਲੀਵਾਲ"
+        },
+        {
+          "id": "jat_sikh_gen__pannu",
+          "name": "Pannu",
+          "name_gu": "Pannu",
+          "name_pa": "ਪੰਨੂ"
+        },
+        {
+          "id": "jat_sikh_gen__bajwa",
+          "name": "Bajwa",
+          "name_gu": "Bajwa",
+          "name_pa": "ਬਾਜਵਾ"
+        },
+        {
+          "id": "jat_sikh_gen__atwal",
+          "name": "Atwal",
+          "name_gu": "Atwal",
+          "name_pa": "ਅਟਵਾਲ"
+        },
+        {
+          "id": "jat_sikh_gen__aujla",
+          "name": "Aujla",
+          "name_gu": "Aujla",
+          "name_pa": "ਔਜਲਾ"
+        },
+        {
+          "id": "jat_sikh_gen__badesha",
+          "name": "Badesha",
+          "name_gu": "Badesha",
+          "name_pa": "ਬਦੇਸ਼ਾ"
+        },
+        {
+          "id": "jat_sikh_gen__baidwan",
+          "name": "Baidwan",
+          "name_gu": "Baidwan",
+          "name_pa": "ਬੈਦਵਾਨ"
+        },
+        {
+          "id": "jat_sikh_gen__badyal",
+          "name": "Badyal",
+          "name_gu": "Badyal",
+          "name_pa": "ਬਾਦਿਆਲ"
+        },
+        {
+          "id": "jat_sikh_gen__bains",
+          "name": "Bains",
+          "name_gu": "Bains",
+          "name_pa": "ਬੈਂਸ"
+        },
+        {
+          "id": "jat_sikh_gen__banwait",
+          "name": "Banwait",
+          "name_gu": "Banwait",
+          "name_pa": "ਬਨਵੈਤ"
+        },
+        {
+          "id": "jat_sikh_gen__basra",
+          "name": "Basra",
+          "name_gu": "Basra",
+          "name_pa": "ਬਸਰਾ"
+        },
+        {
+          "id": "jat_sikh_gen__bassi",
+          "name": "Bassi",
+          "name_gu": "Bassi",
+          "name_pa": "ਬੱਸੀ"
+        },
+        {
+          "id": "jat_sikh_gen__beniwal",
+          "name": "Beniwal",
+          "name_gu": "Beniwal",
+          "name_pa": "ਬੈਨੀਵਾਲ"
+        },
+        {
+          "id": "jat_sikh_gen__bhandal",
+          "name": "Bhandal",
+          "name_gu": "Bhandal",
+          "name_pa": "ਭੰਡਾਲ"
+        },
+        {
+          "id": "jat_sikh_gen__bhangal",
+          "name": "Bhangal",
+          "name_gu": "Bhangal",
+          "name_pa": "ਭੰਗਲ"
+        },
+        {
+          "id": "jat_sikh_gen__bhatti",
+          "name": "Bhatti",
+          "name_gu": "Bhatti",
+          "name_pa": "ਭੱਟੀ"
+        },
+        {
+          "id": "jat_sikh_gen__bhela",
+          "name": "Bhela",
+          "name_gu": "Bhela",
+          "name_pa": "ਭੇਲਾ"
+        },
+        {
+          "id": "jat_sikh_gen__bhinder",
+          "name": "Bhinder",
+          "name_gu": "Bhinder",
+          "name_pa": "ਭਿੰਡਰ"
+        },
+        {
+          "id": "jat_sikh_gen__bhur",
+          "name": "Bhur",
+          "name_gu": "Bhur",
+          "name_pa": "ਭੂਰ"
+        },
+        {
+          "id": "jat_sikh_gen__braich",
+          "name": "Braich",
+          "name_gu": "Braich",
+          "name_pa": "ਬਰੈਚ"
+        },
+        {
+          "id": "jat_sikh_gen__buttar",
+          "name": "Buttar",
+          "name_gu": "Buttar",
+          "name_pa": "ਬੁੱਟਰ"
+        },
+        {
+          "id": "jat_sikh_gen__bisla",
+          "name": "Bisla",
+          "name_gu": "Bisla",
+          "name_pa": "ਬਿਸਲਾ"
+        },
+        {
+          "id": "jat_sikh_gen__bhangu",
+          "name": "Bhangu",
+          "name_gu": "Bhangu",
+          "name_pa": "ਭੰਗੂ"
+        },
+        {
+          "id": "jat_sikh_gen__boparai",
+          "name": "Boparai",
+          "name_gu": "Boparai",
+          "name_pa": "ਬੋਪਾਰਾਏ"
+        },
+        {
+          "id": "jat_sikh_gen__chandar",
+          "name": "Chandar",
+          "name_gu": "Chandar",
+          "name_pa": "ਚੰਦਰ"
+        },
+        {
+          "id": "jat_sikh_gen__chahal",
+          "name": "Chahal",
+          "name_gu": "Chahal",
+          "name_pa": "ਚਾਹਲ"
+        },
+        {
+          "id": "jat_sikh_gen__deol",
+          "name": "Deol",
+          "name_gu": "Deol",
+          "name_pa": "ਦਿਓਲ"
+        },
+        {
+          "id": "jat_sikh_gen__dhanoa",
+          "name": "Dhanoa",
+          "name_gu": "Dhanoa",
+          "name_pa": "ਧਨੋਆ"
+        },
+        {
+          "id": "jat_sikh_gen__dhatt",
+          "name": "Dhatt",
+          "name_gu": "Dhatt",
+          "name_pa": "ਧੱਟ"
+        },
+        {
+          "id": "jat_sikh_gen__dhindsa",
+          "name": "Dhindsa",
+          "name_gu": "Dhindsa",
+          "name_pa": "ਢੀਂਡਸਾ"
+        },
+        {
+          "id": "jat_sikh_gen__dosanjh",
+          "name": "Dosanjh",
+          "name_gu": "Dosanjh",
+          "name_pa": "ਦੁਸਾਂਝ"
+        },
+        {
+          "id": "jat_sikh_gen__garha",
+          "name": "Garha",
+          "name_gu": "Garha",
+          "name_pa": "ਗੜ੍ਹਾ"
+        },
+        {
+          "id": "jat_sikh_gen__garcha",
+          "name": "Garcha",
+          "name_gu": "Garcha",
+          "name_pa": "ਗਰਚਾ"
+        },
+        {
+          "id": "jat_sikh_gen__godara",
+          "name": "Godara",
+          "name_gu": "Godara",
+          "name_pa": "ਗੋਦਾਰਾ"
+        },
+        {
+          "id": "jat_sikh_gen__gosal",
+          "name": "Gosal",
+          "name_gu": "Gosal",
+          "name_pa": "ਗੋਸਲ"
+        },
+        {
+          "id": "jat_sikh_gen__hanjra",
+          "name": "Hanjra",
+          "name_gu": "Hanjra",
+          "name_pa": "ਹਾਂਜਰਾ"
+        },
+        {
+          "id": "jat_sikh_gen__hayer",
+          "name": "Hayer",
+          "name_gu": "Hayer",
+          "name_pa": "ਹੇਅਰ"
+        },
+        {
+          "id": "jat_sikh_gen__heer",
+          "name": "Heer",
+          "name_gu": "Heer",
+          "name_pa": "ਹੀਰ"
+        },
+        {
+          "id": "jat_sikh_gen__hundal",
+          "name": "Hundal",
+          "name_gu": "Hundal",
+          "name_pa": "ਹੁੰਦਲ"
+        },
+        {
+          "id": "jat_sikh_gen__harika",
+          "name": "Harika",
+          "name_gu": "Harika",
+          "name_pa": "ਹਰੀਕਾ"
+        },
+        {
+          "id": "jat_sikh_gen__jaswal",
+          "name": "Jaswal",
+          "name_gu": "Jaswal",
+          "name_pa": "ਜਸਵਾਲ"
+        },
+        {
+          "id": "jat_sikh_gen__jandu",
+          "name": "Jandu",
+          "name_gu": "Jandu",
+          "name_pa": "ਜੰਡੂ"
+        },
+        {
+          "id": "jat_sikh_gen__jawanda",
+          "name": "Jawanda",
+          "name_gu": "Jawanda",
+          "name_pa": "ਜਵੰਧਾ"
+        },
+        {
+          "id": "jat_sikh_gen__jhaj",
+          "name": "Jhaj",
+          "name_gu": "Jhaj",
+          "name_pa": "ਝੱਜ"
+        },
+        {
+          "id": "jat_sikh_gen__johal",
+          "name": "Johal",
+          "name_gu": "Johal",
+          "name_pa": "ਜੌਹਲ"
+        },
+        {
+          "id": "jat_sikh_gen__kalsi",
+          "name": "Kalsi",
+          "name_gu": "Kalsi",
+          "name_pa": "ਕਲਸੀ"
+        },
+        {
+          "id": "jat_sikh_gen__kahlon",
+          "name": "Kahlon",
+          "name_gu": "Kahlon",
+          "name_pa": "ਕਾਹਲੋਂ"
+        },
+        {
+          "id": "jat_sikh_gen__kaler",
+          "name": "Kaler",
+          "name_gu": "Kaler",
+          "name_pa": "ਕਾਲੇਰ"
+        },
+        {
+          "id": "jat_sikh_gen__kang",
+          "name": "Kang",
+          "name_gu": "Kang",
+          "name_pa": "ਕੰਗ"
+        },
+        {
+          "id": "jat_sikh_gen__khaira",
+          "name": "Khaira",
+          "name_gu": "Khaira",
+          "name_pa": "ਖਹਿਰਾ"
+        },
+        {
+          "id": "jat_sikh_gen__khangura",
+          "name": "Khangura",
+          "name_gu": "Khangura",
+          "name_pa": "ਖੰਗੂੜਾ"
+        },
+        {
+          "id": "jat_sikh_gen__khosa",
+          "name": "Khosa",
+          "name_gu": "Khosa",
+          "name_pa": "ਖੋਸਾ"
+        },
+        {
+          "id": "jat_sikh_gen__kooner",
+          "name": "Kooner",
+          "name_gu": "Kooner",
+          "name_pa": "ਕੂਨਰ"
+        },
+        {
+          "id": "jat_sikh_gen__kullar",
+          "name": "Kullar",
+          "name_gu": "Kullar",
+          "name_pa": "ਕੁੱਲਰ"
+        },
+        {
+          "id": "jat_sikh_gen__lalli",
+          "name": "Lalli",
+          "name_gu": "Lalli",
+          "name_pa": "ਲੱਲੀ"
+        },
+        {
+          "id": "jat_sikh_gen__lidder",
+          "name": "Lidder",
+          "name_gu": "Lidder",
+          "name_pa": "ਲਿੱਧੜ"
+        },
+        {
+          "id": "jat_sikh_gen__loi",
+          "name": "Loi",
+          "name_gu": "Loi",
+          "name_pa": "ਲੋਈ"
+        },
+        {
+          "id": "jat_sikh_gen__manak",
+          "name": "Manak",
+          "name_gu": "Manak",
+          "name_pa": "ਮਾਣਕ"
+        },
+        {
+          "id": "jat_sikh_gen__mahal",
+          "name": "Mahal",
+          "name_gu": "Mahal",
+          "name_pa": "ਮਾਹਲ"
+        },
+        {
+          "id": "jat_sikh_gen__mander",
+          "name": "Mander",
+          "name_gu": "Mander",
+          "name_pa": "ਮੰਡੇਰ"
+        },
+        {
+          "id": "jat_sikh_gen__mangat",
+          "name": "Mangat",
+          "name_gu": "Mangat",
+          "name_pa": "ਮੰਗਟ"
+        },
+        {
+          "id": "jat_sikh_gen__natt",
+          "name": "Natt",
+          "name_gu": "Natt",
+          "name_pa": "ਨੱਤ"
+        },
+        {
+          "id": "jat_sikh_gen__nijjar",
+          "name": "Nijjar",
+          "name_gu": "Nijjar",
+          "name_pa": "ਨਿੱਜਰ"
+        },
+        {
+          "id": "jat_sikh_gen__padda",
+          "name": "Padda",
+          "name_gu": "Padda",
+          "name_pa": "ਪੱਡਾ"
+        },
+        {
+          "id": "jat_sikh_gen__pandher",
+          "name": "Pandher",
+          "name_gu": "Pandher",
+          "name_pa": "ਪੰਧੇਰ"
+        },
+        {
+          "id": "jat_sikh_gen__pawar",
+          "name": "Pawar",
+          "name_gu": "Pawar",
+          "name_pa": "ਪਵਾਰ"
+        },
+        {
+          "id": "jat_sikh_gen__phogat",
+          "name": "Phogat",
+          "name_gu": "Phogat",
+          "name_pa": "ਫੋਗਾਟ"
+        },
+        {
+          "id": "jat_sikh_gen__purewal",
+          "name": "Purewal",
+          "name_gu": "Purewal",
+          "name_pa": "ਪੂਰੇਵਾਲ"
+        },
+        {
+          "id": "jat_sikh_gen__rai",
+          "name": "Rai",
+          "name_gu": "Rai",
+          "name_pa": "ਰਾਏ"
+        },
+        {
+          "id": "jat_sikh_gen__rana",
+          "name": "Rana",
+          "name_gu": "Rana",
+          "name_pa": "ਰਾਣਾ"
+        },
+        {
+          "id": "jat_sikh_gen__ranu",
+          "name": "Ranu",
+          "name_gu": "Ranu",
+          "name_pa": "ਰਾਣੂ"
+        },
+        {
+          "id": "jat_sikh_gen__riar",
+          "name": "Riar",
+          "name_gu": "Riar",
+          "name_pa": "ਰਿਆੜ"
+        },
+        {
+          "id": "jat_sikh_gen__romana",
+          "name": "Romana",
+          "name_gu": "Romana",
+          "name_pa": "ਰੋਮਾਣਾ"
+        },
+        {
+          "id": "jat_sikh_gen__sahota",
+          "name": "Sahota",
+          "name_gu": "Sahota",
+          "name_pa": "ਸਹੋਤਾ"
+        },
+        {
+          "id": "jat_sikh_gen__samra",
+          "name": "Samra",
+          "name_gu": "Samra",
+          "name_pa": "ਸਮਰਾ"
+        },
+        {
+          "id": "jat_sikh_gen__sandhar",
+          "name": "Sandhar",
+          "name_gu": "Sandhar",
+          "name_pa": "ਸੰਧਰ"
+        },
+        {
+          "id": "jat_sikh_gen__sangha",
+          "name": "Sangha",
+          "name_gu": "Sangha",
+          "name_pa": "ਸੰਘਾ"
+        },
+        {
+          "id": "jat_sikh_gen__sanghera",
+          "name": "Sanghera",
+          "name_gu": "Sanghera",
+          "name_pa": "ਸੰਘੇੜਾ"
+        },
+        {
+          "id": "jat_sikh_gen__sarai",
+          "name": "Sarai",
+          "name_gu": "Sarai",
+          "name_pa": "ਸਰਾਏ"
+        },
+        {
+          "id": "jat_sikh_gen__shergill",
+          "name": "Shergill",
+          "name_gu": "Shergill",
+          "name_pa": "ਸ਼ੇਰਗਿੱਲ"
+        },
+        {
+          "id": "jat_sikh_gen__shoker",
+          "name": "Shoker",
+          "name_gu": "Shoker",
+          "name_pa": "ਸ਼ੌਕਰ"
+        },
+        {
+          "id": "jat_sikh_gen__sohi",
+          "name": "Sohi",
+          "name_gu": "Sohi",
+          "name_pa": "ਸੋਹੀ"
+        },
+        {
+          "id": "jat_sikh_gen__sran",
+          "name": "Sran",
+          "name_gu": "Sran",
+          "name_pa": "ਸਰਾਂ"
+        },
+        {
+          "id": "jat_sikh_gen__tiwana",
+          "name": "Tiwana",
+          "name_gu": "Tiwana",
+          "name_pa": "ਟਿਵਾਣਾ"
+        },
+        {
+          "id": "jat_sikh_gen__toor",
+          "name": "Toor",
+          "name_gu": "Toor",
+          "name_pa": "ਤੂਰ"
+        },
+        {
+          "id": "jat_sikh_gen__tutt",
+          "name": "Tutt",
+          "name_gu": "Tutt",
+          "name_pa": "ਤੁੱਟ"
+        },
+        {
+          "id": "jat_sikh_gen__warraich",
+          "name": "Warraich",
+          "name_gu": "Warraich",
+          "name_pa": "ਵੜੈਚ"
+        },
+        {
+          "id": "jat_sikh_gen__baiks",
+          "name": "Baiks",
+          "name_gu": "Baiks",
+          "name_pa": "ਬੈਕਸ"
+        },
+        {
+          "id": "jat_sikh_gen__bhalli",
+          "name": "Bhalli",
+          "name_gu": "Bhalli",
+          "name_pa": "ਭੱਲੀ"
+        },
+        {
+          "id": "jat_sikh_gen__bharai",
+          "name": "Bharai",
+          "name_gu": "Bharai",
+          "name_pa": "ਭਰਾਈ"
+        },
+        {
+          "id": "jat_sikh_gen__chatha",
+          "name": "Chatha",
+          "name_gu": "Chatha",
+          "name_pa": "ਚੱਠਾ"
+        },
+        {
+          "id": "jat_sikh_gen__dhadwal",
+          "name": "Dhadwal",
+          "name_gu": "Dhadwal",
+          "name_pa": "ਧਾਦਵਾਲ"
+        },
+        {
+          "id": "jat_sikh_gen__dhingra",
+          "name": "Dhingra",
+          "name_gu": "Dhingra",
+          "name_pa": "ਢੀਂਗਰਾ"
+        },
+        {
+          "id": "jat_sikh_gen__gandhi",
+          "name": "Gandhi",
+          "name_gu": "Gandhi",
+          "name_pa": "ਗਾਂਧੀ"
+        },
+        {
+          "id": "jat_sikh_gen__ghuman",
+          "name": "Ghuman",
+          "name_gu": "Ghuman",
+          "name_pa": "ਘੁੰਮਣ"
+        },
+        {
+          "id": "jat_sikh_gen__karg",
+          "name": "Karg",
+          "name_gu": "Karg",
+          "name_pa": "ਕਰਗ"
+        },
+        {
+          "id": "jat_sikh_gen__kars",
+          "name": "Kars",
+          "name_gu": "Kars",
+          "name_pa": "ਕਾਰਸ"
+        },
+        {
+          "id": "jat_sikh_gen__margat",
+          "name": "Margat",
+          "name_gu": "Margat",
+          "name_pa": "ਮਰਗਟ"
+        },
+        {
+          "id": "jat_sikh_gen__odi",
+          "name": "Odi",
+          "name_gu": "Odi",
+          "name_pa": "ਓਡੀ"
+        },
+        {
+          "id": "jat_sikh_gen__pavun",
+          "name": "Pavun",
+          "name_gu": "Pavun",
+          "name_pa": "ਪਵੂਨ"
+        },
+        {
+          "id": "jat_sikh_gen__punia",
+          "name": "Punia",
+          "name_gu": "Punia",
+          "name_pa": "ਪੂਨੀਆ"
+        },
+        {
+          "id": "jat_sikh_gen__saharia",
+          "name": "Saharia",
+          "name_gu": "Saharia",
+          "name_pa": "ਸਹਾਰੀਆ"
+        },
+        {
+          "id": "jat_sikh_gen__sahi",
+          "name": "Sahi",
+          "name_gu": "Sahi",
+          "name_pa": "ਸਾਹੀ"
+        },
+        {
+          "id": "jat_sikh_gen__sara",
+          "name": "Sara",
+          "name_gu": "Sara",
+          "name_pa": "ਸਾਰਾ"
+        },
+        {
+          "id": "jat_sikh_gen__sohal",
+          "name": "Sohal",
+          "name_gu": "Sohal",
+          "name_pa": "ਸੋਹਲ"
+        },
+        {
+          "id": "jat_sikh_gen__uppal",
+          "name": "Uppal",
+          "name_gu": "Uppal",
+          "name_pa": "ਉੱਪਲ"
+        },
+        {
+          "id": "jat_sikh_gen__virla",
+          "name": "Virla",
+          "name_gu": "Virla",
+          "name_pa": "ਵਿਰਲਾ"
+        },
+        {
+          "id": "jat_sikh_gen__saggu",
+          "name": "Saggu",
+          "name_gu": "Saggu",
+          "name_pa": "ਸੱਗੂ"
+        },
+        {
+          "id": "jat_sikh_gen__thind",
+          "name": "Thind",
+          "name_gu": "Thind",
+          "name_pa": "ਥਿੰਦ"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "khatri_gen",
+      "name": "Khatri",
+      "name_gu": "Khatri",
+      "name_pa": "ਖੱਤਰੀ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "khatri_gen__bunjahi",
+          "name": "Bunjahi",
+          "name_gu": "Bunjahi",
+          "name_pa": "ਬੁੰਜਾਹੀ"
+        },
+        {
+          "id": "khatri_gen__bahri",
+          "name": "Bahri",
+          "name_gu": "Bahri",
+          "name_pa": "ਬਾਹਰੀ"
+        },
+        {
+          "id": "khatri_gen__sarin",
+          "name": "Sarin",
+          "name_gu": "Sarin",
+          "name_pa": "ਸਰੀਨ"
+        },
+        {
+          "id": "khatri_gen__khokhran",
+          "name": "Khokhran",
+          "name_gu": "Khokhran",
+          "name_pa": "ਖੋਖਰਾਣ"
+        },
+        {
+          "id": "khatri_gen__dhai_ghar",
+          "name": "Dhai Ghar",
+          "name_gu": "Dhai Ghar",
+          "name_pa": "ਢਾਈ ਘਰ"
+        },
+        {
+          "id": "khatri_gen__char_ghar",
+          "name": "Char Ghar",
+          "name_gu": "Char Ghar",
+          "name_pa": "ਚਾਰ ਘਰ"
+        },
+        {
+          "id": "khatri_gen__bedi",
+          "name": "Bedi",
+          "name_gu": "Bedi",
+          "name_pa": "ਬੇਦੀ"
+        },
+        {
+          "id": "khatri_gen__sodhi",
+          "name": "Sodhi",
+          "name_gu": "Sodhi",
+          "name_pa": "ਸੋਢੀ"
+        },
+        {
+          "id": "khatri_gen__trehan",
+          "name": "Trehan",
+          "name_gu": "Trehan",
+          "name_pa": "ਤ੍ਰੇਹਨ"
+        },
+        {
+          "id": "khatri_gen__bhalla",
+          "name": "Bhalla",
+          "name_gu": "Bhalla",
+          "name_pa": "ਭੱਲਾ"
+        },
+        {
+          "id": "khatri_gen__anand",
+          "name": "Anand",
+          "name_gu": "Anand",
+          "name_pa": "ਆਨੰਦ"
+        },
+        {
+          "id": "khatri_gen__bhasin",
+          "name": "Bhasin",
+          "name_gu": "Bhasin",
+          "name_pa": "ਭਸੀਨ"
+        },
+        {
+          "id": "khatri_gen__chadha",
+          "name": "Chadha",
+          "name_gu": "Chadha",
+          "name_pa": "ਚੱਢਾ"
+        },
+        {
+          "id": "khatri_gen__chandhok",
+          "name": "Chandhok",
+          "name_gu": "Chandhok",
+          "name_pa": "ਚੰਧੋਕ"
+        },
+        {
+          "id": "khatri_gen__ghai",
+          "name": "Ghai",
+          "name_gu": "Ghai",
+          "name_pa": "ਘਈ"
+        },
+        {
+          "id": "khatri_gen__kohli",
+          "name": "Kohli",
+          "name_gu": "Kohli",
+          "name_pa": "ਕੋਹਲੀ"
+        },
+        {
+          "id": "khatri_gen__sabharwal",
+          "name": "Sabharwal",
+          "name_gu": "Sabharwal",
+          "name_pa": "ਸਭਰਵਾਲ"
+        },
+        {
+          "id": "khatri_gen__sahni",
+          "name": "Sahni",
+          "name_gu": "Sahni",
+          "name_pa": "ਸਾਹਨੀ"
+        },
+        {
+          "id": "khatri_gen__sethi",
+          "name": "Sethi",
+          "name_gu": "Sethi",
+          "name_pa": "ਸੇਠੀ"
+        },
+        {
+          "id": "khatri_gen__suri",
+          "name": "Suri",
+          "name_gu": "Suri",
+          "name_pa": "ਸੂਰੀ"
+        },
+        {
+          "id": "khatri_gen__kapoor",
+          "name": "Kapoor",
+          "name_gu": "Kapoor",
+          "name_pa": "ਕਪੂਰ"
+        },
+        {
+          "id": "khatri_gen__khanna",
+          "name": "Khanna",
+          "name_gu": "Khanna",
+          "name_pa": "ਖੰਨਾ"
+        },
+        {
+          "id": "khatri_gen__malhotra",
+          "name": "Malhotra",
+          "name_gu": "Malhotra",
+          "name_pa": "ਮਲਹੋਤਰਾ"
+        },
+        {
+          "id": "khatri_gen__mehra",
+          "name": "Mehra",
+          "name_gu": "Mehra",
+          "name_pa": "ਮਹਿਰਾ"
+        },
+        {
+          "id": "khatri_gen__mehrotra",
+          "name": "Mehrotra",
+          "name_gu": "Mehrotra",
+          "name_pa": "ਮਹਿਰੋਤਰਾ"
+        },
+        {
+          "id": "khatri_gen__seth",
+          "name": "Seth",
+          "name_gu": "Seth",
+          "name_pa": "ਸੇਠ"
+        },
+        {
+          "id": "khatri_gen__tandon",
+          "name": "Tandon",
+          "name_gu": "Tandon",
+          "name_pa": "ਟੰਡਨ"
+        },
+        {
+          "id": "khatri_gen__chopra",
+          "name": "Chopra",
+          "name_gu": "Chopra",
+          "name_pa": "ਚੋਪੜਾ"
+        },
+        {
+          "id": "khatri_gen__dhawan",
+          "name": "Dhawan",
+          "name_gu": "Dhawan",
+          "name_pa": "ਧਵਨ"
+        },
+        {
+          "id": "khatri_gen__mahendru",
+          "name": "Mahendru",
+          "name_gu": "Mahendru",
+          "name_pa": "ਮਹਿੰਦਰੂ"
+        },
+        {
+          "id": "khatri_gen__sehgal",
+          "name": "Sehgal",
+          "name_gu": "Sehgal",
+          "name_pa": "ਸਹਿਗਲ"
+        },
+        {
+          "id": "khatri_gen__talwar",
+          "name": "Talwar",
+          "name_gu": "Talwar",
+          "name_pa": "ਤਲਵਾਰ"
+        },
+        {
+          "id": "khatri_gen__vohra",
+          "name": "Vohra",
+          "name_gu": "Vohra",
+          "name_pa": "ਵੋਹਰਾ"
+        },
+        {
+          "id": "khatri_gen__wadhawan",
+          "name": "Wadhawan",
+          "name_gu": "Wadhawan",
+          "name_pa": "ਵਧਾਵਨ"
+        },
+        {
+          "id": "khatri_gen__kakkar",
+          "name": "Kakkar",
+          "name_gu": "Kakkar",
+          "name_pa": "ਕੱਕੜ"
+        },
+        {
+          "id": "khatri_gen__behl",
+          "name": "Behl",
+          "name_gu": "Behl",
+          "name_pa": "ਬਹਿਲ"
+        },
+        {
+          "id": "khatri_gen__alagh",
+          "name": "Alagh",
+          "name_gu": "Alagh",
+          "name_pa": "ਅਲਗ"
+        },
+        {
+          "id": "khatri_gen__puri",
+          "name": "Puri",
+          "name_gu": "Puri",
+          "name_pa": "ਪੁਰੀ"
+        },
+        {
+          "id": "khatri_gen__wahi",
+          "name": "Wahi",
+          "name_gu": "Wahi",
+          "name_pa": "ਵਾਹੀ"
+        },
+        {
+          "id": "khatri_gen__bhandari",
+          "name": "Bhandari",
+          "name_gu": "Bhandari",
+          "name_pa": "ਭੰਡਾਰੀ"
+        },
+        {
+          "id": "khatri_gen__bindra",
+          "name": "Bindra",
+          "name_gu": "Bindra",
+          "name_pa": "ਬਿੰਦਰਾ"
+        },
+        {
+          "id": "khatri_gen__duggal",
+          "name": "Duggal",
+          "name_gu": "Duggal",
+          "name_pa": "ਦੁੱਗਲ"
+        },
+        {
+          "id": "khatri_gen__gujral",
+          "name": "Gujral",
+          "name_gu": "Gujral",
+          "name_pa": "ਗੁਜਰਾਲ"
+        },
+        {
+          "id": "khatri_gen__khosla",
+          "name": "Khosla",
+          "name_gu": "Khosla",
+          "name_pa": "ਖੋਸਲਾ"
+        },
+        {
+          "id": "khatri_gen__kochhar",
+          "name": "Kochhar",
+          "name_gu": "Kochhar",
+          "name_pa": "ਕੋਚਰ"
+        },
+        {
+          "id": "khatri_gen__madhok",
+          "name": "Madhok",
+          "name_gu": "Madhok",
+          "name_pa": "ਮਧੋਕ"
+        },
+        {
+          "id": "khatri_gen__nanda",
+          "name": "Nanda",
+          "name_gu": "Nanda",
+          "name_pa": "ਨੰਦਾ"
+        },
+        {
+          "id": "khatri_gen__nagpal",
+          "name": "Nagpal",
+          "name_gu": "Nagpal",
+          "name_pa": "ਨਾਗਪਾਲ"
+        },
+        {
+          "id": "khatri_gen__narula",
+          "name": "Narula",
+          "name_gu": "Narula",
+          "name_pa": "ਨਰੂਲਾ"
+        },
+        {
+          "id": "khatri_gen__nayyar",
+          "name": "Nayyar",
+          "name_gu": "Nayyar",
+          "name_pa": "ਨਈਅਰ"
+        },
+        {
+          "id": "khatri_gen__oberoi",
+          "name": "Oberoi",
+          "name_gu": "Oberoi",
+          "name_pa": "ਓਬਰਾਏ"
+        },
+        {
+          "id": "khatri_gen__thapar",
+          "name": "Thapar",
+          "name_gu": "Thapar",
+          "name_pa": "ਥਾਪਰ"
+        },
+        {
+          "id": "khatri_gen__vij",
+          "name": "Vij",
+          "name_gu": "Vij",
+          "name_pa": "ਵਿਜ"
+        },
+        {
+          "id": "khatri_gen__chatrath",
+          "name": "Chatrath",
+          "name_gu": "Chatrath",
+          "name_pa": "ਚਤਰਥ"
+        },
+        {
+          "id": "khatri_gen__handa",
+          "name": "Handa",
+          "name_gu": "Handa",
+          "name_pa": "ਹਾਂਡਾ"
+        },
+        {
+          "id": "khatri_gen__mehta",
+          "name": "Mehta",
+          "name_gu": "Mehta",
+          "name_pa": "ਮਹਿਤਾ"
+        },
+        {
+          "id": "khatri_gen__bajaj",
+          "name": "Bajaj",
+          "name_gu": "Bajaj",
+          "name_pa": "ਬਜਾਜ"
+        },
+        {
+          "id": "khatri_gen__bakshi",
+          "name": "Bakshi",
+          "name_gu": "Bakshi",
+          "name_pa": "ਬਖ਼ਸ਼ੀ"
+        },
+        {
+          "id": "khatri_gen__sikka",
+          "name": "Sikka",
+          "name_gu": "Sikka",
+          "name_pa": "ਸਿੱਕਾ"
+        },
+        {
+          "id": "khatri_gen__sobti",
+          "name": "Sobti",
+          "name_gu": "Sobti",
+          "name_pa": "ਸੋਬਤੀ"
+        },
+        {
+          "id": "khatri_gen__tuli",
+          "name": "Tuli",
+          "name_gu": "Tuli",
+          "name_pa": "ਤੁਲੀ"
+        },
+        {
+          "id": "khatri_gen__soni",
+          "name": "Soni",
+          "name_gu": "Soni",
+          "name_pa": "ਸੋਨੀ"
+        },
+        {
+          "id": "khatri_gen__sial",
+          "name": "Sial",
+          "name_gu": "Sial",
+          "name_pa": "ਸਿਆਲ"
+        },
+        {
+          "id": "khatri_gen__sibal",
+          "name": "Sibal",
+          "name_gu": "Sibal",
+          "name_pa": "ਸਿੱਬਲ"
+        },
+        {
+          "id": "khatri_gen__sondhi",
+          "name": "Sondhi",
+          "name_gu": "Sondhi",
+          "name_pa": "ਸੋਂਧੀ"
+        },
+        {
+          "id": "khatri_gen__wasan",
+          "name": "Wasan",
+          "name_gu": "Wasan",
+          "name_pa": "ਵਾਸਨ"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "arora_gen",
+      "name": "Arora",
+      "name_gu": "Arora",
+      "name_pa": "ਅਰੋੜਾ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "arora_gen__uttradhi",
+          "name": "Uttradhi",
+          "name_gu": "Uttradhi",
+          "name_pa": "ਉੱਤਰਾਧੀ"
+        },
+        {
+          "id": "arora_gen__dakhna",
+          "name": "Dakhna",
+          "name_gu": "Dakhna",
+          "name_pa": "ਦੱਖਣਾ"
+        },
+        {
+          "id": "arora_gen__ahuja",
+          "name": "Ahuja",
+          "name_gu": "Ahuja",
+          "name_pa": "ਆਹੂਜਾ"
+        },
+        {
+          "id": "arora_gen__arya",
+          "name": "Arya",
+          "name_gu": "Arya",
+          "name_pa": "ਆਰੀਆ"
+        },
+        {
+          "id": "arora_gen__batheja",
+          "name": "Batheja",
+          "name_gu": "Batheja",
+          "name_pa": "ਬਥੇਜਾ"
+        },
+        {
+          "id": "arora_gen__bathla",
+          "name": "Bathla",
+          "name_gu": "Bathla",
+          "name_pa": "ਬਥਲਾ"
+        },
+        {
+          "id": "arora_gen__chawla",
+          "name": "Chawla",
+          "name_gu": "Chawla",
+          "name_pa": "ਚਾਵਲਾ"
+        },
+        {
+          "id": "arora_gen__chhabra",
+          "name": "Chhabra",
+          "name_gu": "Chhabra",
+          "name_pa": "ਛਾਬੜਾ"
+        },
+        {
+          "id": "arora_gen__dang",
+          "name": "Dang",
+          "name_gu": "Dang",
+          "name_pa": "ਡਾਂਗ"
+        },
+        {
+          "id": "arora_gen__juneja",
+          "name": "Juneja",
+          "name_gu": "Juneja",
+          "name_pa": "ਜੁਨੇਜਾ"
+        },
+        {
+          "id": "arora_gen__taneja",
+          "name": "Taneja",
+          "name_gu": "Taneja",
+          "name_pa": "ਤਨੇਜਾ"
+        },
+        {
+          "id": "arora_gen__upneja",
+          "name": "Upneja",
+          "name_gu": "Upneja",
+          "name_pa": "ਉਪਨੇਜਾ"
+        },
+        {
+          "id": "arora_gen__wadhwa",
+          "name": "Wadhwa",
+          "name_gu": "Wadhwa",
+          "name_pa": "ਵਧਵਾ"
+        },
+        {
+          "id": "arora_gen__alreja",
+          "name": "Alreja",
+          "name_gu": "Alreja",
+          "name_pa": "ਅਲਰੇਜਾ"
+        },
+        {
+          "id": "arora_gen__aneja",
+          "name": "Aneja",
+          "name_gu": "Aneja",
+          "name_pa": "ਅਨੇਜਾ"
+        },
+        {
+          "id": "arora_gen__asija",
+          "name": "Asija",
+          "name_gu": "Asija",
+          "name_pa": "ਅਸੀਜਾ"
+        },
+        {
+          "id": "arora_gen__babbar",
+          "name": "Babbar",
+          "name_gu": "Babbar",
+          "name_pa": "ਬੱਬਰ"
+        },
+        {
+          "id": "arora_gen__bagai",
+          "name": "Bagai",
+          "name_gu": "Bagai",
+          "name_pa": "ਬਗਈ"
+        },
+        {
+          "id": "arora_gen__batra",
+          "name": "Batra",
+          "name_gu": "Batra",
+          "name_pa": "ਬੱਤਰਾ"
+        },
+        {
+          "id": "arora_gen__baweja",
+          "name": "Baweja",
+          "name_gu": "Baweja",
+          "name_pa": "ਬਾਵੇਜਾ"
+        },
+        {
+          "id": "arora_gen__bhutani",
+          "name": "Bhutani",
+          "name_gu": "Bhutani",
+          "name_pa": "ਭੂਟਾਨੀ"
+        },
+        {
+          "id": "arora_gen__chugh",
+          "name": "Chugh",
+          "name_gu": "Chugh",
+          "name_pa": "ਚੁੱਘ"
+        },
+        {
+          "id": "arora_gen__dhamija",
+          "name": "Dhamija",
+          "name_gu": "Dhamija",
+          "name_pa": "ਧਾਮੀਜਾ"
+        },
+        {
+          "id": "arora_gen__dawar",
+          "name": "Dawar",
+          "name_gu": "Dawar",
+          "name_pa": "ਦਾਵਰ"
+        },
+        {
+          "id": "arora_gen__dureja",
+          "name": "Dureja",
+          "name_gu": "Dureja",
+          "name_pa": "ਡਰੇਜਾ"
+        },
+        {
+          "id": "arora_gen__narang",
+          "name": "Narang",
+          "name_gu": "Narang",
+          "name_pa": "ਨਾਰੰਗ"
+        },
+        {
+          "id": "arora_gen__pahuja",
+          "name": "Pahuja",
+          "name_gu": "Pahuja",
+          "name_pa": "ਪਾਹੂਜਾ"
+        },
+        {
+          "id": "arora_gen__pahwa",
+          "name": "Pahwa",
+          "name_gu": "Pahwa",
+          "name_pa": "ਪਾਹਵਾ"
+        },
+        {
+          "id": "arora_gen__papneja",
+          "name": "Papneja",
+          "name_gu": "Papneja",
+          "name_pa": "ਪਪਨੇਜਾ"
+        },
+        {
+          "id": "arora_gen__pasricha",
+          "name": "Pasricha",
+          "name_gu": "Pasricha",
+          "name_pa": "ਪਸਰੀਚਾ"
+        },
+        {
+          "id": "arora_gen__raheja",
+          "name": "Raheja",
+          "name_gu": "Raheja",
+          "name_pa": "ਰਹੇਜਾ"
+        },
+        {
+          "id": "arora_gen__sachdeva",
+          "name": "Sachdeva",
+          "name_gu": "Sachdeva",
+          "name_pa": "ਸਚਦੇਵਾ"
+        },
+        {
+          "id": "arora_gen__saluja",
+          "name": "Saluja",
+          "name_gu": "Saluja",
+          "name_pa": "ਸਲੂਜਾ"
+        },
+        {
+          "id": "arora_gen__sardana",
+          "name": "Sardana",
+          "name_gu": "Sardana",
+          "name_pa": "ਸਰਦਾਨਾ"
+        },
+        {
+          "id": "arora_gen__sidana",
+          "name": "Sidana",
+          "name_gu": "Sidana",
+          "name_pa": "ਸਿਦਾਨਾ"
+        },
+        {
+          "id": "arora_gen__kalra",
+          "name": "Kalra",
+          "name_gu": "Kalra",
+          "name_pa": "ਕਾਲੜਾ"
+        },
+        {
+          "id": "arora_gen__gulati",
+          "name": "Gulati",
+          "name_gu": "Gulati",
+          "name_pa": "ਗੁਲਾਟੀ"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "brahmin_gen",
+      "name": "Brahmin",
+      "name_gu": "Brahmin",
+      "name_pa": "ਬ੍ਰਾਹਮਣ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_gen__saraswat",
+          "name": "Saraswat",
+          "name_gu": "Saraswat",
+          "name_pa": "ਸਾਰਸਵਤ"
+        },
+        {
+          "id": "brahmin_gen__mohyal",
+          "name": "Mohyal",
+          "name_gu": "Mohyal",
+          "name_pa": "ਮੋਹਿਆਲ"
+        },
+        {
+          "id": "brahmin_gen__gaur",
+          "name": "Gaur",
+          "name_gu": "Gaur",
+          "name_pa": "ਗੌੜ"
+        },
+        {
+          "id": "brahmin_gen__bali_mohyal_clan",
+          "name": "Bali (Mohyal clan)",
+          "name_gu": "Bali (Mohyal clan)",
+          "name_pa": "ਬਾਲੀ"
+        },
+        {
+          "id": "brahmin_gen__bhimwal_mohyal_clan",
+          "name": "Bhimwal (Mohyal clan)",
+          "name_gu": "Bhimwal (Mohyal clan)",
+          "name_pa": "ਭੀਮਵਾਲ"
+        },
+        {
+          "id": "brahmin_gen__chhibber_mohyal_clan",
+          "name": "Chhibber (Mohyal clan)",
+          "name_gu": "Chhibber (Mohyal clan)",
+          "name_pa": "ਛਿੱਬਰ"
+        },
+        {
+          "id": "brahmin_gen__datt_mohyal_clan",
+          "name": "Datt (Mohyal clan)",
+          "name_gu": "Datt (Mohyal clan)",
+          "name_pa": "ਦੱਤ"
+        },
+        {
+          "id": "brahmin_gen__lau_mohyal_clan",
+          "name": "Lau (Mohyal clan)",
+          "name_gu": "Lau (Mohyal clan)",
+          "name_pa": "ਲਾਉ"
+        },
+        {
+          "id": "brahmin_gen__mohan_mohyal_clan",
+          "name": "Mohan (Mohyal clan)",
+          "name_gu": "Mohan (Mohyal clan)",
+          "name_pa": "ਮੋਹਨ"
+        },
+        {
+          "id": "brahmin_gen__vaid_mohyal_clan",
+          "name": "Vaid (Mohyal clan)",
+          "name_gu": "Vaid (Mohyal clan)",
+          "name_pa": "ਵੈਦ"
+        },
+        {
+          "id": "brahmin_gen__sarsut",
+          "name": "Sarsut",
+          "name_gu": "Sarsut",
+          "name_pa": "ਸਰਸੁਤ"
+        },
+        {
+          "id": "brahmin_gen__bhatt",
+          "name": "Bhatt",
+          "name_gu": "Bhatt",
+          "name_pa": "ਭੱਟ"
+        },
+        {
+          "id": "brahmin_gen__barahi",
+          "name": "Barahi",
+          "name_gu": "Barahi",
+          "name_pa": "ਬਾਰਾਹੀ"
+        },
+        {
+          "id": "brahmin_gen__bawanjai",
+          "name": "Bawanjai",
+          "name_gu": "Bawanjai",
+          "name_pa": "ਬਾਵਨਜਾਈ"
+        },
+        {
+          "id": "brahmin_gen__athwan",
+          "name": "Athwan",
+          "name_gu": "Athwan",
+          "name_pa": "ਅਠਵਾਂ"
+        },
+        {
+          "id": "brahmin_gen__jaitly",
+          "name": "Jaitly",
+          "name_gu": "Jaitly",
+          "name_pa": "ਜੈਤਲੀ"
+        },
+        {
+          "id": "brahmin_gen__trikha_brahmin",
+          "name": "Trikha (Brahmin)",
+          "name_gu": "Trikha (Brahmin)",
+          "name_pa": "ਤ੍ਰਿਖਾ"
+        },
+        {
+          "id": "brahmin_gen__kumoria",
+          "name": "Kumoria",
+          "name_gu": "Kumoria",
+          "name_pa": "ਕੁਮੋਰੀਆ"
+        },
+        {
+          "id": "brahmin_gen__jinghan",
+          "name": "Jinghan",
+          "name_gu": "Jinghan",
+          "name_pa": "ਜਿੰਘਣ"
+        },
+        {
+          "id": "brahmin_gen__rampal",
+          "name": "Rampal",
+          "name_gu": "Rampal",
+          "name_pa": "ਰਾਮਪਾਲ"
+        },
+        {
+          "id": "brahmin_gen__mohla",
+          "name": "Mohla",
+          "name_gu": "Mohla",
+          "name_pa": "ਮੋਹਲਾ"
+        },
+        {
+          "id": "brahmin_gen__sand",
+          "name": "Sand",
+          "name_gu": "Sand",
+          "name_pa": "ਸੰਦ"
+        },
+        {
+          "id": "brahmin_gen__shori",
+          "name": "Shori",
+          "name_gu": "Shori",
+          "name_pa": "ਸ਼ੌਰੀ"
+        },
+        {
+          "id": "brahmin_gen__pathak",
+          "name": "Pathak",
+          "name_gu": "Pathak",
+          "name_pa": "ਪਾਠਕ"
+        },
+        {
+          "id": "brahmin_gen__mahrur",
+          "name": "Mahrur",
+          "name_gu": "Mahrur",
+          "name_pa": "ਮਹਿਰੂਰ"
+        },
+        {
+          "id": "brahmin_gen__joshi",
+          "name": "Joshi",
+          "name_gu": "Joshi",
+          "name_pa": "ਜੋਸ਼ੀ"
+        },
+        {
+          "id": "brahmin_gen__tiwari",
+          "name": "Tiwari",
+          "name_gu": "Tiwari",
+          "name_pa": "ਤਿਵਾੜੀ"
+        },
+        {
+          "id": "brahmin_gen__kural",
+          "name": "Kural",
+          "name_gu": "Kural",
+          "name_pa": "ਕੁਰਾਲ"
+        },
+        {
+          "id": "brahmin_gen__bhardwaj",
+          "name": "Bhardwaj",
+          "name_gu": "Bhardwaj",
+          "name_pa": "ਭਾਰਦਵਾਜ"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "sood_gen",
+      "name": "Sood",
+      "name_gu": "Sood",
+      "name_pa": "ਸੂਦ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "bania_gen",
+      "name": "Bania",
+      "name_gu": "Bania",
+      "name_pa": "ਬਾਣੀਆ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "bania_gen__agarwal",
+          "name": "Agarwal",
+          "name_gu": "Agarwal",
+          "name_pa": "ਅਗਰਵਾਲ"
+        },
+        {
+          "id": "bania_gen__garg",
+          "name": "Garg",
+          "name_gu": "Garg",
+          "name_pa": "ਗਰਗ"
+        },
+        {
+          "id": "bania_gen__goyal",
+          "name": "Goyal",
+          "name_gu": "Goyal",
+          "name_pa": "ਗੋਇਲ"
+        },
+        {
+          "id": "bania_gen__kuchhal",
+          "name": "Kuchhal",
+          "name_gu": "Kuchhal",
+          "name_pa": "ਕੁੱਚਲ"
+        },
+        {
+          "id": "bania_gen__kansal",
+          "name": "Kansal",
+          "name_gu": "Kansal",
+          "name_pa": "ਕਾਂਸਲ"
+        },
+        {
+          "id": "bania_gen__bindal",
+          "name": "Bindal",
+          "name_gu": "Bindal",
+          "name_pa": "ਬਿੰਦਲ"
+        },
+        {
+          "id": "bania_gen__jindal",
+          "name": "Jindal",
+          "name_gu": "Jindal",
+          "name_pa": "ਜਿੰਦਲ"
+        },
+        {
+          "id": "bania_gen__mittal",
+          "name": "Mittal",
+          "name_gu": "Mittal",
+          "name_pa": "ਮਿੱਤਲ"
+        },
+        {
+          "id": "bania_gen__tingal",
+          "name": "Tingal",
+          "name_gu": "Tingal",
+          "name_pa": "ਟਿੰਗਲ"
+        },
+        {
+          "id": "bania_gen__tayal",
+          "name": "Tayal",
+          "name_gu": "Tayal",
+          "name_pa": "ਤਾਇਲ"
+        },
+        {
+          "id": "bania_gen__bansal",
+          "name": "Bansal",
+          "name_gu": "Bansal",
+          "name_pa": "ਬਾਂਸਲ"
+        },
+        {
+          "id": "bania_gen__nangal",
+          "name": "Nangal",
+          "name_gu": "Nangal",
+          "name_pa": "ਨਾਂਗਲ"
+        },
+        {
+          "id": "bania_gen__mangal",
+          "name": "Mangal",
+          "name_gu": "Mangal",
+          "name_pa": "ਮੰਗਲ"
+        },
+        {
+          "id": "bania_gen__airan",
+          "name": "Airan",
+          "name_gu": "Airan",
+          "name_pa": "ਐਰਨ"
+        },
+        {
+          "id": "bania_gen__madhukul",
+          "name": "Madhukul",
+          "name_gu": "Madhukul",
+          "name_pa": "ਮਧੁਕੁਲ"
+        },
+        {
+          "id": "bania_gen__goyan",
+          "name": "Goyan",
+          "name_gu": "Goyan",
+          "name_pa": "ਗੋਇਨ"
+        },
+        {
+          "id": "bania_gen__singhal",
+          "name": "Singhal",
+          "name_gu": "Singhal",
+          "name_pa": "ਸਿੰਗਲ"
+        },
+        {
+          "id": "bania_gen__dharan",
+          "name": "Dharan",
+          "name_gu": "Dharan",
+          "name_pa": "ਧਾਰਨ"
+        },
+        {
+          "id": "bania_gen__bhandal",
+          "name": "Bhandal",
+          "name_gu": "Bhandal",
+          "name_pa": "ਭੰਡਲ"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "rajput_hindu_gen",
+      "name": "Rajput (Hindu)",
+      "name_gu": "Rajput (Hindu)",
+      "name_pa": "ਰਾਜਪੂਤ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "rajput_hindu_gen__jarral",
+          "name": "Jarral",
+          "name_gu": "Jarral",
+          "name_pa": "ਜਰਾਲ"
+        },
+        {
+          "id": "rajput_hindu_gen__bhatti",
+          "name": "Bhatti",
+          "name_gu": "Bhatti",
+          "name_pa": "ਭੱਟੀ"
+        },
+        {
+          "id": "rajput_hindu_gen__janjua",
+          "name": "Janjua",
+          "name_gu": "Janjua",
+          "name_pa": "ਜੰਜੂਆ"
+        },
+        {
+          "id": "rajput_hindu_gen__rathore",
+          "name": "Rathore",
+          "name_gu": "Rathore",
+          "name_pa": "ਰਾਠੌਰ"
+        },
+        {
+          "id": "rajput_hindu_gen__chauhan",
+          "name": "Chauhan",
+          "name_gu": "Chauhan",
+          "name_pa": "ਚੌਹਾਨ"
+        },
+        {
+          "id": "rajput_hindu_gen__minhas",
+          "name": "Minhas",
+          "name_gu": "Minhas",
+          "name_pa": "ਮਿਨਹਾਸ"
+        },
+        {
+          "id": "rajput_hindu_gen__jaswal",
+          "name": "Jaswal",
+          "name_gu": "Jaswal",
+          "name_pa": "ਜਸਵਾਲ"
+        },
+        {
+          "id": "rajput_hindu_gen__jamwal",
+          "name": "Jamwal",
+          "name_gu": "Jamwal",
+          "name_pa": "ਜਾਮਵਾਲ"
+        },
+        {
+          "id": "rajput_hindu_gen__rana",
+          "name": "Rana",
+          "name_gu": "Rana",
+          "name_pa": "ਰਾਣਾ"
+        },
+        {
+          "id": "rajput_hindu_gen__wattoo",
+          "name": "Wattoo",
+          "name_gu": "Wattoo",
+          "name_pa": "ਵੱਟੂ"
+        },
+        {
+          "id": "rajput_hindu_gen__bais",
+          "name": "Bais",
+          "name_gu": "Bais",
+          "name_pa": "ਬੈਸ"
+        },
+        {
+          "id": "rajput_hindu_gen__pathania",
+          "name": "Pathania",
+          "name_gu": "Pathania",
+          "name_pa": "ਪਠਾਨੀਆ"
+        },
+        {
+          "id": "rajput_hindu_gen__kachhwaha",
+          "name": "Kachhwaha",
+          "name_gu": "Kachhwaha",
+          "name_pa": "ਕਛਵਾਹਾ"
+        },
+        {
+          "id": "rajput_hindu_gen__solanki",
+          "name": "Solanki",
+          "name_gu": "Solanki",
+          "name_pa": "ਸੋਲੰਕੀ"
+        },
+        {
+          "id": "rajput_hindu_gen__parmar",
+          "name": "Parmar",
+          "name_gu": "Parmar",
+          "name_pa": "ਪਰਮਾਰ"
+        },
+        {
+          "id": "rajput_hindu_gen__dogra",
+          "name": "Dogra",
+          "name_gu": "Dogra",
+          "name_pa": "ਡੋਗਰਾ"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "ahluwalia_gen",
+      "name": "Ahluwalia",
+      "name_gu": "Ahluwalia",
+      "name_pa": "ਆਹਲੂਵਾਲੀਆ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "kayastha_gen",
+      "name": "Kayastha",
+      "name_gu": "Kayastha",
+      "name_pa": "ਕਾਇਸਥ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "bhatia_gen",
+      "name": "Bhatia",
+      "name_gu": "Bhatia",
+      "name_pa": "ਭਾਟੀਆ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "sheikh_muslim_gen",
+      "name": "Sheikh (Muslim)",
+      "name_gu": "Sheikh (Muslim)",
+      "name_pa": "ਸ਼ੇਖ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "sheikh_muslim_gen__siddiqui",
+          "name": "Siddiqui",
+          "name_gu": "Siddiqui",
+          "name_pa": "ਸਿੱਦੀਕੀ"
+        },
+        {
+          "id": "sheikh_muslim_gen__faruqi",
+          "name": "Faruqi",
+          "name_gu": "Faruqi",
+          "name_pa": "ਫ਼ਾਰੂਕੀ"
+        },
+        {
+          "id": "sheikh_muslim_gen__usmani",
+          "name": "Usmani",
+          "name_gu": "Usmani",
+          "name_pa": "ਉਸਮਾਨੀ"
+        },
+        {
+          "id": "sheikh_muslim_gen__alvi",
+          "name": "Alvi",
+          "name_gu": "Alvi",
+          "name_pa": "ਅਲਵੀ"
+        },
+        {
+          "id": "sheikh_muslim_gen__abbasi",
+          "name": "Abbasi",
+          "name_gu": "Abbasi",
+          "name_pa": "ਅੱਬਾਸੀ"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "sayyid_muslim_gen",
+      "name": "Sayyid (Muslim)",
+      "name_gu": "Sayyid (Muslim)",
+      "name_pa": "ਸੱਯਦ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "sayyid_muslim_gen__hasani",
+          "name": "Hasani",
+          "name_gu": "Hasani",
+          "name_pa": "ਹਸਨੀ"
+        },
+        {
+          "id": "sayyid_muslim_gen__husaini",
+          "name": "Husaini",
+          "name_gu": "Husaini",
+          "name_pa": "ਹੁਸੈਨੀ"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "pathan_muslim_gen",
+      "name": "Pathan (Muslim)",
+      "name_gu": "Pathan (Muslim)",
+      "name_pa": "ਪਠਾਣ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "pathan_muslim_gen__yusufzai",
+          "name": "Yusufzai",
+          "name_gu": "Yusufzai",
+          "name_pa": "ਯੂਸਫ਼ਜ਼ਈ"
+        },
+        {
+          "id": "pathan_muslim_gen__afridi",
+          "name": "Afridi",
+          "name_gu": "Afridi",
+          "name_pa": "ਅਫ਼ਰੀਦੀ"
+        },
+        {
+          "id": "pathan_muslim_gen__lodi",
+          "name": "Lodi",
+          "name_gu": "Lodi",
+          "name_pa": "ਲੋਦੀ"
+        },
+        {
+          "id": "pathan_muslim_gen__durrani",
+          "name": "Durrani",
+          "name_gu": "Durrani",
+          "name_pa": "ਦੁੱਰਾਨੀ"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "mughal_muslim_gen",
+      "name": "Mughal (Muslim)",
+      "name_gu": "Mughal (Muslim)",
+      "name_pa": "ਮੁਗ਼ਲ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "jain_gen",
+      "name": "Jain",
+      "name_gu": "Jain",
+      "name_pa": "ਜੈਨ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "jain_gen__oswal",
+          "name": "Oswal",
+          "name_gu": "Oswal",
+          "name_pa": "ਓਸਵਾਲ"
+        },
+        {
+          "id": "jain_gen__digambar",
+          "name": "Digambar",
+          "name_gu": "Digambar",
+          "name_pa": "ਦਿਗੰਬਰ"
+        },
+        {
+          "id": "jain_gen__shwetambar",
+          "name": "Shwetambar",
+          "name_gu": "Shwetambar",
+          "name_pa": "ਸ਼ਵੇਤਾਂਬਰ"
+        },
+        {
+          "id": "jain_gen__sthanakvasi",
+          "name": "Sthanakvasi",
+          "name_gu": "Sthanakvasi",
+          "name_pa": "ਸਥਾਨਕਵਾਸੀ"
+        },
+        {
+          "id": "jain_gen__terapanthi",
+          "name": "Terapanthi",
+          "name_gu": "Terapanthi",
+          "name_pa": "ਤੇਰਾਪੰਥੀ"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "sindhi_gen",
+      "name": "Sindhi",
+      "name_gu": "Sindhi",
+      "name_pa": "ਸਿੰਧੀ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "sindhi_gen__lohana",
+          "name": "Lohana",
+          "name_gu": "Lohana",
+          "name_pa": "ਲੋਹਾਣਾ"
+        },
+        {
+          "id": "sindhi_gen__bhaiband",
+          "name": "Bhaiband",
+          "name_gu": "Bhaiband",
+          "name_pa": "ਭਾਈਬੰਦ"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "aheria_bc",
+      "name": "Aheria",
+      "name_gu": "Aheria",
+      "name_pa": "ਅਹੇੜੀਆ",
+      "category": "BC",
+      "also_known_as": [
+        "Aheri",
+        "Heri",
+        "Naik",
+        "Thori",
+        "Turi"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "barra_bc",
+      "name": "Barra",
+      "name_gu": "Barra",
+      "name_pa": "ਬਾਰਾ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "beta_bc",
+      "name": "Beta",
+      "name_gu": "Beta",
+      "name_pa": "ਬੇਟਾ",
+      "category": "BC",
+      "also_known_as": [
+        "Hensi",
+        "Hesi"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "changar_bc",
+      "name": "Changar",
+      "name_gu": "Changar",
+      "name_pa": "ਚੰਗੜ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chirimar_bc",
+      "name": "Chirimar",
+      "name_gu": "Chirimar",
+      "name_pa": "ਚਿੜੀਮਾਰ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "daiya_bc",
+      "name": "Daiya",
+      "name_gu": "Daiya",
+      "name_pa": "ਦਈਆ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gwaria_bc",
+      "name": "Gwaria",
+      "name_gu": "Gwaria",
+      "name_pa": "ਗਵਾਰੀਆ",
+      "category": "BC",
+      "also_known_as": [
+        "Gauria",
+        "Gwar"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kanjar_bc",
+      "name": "Kanjar",
+      "name_gu": "Kanjar",
+      "name_pa": "ਕੰਜਰ",
+      "category": "BC",
+      "also_known_as": [
+        "Kanchan"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kurmi_bc",
+      "name": "Kurmi",
+      "name_gu": "Kurmi",
+      "name_pa": "ਕੁਰਮੀ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nar_bc",
+      "name": "Nar",
+      "name_gu": "Nar",
+      "name_pa": "ਨਾਰ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rehar_bc",
+      "name": "Rehar",
+      "name_gu": "Rehar",
+      "name_pa": "ਰੇਹੜ",
+      "category": "BC",
+      "also_known_as": [
+        "Rehara",
+        "Re"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "ghirath_bc",
+      "name": "Ghirath",
+      "name_gu": "Ghirath",
+      "name_pa": "ਘਿਰਥ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "ghirath_bc__chahng",
+          "name": "Chahng",
+          "name_gu": "Chahng",
+          "name_pa": "ਚਾਹੰਗ"
+        },
+        {
+          "id": "ghirath_bc__bahti",
+          "name": "Bahti",
+          "name_gu": "Bahti",
+          "name_pa": "ਬਾਹਤੀ"
+        }
+      ]
+    },
+    {
+      "id": "kahar_bc",
+      "name": "Kahar",
+      "name_gu": "Kahar",
+      "name_pa": "ਕਹਾਰ",
+      "category": "BC",
+      "also_known_as": [
+        "Jhinwar",
+        "Dhinwar"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "kahar_bc__mashki",
+          "name": "Mashki",
+          "name_gu": "Mashki",
+          "name_pa": "ਮਸ਼ਕੀ"
+        },
+        {
+          "id": "kahar_bc__daurha",
+          "name": "Daurha",
+          "name_gu": "Daurha",
+          "name_pa": "ਦੌੜਾ"
+        },
+        {
+          "id": "kahar_bc__mehre",
+          "name": "Mehre",
+          "name_gu": "Mehre",
+          "name_pa": "ਮਹਿਰੇ"
+        },
+        {
+          "id": "kahar_bc__kashyap",
+          "name": "Kashyap",
+          "name_gu": "Kashyap",
+          "name_pa": "ਕਸ਼ਯਪ"
+        }
+      ]
+    },
+    {
+      "id": "ghasi_bc",
+      "name": "Ghasi",
+      "name_gu": "Ghasi",
+      "name_pa": "ਘਸੀ",
+      "category": "BC",
+      "also_known_as": [
+        "Ghasiara",
+        "Ghosi"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bagria_bc",
+      "name": "Bagria",
+      "name_gu": "Bagria",
+      "name_pa": "ਬਾਗੜੀਆ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "raigar_bc_bc",
+      "name": "Raigar (BC)",
+      "name_gu": "Raigar (BC)",
+      "name_pa": "ਰੈਗਰ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "julaha_weaver_bc",
+      "name": "Julaha (Weaver)",
+      "name_gu": "Julaha (Weaver)",
+      "name_pa": "ਜੁਲਾਹਾ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "labana_bc",
+      "name": "Labana",
+      "name_gu": "Labana",
+      "name_pa": "ਲੁਬਾਣਾ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "labana_bc__dharawat",
+          "name": "Dharawat",
+          "name_gu": "Dharawat",
+          "name_pa": "ਧਰਾਵਤ"
+        },
+        {
+          "id": "labana_bc__dhogan",
+          "name": "Dhogan",
+          "name_gu": "Dhogan",
+          "name_pa": "ਢੋਗਣ"
+        },
+        {
+          "id": "labana_bc__multani",
+          "name": "Multani",
+          "name_gu": "Multani",
+          "name_pa": "ਮੁਲਤਾਨੀ"
+        },
+        {
+          "id": "labana_bc__sandlas",
+          "name": "Sandlas",
+          "name_gu": "Sandlas",
+          "name_pa": "ਸੰਦਲਾਸ"
+        },
+        {
+          "id": "labana_bc__basi",
+          "name": "Basi",
+          "name_gu": "Basi",
+          "name_pa": "ਬਾਸੀ"
+        },
+        {
+          "id": "labana_bc__gundalia",
+          "name": "Gundalia",
+          "name_gu": "Gundalia",
+          "name_pa": "ਗੁੰਡਾਲੀਆ"
+        },
+        {
+          "id": "labana_bc__datnawat",
+          "name": "Datnawat",
+          "name_gu": "Datnawat",
+          "name_pa": "ਦਤਨਾਵਤ"
+        },
+        {
+          "id": "labana_bc__anderia",
+          "name": "Anderia",
+          "name_gu": "Anderia",
+          "name_pa": "ਅੰਦੇਰੀਆ"
+        },
+        {
+          "id": "labana_bc__tageria",
+          "name": "Tageria",
+          "name_gu": "Tageria",
+          "name_pa": "ਟਗੇਰੀਆ"
+        },
+        {
+          "id": "labana_bc__kalchana",
+          "name": "Kalchana",
+          "name_gu": "Kalchana",
+          "name_pa": "ਕਲਚਾਣਾ"
+        },
+        {
+          "id": "labana_bc__baluda",
+          "name": "Baluda",
+          "name_gu": "Baluda",
+          "name_pa": "ਬਲੂਦਾ"
+        },
+        {
+          "id": "labana_bc__lakhrond",
+          "name": "Lakhrond",
+          "name_gu": "Lakhrond",
+          "name_pa": "ਲਖਰੋਂਡ"
+        },
+        {
+          "id": "labana_bc__bakrea",
+          "name": "Bakrea",
+          "name_gu": "Bakrea",
+          "name_pa": "ਬਕਰੇਆ"
+        }
+      ]
+    },
+    {
+      "id": "gorkha_bc",
+      "name": "Gorkha",
+      "name_gu": "Gorkha",
+      "name_pa": "ਗੋਰਖਾ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kumhar_bc",
+      "name": "Kumhar",
+      "name_gu": "Kumhar",
+      "name_pa": "ਕੁਮਹਾਰ",
+      "category": "BC",
+      "also_known_as": [
+        "Prajapat",
+        "Prajapati",
+        "Ghumiar"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nai_bc",
+      "name": "Nai",
+      "name_gu": "Nai",
+      "name_pa": "ਨਾਈ",
+      "category": "BC",
+      "also_known_as": [
+        "Hajjam",
+        "Sain",
+        "Salmani"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "nai_bc__kuleen_brahman",
+          "name": "Kuleen Brahman",
+          "name_gu": "Kuleen Brahman",
+          "name_pa": "ਕੁਲੀਨ ਬ੍ਰਾਹਮਣ"
+        }
+      ]
+    },
+    {
+      "id": "dhobi_other_than_sc_bc",
+      "name": "Dhobi (other than SC)",
+      "name_gu": "Dhobi (other than SC)",
+      "name_pa": "ਧੋਬੀ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kamboj_bc",
+      "name": "Kamboj",
+      "name_gu": "Kamboj",
+      "name_pa": "ਕੰਬੋਜ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "kamboj_bc__abdal",
+          "name": "Abdal",
+          "name_gu": "Abdal",
+          "name_pa": "ਅਬਦਾਲ"
+        },
+        {
+          "id": "kamboj_bc__aglavey",
+          "name": "Aglavey",
+          "name_gu": "Aglavey",
+          "name_pa": "ਅਗਲਾਵੇ"
+        },
+        {
+          "id": "kamboj_bc__ajpal",
+          "name": "Ajpal",
+          "name_gu": "Ajpal",
+          "name_pa": "ਅਜਪਾਲ"
+        },
+        {
+          "id": "kamboj_bc__ambarey",
+          "name": "Ambarey",
+          "name_gu": "Ambarey",
+          "name_pa": "ਅੰਬਰੇ"
+        },
+        {
+          "id": "kamboj_bc__angotra",
+          "name": "Angotra",
+          "name_gu": "Angotra",
+          "name_pa": "ਅੰਗੋਤਰੇ"
+        },
+        {
+          "id": "kamboj_bc__angyare",
+          "name": "Angyare",
+          "name_gu": "Angyare",
+          "name_pa": "ਅੰਗੀਆਰੇ"
+        },
+        {
+          "id": "kamboj_bc__ashoke",
+          "name": "Ashoke",
+          "name_gu": "Ashoke",
+          "name_pa": "ਅਸ਼ੋਕੇ"
+        },
+        {
+          "id": "kamboj_bc__baan",
+          "name": "Baan",
+          "name_gu": "Baan",
+          "name_pa": "ਬਾਨ"
+        },
+        {
+          "id": "kamboj_bc__badban",
+          "name": "Badban",
+          "name_gu": "Badban",
+          "name_pa": "ਬਾਦਬਾਨ"
+        },
+        {
+          "id": "kamboj_bc__bagban",
+          "name": "Bagban",
+          "name_gu": "Bagban",
+          "name_pa": "ਬਾਗਬਾਨ"
+        },
+        {
+          "id": "kamboj_bc__bagi",
+          "name": "Bagi",
+          "name_gu": "Bagi",
+          "name_pa": "ਬਗੀ"
+        },
+        {
+          "id": "kamboj_bc__bahia",
+          "name": "Bahia",
+          "name_gu": "Bahia",
+          "name_pa": "ਬਾਹੀਆ"
+        },
+        {
+          "id": "kamboj_bc__bahman",
+          "name": "Bahman",
+          "name_gu": "Bahman",
+          "name_pa": "ਬ੍ਰਾਹਮਣ"
+        },
+        {
+          "id": "kamboj_bc__bahujad",
+          "name": "Bahujad",
+          "name_gu": "Bahujad",
+          "name_pa": "ਬਹੁਜੜ"
+        },
+        {
+          "id": "kamboj_bc__bajey",
+          "name": "Bajey",
+          "name_gu": "Bajey",
+          "name_pa": "ਬਜੇ"
+        },
+        {
+          "id": "kamboj_bc__bangar",
+          "name": "Bangar",
+          "name_gu": "Bangar",
+          "name_pa": "ਬਾਂਗਰ"
+        },
+        {
+          "id": "kamboj_bc__banjahl",
+          "name": "Banjahl",
+          "name_gu": "Banjahl",
+          "name_pa": "ਬੰਝਲ"
+        },
+        {
+          "id": "kamboj_bc__banur",
+          "name": "Banur",
+          "name_gu": "Banur",
+          "name_pa": "ਬਨੂਰ"
+        },
+        {
+          "id": "kamboj_bc__banvait",
+          "name": "Banvait",
+          "name_gu": "Banvait",
+          "name_pa": "ਬਨਵੈਤ"
+        },
+        {
+          "id": "kamboj_bc__barar",
+          "name": "Barar",
+          "name_gu": "Barar",
+          "name_pa": "ਬਰਾਰ"
+        },
+        {
+          "id": "kamboj_bc__bargote",
+          "name": "Bargote",
+          "name_gu": "Bargote",
+          "name_pa": "ਭਾਰਗੋਤੇ"
+        },
+        {
+          "id": "kamboj_bc__barham",
+          "name": "Barham",
+          "name_gu": "Barham",
+          "name_pa": "ਬਰਹਮ"
+        },
+        {
+          "id": "kamboj_bc__bassi",
+          "name": "Bassi",
+          "name_gu": "Bassi",
+          "name_pa": "ਬੱਸੀ"
+        },
+        {
+          "id": "kamboj_bc__bastorh",
+          "name": "Bastorh",
+          "name_gu": "Bastorh",
+          "name_pa": "ਬਸਤੋਰ"
+        },
+        {
+          "id": "kamboj_bc__batti",
+          "name": "Batti",
+          "name_gu": "Batti",
+          "name_pa": "ਬੱਤੀ"
+        },
+        {
+          "id": "kamboj_bc__bhandari",
+          "name": "Bhandari",
+          "name_gu": "Bhandari",
+          "name_pa": "ਭੰਡਾਰੀ"
+        },
+        {
+          "id": "kamboj_bc__bhaun",
+          "name": "Bhaun",
+          "name_gu": "Bhaun",
+          "name_pa": "ਭੌਣ"
+        },
+        {
+          "id": "kamboj_bc__bhojratrh",
+          "name": "Bhojratrh",
+          "name_gu": "Bhojratrh",
+          "name_pa": "ਭੋਜਰਥ"
+        },
+        {
+          "id": "kamboj_bc__bhokney",
+          "name": "Bhokney",
+          "name_gu": "Bhokney",
+          "name_pa": "ਭੋਕਨੀ"
+        },
+        {
+          "id": "kamboj_bc__bhujjang",
+          "name": "Bhujjang",
+          "name_gu": "Bhujjang",
+          "name_pa": "ਭੁਜੰਗ"
+        },
+        {
+          "id": "kamboj_bc__bihaar",
+          "name": "Bihaar",
+          "name_gu": "Bihaar",
+          "name_pa": "ਬਿਹਾਰ"
+        },
+        {
+          "id": "kamboj_bc__chaak",
+          "name": "Chaak",
+          "name_gu": "Chaak",
+          "name_pa": "ਚੱਕ"
+        },
+        {
+          "id": "kamboj_bc__chaandana",
+          "name": "Chaandana",
+          "name_gu": "Chaandana",
+          "name_pa": "ਚੰਦਨਾ"
+        },
+        {
+          "id": "kamboj_bc__chamarye",
+          "name": "Chamarye",
+          "name_gu": "Chamarye",
+          "name_pa": "ਚਮਾਰੀ"
+        },
+        {
+          "id": "kamboj_bc__chanan",
+          "name": "Chanan",
+          "name_gu": "Chanan",
+          "name_pa": "ਚਨਨ"
+        },
+        {
+          "id": "kamboj_bc__chananyi",
+          "name": "Chananyi",
+          "name_gu": "Chananyi",
+          "name_pa": "ਛਨਾਨੀ"
+        },
+        {
+          "id": "kamboj_bc__chandi",
+          "name": "Chandi",
+          "name_gu": "Chandi",
+          "name_pa": "ਚੰਡੀ"
+        },
+        {
+          "id": "kamboj_bc__changara",
+          "name": "Changara",
+          "name_gu": "Changara",
+          "name_pa": "ਚੰਗਰਾ"
+        },
+        {
+          "id": "kamboj_bc__chani",
+          "name": "Chani",
+          "name_gu": "Chani",
+          "name_pa": "ਚਨੀ"
+        },
+        {
+          "id": "kamboj_bc__channa",
+          "name": "Channa",
+          "name_gu": "Channa",
+          "name_pa": "ਚੰਨਾ"
+        },
+        {
+          "id": "kamboj_bc__chatrath",
+          "name": "Chatrath",
+          "name_gu": "Chatrath",
+          "name_pa": "ਚਤਰਥ"
+        },
+        {
+          "id": "kamboj_bc__chaufaal",
+          "name": "Chaufaal",
+          "name_gu": "Chaufaal",
+          "name_pa": "ਚੌਫਾਲ"
+        },
+        {
+          "id": "kamboj_bc__chchachhoti",
+          "name": "Chchachhoti",
+          "name_gu": "Chchachhoti",
+          "name_pa": "ਛਿਛੋਟੀ"
+        },
+        {
+          "id": "kamboj_bc__chchanan",
+          "name": "Chchanan",
+          "name_gu": "Chchanan",
+          "name_pa": "ਛਨਨ"
+        },
+        {
+          "id": "kamboj_bc__chchananyi",
+          "name": "Chchananyi",
+          "name_gu": "Chchananyi",
+          "name_pa": "ਛਛਨਾਨੀ"
+        },
+        {
+          "id": "kamboj_bc__chchyanvey",
+          "name": "Chchyanvey",
+          "name_gu": "Chchyanvey",
+          "name_pa": "ਛਛਯਾਨਵੇ"
+        },
+        {
+          "id": "kamboj_bc__chehrta",
+          "name": "Chehrta",
+          "name_gu": "Chehrta",
+          "name_pa": "ਚੇਹਰਤਾ"
+        },
+        {
+          "id": "kamboj_bc__chichaar",
+          "name": "Chichaar",
+          "name_gu": "Chichaar",
+          "name_pa": "ਚਿਚਾਰੇ"
+        },
+        {
+          "id": "kamboj_bc__chidwa",
+          "name": "Chidwa",
+          "name_gu": "Chidwa",
+          "name_pa": "ਚਿੱਦਵਾ"
+        },
+        {
+          "id": "kamboj_bc__chimne",
+          "name": "Chimne",
+          "name_gu": "Chimne",
+          "name_pa": "ਚਿਮਨੇ"
+        },
+        {
+          "id": "kamboj_bc__china",
+          "name": "China",
+          "name_gu": "China",
+          "name_pa": "ਛੀਨਾ"
+        },
+        {
+          "id": "kamboj_bc__daberah",
+          "name": "Daberah",
+          "name_gu": "Daberah",
+          "name_pa": "ਦਬੇਰਹ"
+        },
+        {
+          "id": "kamboj_bc__dahai",
+          "name": "Dahai",
+          "name_gu": "Dahai",
+          "name_pa": "ਦਹਾਈ"
+        },
+        {
+          "id": "kamboj_bc__dahut",
+          "name": "Dahut",
+          "name_gu": "Dahut",
+          "name_pa": "ਦਾਹੁਤ"
+        },
+        {
+          "id": "kamboj_bc__dange",
+          "name": "Dange",
+          "name_gu": "Dange",
+          "name_pa": "ਡਾਂਗੇ"
+        },
+        {
+          "id": "kamboj_bc__dasra",
+          "name": "Dasra",
+          "name_gu": "Dasra",
+          "name_pa": "ਦਸਰਾ"
+        },
+        {
+          "id": "kamboj_bc__dehar",
+          "name": "Dehar",
+          "name_gu": "Dehar",
+          "name_pa": "ਦੇਹਰ"
+        },
+        {
+          "id": "kamboj_bc__dehggal",
+          "name": "Dehggal",
+          "name_gu": "Dehggal",
+          "name_pa": "ਦੇਹਗਲ"
+        },
+        {
+          "id": "kamboj_bc__dehl",
+          "name": "Dehl",
+          "name_gu": "Dehl",
+          "name_pa": "ਦੇਹਲ"
+        },
+        {
+          "id": "kamboj_bc__dehraal",
+          "name": "Dehraal",
+          "name_gu": "Dehraal",
+          "name_pa": "ਦੇਹਰਾਲ"
+        },
+        {
+          "id": "kamboj_bc__dhaarey",
+          "name": "Dhaarey",
+          "name_gu": "Dhaarey",
+          "name_pa": "ਧਾਰੇ"
+        },
+        {
+          "id": "kamboj_bc__dhabar",
+          "name": "Dhabar",
+          "name_gu": "Dhabar",
+          "name_pa": "ਧਾਬਰ"
+        },
+        {
+          "id": "kamboj_bc__dhad",
+          "name": "Dhad",
+          "name_gu": "Dhad",
+          "name_pa": "ਧੜ"
+        },
+        {
+          "id": "kamboj_bc__dhahate",
+          "name": "Dhahate",
+          "name_gu": "Dhahate",
+          "name_pa": "ਧਹਾਤੇ"
+        },
+        {
+          "id": "kamboj_bc__dhanju",
+          "name": "Dhanju",
+          "name_gu": "Dhanju",
+          "name_pa": "ਧੰਜੂ"
+        },
+        {
+          "id": "kamboj_bc__dhanu",
+          "name": "Dhanu",
+          "name_gu": "Dhanu",
+          "name_pa": "ਧਨੂ"
+        },
+        {
+          "id": "kamboj_bc__dharaal",
+          "name": "Dharaal",
+          "name_gu": "Dharaal",
+          "name_pa": "ਧਾਰਾਲ"
+        },
+        {
+          "id": "kamboj_bc__dhavarha",
+          "name": "Dhavarha",
+          "name_gu": "Dhavarha",
+          "name_pa": "ਧਾਵੜਹਾ"
+        },
+        {
+          "id": "kamboj_bc__dhill",
+          "name": "Dhill",
+          "name_gu": "Dhill",
+          "name_pa": "ਢਿੱਲ"
+        },
+        {
+          "id": "kamboj_bc__dhingrey",
+          "name": "Dhingrey",
+          "name_gu": "Dhingrey",
+          "name_pa": "ਢਿੰਗਰੇ"
+        },
+        {
+          "id": "kamboj_bc__dhodi",
+          "name": "Dhodi",
+          "name_gu": "Dhodi",
+          "name_pa": "ਧੋੜੀ"
+        },
+        {
+          "id": "kamboj_bc__dhot",
+          "name": "Dhot",
+          "name_gu": "Dhot",
+          "name_pa": "ਧੋਤ"
+        },
+        {
+          "id": "kamboj_bc__dhudi",
+          "name": "Dhudi",
+          "name_gu": "Dhudi",
+          "name_pa": "ਧੁੜੀ"
+        },
+        {
+          "id": "kamboj_bc__dode",
+          "name": "Dode",
+          "name_gu": "Dode",
+          "name_pa": "ਡੋਡੇ"
+        },
+        {
+          "id": "kamboj_bc__dolyaan",
+          "name": "Dolyaan",
+          "name_gu": "Dolyaan",
+          "name_pa": "ਡੋਲੀਆਨ"
+        },
+        {
+          "id": "kamboj_bc__dotane",
+          "name": "Dotane",
+          "name_gu": "Dotane",
+          "name_pa": "ਦੱਤਾਨੇ"
+        },
+        {
+          "id": "kamboj_bc__fokney",
+          "name": "Fokney",
+          "name_gu": "Fokney",
+          "name_pa": "ਫੁਕਨੀ"
+        },
+        {
+          "id": "kamboj_bc__gadraha",
+          "name": "Gadraha",
+          "name_gu": "Gadraha",
+          "name_pa": "ਗਦਰਾਹਾ"
+        },
+        {
+          "id": "kamboj_bc__gagrah",
+          "name": "Gagrah",
+          "name_gu": "Gagrah",
+          "name_pa": "ਗਾਗਰਾ"
+        },
+        {
+          "id": "kamboj_bc__gail",
+          "name": "Gail",
+          "name_gu": "Gail",
+          "name_pa": "ਗੈਲ"
+        },
+        {
+          "id": "kamboj_bc__gainda",
+          "name": "Gainda",
+          "name_gu": "Gainda",
+          "name_pa": "ਗੈਂਦਾ"
+        },
+        {
+          "id": "kamboj_bc__gallon",
+          "name": "Gallon",
+          "name_gu": "Gallon",
+          "name_pa": "ਗੱਲਨ"
+        },
+        {
+          "id": "kamboj_bc__gandher",
+          "name": "Gandher",
+          "name_gu": "Gandher",
+          "name_pa": "ਗੰਧੇਰ"
+        },
+        {
+          "id": "kamboj_bc__gandhi",
+          "name": "Gandhi",
+          "name_gu": "Gandhi",
+          "name_pa": "ਗਾਂਧੀ"
+        },
+        {
+          "id": "kamboj_bc__ghanghara",
+          "name": "Ghanghara",
+          "name_gu": "Ghanghara",
+          "name_pa": "ਘੰਘਰਾ"
+        },
+        {
+          "id": "kamboj_bc__ghaseeta",
+          "name": "Ghaseeta",
+          "name_gu": "Ghaseeta",
+          "name_pa": "ਘਸੀਟੇ"
+        },
+        {
+          "id": "kamboj_bc__gillavey",
+          "name": "Gillavey",
+          "name_gu": "Gillavey",
+          "name_pa": "ਗਿੱਲਾਵੇ"
+        },
+        {
+          "id": "kamboj_bc__gogan",
+          "name": "Gogan",
+          "name_gu": "Gogan",
+          "name_pa": "ਗੋਗਨ"
+        },
+        {
+          "id": "kamboj_bc__gore",
+          "name": "Gore",
+          "name_gu": "Gore",
+          "name_pa": "ਗੋਰੇ"
+        },
+        {
+          "id": "kamboj_bc__gosila",
+          "name": "Gosila",
+          "name_gu": "Gosila",
+          "name_pa": "ਗੋਸਿਲੇ"
+        },
+        {
+          "id": "kamboj_bc__gossa",
+          "name": "Gossa",
+          "name_gu": "Gossa",
+          "name_pa": "ਗੋੱਸਾ"
+        },
+        {
+          "id": "kamboj_bc__handa",
+          "name": "Handa",
+          "name_gu": "Handa",
+          "name_pa": "ਹਾਂਡਾ"
+        },
+        {
+          "id": "kamboj_bc__hareyas",
+          "name": "Hareyas",
+          "name_gu": "Hareyas",
+          "name_pa": "ਹਰੇਯਸ"
+        },
+        {
+          "id": "kamboj_bc__harsa",
+          "name": "Harsa",
+          "name_gu": "Harsa",
+          "name_pa": "ਹਰਸੇ"
+        },
+        {
+          "id": "kamboj_bc__hassan",
+          "name": "Hassan",
+          "name_gu": "Hassan",
+          "name_pa": "ਹੱਸਨ"
+        },
+        {
+          "id": "kamboj_bc__jaada",
+          "name": "Jaada",
+          "name_gu": "Jaada",
+          "name_pa": "ਜੇਡੇ"
+        },
+        {
+          "id": "kamboj_bc__jaangla",
+          "name": "Jaangla",
+          "name_gu": "Jaangla",
+          "name_pa": "ਜੰਗਲੇ"
+        },
+        {
+          "id": "kamboj_bc__jag",
+          "name": "Jag",
+          "name_gu": "Jag",
+          "name_pa": "ਜੱਗ"
+        },
+        {
+          "id": "kamboj_bc__jagmaan",
+          "name": "Jagmaan",
+          "name_gu": "Jagmaan",
+          "name_pa": "ਜੱਗਮਾਨ"
+        },
+        {
+          "id": "kamboj_bc__jaham",
+          "name": "Jaham",
+          "name_gu": "Jaham",
+          "name_pa": "ਜਹਾਮ"
+        },
+        {
+          "id": "kamboj_bc__jaiya",
+          "name": "Jaiya",
+          "name_gu": "Jaiya",
+          "name_pa": "ਜੈਯਾ"
+        },
+        {
+          "id": "kamboj_bc__jakhpaal",
+          "name": "Jakhpaal",
+          "name_gu": "Jakhpaal",
+          "name_pa": "ਜੱਖਪਾਲ"
+        },
+        {
+          "id": "kamboj_bc__jammaan",
+          "name": "Jammaan",
+          "name_gu": "Jammaan",
+          "name_pa": "ਜੱਮਾਨ"
+        },
+        {
+          "id": "kamboj_bc__jammu",
+          "name": "Jammu",
+          "name_gu": "Jammu",
+          "name_pa": "ਜੰਮੂ"
+        },
+        {
+          "id": "kamboj_bc__jandu",
+          "name": "Jandu",
+          "name_gu": "Jandu",
+          "name_pa": "ਝੰਡੂ"
+        },
+        {
+          "id": "kamboj_bc__janer",
+          "name": "Janer",
+          "name_gu": "Janer",
+          "name_pa": "ਜਾਨੇਰ"
+        },
+        {
+          "id": "kamboj_bc__jani",
+          "name": "Jani",
+          "name_gu": "Jani",
+          "name_pa": "ਜਾਨੀ"
+        },
+        {
+          "id": "kamboj_bc__jara",
+          "name": "Jara",
+          "name_gu": "Jara",
+          "name_pa": "ਜਾਰਾ"
+        },
+        {
+          "id": "kamboj_bc__jatmal",
+          "name": "Jatmal",
+          "name_gu": "Jatmal",
+          "name_pa": "ਜੱਟਮਲ"
+        },
+        {
+          "id": "kamboj_bc__jaura",
+          "name": "Jaura",
+          "name_gu": "Jaura",
+          "name_pa": "ਜੌਰਾ"
+        },
+        {
+          "id": "kamboj_bc__jauri",
+          "name": "Jauri",
+          "name_gu": "Jauri",
+          "name_pa": "ਜੌਰੀ"
+        },
+        {
+          "id": "kamboj_bc__jhamb",
+          "name": "Jhamb",
+          "name_gu": "Jhamb",
+          "name_pa": "ਝਾਂਬ"
+        },
+        {
+          "id": "kamboj_bc__jhande",
+          "name": "Jhande",
+          "name_gu": "Jhande",
+          "name_pa": "ਝੰਡੇ"
+        },
+        {
+          "id": "kamboj_bc__jhand",
+          "name": "Jhand",
+          "name_gu": "Jhand",
+          "name_pa": "ਝੰਡ"
+        },
+        {
+          "id": "kamboj_bc__jorye",
+          "name": "Jorye",
+          "name_gu": "Jorye",
+          "name_pa": "ਜੋਰੇ"
+        },
+        {
+          "id": "kamboj_bc__josan",
+          "name": "Josan",
+          "name_gu": "Josan",
+          "name_pa": "ਜੋਸਨ"
+        },
+        {
+          "id": "kamboj_bc__judge",
+          "name": "Judge",
+          "name_gu": "Judge",
+          "name_pa": "ਜੱਜ"
+        },
+        {
+          "id": "kamboj_bc__kadi",
+          "name": "Kadi",
+          "name_gu": "Kadi",
+          "name_pa": "ਕਾੜੀ"
+        },
+        {
+          "id": "kamboj_bc__kailash",
+          "name": "Kailash",
+          "name_gu": "Kailash",
+          "name_pa": "ਕੈਲਾਸ਼"
+        },
+        {
+          "id": "kamboj_bc__kaisal",
+          "name": "Kaisal",
+          "name_gu": "Kaisal",
+          "name_pa": "ਕੈਸਲ"
+        },
+        {
+          "id": "kamboj_bc__kaiyer",
+          "name": "Kaiyer",
+          "name_gu": "Kaiyer",
+          "name_pa": "ਕਾਇਰ"
+        },
+        {
+          "id": "kamboj_bc__kakra",
+          "name": "Kakra",
+          "name_gu": "Kakra",
+          "name_pa": "ਕੱਕਰਾ"
+        },
+        {
+          "id": "kamboj_bc__kalra",
+          "name": "Kalra",
+          "name_gu": "Kalra",
+          "name_pa": "ਕਾਲਰਾ"
+        },
+        {
+          "id": "kamboj_bc__kals",
+          "name": "Kals",
+          "name_gu": "Kals",
+          "name_pa": "ਕਲਸੀ"
+        },
+        {
+          "id": "kamboj_bc__kamar",
+          "name": "Kamar",
+          "name_gu": "Kamar",
+          "name_pa": "ਕਮਾਰੀ"
+        },
+        {
+          "id": "kamboj_bc__karanpal",
+          "name": "Karanpal",
+          "name_gu": "Karanpal",
+          "name_pa": "ਕਰਨਪਾਲ"
+        },
+        {
+          "id": "kamboj_bc__karmi",
+          "name": "Karmi",
+          "name_gu": "Karmi",
+          "name_pa": "ਕਰਮੀ"
+        },
+        {
+          "id": "kamboj_bc__kaura",
+          "name": "Kaura",
+          "name_gu": "Kaura",
+          "name_pa": "ਕੌਰਾ"
+        },
+        {
+          "id": "kamboj_bc__kauri",
+          "name": "Kauri",
+          "name_gu": "Kauri",
+          "name_pa": "ਕੌਰੀ"
+        },
+        {
+          "id": "kamboj_bc__kawhi",
+          "name": "Kawhi",
+          "name_gu": "Kawhi",
+          "name_pa": "ਕਾਵਹੀ"
+        },
+        {
+          "id": "kamboj_bc__khand",
+          "name": "Khand",
+          "name_gu": "Khand",
+          "name_pa": "ਖੰਡ"
+        },
+        {
+          "id": "kamboj_bc__khattey",
+          "name": "Khattey",
+          "name_gu": "Khattey",
+          "name_pa": "ਖੱਟੇ"
+        },
+        {
+          "id": "kamboj_bc__khere",
+          "name": "Khere",
+          "name_gu": "Khere",
+          "name_pa": "ਖੇਰੇ"
+        },
+        {
+          "id": "kamboj_bc__khinda",
+          "name": "Khinda",
+          "name_gu": "Khinda",
+          "name_pa": "ਖਿੰਦਾ"
+        },
+        {
+          "id": "kamboj_bc__khokhar",
+          "name": "Khokhar",
+          "name_gu": "Khokhar",
+          "name_pa": "ਖੋਖਰ"
+        },
+        {
+          "id": "kamboj_bc__kirgill",
+          "name": "Kirgill",
+          "name_gu": "Kirgill",
+          "name_pa": "ਕਿਰਗਿਲ"
+        },
+        {
+          "id": "kamboj_bc__kosal",
+          "name": "Kosal",
+          "name_gu": "Kosal",
+          "name_pa": "ਕੋਸਲ"
+        },
+        {
+          "id": "kamboj_bc__kukkar",
+          "name": "Kukkar",
+          "name_gu": "Kukkar",
+          "name_pa": "ਕੁੱਕੜ"
+        },
+        {
+          "id": "kamboj_bc__lahangey",
+          "name": "Lahangey",
+          "name_gu": "Lahangey",
+          "name_pa": "ਲਹੰਗੇ"
+        },
+        {
+          "id": "kamboj_bc__lahary",
+          "name": "Lahary",
+          "name_gu": "Lahary",
+          "name_pa": "ਲਾਹੇਰੇ"
+        },
+        {
+          "id": "kamboj_bc__laihinde",
+          "name": "Laihinde",
+          "name_gu": "Laihinde",
+          "name_pa": "ਲਹਿੰਦੇ"
+        },
+        {
+          "id": "kamboj_bc__laitamb",
+          "name": "Laitamb",
+          "name_gu": "Laitamb",
+          "name_pa": "ਲੈਤੰਬ"
+        },
+        {
+          "id": "kamboj_bc__lakhi",
+          "name": "Lakhi",
+          "name_gu": "Lakhi",
+          "name_pa": "ਲੱਖੀ"
+        },
+        {
+          "id": "kamboj_bc__lal",
+          "name": "Lal",
+          "name_gu": "Lal",
+          "name_pa": "ਲਾਲ"
+        },
+        {
+          "id": "kamboj_bc__landey",
+          "name": "Landey",
+          "name_gu": "Landey",
+          "name_pa": "ਲੰਦੇ"
+        },
+        {
+          "id": "kamboj_bc__langhere",
+          "name": "Langhere",
+          "name_gu": "Langhere",
+          "name_pa": "ਲੰਘੇਰੇ"
+        },
+        {
+          "id": "kamboj_bc__larmotey",
+          "name": "Larmotey",
+          "name_gu": "Larmotey",
+          "name_pa": "ਲਰਮੋਟੇ"
+        },
+        {
+          "id": "kamboj_bc__lassanpal",
+          "name": "Lassanpal",
+          "name_gu": "Lassanpal",
+          "name_pa": "ਲੱਸਣਪਾਲ"
+        },
+        {
+          "id": "kamboj_bc__latey",
+          "name": "Latey",
+          "name_gu": "Latey",
+          "name_pa": "ਲੱਤੇ"
+        },
+        {
+          "id": "kamboj_bc__lore",
+          "name": "Lore",
+          "name_gu": "Lore",
+          "name_pa": "ਲੋਰੇ"
+        },
+        {
+          "id": "kamboj_bc__ludri",
+          "name": "Ludri",
+          "name_gu": "Ludri",
+          "name_pa": "ਲੁਧਰੀ"
+        },
+        {
+          "id": "kamboj_bc__lura",
+          "name": "Lura",
+          "name_gu": "Lura",
+          "name_pa": "ਲੁਰਾ"
+        },
+        {
+          "id": "kamboj_bc__machchli",
+          "name": "Machchli",
+          "name_gu": "Machchli",
+          "name_pa": "ਮੱਛਲੀ"
+        },
+        {
+          "id": "kamboj_bc__madhe",
+          "name": "Madhe",
+          "name_gu": "Madhe",
+          "name_pa": "ਮਾਧੇ"
+        },
+        {
+          "id": "kamboj_bc__mage",
+          "name": "Mage",
+          "name_gu": "Mage",
+          "name_pa": "ਮਾਘੀ"
+        },
+        {
+          "id": "kamboj_bc__magoo",
+          "name": "Magoo",
+          "name_gu": "Magoo",
+          "name_pa": "ਮਾਗੂ"
+        },
+        {
+          "id": "kamboj_bc__mahes",
+          "name": "Mahes",
+          "name_gu": "Mahes",
+          "name_pa": "ਮਾਹੇਸ"
+        },
+        {
+          "id": "kamboj_bc__mailli",
+          "name": "Mailli",
+          "name_gu": "Mailli",
+          "name_pa": "ਮਲੀ"
+        },
+        {
+          "id": "kamboj_bc__makkar",
+          "name": "Makkar",
+          "name_gu": "Makkar",
+          "name_pa": "ਮੱਕੜ"
+        },
+        {
+          "id": "kamboj_bc__mall",
+          "name": "Mall",
+          "name_gu": "Mall",
+          "name_pa": "ਮੱਲ"
+        },
+        {
+          "id": "kamboj_bc__mami",
+          "name": "Mami",
+          "name_gu": "Mami",
+          "name_pa": "ਮਾਮੀ"
+        },
+        {
+          "id": "kamboj_bc__manda",
+          "name": "Manda",
+          "name_gu": "Manda",
+          "name_pa": "ਮੰਡਾ"
+        },
+        {
+          "id": "kamboj_bc__mardak",
+          "name": "Mardak",
+          "name_gu": "Mardak",
+          "name_pa": "ਮਰਦਕ"
+        },
+        {
+          "id": "kamboj_bc__matte",
+          "name": "Matte",
+          "name_gu": "Matte",
+          "name_pa": "ਮੱਟੇ"
+        },
+        {
+          "id": "kamboj_bc__mehroke",
+          "name": "Mehroke",
+          "name_gu": "Mehroke",
+          "name_pa": "ਮੇਹਰੋਕ"
+        },
+        {
+          "id": "kamboj_bc__momi",
+          "name": "Momi",
+          "name_gu": "Momi",
+          "name_pa": "ਮੋਮੀ"
+        },
+        {
+          "id": "kamboj_bc__momsarang",
+          "name": "Momsarang",
+          "name_gu": "Momsarang",
+          "name_pa": "ਮੋਮਸਰੰਗ"
+        },
+        {
+          "id": "kamboj_bc__multani",
+          "name": "Multani",
+          "name_gu": "Multani",
+          "name_pa": "ਮੁਲਤਾਨੀ"
+        },
+        {
+          "id": "kamboj_bc__muti",
+          "name": "Muti",
+          "name_gu": "Muti",
+          "name_pa": "ਮੁੱਤੀ"
+        },
+        {
+          "id": "kamboj_bc__nadha",
+          "name": "Nadha",
+          "name_gu": "Nadha",
+          "name_pa": "ਨਾਧਾ"
+        },
+        {
+          "id": "kamboj_bc__nagpal",
+          "name": "Nagpal",
+          "name_gu": "Nagpal",
+          "name_pa": "ਨਾਗਪਾਲ"
+        },
+        {
+          "id": "kamboj_bc__nagra",
+          "name": "Nagra",
+          "name_gu": "Nagra",
+          "name_pa": "ਨਗਰੀ"
+        },
+        {
+          "id": "kamboj_bc__nahru",
+          "name": "Nahru",
+          "name_gu": "Nahru",
+          "name_pa": "ਨਹਿਰੂ"
+        },
+        {
+          "id": "kamboj_bc__namber",
+          "name": "Namber",
+          "name_gu": "Namber",
+          "name_pa": "ਨੰਬਰ"
+        },
+        {
+          "id": "kamboj_bc__nandan",
+          "name": "Nandan",
+          "name_gu": "Nandan",
+          "name_pa": "ਨੰਦਨ"
+        },
+        {
+          "id": "kamboj_bc__nanda",
+          "name": "Nanda",
+          "name_gu": "Nanda",
+          "name_pa": "ਨੰਦਾ"
+        },
+        {
+          "id": "kamboj_bc__nandha",
+          "name": "Nandha",
+          "name_gu": "Nandha",
+          "name_pa": "ਨੰਧਾ"
+        },
+        {
+          "id": "kamboj_bc__naru",
+          "name": "Naru",
+          "name_gu": "Naru",
+          "name_pa": "ਨਾਰੂ"
+        },
+        {
+          "id": "kamboj_bc__nauria",
+          "name": "Nauria",
+          "name_gu": "Nauria",
+          "name_pa": "ਨੌਰੀਆ"
+        },
+        {
+          "id": "kamboj_bc__nepal",
+          "name": "Nepal",
+          "name_gu": "Nepal",
+          "name_pa": "ਨੇਪਾਲ"
+        },
+        {
+          "id": "kamboj_bc__ner",
+          "name": "Ner",
+          "name_gu": "Ner",
+          "name_pa": "ਨੇਰ"
+        },
+        {
+          "id": "kamboj_bc__nerya",
+          "name": "Nerya",
+          "name_gu": "Nerya",
+          "name_pa": "ਨੇਰੀਆ"
+        },
+        {
+          "id": "kamboj_bc__nibber",
+          "name": "Nibber",
+          "name_gu": "Nibber",
+          "name_pa": "ਨਿੱਬਰ"
+        },
+        {
+          "id": "kamboj_bc__nighamber",
+          "name": "Nighamber",
+          "name_gu": "Nighamber",
+          "name_pa": "ਨਿਘੰਬਰ"
+        },
+        {
+          "id": "kamboj_bc__nirmal",
+          "name": "Nirmal",
+          "name_gu": "Nirmal",
+          "name_pa": "ਨਿਰਮਲ"
+        },
+        {
+          "id": "kamboj_bc__nuri",
+          "name": "Nuri",
+          "name_gu": "Nuri",
+          "name_pa": "ਨੂਰੀ"
+        },
+        {
+          "id": "kamboj_bc__padhassi",
+          "name": "Padhassi",
+          "name_gu": "Padhassi",
+          "name_pa": "ਪਾਧਾਸੀ"
+        },
+        {
+          "id": "kamboj_bc__pahda",
+          "name": "Pahda",
+          "name_gu": "Pahda",
+          "name_pa": "ਪਾਹੜਾ"
+        },
+        {
+          "id": "kamboj_bc__panda",
+          "name": "Panda",
+          "name_gu": "Panda",
+          "name_pa": "ਪੰਡਾ"
+        },
+        {
+          "id": "kamboj_bc__pandhu",
+          "name": "Pandhu",
+          "name_gu": "Pandhu",
+          "name_pa": "ਪੰਧੂ"
+        },
+        {
+          "id": "kamboj_bc__paran",
+          "name": "Paran",
+          "name_gu": "Paran",
+          "name_pa": "ਪਰਾਨ"
+        },
+        {
+          "id": "kamboj_bc__patanrai",
+          "name": "Patanrai",
+          "name_gu": "Patanrai",
+          "name_pa": "ਪਤਨਰਾਏ"
+        },
+        {
+          "id": "kamboj_bc__pathaan",
+          "name": "Pathaan",
+          "name_gu": "Pathaan",
+          "name_pa": "ਪਠਾਨ"
+        },
+        {
+          "id": "kamboj_bc__patnayak",
+          "name": "Patnayak",
+          "name_gu": "Patnayak",
+          "name_pa": "ਪਟਨਾਇਕ"
+        },
+        {
+          "id": "kamboj_bc__rao",
+          "name": "Rao",
+          "name_gu": "Rao",
+          "name_pa": "ਰਾਓ"
+        },
+        {
+          "id": "kamboj_bc__ratanpal",
+          "name": "Ratanpal",
+          "name_gu": "Ratanpal",
+          "name_pa": "ਰਤਨਪਾਲ"
+        },
+        {
+          "id": "kamboj_bc__rudri",
+          "name": "Rudri",
+          "name_gu": "Rudri",
+          "name_pa": "ਰੁਦਰੀ"
+        },
+        {
+          "id": "kamboj_bc__sainapati",
+          "name": "Sainapati",
+          "name_gu": "Sainapati",
+          "name_pa": "ਸੈਨਾਪਤੀ"
+        },
+        {
+          "id": "kamboj_bc__sainik",
+          "name": "Sainik",
+          "name_gu": "Sainik",
+          "name_pa": "ਸੈਨਿਕ"
+        },
+        {
+          "id": "kamboj_bc__salahare",
+          "name": "Salahare",
+          "name_gu": "Salahare",
+          "name_pa": "ਸਲਾਹਰੇ"
+        },
+        {
+          "id": "kamboj_bc__sama",
+          "name": "Sama",
+          "name_gu": "Sama",
+          "name_pa": "ਸਾਮਾ"
+        },
+        {
+          "id": "kamboj_bc__saman",
+          "name": "Saman",
+          "name_gu": "Saman",
+          "name_pa": "ਸਮਨ"
+        },
+        {
+          "id": "kamboj_bc__sandal",
+          "name": "Sandal",
+          "name_gu": "Sandal",
+          "name_pa": "ਸੰਦਲ"
+        },
+        {
+          "id": "kamboj_bc__sande",
+          "name": "Sande",
+          "name_gu": "Sande",
+          "name_pa": "ਸੰਦੇ"
+        },
+        {
+          "id": "kamboj_bc__sandha",
+          "name": "Sandha",
+          "name_gu": "Sandha",
+          "name_pa": "ਸੰਧਾ"
+        },
+        {
+          "id": "kamboj_bc__sandher",
+          "name": "Sandher",
+          "name_gu": "Sandher",
+          "name_pa": "ਸੰਧੇਰ"
+        },
+        {
+          "id": "kamboj_bc__sandhi",
+          "name": "Sandhi",
+          "name_gu": "Sandhi",
+          "name_pa": "ਸੰਧੀ"
+        },
+        {
+          "id": "kamboj_bc__sandhye",
+          "name": "Sandhye",
+          "name_gu": "Sandhye",
+          "name_pa": "ਸੰਧਏ"
+        },
+        {
+          "id": "kamboj_bc__sandye",
+          "name": "Sandye",
+          "name_gu": "Sandye",
+          "name_pa": "ਸੰਦਏ"
+        },
+        {
+          "id": "kamboj_bc__saprha",
+          "name": "Saprha",
+          "name_gu": "Saprha",
+          "name_pa": "ਸਪਰਾ"
+        },
+        {
+          "id": "kamboj_bc__sarang",
+          "name": "Sarang",
+          "name_gu": "Sarang",
+          "name_pa": "ਸਾਰੰਗ"
+        },
+        {
+          "id": "kamboj_bc__sarkaura",
+          "name": "Sarkaura",
+          "name_gu": "Sarkaura",
+          "name_pa": "ਸਰਕੌਰਾ"
+        },
+        {
+          "id": "kamboj_bc__sathand",
+          "name": "Sathand",
+          "name_gu": "Sathand",
+          "name_pa": "ਸਤਹੰਡ"
+        },
+        {
+          "id": "kamboj_bc__satta",
+          "name": "Satta",
+          "name_gu": "Satta",
+          "name_pa": "ਸੱਟਾ"
+        },
+        {
+          "id": "kamboj_bc__shahi",
+          "name": "Shahi",
+          "name_gu": "Shahi",
+          "name_pa": "ਸ਼ਾਹੀ"
+        },
+        {
+          "id": "kamboj_bc__shamye",
+          "name": "Shamye",
+          "name_gu": "Shamye",
+          "name_pa": "ਸ਼ਾਮਏ"
+        },
+        {
+          "id": "kamboj_bc__soi",
+          "name": "Soi",
+          "name_gu": "Soi",
+          "name_pa": "ਸੋਈ"
+        },
+        {
+          "id": "kamboj_bc__sokhi",
+          "name": "Sokhi",
+          "name_gu": "Sokhi",
+          "name_pa": "ਸੋਖੀ"
+        },
+        {
+          "id": "kamboj_bc__soni",
+          "name": "Soni",
+          "name_gu": "Soni",
+          "name_pa": "ਸੋਨੀ"
+        },
+        {
+          "id": "kamboj_bc__sothpal",
+          "name": "Sothpal",
+          "name_gu": "Sothpal",
+          "name_pa": "ਸੋਥਪਾਲ"
+        },
+        {
+          "id": "kamboj_bc__suhag",
+          "name": "Suhag",
+          "name_gu": "Suhag",
+          "name_pa": "ਸੁਹਾਗ"
+        },
+        {
+          "id": "kamboj_bc__suner",
+          "name": "Suner",
+          "name_gu": "Suner",
+          "name_pa": "ਸੁਨੇਰ"
+        },
+        {
+          "id": "kamboj_bc__surme",
+          "name": "Surme",
+          "name_gu": "Surme",
+          "name_pa": "ਸੁਰਮੇ"
+        },
+        {
+          "id": "kamboj_bc__taggar",
+          "name": "Taggar",
+          "name_gu": "Taggar",
+          "name_pa": "ਟੱਗਰ"
+        },
+        {
+          "id": "kamboj_bc__takhe",
+          "name": "Takhe",
+          "name_gu": "Takhe",
+          "name_pa": "ਤੱਖੇ"
+        },
+        {
+          "id": "kamboj_bc__tanda",
+          "name": "Tanda",
+          "name_gu": "Tanda",
+          "name_pa": "ਤੰਡਾ"
+        },
+        {
+          "id": "kamboj_bc__tandna",
+          "name": "Tandna",
+          "name_gu": "Tandna",
+          "name_pa": "ਤੰਦਨੇ"
+        },
+        {
+          "id": "kamboj_bc__tapadia",
+          "name": "Tapadia",
+          "name_gu": "Tapadia",
+          "name_pa": "ਤਪਾੜੀਆ"
+        },
+        {
+          "id": "kamboj_bc__taper",
+          "name": "Taper",
+          "name_gu": "Taper",
+          "name_pa": "ਤਾਪਰ"
+        },
+        {
+          "id": "kamboj_bc__tapia",
+          "name": "Tapia",
+          "name_gu": "Tapia",
+          "name_pa": "ਤਾਪੀਆ"
+        },
+        {
+          "id": "kamboj_bc__tarni",
+          "name": "Tarni",
+          "name_gu": "Tarni",
+          "name_pa": "ਤਾਰਨੀ"
+        },
+        {
+          "id": "kamboj_bc__tawan",
+          "name": "Tawan",
+          "name_gu": "Tawan",
+          "name_pa": "ਤਾਵਾਨ"
+        },
+        {
+          "id": "kamboj_bc__thatta",
+          "name": "Thatta",
+          "name_gu": "Thatta",
+          "name_pa": "ਥੱਟਾ"
+        },
+        {
+          "id": "kamboj_bc__thengra",
+          "name": "Thengra",
+          "name_gu": "Thengra",
+          "name_pa": "ਠੇਂਗਰਾ"
+        },
+        {
+          "id": "kamboj_bc__thind",
+          "name": "Thind",
+          "name_gu": "Thind",
+          "name_pa": "ਥਿੰਡ"
+        },
+        {
+          "id": "kamboj_bc__thinju",
+          "name": "Thinju",
+          "name_gu": "Thinju",
+          "name_pa": "ਥਿੰਜੂ"
+        },
+        {
+          "id": "kamboj_bc__tiwana",
+          "name": "Tiwana",
+          "name_gu": "Tiwana",
+          "name_pa": "ਤਿਵਾਨਾ"
+        },
+        {
+          "id": "kamboj_bc__todie",
+          "name": "Todie",
+          "name_gu": "Todie",
+          "name_pa": "ਟੋੜੀ"
+        },
+        {
+          "id": "kamboj_bc__topchi",
+          "name": "Topchi",
+          "name_gu": "Topchi",
+          "name_pa": "ਤੋਪਚੀ"
+        },
+        {
+          "id": "kamboj_bc__trij",
+          "name": "Trij",
+          "name_gu": "Trij",
+          "name_pa": "ਤ੍ਰਿਜ"
+        },
+        {
+          "id": "kamboj_bc__trikha",
+          "name": "Trikha",
+          "name_gu": "Trikha",
+          "name_pa": "ਤ੍ਰਿਖਾ"
+        },
+        {
+          "id": "kamboj_bc__tumme",
+          "name": "Tumme",
+          "name_gu": "Tumme",
+          "name_pa": "ਤੁੱਮੇ"
+        },
+        {
+          "id": "kamboj_bc__turna",
+          "name": "Turna",
+          "name_gu": "Turna",
+          "name_pa": "ਤੁਰਨਾ"
+        },
+        {
+          "id": "kamboj_bc__unmal",
+          "name": "Unmal",
+          "name_gu": "Unmal",
+          "name_pa": "ਉਨਮਾਲ"
+        },
+        {
+          "id": "kamboj_bc__vallah",
+          "name": "Vallah",
+          "name_gu": "Vallah",
+          "name_pa": "ਵੱਲਾਹ"
+        },
+        {
+          "id": "kamboj_bc__varma",
+          "name": "Varma",
+          "name_gu": "Varma",
+          "name_pa": "ਵਰਮਾ"
+        },
+        {
+          "id": "kamboj_bc__vinayak",
+          "name": "Vinayak",
+          "name_gu": "Vinayak",
+          "name_pa": "ਵਿਨਾਇਕ"
+        },
+        {
+          "id": "kamboj_bc__wirk",
+          "name": "Wirk",
+          "name_gu": "Wirk",
+          "name_pa": "ਵਿਰਕ"
+        }
+      ]
+    },
+    {
+      "id": "barwar_bc",
+      "name": "Barwar",
+      "name_gu": "Barwar",
+      "name_pa": "ਬਰਵਾਰ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "barai_bc",
+      "name": "Barai",
+      "name_gu": "Barai",
+      "name_pa": "ਬਰਾਈ",
+      "category": "BC",
+      "also_known_as": [
+        "Tamboli"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "baragi_bc",
+      "name": "Baragi",
+      "name_gu": "Baragi",
+      "name_pa": "ਬੈਰਾਗੀ",
+      "category": "BC",
+      "also_known_as": [
+        "Bairagi"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "batterha_bc",
+      "name": "Batterha",
+      "name_gu": "Batterha",
+      "name_pa": "ਬਟੇਰਹਾ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bharbhunja_bc",
+      "name": "Bharbhunja",
+      "name_gu": "Bharbhunja",
+      "name_pa": "ਭੜਭੂੰਜਾ",
+      "category": "BC",
+      "also_known_as": [
+        "Bharbhuja"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhat_bc",
+      "name": "Bhat",
+      "name_gu": "Bhat",
+      "name_pa": "ਭੱਟ",
+      "category": "BC",
+      "also_known_as": [
+        "Bhatra",
+        "Darpi",
+        "Ramiya"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhuhalia_lohar_bc",
+      "name": "Bhuhalia Lohar",
+      "name_gu": "Bhuhalia Lohar",
+      "name_pa": "ਭੂਹਲੀਆ ਲੋਹਾਰ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dakaut_bc",
+      "name": "Dakaut",
+      "name_gu": "Dakaut",
+      "name_pa": "ਡਕੌਤ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhimar_mallah_kashyap_rajput_bc",
+      "name": "Dhimar / Mallah / Kashyap Rajput",
+      "name_gu": "Dhimar / Mallah / Kashyap Rajput",
+      "name_pa": "ਧੀਮਰ / ਮੱਲਾਹ / ਕਸ਼ਯਪ ਰਾਜਪੂਤ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "dhimar_mallah_kashyap_rajput_bc__dhimar",
+          "name": "Dhimar",
+          "name_gu": "Dhimar",
+          "name_pa": "ਧੀਮਰ"
+        },
+        {
+          "id": "dhimar_mallah_kashyap_rajput_bc__mallah",
+          "name": "Mallah",
+          "name_gu": "Mallah",
+          "name_pa": "ਮੱਲਾਹ"
+        },
+        {
+          "id": "dhimar_mallah_kashyap_rajput_bc__kashyap_rajput",
+          "name": "Kashyap Rajput",
+          "name_gu": "Kashyap Rajput",
+          "name_pa": "ਕਸ਼ਯਪ ਰਾਜਪੂਤ"
+        }
+      ]
+    },
+    {
+      "id": "chimba_chhippi_bc",
+      "name": "Chimba / Chhippi",
+      "name_gu": "Chimba / Chhippi",
+      "name_pa": "ਛੀਂਬਾ / ਛਿੱਪੀ",
+      "category": "BC",
+      "also_known_as": [
+        "Chimpa"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "chimba_chhippi_bc__darzi",
+          "name": "Darzi",
+          "name_gu": "Darzi",
+          "name_pa": "ਦਰਜ਼ੀ"
+        },
+        {
+          "id": "chimba_chhippi_bc__tank",
+          "name": "Tank",
+          "name_gu": "Tank",
+          "name_pa": "ਟਾਂਕ"
+        }
+      ]
+    },
+    {
+      "id": "dhosali_bc",
+      "name": "Dhosali",
+      "name_gu": "Dhosali",
+      "name_pa": "ਢੋਸਲੀ",
+      "category": "BC",
+      "also_known_as": [
+        "Dosali"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "faquir_bc",
+      "name": "Faquir",
+      "name_gu": "Faquir",
+      "name_pa": "ਫ਼ਕੀਰ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gadaria_bc",
+      "name": "Gadaria",
+      "name_gu": "Gadaria",
+      "name_pa": "ਗਡਰੀਆ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gawala_bc",
+      "name": "Gawala",
+      "name_gu": "Gawala",
+      "name_pa": "ਗਵਾਲਾ",
+      "category": "BC",
+      "also_known_as": [
+        "Gowala"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "jhangra_brahman_bc",
+      "name": "Jhangra Brahman",
+      "name_gu": "Jhangra Brahman",
+      "name_pa": "ਝੰਗੜਾ ਬ੍ਰਾਹਮਣ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khati_bc",
+      "name": "Khati",
+      "name_gu": "Khati",
+      "name_pa": "ਖਾਤੀ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "jogi_nath_bc",
+      "name": "Jogi Nath",
+      "name_gu": "Jogi Nath",
+      "name_pa": "ਜੋਗੀ ਨਾਥ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khanghera_bc",
+      "name": "Khanghera",
+      "name_gu": "Khanghera",
+      "name_pa": "ਖੰਘੇੜਾ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rachband_bc",
+      "name": "Rachband",
+      "name_gu": "Rachband",
+      "name_pa": "ਰਚਬੰਦ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "thathora_bc",
+      "name": "Thathora",
+      "name_gu": "Thathora",
+      "name_pa": "ਠਠੇਰਾ",
+      "category": "BC",
+      "also_known_as": [
+        "Tampora"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kuchband_bc",
+      "name": "Kuchband",
+      "name_gu": "Kuchband",
+      "name_pa": "ਕੁੱਚਬੰਦ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "lakhera_bc",
+      "name": "Lakhera",
+      "name_gu": "Lakhera",
+      "name_pa": "ਲਖੇਰਾ",
+      "category": "BC",
+      "also_known_as": [
+        "Manihar"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "vanzara_bc",
+      "name": "Vanzara",
+      "name_gu": "Vanzara",
+      "name_pa": "ਵਣਜਾਰਾ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "lohar_bc",
+      "name": "Lohar",
+      "name_gu": "Lohar",
+      "name_pa": "ਲੋਹਾਰ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "madari_bc",
+      "name": "Madari",
+      "name_gu": "Madari",
+      "name_pa": "ਮਦਾਰੀ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mirasi_bc",
+      "name": "Mirasi",
+      "name_gu": "Mirasi",
+      "name_pa": "ਮਿਰਾਸੀ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nalband_bc",
+      "name": "Nalband",
+      "name_gu": "Nalband",
+      "name_pa": "ਨਾਲਬੰਦ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "noongar_bc",
+      "name": "Noongar",
+      "name_gu": "Noongar",
+      "name_pa": "ਨੂੰਗਰ",
+      "category": "BC",
+      "also_known_as": [
+        "Noongarh"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pinja_bc",
+      "name": "Pinja",
+      "name_gu": "Pinja",
+      "name_pa": "ਪਿੰਜਾ",
+      "category": "BC",
+      "also_known_as": [
+        "Penja"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "shorgir_bc",
+      "name": "Shorgir",
+      "name_gu": "Shorgir",
+      "name_pa": "ਸ਼ੋਰਗਰ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "soi_bc",
+      "name": "Soi",
+      "name_gu": "Soi",
+      "name_pa": "ਸੋਈ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mehra_rajput_bc",
+      "name": "Mehra Rajput",
+      "name_gu": "Mehra Rajput",
+      "name_pa": "ਮਹਿਰਾ ਰਾਜਪੂਤ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "christian_converted_from_scheduled_caste_bc",
+      "name": "Christian (converted from Scheduled Caste)",
+      "name_gu": "Christian (converted from Scheduled Caste)",
+      "name_pa": "ਇਸਾਈ (ਅਨੁਸੂਚਿਤ ਜਾਤੀ ਤੋਂ ਧਰਮ ਬਦਲੇ)",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "daula_soni_biradri_bc",
+      "name": "Daula / Soni Biradri",
+      "name_gu": "Daula / Soni Biradri",
+      "name_pa": "ਡੌਲਾ / ਸੋਨੀ ਬਰਾਦਰੀ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "arain_bc",
+      "name": "Arain",
+      "name_gu": "Arain",
+      "name_pa": "ਅਰਾਈਂ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gujjar_bc",
+      "name": "Gujjar",
+      "name_gu": "Gujjar",
+      "name_pa": "ਗੁੱਜਰ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sanyasi_bc",
+      "name": "Sanyasi",
+      "name_gu": "Sanyasi",
+      "name_pa": "ਸੰਨਿਆਸੀ",
+      "category": "BC",
+      "also_known_as": [
+        "Sadhu",
+        "Sanyasi Bawa"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "buzroos_bc",
+      "name": "Buzroos",
+      "name_gu": "Buzroos",
+      "name_pa": "ਬੁਜ਼ਰੂਸ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "soni_rajput_bc",
+      "name": "Soni Rajput",
+      "name_gu": "Soni Rajput",
+      "name_pa": "ਸੋਨੀ ਰਾਜਪੂਤ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "ramgarhia_tarkhan_dhiman_bc",
+      "name": "Ramgarhia / Tarkhan / Dhiman",
+      "name_gu": "Ramgarhia / Tarkhan / Dhiman",
+      "name_pa": "ਰਾਮਗੜ੍ਹੀਆ / ਤਰਖਾਣ / ਧੀਮਾਨ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__ramgarhia",
+          "name": "Ramgarhia",
+          "name_gu": "Ramgarhia",
+          "name_pa": "ਰਾਮਗੜ੍ਹੀਆ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__tarkhan",
+          "name": "Tarkhan",
+          "name_gu": "Tarkhan",
+          "name_pa": "ਤਰਖਾਣ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__dhiman",
+          "name": "Dhiman",
+          "name_gu": "Dhiman",
+          "name_pa": "ਧੀਮਾਨ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__bhamra",
+          "name": "Bhamra",
+          "name_gu": "Bhamra",
+          "name_pa": "ਭਾਮਰਾ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__bhachu",
+          "name": "Bhachu",
+          "name_gu": "Bhachu",
+          "name_pa": "ਭਾਚੂ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__bharaj",
+          "name": "Bharaj",
+          "name_gu": "Bharaj",
+          "name_pa": "ਭਾਰਜ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__gahir",
+          "name": "Gahir",
+          "name_gu": "Gahir",
+          "name_pa": "ਗਾਹਿਰ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__gharyal",
+          "name": "Gharyal",
+          "name_gu": "Gharyal",
+          "name_pa": "ਘਰਿਆਲ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__ahdi",
+          "name": "Ahdi",
+          "name_gu": "Ahdi",
+          "name_pa": "ਅਹਦੀ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__arrii",
+          "name": "Arrii",
+          "name_gu": "Arrii",
+          "name_pa": "ਅੜੀ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__assi",
+          "name": "Assi",
+          "name_gu": "Assi",
+          "name_pa": "ਅੱਸੀ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__babra",
+          "name": "Babra",
+          "name_gu": "Babra",
+          "name_pa": "ਬਾਬਰਾ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__bamrah",
+          "name": "Bamrah",
+          "name_gu": "Bamrah",
+          "name_pa": "ਬਮਰਾਹ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__bara",
+          "name": "Bara",
+          "name_gu": "Bara",
+          "name_pa": "ਬਾਰਾ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__barhey",
+          "name": "Barhey",
+          "name_gu": "Barhey",
+          "name_pa": "ਬਰਹੇ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__bassan",
+          "name": "Bassan",
+          "name_gu": "Bassan",
+          "name_pa": "ਬੱਸਣ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__bahra",
+          "name": "Bahra",
+          "name_gu": "Bahra",
+          "name_pa": "ਬਾਹਰਾ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__bhara",
+          "name": "Bhara",
+          "name_gu": "Bhara",
+          "name_pa": "ਭਾਰਾ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__dhonsi",
+          "name": "Dhonsi",
+          "name_gu": "Dhonsi",
+          "name_pa": "ਢੋਂਸੀ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__dhoopar",
+          "name": "Dhoopar",
+          "name_gu": "Dhoopar",
+          "name_pa": "ਧੂਪਰ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__gabri",
+          "name": "Gabri",
+          "name_gu": "Gabri",
+          "name_pa": "ਗਾਬਰੀ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__gaidu",
+          "name": "Gaidu",
+          "name_gu": "Gaidu",
+          "name_pa": "ਗੈਡੂ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__gallad",
+          "name": "Gallad",
+          "name_gu": "Gallad",
+          "name_pa": "ਗੱਲਾਡ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__gargaj",
+          "name": "Gargaj",
+          "name_gu": "Gargaj",
+          "name_pa": "ਗਰਗਜ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__ghatora",
+          "name": "Ghatora",
+          "name_gu": "Ghatora",
+          "name_pa": "ਘਟੌਰਾ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__panesar",
+          "name": "Panesar",
+          "name_gu": "Panesar",
+          "name_pa": "ਪਨੇਸਰ"
+        },
+        {
+          "id": "ramgarhia_tarkhan_dhiman_bc__sohal_tarkhan",
+          "name": "Sohal (Tarkhan)",
+          "name_gu": "Sohal (Tarkhan)",
+          "name_pa": "ਸੋਹਲ"
+        }
+      ]
+    },
+    {
+      "id": "kachhi_bc",
+      "name": "Kachhi",
+      "name_gu": "Kachhi",
+      "name_pa": "ਕੱਛੀ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "kachhi_bc__shakya",
+          "name": "Shakya",
+          "name_gu": "Shakya",
+          "name_pa": "ਸ਼ਾਕਯ"
+        },
+        {
+          "id": "kachhi_bc__maurya",
+          "name": "Maurya",
+          "name_gu": "Maurya",
+          "name_pa": "ਮੌਰੀਆ"
+        },
+        {
+          "id": "kachhi_bc__kushwaha",
+          "name": "Kushwaha",
+          "name_gu": "Kushwaha",
+          "name_pa": "ਕੁਸ਼ਵਾਹਾ"
+        }
+      ]
+    },
+    {
+      "id": "swarnkar_bc",
+      "name": "Swarnkar",
+      "name_gu": "Swarnkar",
+      "name_pa": "ਸਵਰਨਕਾਰ",
+      "category": "BC",
+      "also_known_as": [
+        "Suniar"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "saini_bc",
+      "name": "Saini",
+      "name_gu": "Saini",
+      "name_pa": "ਸੈਣੀ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "saini_bc__badwal",
+          "name": "Badwal",
+          "name_gu": "Badwal",
+          "name_pa": "ਬਡਵਾਲ"
+        },
+        {
+          "id": "saini_bc__tirotia",
+          "name": "Tirotia",
+          "name_gu": "Tirotia",
+          "name_pa": "ਤਿਰੋਤੀਆ"
+        },
+        {
+          "id": "saini_bc__salaria",
+          "name": "Salaria",
+          "name_gu": "Salaria",
+          "name_pa": "ਸਲਾਰੀਆ"
+        },
+        {
+          "id": "saini_bc__dhamrait",
+          "name": "Dhamrait",
+          "name_gu": "Dhamrait",
+          "name_pa": "ਧਮਰੈਤ"
+        },
+        {
+          "id": "saini_bc__mangar",
+          "name": "Mangar",
+          "name_gu": "Mangar",
+          "name_pa": "ਮੰਗਰ"
+        },
+        {
+          "id": "saini_bc__darar",
+          "name": "Darar",
+          "name_gu": "Darar",
+          "name_pa": "ਦਰਾੜ"
+        },
+        {
+          "id": "saini_bc__gehlon",
+          "name": "Gehlon",
+          "name_gu": "Gehlon",
+          "name_pa": "ਗਹਿਲੋਂ"
+        },
+        {
+          "id": "saini_bc__tambar",
+          "name": "Tambar",
+          "name_gu": "Tambar",
+          "name_pa": "ਟਾਂਬਰ"
+        },
+        {
+          "id": "saini_bc__banwait",
+          "name": "Banwait",
+          "name_gu": "Banwait",
+          "name_pa": "ਬਨਵੈਤ"
+        },
+        {
+          "id": "saini_bc__indoria",
+          "name": "Indoria",
+          "name_gu": "Indoria",
+          "name_pa": "ਇੰਦੋਰੀਆ"
+        },
+        {
+          "id": "saini_bc__bilauria",
+          "name": "Bilauria",
+          "name_gu": "Bilauria",
+          "name_pa": "ਬਿਲੌਰੀਆ"
+        },
+        {
+          "id": "saini_bc__dolay",
+          "name": "Dolay",
+          "name_gu": "Dolay",
+          "name_pa": "ਡੋਲੇ"
+        },
+        {
+          "id": "saini_bc__dheri",
+          "name": "Dheri",
+          "name_gu": "Dheri",
+          "name_pa": "ਢੇਰੀ"
+        },
+        {
+          "id": "saini_bc__ughre",
+          "name": "Ughre",
+          "name_gu": "Ughre",
+          "name_pa": "ਉਘਰੇ"
+        },
+        {
+          "id": "saini_bc__kohar",
+          "name": "Kohar",
+          "name_gu": "Kohar",
+          "name_pa": "ਕੋਹਰ"
+        },
+        {
+          "id": "saini_bc__satrola",
+          "name": "Satrola",
+          "name_gu": "Satrola",
+          "name_pa": "ਸਤਰੋਲਾ"
+        },
+        {
+          "id": "saini_bc__jangliya",
+          "name": "Jangliya",
+          "name_gu": "Jangliya",
+          "name_pa": "ਜੰਗਲੀਆ"
+        },
+        {
+          "id": "saini_bc__pabla",
+          "name": "Pabla",
+          "name_gu": "Pabla",
+          "name_pa": "ਪੱਬਲਾ"
+        },
+        {
+          "id": "saini_bc__bhondi",
+          "name": "Bhondi",
+          "name_gu": "Bhondi",
+          "name_pa": "ਭੌਂਡੀ"
+        },
+        {
+          "id": "saini_bc__banga",
+          "name": "Banga",
+          "name_gu": "Banga",
+          "name_pa": "ਬੰਗਾ"
+        },
+        {
+          "id": "saini_bc__sahnan",
+          "name": "Sahnan",
+          "name_gu": "Sahnan",
+          "name_pa": "ਸਾਹਨਣ"
+        },
+        {
+          "id": "saini_bc__nanua",
+          "name": "Nanua",
+          "name_gu": "Nanua",
+          "name_pa": "ਨਨੂਆ"
+        },
+        {
+          "id": "saini_bc__taunque",
+          "name": "Taunque",
+          "name_gu": "Taunque",
+          "name_pa": "ਟੌਂਕੇ"
+        },
+        {
+          "id": "saini_bc__bhela",
+          "name": "Bhela",
+          "name_gu": "Bhela",
+          "name_pa": "ਭੇਲਾ"
+        },
+        {
+          "id": "saini_bc__pama",
+          "name": "Pama",
+          "name_gu": "Pama",
+          "name_pa": "ਪਾਮਾ"
+        },
+        {
+          "id": "saini_bc__sangar",
+          "name": "Sangar",
+          "name_gu": "Sangar",
+          "name_pa": "ਸੰਗਰ"
+        },
+        {
+          "id": "saini_bc__attar",
+          "name": "Attar",
+          "name_gu": "Attar",
+          "name_pa": "ਅੱਤਰ"
+        },
+        {
+          "id": "saini_bc__pingalia",
+          "name": "Pingalia",
+          "name_gu": "Pingalia",
+          "name_pa": "ਪਿੰਗਲੀਆ"
+        },
+        {
+          "id": "saini_bc__khobe",
+          "name": "Khobe",
+          "name_gu": "Khobe",
+          "name_pa": "ਖੋਬੇ"
+        },
+        {
+          "id": "saini_bc__khargal",
+          "name": "Khargal",
+          "name_gu": "Khargal",
+          "name_pa": "ਖਰਗਲ"
+        },
+        {
+          "id": "saini_bc__dulku",
+          "name": "Dulku",
+          "name_gu": "Dulku",
+          "name_pa": "ਦੁਲਕੂ"
+        },
+        {
+          "id": "saini_bc__dhak",
+          "name": "Dhak",
+          "name_gu": "Dhak",
+          "name_pa": "ਢਾਕ"
+        },
+        {
+          "id": "saini_bc__buteral",
+          "name": "Buteral",
+          "name_gu": "Buteral",
+          "name_pa": "ਬੁਟੇਰਲ"
+        },
+        {
+          "id": "saini_bc__bhauray",
+          "name": "Bhauray",
+          "name_gu": "Bhauray",
+          "name_pa": "ਭੌਰੇ"
+        },
+        {
+          "id": "saini_bc__taggar",
+          "name": "Taggar",
+          "name_gu": "Taggar",
+          "name_pa": "ਟੱਗਰ"
+        },
+        {
+          "id": "saini_bc__chandel",
+          "name": "Chandel",
+          "name_gu": "Chandel",
+          "name_pa": "ਚੰਦੇਲ"
+        },
+        {
+          "id": "saini_bc__kaberwal",
+          "name": "Kaberwal",
+          "name_gu": "Kaberwal",
+          "name_pa": "ਕਬੇਰਵਾਲ"
+        },
+        {
+          "id": "saini_bc__tondwal",
+          "name": "Tondwal",
+          "name_gu": "Tondwal",
+          "name_pa": "ਟੌਂਡਵਾਲ"
+        }
+      ]
+    },
+    {
+      "id": "gosai_goswami_bc",
+      "name": "Gosai / Goswami",
+      "name_gu": "Gosai / Goswami",
+      "name_pa": "ਗੁਸਾਈਂ / ਗੋਸਵਾਮੀ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "yadav_ahir_bc",
+      "name": "Yadav / Ahir",
+      "name_gu": "Yadav / Ahir",
+      "name_pa": "ਯਾਦਵ / ਅਹੀਰ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rabari_bc",
+      "name": "Rabari",
+      "name_gu": "Rabari",
+      "name_pa": "ਰਬਾਰੀ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sikh_rajput_bc",
+      "name": "Sikh Rajput",
+      "name_gu": "Sikh Rajput",
+      "name_pa": "ਸਿੱਖ ਰਾਜਪੂਤ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhar_bc",
+      "name": "Bhar",
+      "name_gu": "Bhar",
+      "name_pa": "ਭਰ",
+      "category": "BC",
+      "also_known_as": [
+        "Rajbhar"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mochi_other_than_sc_bc",
+      "name": "Mochi (other than SC)",
+      "name_gu": "Mochi (other than SC)",
+      "name_pa": "ਮੋਚੀ",
+      "category": "BC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "ad_dharmi_sc",
+      "name": "Ad Dharmi",
+      "name_gu": "Ad Dharmi",
+      "name_pa": "ਆਦਿ ਧਰਮੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "balmiki_sc",
+      "name": "Balmiki",
+      "name_gu": "Balmiki",
+      "name_pa": "ਬਾਲਮੀਕੀ",
+      "category": "SC",
+      "also_known_as": [
+        "Chuhra",
+        "Chura",
+        "Bhangi"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "balmiki_sc__borat",
+          "name": "Borat",
+          "name_gu": "Borat",
+          "name_pa": "ਬੋਰਾਟ"
+        },
+        {
+          "id": "balmiki_sc__chhapriband",
+          "name": "Chhapriband",
+          "name_gu": "Chhapriband",
+          "name_pa": "ਛਪਰੀਬੰਦ"
+        },
+        {
+          "id": "balmiki_sc__dharival",
+          "name": "Dharival",
+          "name_gu": "Dharival",
+          "name_pa": "ਧਾਰੀਵਾਲ"
+        },
+        {
+          "id": "balmiki_sc__gill_balmiki",
+          "name": "Gill (Balmiki)",
+          "name_gu": "Gill (Balmiki)",
+          "name_pa": "ਗਿੱਲ"
+        },
+        {
+          "id": "balmiki_sc__hansi",
+          "name": "Hansi",
+          "name_gu": "Hansi",
+          "name_pa": "ਹਾਂਸੀ"
+        },
+        {
+          "id": "balmiki_sc__kandabari",
+          "name": "Kandabari",
+          "name_gu": "Kandabari",
+          "name_pa": "ਕੰਡਬਾੜੀ"
+        },
+        {
+          "id": "balmiki_sc__khosar",
+          "name": "Khosar",
+          "name_gu": "Khosar",
+          "name_pa": "ਖੋਸਰ"
+        },
+        {
+          "id": "balmiki_sc__ladhar",
+          "name": "Ladhar",
+          "name_gu": "Ladhar",
+          "name_pa": "ਲਾਧੜ"
+        },
+        {
+          "id": "balmiki_sc__lal_begi",
+          "name": "Lal Begi",
+          "name_gu": "Lal Begi",
+          "name_pa": "ਲਾਲ ਬੇਗੀ"
+        },
+        {
+          "id": "balmiki_sc__mattu",
+          "name": "Mattu",
+          "name_gu": "Mattu",
+          "name_pa": "ਮੱਟੂ"
+        },
+        {
+          "id": "balmiki_sc__sahotra",
+          "name": "Sahotra",
+          "name_gu": "Sahotra",
+          "name_pa": "ਸਹੋਤਰਾ"
+        },
+        {
+          "id": "balmiki_sc__sindhu",
+          "name": "Sindhu",
+          "name_gu": "Sindhu",
+          "name_pa": "ਸਿੰਧੂ"
+        },
+        {
+          "id": "balmiki_sc__untwal",
+          "name": "Untwal",
+          "name_gu": "Untwal",
+          "name_pa": "ਊਂਟਵਾਲ"
+        }
+      ]
+    },
+    {
+      "id": "bangali_sc",
+      "name": "Bangali",
+      "name_gu": "Bangali",
+      "name_pa": "ਬੰਗਾਲੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "barar_sc",
+      "name": "Barar",
+      "name_gu": "Barar",
+      "name_pa": "ਬਰਾਰ",
+      "category": "SC",
+      "also_known_as": [
+        "Burar",
+        "Berar"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "batwal_sc",
+      "name": "Batwal",
+      "name_gu": "Batwal",
+      "name_pa": "ਬਟਵਾਲ",
+      "category": "SC",
+      "also_known_as": [
+        "Barwala"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bauria_sc",
+      "name": "Bauria",
+      "name_gu": "Bauria",
+      "name_pa": "ਬਾਉਰੀਆ",
+      "category": "SC",
+      "also_known_as": [
+        "Bawaria"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bazigar_sc",
+      "name": "Bazigar",
+      "name_gu": "Bazigar",
+      "name_pa": "ਬਾਜ਼ੀਗਰ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhanjra_sc",
+      "name": "Bhanjra",
+      "name_gu": "Bhanjra",
+      "name_pa": "ਭੰਜਰਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chamar_sc",
+      "name": "Chamar",
+      "name_gu": "Chamar",
+      "name_pa": "ਚਮਾਰ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": [
+        {
+          "id": "chamar_sc__jatia_chamar",
+          "name": "Jatia Chamar",
+          "name_gu": "Jatia Chamar",
+          "name_pa": "ਜਤੀਆ ਚਮਾਰ"
+        },
+        {
+          "id": "chamar_sc__rehgar",
+          "name": "Rehgar",
+          "name_gu": "Rehgar",
+          "name_pa": "ਰਹਿਗਰ"
+        },
+        {
+          "id": "chamar_sc__raigar",
+          "name": "Raigar",
+          "name_gu": "Raigar",
+          "name_pa": "ਰੈਗਰ"
+        },
+        {
+          "id": "chamar_sc__ramdasia",
+          "name": "Ramdasia",
+          "name_gu": "Ramdasia",
+          "name_pa": "ਰਾਮਦਾਸੀਆ"
+        },
+        {
+          "id": "chamar_sc__ravidasia",
+          "name": "Ravidasia",
+          "name_gu": "Ravidasia",
+          "name_pa": "ਰਵਿਦਾਸੀਆ"
+        },
+        {
+          "id": "chamar_sc__jatav",
+          "name": "Jatav",
+          "name_gu": "Jatav",
+          "name_pa": "ਜਾਟਵ"
+        },
+        {
+          "id": "chamar_sc__chanwar_chamar",
+          "name": "Chanwar Chamar",
+          "name_gu": "Chanwar Chamar",
+          "name_pa": "ਚੰਵਰ ਚਮਾਰ"
+        },
+        {
+          "id": "chamar_sc__raidasi",
+          "name": "Raidasi",
+          "name_gu": "Raidasi",
+          "name_pa": "ਰੈਦਾਸੀ"
+        },
+        {
+          "id": "chamar_sc__ramdasi",
+          "name": "Ramdasi",
+          "name_gu": "Ramdasi",
+          "name_pa": "ਰਾਮਦਾਸੀ"
+        },
+        {
+          "id": "chamar_sc__rohidas",
+          "name": "Rohidas",
+          "name_gu": "Rohidas",
+          "name_pa": "ਰੋਹਿਦਾਸ"
+        }
+      ]
+    },
+    {
+      "id": "chanal_sc",
+      "name": "Chanal",
+      "name_gu": "Chanal",
+      "name_pa": "ਚਨਾਲ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dagi_sc",
+      "name": "Dagi",
+      "name_gu": "Dagi",
+      "name_pa": "ਡਾਗੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "darain_sc",
+      "name": "Darain",
+      "name_gu": "Darain",
+      "name_pa": "ਦਰੈਣ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "deha_sc",
+      "name": "Deha",
+      "name_gu": "Deha",
+      "name_pa": "ਦੇਹਾ",
+      "category": "SC",
+      "also_known_as": [
+        "Dhaya",
+        "Dhea"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhanak_sc",
+      "name": "Dhanak",
+      "name_gu": "Dhanak",
+      "name_pa": "ਧਾਨਕ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhogri_sc",
+      "name": "Dhogri",
+      "name_gu": "Dhogri",
+      "name_pa": "ਢੋਗਰੀ",
+      "category": "SC",
+      "also_known_as": [
+        "Dhangri",
+        "Siggi"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dumna_sc",
+      "name": "Dumna",
+      "name_gu": "Dumna",
+      "name_pa": "ਡੁਮਣਾ",
+      "category": "SC",
+      "also_known_as": [
+        "Mahasha",
+        "Doom"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gagra_sc",
+      "name": "Gagra",
+      "name_gu": "Gagra",
+      "name_pa": "ਗਾਗਰਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gandhila_sc",
+      "name": "Gandhila",
+      "name_gu": "Gandhila",
+      "name_pa": "ਗੰਧੀਲਾ",
+      "category": "SC",
+      "also_known_as": [
+        "Gandil",
+        "Gondola"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kabirpanthi_sc",
+      "name": "Kabirpanthi",
+      "name_gu": "Kabirpanthi",
+      "name_pa": "ਕਬੀਰਪੰਥੀ",
+      "category": "SC",
+      "also_known_as": [
+        "Julaha"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khatik_sc",
+      "name": "Khatik",
+      "name_gu": "Khatik",
+      "name_pa": "ਖਟੀਕ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kori_sc",
+      "name": "Kori",
+      "name_gu": "Kori",
+      "name_pa": "ਕੋਰੀ",
+      "category": "SC",
+      "also_known_as": [
+        "Koli"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "marija_sc",
+      "name": "Marija",
+      "name_gu": "Marija",
+      "name_pa": "ਮਰੀਜਾ",
+      "category": "SC",
+      "also_known_as": [
+        "Marecha"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mazhabi_sc",
+      "name": "Mazhabi",
+      "name_gu": "Mazhabi",
+      "name_pa": "ਮਜ਼੍ਹਬੀ",
+      "category": "SC",
+      "also_known_as": [
+        "Mazhabi Sikh"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "megh_sc",
+      "name": "Megh",
+      "name_gu": "Megh",
+      "name_pa": "ਮੇਘ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nat_sc",
+      "name": "Nat",
+      "name_gu": "Nat",
+      "name_pa": "ਨਟ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "od_sc",
+      "name": "Od",
+      "name_gu": "Od",
+      "name_pa": "ਓਡ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pasi_sc",
+      "name": "Pasi",
+      "name_gu": "Pasi",
+      "name_pa": "ਪਾਸੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "perna_sc",
+      "name": "Perna",
+      "name_gu": "Perna",
+      "name_pa": "ਪੇਰਨਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pherera_sc",
+      "name": "Pherera",
+      "name_gu": "Pherera",
+      "name_pa": "ਫੇਰੇਰਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sanhai_sc",
+      "name": "Sanhai",
+      "name_gu": "Sanhai",
+      "name_pa": "ਸਨਹਾਈ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sanhal_sc",
+      "name": "Sanhal",
+      "name_gu": "Sanhal",
+      "name_pa": "ਸਨਹਾਲ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sansi_sc",
+      "name": "Sansi",
+      "name_gu": "Sansi",
+      "name_pa": "ਸਾਂਸੀ",
+      "category": "SC",
+      "also_known_as": [
+        "Bhedkut",
+        "Manesh"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sansoi_sc",
+      "name": "Sansoi",
+      "name_gu": "Sansoi",
+      "name_pa": "ਸਾਂਸੋਈ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sapela_sc",
+      "name": "Sapela",
+      "name_gu": "Sapela",
+      "name_pa": "ਸਪੇਲਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sarera_sc",
+      "name": "Sarera",
+      "name_gu": "Sarera",
+      "name_pa": "ਸਰੇਰਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sikligar_sc",
+      "name": "Sikligar",
+      "name_gu": "Sikligar",
+      "name_pa": "ਸਿਕਲੀਗਰ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sirkiband_sc",
+      "name": "Sirkiband",
+      "name_gu": "Sirkiband",
+      "name_pa": "ਸਿਰਕੀਬੰਦ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mochi_sc",
+      "name": "Mochi",
+      "name_gu": "Mochi",
+      "name_pa": "ਮੋਚੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mahatam_sc",
+      "name": "Mahatam",
+      "name_gu": "Mahatam",
+      "name_pa": "ਮਹਾਤਮ",
+      "category": "SC",
+      "also_known_as": [
+        "Rai Sikh"
+      ],
+      "regions": [
+        "Punjab"
+      ],
+      "subcastes": []
+    }
+  ]
+}
