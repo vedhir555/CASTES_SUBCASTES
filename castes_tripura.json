@@ -1,0 +1,2535 @@
+{
+  "state": "Tripura",
+  "state_hi": "त्रिपुरा",
+  "categories": [
+    "General",
+    "SC",
+    "ST",
+    "OBC",
+    "DNT",
+    "Nomadic"
+  ],
+  "entries": [
+    {
+      "id": "tr_0001",
+      "name": "Bhil",
+      "name_hi": "भील",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0002",
+      "name": "Bhutia",
+      "name_hi": "भूटिया",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0003",
+      "name": "Chaimal",
+      "name_hi": "चैमल",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0004",
+      "name": "Chakma",
+      "name_hi": "चकमा",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0005",
+      "name": "Garoo (Garo)",
+      "name_hi": "गारो",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0006",
+      "name": "Halam",
+      "name_hi": "हालाम",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0007",
+      "name": "Jamatia",
+      "name_hi": "जमातिया",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0008",
+      "name": "Khasia",
+      "name_hi": "खासिया",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0009",
+      "name": "Kuki",
+      "name_hi": "कुकी",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0010",
+      "name": "Lepcha",
+      "name_hi": "लेप्चा",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0011",
+      "name": "Lushai (Mizo)",
+      "name_hi": "लुशाई (मिजो)",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0012",
+      "name": "Mag (Mog)",
+      "name_hi": "मग (मोग)",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0013",
+      "name": "Munda, Kaur",
+      "name_hi": "मुंडा, कौर",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0014",
+      "name": "Noatia",
+      "name_hi": "नोआतिया",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0015",
+      "name": "Orang (Oraon)",
+      "name_hi": "ओराँव (उरांव)",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0016",
+      "name": "Riang (Reang)",
+      "name_hi": "रियांग (रीयांग)",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0017",
+      "name": "Santal",
+      "name_hi": "संथाल",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0018",
+      "name": "Tripura, Tripuri, Tippera",
+      "name_hi": "त्रिपुरा, त्रिपुरी, तिप्परा",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0019",
+      "name": "Uchai (Uchoi)",
+      "name_hi": "उचाई (उचोई)",
+      "category": "ST",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0020",
+      "name": "Anokia",
+      "name_hi": "अनोकिया",
+      "category": "ST",
+      "parent_id": "tr_0004",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0021",
+      "name": "Tandugia",
+      "name_hi": "तांदुगिया",
+      "category": "ST",
+      "parent_id": "tr_0004",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0022",
+      "name": "Mangla",
+      "name_hi": "मंगला",
+      "category": "ST",
+      "parent_id": "tr_0004",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0023",
+      "name": "Bengshel",
+      "name_hi": "बेंगशेल",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Constitution (ST) Order / Census 2011 A-11: sub-tribe listed under the tribe"
+    },
+    {
+      "id": "tr_0024",
+      "name": "Dub",
+      "name_hi": "दुब",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Constitution (ST) Order / Census 2011 A-11: sub-tribe listed under the tribe"
+    },
+    {
+      "id": "tr_0025",
+      "name": "Kaipeng",
+      "name_hi": "कैपेंग",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Constitution (ST) Order / Census 2011 A-11: sub-tribe listed under the tribe"
+    },
+    {
+      "id": "tr_0026",
+      "name": "Kalai",
+      "name_hi": "कलाई",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Constitution (ST) Order / Census 2011 A-11: sub-tribe listed under the tribe"
+    },
+    {
+      "id": "tr_0027",
+      "name": "Karbong",
+      "name_hi": "कारबोंग",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Constitution (ST) Order / Census 2011 A-11: sub-tribe listed under the tribe"
+    },
+    {
+      "id": "tr_0028",
+      "name": "Lengui",
+      "name_hi": "लेंगुई",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Constitution (ST) Order / Census 2011 A-11: sub-tribe listed under the tribe"
+    },
+    {
+      "id": "tr_0029",
+      "name": "Mussum",
+      "name_hi": "मुस्सुम",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Constitution (ST) Order / Census 2011 A-11: sub-tribe listed under the tribe"
+    },
+    {
+      "id": "tr_0030",
+      "name": "Rupini",
+      "name_hi": "रुपिनी",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Constitution (ST) Order / Census 2011 A-11: sub-tribe listed under the tribe"
+    },
+    {
+      "id": "tr_0031",
+      "name": "Sukuchep",
+      "name_hi": "सुकुचेप",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Constitution (ST) Order / Census 2011 A-11: sub-tribe listed under the tribe"
+    },
+    {
+      "id": "tr_0032",
+      "name": "Thangchep",
+      "name_hi": "थांगचेप",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Constitution (ST) Order / Census 2011 A-11: sub-tribe listed under the tribe"
+    },
+    {
+      "id": "tr_0033",
+      "name": "Koloi",
+      "name_hi": "कोलोई",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0034",
+      "name": "Kulu (Khulong)",
+      "name_hi": "कुलु (खुलोंग)",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0035",
+      "name": "Kaireng",
+      "name_hi": "कैरेंग",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0036",
+      "name": "Chadai",
+      "name_hi": "चदाई",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0037",
+      "name": "Sakachep",
+      "name_hi": "साकाचेप",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0038",
+      "name": "Nabeen",
+      "name_hi": "नबीन",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0039",
+      "name": "Molsum",
+      "name_hi": "मोलसुम",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0040",
+      "name": "Murasing (Murdhakang)",
+      "name_hi": "मुरासिंग (मुर्धाकांग)",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0041",
+      "name": "Rangkhol",
+      "name_hi": "रंगखोल",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0042",
+      "name": "Upini",
+      "name_hi": "उपिनी",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0043",
+      "name": "Langai",
+      "name_hi": "लंगाई",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0044",
+      "name": "Langlung",
+      "name_hi": "लंगलुंग",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0045",
+      "name": "Bong",
+      "name_hi": "बोंग",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0046",
+      "name": "Chorai",
+      "name_hi": "चोराई",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0047",
+      "name": "Ranglong",
+      "name_hi": "रंगलोंग",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0048",
+      "name": "Bongser",
+      "name_hi": "बोंगसेर",
+      "category": "ST",
+      "parent_id": "tr_0006",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0049",
+      "name": "Baite",
+      "name_hi": "बाइते",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0050",
+      "name": "Belalhut",
+      "name_hi": "बेलालहुत",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0051",
+      "name": "Chhalya",
+      "name_hi": "छल्या",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0052",
+      "name": "Fun",
+      "name_hi": "फुन",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0053",
+      "name": "Hajango",
+      "name_hi": "हाजांगो",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0054",
+      "name": "Jangtei",
+      "name_hi": "जंगतेई",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0055",
+      "name": "Khareng",
+      "name_hi": "खारेंग",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0056",
+      "name": "Khephong",
+      "name_hi": "खेफोंग",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0057",
+      "name": "Kuntei",
+      "name_hi": "कुनतेई",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0058",
+      "name": "Laifang",
+      "name_hi": "लाइफांग",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0059",
+      "name": "Lentei",
+      "name_hi": "लेंतेई",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0060",
+      "name": "Mizel",
+      "name_hi": "मिजेल",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0061",
+      "name": "Namte",
+      "name_hi": "नामते",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0062",
+      "name": "Paitu (Paite)",
+      "name_hi": "पाइतु (पाइते)",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0063",
+      "name": "Rangchan",
+      "name_hi": "रांगचान",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0064",
+      "name": "Rangkhole",
+      "name_hi": "रंगखोल",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0065",
+      "name": "Thangluya",
+      "name_hi": "थांगलुया",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in)"
+    },
+    {
+      "id": "tr_0066",
+      "name": "Darlong",
+      "name_hi": "दारलोंग",
+      "category": "ST",
+      "parent_id": "tr_0009",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted (common name of Kuki in Tripura)"
+    },
+    {
+      "id": "tr_0067",
+      "name": "Kaur",
+      "name_hi": "कौर",
+      "category": "ST",
+      "parent_id": "tr_0013",
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVI Tripura (tribal.nic.in) (synonym)"
+    },
+    {
+      "id": "tr_0068",
+      "name": "Murashing",
+      "name_hi": "मुरासिंग",
+      "category": "ST",
+      "parent_id": "tr_0014",
+      "source": "Constitution (ST) Order / Census 2011 A-11: sub-tribe listed under the tribe"
+    },
+    {
+      "id": "tr_0069",
+      "name": "Anokia",
+      "name_hi": "अनोकिया",
+      "category": "ST",
+      "parent_id": "tr_0014",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0070",
+      "name": "Khaklu",
+      "name_hi": "खाक्लू",
+      "category": "ST",
+      "parent_id": "tr_0014",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0071",
+      "name": "Totaram",
+      "name_hi": "तोताराम",
+      "category": "ST",
+      "parent_id": "tr_0014",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0072",
+      "name": "Deildak",
+      "name_hi": "देइल्दाक",
+      "category": "ST",
+      "parent_id": "tr_0014",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0073",
+      "name": "Keowa",
+      "name_hi": "केओवा",
+      "category": "ST",
+      "parent_id": "tr_0014",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0074",
+      "name": "Garjan",
+      "name_hi": "गर्जन",
+      "category": "ST",
+      "parent_id": "tr_0014",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0075",
+      "name": "Tongbai",
+      "name_hi": "टोंगबाई",
+      "category": "ST",
+      "parent_id": "tr_0014",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0076",
+      "name": "Kalicha",
+      "name_hi": "कालीचा",
+      "category": "ST",
+      "parent_id": "tr_0014",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0077",
+      "name": "Aslong",
+      "name_hi": "असलोंग",
+      "category": "ST",
+      "parent_id": "tr_0014",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0078",
+      "name": "Meska",
+      "name_hi": "मेस्का",
+      "category": "ST",
+      "parent_id": "tr_0016",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0079",
+      "name": "Molsoi",
+      "name_hi": "मोलसोई",
+      "category": "ST",
+      "parent_id": "tr_0016",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0080",
+      "name": "Bru",
+      "name_hi": "ब्रू",
+      "category": "ST",
+      "parent_id": "tr_0016",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted (alternate name)"
+    },
+    {
+      "id": "tr_0081",
+      "name": "Debbarma",
+      "name_hi": "देबबर्मा",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0082",
+      "name": "Puran Tripuri",
+      "name_hi": "पुरान त्रिपुरी",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0083",
+      "name": "Deshi Tripuri",
+      "name_hi": "देशी त्रिपुरी",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted"
+    },
+    {
+      "id": "tr_0084",
+      "name": "Bachhal",
+      "name_hi": "बछाल",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted - 12 hadda (court-service groups)"
+    },
+    {
+      "id": "tr_0085",
+      "name": "Siuk",
+      "name_hi": "सिउक",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted - 12 hadda (court-service groups)"
+    },
+    {
+      "id": "tr_0086",
+      "name": "Koatia",
+      "name_hi": "कोआतिया",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted - 12 hadda (court-service groups)"
+    },
+    {
+      "id": "tr_0087",
+      "name": "Daityasing",
+      "name_hi": "दैत्यसिंह",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted - 12 hadda (court-service groups)"
+    },
+    {
+      "id": "tr_0088",
+      "name": "Hujuria",
+      "name_hi": "हुजुरिया",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted - 12 hadda (court-service groups)"
+    },
+    {
+      "id": "tr_0089",
+      "name": "Ciltia",
+      "name_hi": "चिल्तिया",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted - 12 hadda (court-service groups)"
+    },
+    {
+      "id": "tr_0090",
+      "name": "Apiya",
+      "name_hi": "अपिया",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted - 12 hadda (court-service groups)"
+    },
+    {
+      "id": "tr_0091",
+      "name": "Chhatratuiya",
+      "name_hi": "छत्रतुइया",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted - 12 hadda (court-service groups)"
+    },
+    {
+      "id": "tr_0092",
+      "name": "Deorai (Galim)",
+      "name_hi": "देवराई (गालिम)",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted - 12 hadda (court-service groups)"
+    },
+    {
+      "id": "tr_0093",
+      "name": "Subenarayan",
+      "name_hi": "सुबेनारायण",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted - 12 hadda (court-service groups)"
+    },
+    {
+      "id": "tr_0094",
+      "name": "Sera",
+      "name_hi": "सेरा",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted - 12 hadda (court-service groups)"
+    },
+    {
+      "id": "tr_0095",
+      "name": "Julai",
+      "name_hi": "जुलाई",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Academic source (Tripura Univ. Admin & Politics in Tripura; IGNOU eGyanKosh Unit-3): clan/group, not gazetted - 12 hadda (court-service groups)"
+    },
+    {
+      "id": "tr_0096",
+      "name": "Dona",
+      "name_hi": "दोना",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Wikipedia (Tripuri language): dialectal sub-groups of Debbarma; verify"
+    },
+    {
+      "id": "tr_0097",
+      "name": "Daspa",
+      "name_hi": "दास्पा",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Wikipedia (Tripuri language): dialectal sub-groups of Debbarma; verify"
+    },
+    {
+      "id": "tr_0098",
+      "name": "Beri",
+      "name_hi": "बेरी",
+      "category": "ST",
+      "parent_id": "tr_0018",
+      "source": "Wikipedia (Tripuri language): dialectal sub-groups of Debbarma; verify"
+    },
+    {
+      "id": "tr_0099",
+      "name": "Bagdi",
+      "name_hi": "बागदी",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0100",
+      "name": "Bhuimali",
+      "name_hi": "भुईमाली",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0101",
+      "name": "Bhunar",
+      "name_hi": "भुनार",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0102",
+      "name": "Chamar, Muchi",
+      "name_hi": "चमार, मुची",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0103",
+      "name": "Dandasi",
+      "name_hi": "दंडासी",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0104",
+      "name": "Dhenuar",
+      "name_hi": "धेनुआर",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0105",
+      "name": "Dhoba",
+      "name_hi": "धोबा",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0106",
+      "name": "Dum",
+      "name_hi": "डुम",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0107",
+      "name": "Ghasi",
+      "name_hi": "घासी",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0108",
+      "name": "Gour",
+      "name_hi": "गौर",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0109",
+      "name": "Gur",
+      "name_hi": "गुर",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0110",
+      "name": "Jalia Kaibarta",
+      "name_hi": "जालिया कैबर्त",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0111",
+      "name": "Kahar",
+      "name_hi": "कहार",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0112",
+      "name": "Kalindi",
+      "name_hi": "कालिंदी",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0113",
+      "name": "Kan",
+      "name_hi": "कान",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0114",
+      "name": "Kanda",
+      "name_hi": "कांडा",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0115",
+      "name": "Kanugh",
+      "name_hi": "कनुघ",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0116",
+      "name": "Keot",
+      "name_hi": "केओट",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0117",
+      "name": "Khadit",
+      "name_hi": "खादित",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0118",
+      "name": "Kharia",
+      "name_hi": "खड़िया",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0119",
+      "name": "Koch",
+      "name_hi": "कोच",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0120",
+      "name": "Koir",
+      "name_hi": "कोईर",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0121",
+      "name": "Kol",
+      "name_hi": "कोल",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0122",
+      "name": "Kora",
+      "name_hi": "कोड़ा",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0123",
+      "name": "Kotal",
+      "name_hi": "कोटाल",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0124",
+      "name": "Mahisyadas",
+      "name_hi": "महिष्यदास",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0125",
+      "name": "Mali",
+      "name_hi": "माली",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0126",
+      "name": "Mehtor",
+      "name_hi": "मेहतर",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0127",
+      "name": "Musahar",
+      "name_hi": "मुसहर",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0128",
+      "name": "Namasudra",
+      "name_hi": "नमःशूद्र",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0129",
+      "name": "Natta, Nat",
+      "name_hi": "नट्टा, नट",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0130",
+      "name": "Patni",
+      "name_hi": "पाटनी",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0131",
+      "name": "Sabar",
+      "name_hi": "सबर",
+      "category": "SC",
+      "parent_id": null,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XVII Tripura (socialjustice.gov.in)"
+    },
+    {
+      "id": "tr_0132",
+      "name": "Chamar",
+      "name_hi": "चमार",
+      "category": "SC",
+      "parent_id": "tr_0102",
+      "source": "Synonym/alternate name shown in the amended SC Order text (verify against latest gazette)"
+    },
+    {
+      "id": "tr_0133",
+      "name": "Muchi",
+      "name_hi": "मुची",
+      "category": "SC",
+      "parent_id": "tr_0102",
+      "source": "Synonym/alternate name shown in the amended SC Order text (verify against latest gazette)"
+    },
+    {
+      "id": "tr_0134",
+      "name": "Chamar-Rohidas",
+      "name_hi": "चमार-रोहिदास",
+      "category": "SC",
+      "parent_id": "tr_0102",
+      "source": "Synonym/alternate name shown in the amended SC Order text (verify against latest gazette)"
+    },
+    {
+      "id": "tr_0135",
+      "name": "Chamar-Ravidas",
+      "name_hi": "चमार-रविदास",
+      "category": "SC",
+      "parent_id": "tr_0102",
+      "source": "Synonym/alternate name shown in the amended SC Order text (verify against latest gazette)"
+    },
+    {
+      "id": "tr_0136",
+      "name": "Dhobi",
+      "name_hi": "धोबी",
+      "category": "SC",
+      "parent_id": "tr_0105",
+      "source": "Synonym/alternate name shown in the amended SC Order text (verify against latest gazette)"
+    },
+    {
+      "id": "tr_0137",
+      "name": "Jhalo-Malo",
+      "name_hi": "झालो-मालो",
+      "category": "SC",
+      "parent_id": "tr_0110",
+      "source": "Synonym/alternate name shown in the amended SC Order text (verify against latest gazette)"
+    },
+    {
+      "id": "tr_0138",
+      "name": "Nat",
+      "name_hi": "नट",
+      "category": "SC",
+      "parent_id": "tr_0129",
+      "source": "Synonym/alternate name shown in the amended SC Order text (verify against latest gazette)"
+    },
+    {
+      "id": "tr_0139",
+      "name": "Natta",
+      "name_hi": "नट्टा",
+      "category": "SC",
+      "parent_id": "tr_0129",
+      "source": "Synonym/alternate name shown in the amended SC Order text (verify against latest gazette)"
+    },
+    {
+      "id": "tr_0140",
+      "name": "Badyakar, Dhuli, Nagarchi, Sabdakar",
+      "name_hi": "बाद्यकर, धुली, नगरची, शब्दकार",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0141",
+      "name": "Badyakar",
+      "name_hi": "बाद्यकर",
+      "category": "OBC",
+      "parent_id": "tr_0140",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0142",
+      "name": "Dhuli",
+      "name_hi": "धुली",
+      "category": "OBC",
+      "parent_id": "tr_0140",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0143",
+      "name": "Nagarchi",
+      "name_hi": "नगरची",
+      "category": "OBC",
+      "parent_id": "tr_0140",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0144",
+      "name": "Sabdakar",
+      "name_hi": "शब्दकार",
+      "category": "OBC",
+      "parent_id": "tr_0140",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0145",
+      "name": "Baishnab",
+      "name_hi": "वैष्णव",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0146",
+      "name": "Bangshi",
+      "name_hi": "बंशी",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0147",
+      "name": "Barui, Baruijibi",
+      "name_hi": "बरुई, बरुजीबी",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0148",
+      "name": "Barui",
+      "name_hi": "बरुई",
+      "category": "OBC",
+      "parent_id": "tr_0147",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0149",
+      "name": "Baruijibi",
+      "name_hi": "बरुजीबी",
+      "category": "OBC",
+      "parent_id": "tr_0147",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0150",
+      "name": "Bauri",
+      "name_hi": "बाउरी",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0151",
+      "name": "Bhar, Rajbhar",
+      "name_hi": "भर, राजभर",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0152",
+      "name": "Bhar",
+      "name_hi": "भर",
+      "category": "OBC",
+      "parent_id": "tr_0151",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0153",
+      "name": "Rajbhar",
+      "name_hi": "राजभर",
+      "category": "OBC",
+      "parent_id": "tr_0151",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0154",
+      "name": "Bhumij, Bumij",
+      "name_hi": "भूमिज, बुमिज",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0155",
+      "name": "Bhumij",
+      "name_hi": "भूमिज",
+      "category": "OBC",
+      "parent_id": "tr_0154",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0156",
+      "name": "Bumij",
+      "name_hi": "बुमिज",
+      "category": "OBC",
+      "parent_id": "tr_0154",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0157",
+      "name": "Bin",
+      "name_hi": "बिन",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0158",
+      "name": "Bind",
+      "name_hi": "बिंद",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0159",
+      "name": "Bishnupriya Manipuri",
+      "name_hi": "बिष्णुप्रिया मणिपुरी",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0160",
+      "name": "Chouhan",
+      "name_hi": "चौहान",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0161",
+      "name": "Dosadh, Dosad",
+      "name_hi": "दुसाध, दोसाद",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0162",
+      "name": "Dosadh",
+      "name_hi": "दुसाध",
+      "category": "OBC",
+      "parent_id": "tr_0161",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0163",
+      "name": "Dosad",
+      "name_hi": "दोसाद",
+      "category": "OBC",
+      "parent_id": "tr_0161",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0164",
+      "name": "Gara",
+      "name_hi": "गारा",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0165",
+      "name": "Gareri",
+      "name_hi": "गड़ेरी",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0166",
+      "name": "Giri",
+      "name_hi": "गिरि",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0167",
+      "name": "Goala, Gope, Yadav, Aheer",
+      "name_hi": "ग्वाला, गोप, यादव, अहीर",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0168",
+      "name": "Goala",
+      "name_hi": "ग्वाला",
+      "category": "OBC",
+      "parent_id": "tr_0167",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0169",
+      "name": "Gope",
+      "name_hi": "गोप",
+      "category": "OBC",
+      "parent_id": "tr_0167",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0170",
+      "name": "Yadav",
+      "name_hi": "यादव",
+      "category": "OBC",
+      "parent_id": "tr_0167",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0171",
+      "name": "Aheer",
+      "name_hi": "अहीर",
+      "category": "OBC",
+      "parent_id": "tr_0167",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0172",
+      "name": "Jhara",
+      "name_hi": "झारा",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0173",
+      "name": "Kandh",
+      "name_hi": "कंध",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0174",
+      "name": "Kapali",
+      "name_hi": "कपाली",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0175",
+      "name": "Karmakar, Kamar",
+      "name_hi": "कर्मकार, कामार",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0176",
+      "name": "Karmakar",
+      "name_hi": "कर्मकार",
+      "category": "OBC",
+      "parent_id": "tr_0175",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0177",
+      "name": "Kamar",
+      "name_hi": "कामार",
+      "category": "OBC",
+      "parent_id": "tr_0175",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0178",
+      "name": "Koiri",
+      "name_hi": "कोईरी",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0179",
+      "name": "Kumbhakar, Kumar",
+      "name_hi": "कुम्भकार, कुमार",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0180",
+      "name": "Kumbhakar",
+      "name_hi": "कुम्भकार",
+      "category": "OBC",
+      "parent_id": "tr_0179",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0181",
+      "name": "Kumar",
+      "name_hi": "कुमार",
+      "category": "OBC",
+      "parent_id": "tr_0179",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0182",
+      "name": "Kuri",
+      "name_hi": "कुरी",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0183",
+      "name": "Kurmi",
+      "name_hi": "कुर्मी",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0184",
+      "name": "Lohar",
+      "name_hi": "लोहार",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0185",
+      "name": "Manipuri",
+      "name_hi": "मणिपुरी",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0186",
+      "name": "Marar",
+      "name_hi": "मरार",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0187",
+      "name": "Napit, Shil",
+      "name_hi": "नापित, शील",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0188",
+      "name": "Napit",
+      "name_hi": "नापित",
+      "category": "OBC",
+      "parent_id": "tr_0187",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0189",
+      "name": "Shil",
+      "name_hi": "शील",
+      "category": "OBC",
+      "parent_id": "tr_0187",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0190",
+      "name": "Nat, Natta",
+      "name_hi": "नट, नट्टा",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0191",
+      "name": "Nat",
+      "name_hi": "नट",
+      "category": "OBC",
+      "parent_id": "tr_0190",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0192",
+      "name": "Natta",
+      "name_hi": "नट्टा",
+      "category": "OBC",
+      "parent_id": "tr_0190",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0193",
+      "name": "Nayak",
+      "name_hi": "नायक",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0194",
+      "name": "Nepali (Limbo, Matwali, Rai)",
+      "name_hi": "नेपाली (लिम्बू, मतवाली, राई)",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0195",
+      "name": "Limbo",
+      "name_hi": "लिम्बू",
+      "category": "OBC",
+      "parent_id": "tr_0194",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0196",
+      "name": "Matwali",
+      "name_hi": "मतवाली",
+      "category": "OBC",
+      "parent_id": "tr_0194",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0197",
+      "name": "Rai",
+      "name_hi": "राई",
+      "category": "OBC",
+      "parent_id": "tr_0194",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0198",
+      "name": "Nuniya, Nunia",
+      "name_hi": "नुनिया",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0199",
+      "name": "Nuniya",
+      "name_hi": "नुनिया",
+      "category": "OBC",
+      "parent_id": "tr_0198",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0200",
+      "name": "Nunia",
+      "name_hi": "नूनिया",
+      "category": "OBC",
+      "parent_id": "tr_0198",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0201",
+      "name": "Pan",
+      "name_hi": "पान",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0202",
+      "name": "Pangal (Manipuri Muslim)",
+      "name_hi": "पंगल (मणिपुरी मुस्लिम)",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0203",
+      "name": "Panki, Painak",
+      "name_hi": "पंकी, पैनक",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0204",
+      "name": "Panki",
+      "name_hi": "पंकी",
+      "category": "OBC",
+      "parent_id": "tr_0203",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0205",
+      "name": "Painak",
+      "name_hi": "पैनक",
+      "category": "OBC",
+      "parent_id": "tr_0203",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0206",
+      "name": "Pasi",
+      "name_hi": "पासी",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0207",
+      "name": "Rai (Oriya)",
+      "name_hi": "राई (उड़िया)",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0208",
+      "name": "Raily",
+      "name_hi": "रायली",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0209",
+      "name": "Sutradhar",
+      "name_hi": "सूत्रधार",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0210",
+      "name": "Tanti, Tati",
+      "name_hi": "तांती, ताती",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0211",
+      "name": "Tanti",
+      "name_hi": "तांती",
+      "category": "OBC",
+      "parent_id": "tr_0210",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0212",
+      "name": "Tati",
+      "name_hi": "ताती",
+      "category": "OBC",
+      "parent_id": "tr_0210",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0213",
+      "name": "Telenga",
+      "name_hi": "तेलेंगा",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0214",
+      "name": "Teli (Oriya)",
+      "name_hi": "तेली (उड़िया)",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0215",
+      "name": "Yogi, Jogi, Nath",
+      "name_hi": "योगी, जोगी, नाथ",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Central List of OBCs - Tripura (NCBC / Govt of Tamil Nadu BC dept copy)"
+    },
+    {
+      "id": "tr_0216",
+      "name": "Yogi",
+      "name_hi": "योगी",
+      "category": "OBC",
+      "parent_id": "tr_0215",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0217",
+      "name": "Jogi",
+      "name_hi": "जोगी",
+      "category": "OBC",
+      "parent_id": "tr_0215",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0218",
+      "name": "Nath",
+      "name_hi": "नाथ",
+      "category": "OBC",
+      "parent_id": "tr_0215",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0219",
+      "name": "Acharji (Ganak)",
+      "name_hi": "आचार्जी (गणक)",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Tripura Govt OBC list (tripura.gov.in): yet to be approved by Govt of India"
+    },
+    {
+      "id": "tr_0220",
+      "name": "Heledas, Halladas, Haloadas",
+      "name_hi": "हेलेदास, हल्लादास, हलोआदास",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Tripura Govt OBC list (tripura.gov.in): yet to be approved by Govt of India"
+    },
+    {
+      "id": "tr_0221",
+      "name": "Heledas",
+      "name_hi": "हेलेदास",
+      "category": "OBC",
+      "parent_id": "tr_0220",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0222",
+      "name": "Halladas",
+      "name_hi": "हल्लादास",
+      "category": "OBC",
+      "parent_id": "tr_0220",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0223",
+      "name": "Haloadas",
+      "name_hi": "हलोआदास",
+      "category": "OBC",
+      "parent_id": "tr_0220",
+      "source": "Synonym in the Central OBC list entry"
+    },
+    {
+      "id": "tr_0224",
+      "name": "Maodak",
+      "name_hi": "मोदक",
+      "category": "OBC",
+      "parent_id": null,
+      "source": "Tripura Govt OBC list (tripura.gov.in): yet to be approved by Govt of India"
+    },
+    {
+      "id": "tr_0225",
+      "name": "Brahmin",
+      "name_hi": "ब्राह्मण",
+      "category": "General",
+      "parent_id": null,
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0226",
+      "name": "Rarhi Brahmin",
+      "name_hi": "राढ़ी ब्राह्मण",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0227",
+      "name": "Barendra Brahmin",
+      "name_hi": "बारेंद्र ब्राह्मण",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0228",
+      "name": "Vaidik Brahmin",
+      "name_hi": "वैदिक ब्राह्मण",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0229",
+      "name": "Saptasati Brahmin",
+      "name_hi": "सप्तशती ब्राह्मण",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0230",
+      "name": "Bhattacharya",
+      "name_hi": "भट्टाचार्य",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0231",
+      "name": "Chakraborty",
+      "name_hi": "चक्रवर्ती",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0232",
+      "name": "Banerjee",
+      "name_hi": "बनर्जी",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0233",
+      "name": "Mukherjee",
+      "name_hi": "मुखर्जी",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0234",
+      "name": "Chatterjee",
+      "name_hi": "चटर्जी",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0235",
+      "name": "Goswami",
+      "name_hi": "गोस्वामी",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0236",
+      "name": "Acharya",
+      "name_hi": "आचार्य",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0237",
+      "name": "Sarma",
+      "name_hi": "शर्मा",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0238",
+      "name": "Bhowmik",
+      "name_hi": "भौमिक",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0239",
+      "name": "Pandit",
+      "name_hi": "पंडित",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0240",
+      "name": "Odia Brahmin",
+      "name_hi": "उड़िया ब्राह्मण",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0241",
+      "name": "Bihari Brahmin",
+      "name_hi": "बिहारी ब्राह्मण",
+      "category": "General",
+      "parent_id": "tr_0225",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0242",
+      "name": "Kayastha",
+      "name_hi": "कायस्थ",
+      "category": "General",
+      "parent_id": null,
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0243",
+      "name": "Dakshin Rarhi Kayastha",
+      "name_hi": "दक्षिण राढ़ी कायस्थ",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0244",
+      "name": "Uttar Rarhi Kayastha",
+      "name_hi": "उत्तर राढ़ी कायस्थ",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0245",
+      "name": "Bangaja Kayastha",
+      "name_hi": "बंगज कायस्थ",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0246",
+      "name": "Barendra Kayastha",
+      "name_hi": "बारेंद्र कायस्थ",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0247",
+      "name": "Ghosh",
+      "name_hi": "घोष",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0248",
+      "name": "Bose",
+      "name_hi": "बोस",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0249",
+      "name": "Mitra",
+      "name_hi": "मित्रा",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0250",
+      "name": "Dutta",
+      "name_hi": "दत्ता",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0251",
+      "name": "Guha",
+      "name_hi": "गुहा",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0252",
+      "name": "Sinha",
+      "name_hi": "सिन्हा",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0253",
+      "name": "Dey",
+      "name_hi": "डे",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0254",
+      "name": "Nandi",
+      "name_hi": "नंदी",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0255",
+      "name": "Choudhury",
+      "name_hi": "चौधरी",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0256",
+      "name": "Roy",
+      "name_hi": "रॉय",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0257",
+      "name": "Biswas",
+      "name_hi": "विश्वास",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0258",
+      "name": "Karan",
+      "name_hi": "करण",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0259",
+      "name": "Bihari Kayastha",
+      "name_hi": "बिहारी कायस्थ",
+      "category": "General",
+      "parent_id": "tr_0242",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0260",
+      "name": "Baidya (Vaidya)",
+      "name_hi": "वैद्य",
+      "category": "General",
+      "parent_id": null,
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0261",
+      "name": "Sengupta",
+      "name_hi": "सेनगुप्त",
+      "category": "General",
+      "parent_id": "tr_0260",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0262",
+      "name": "Dasgupta",
+      "name_hi": "दासगुप्त",
+      "category": "General",
+      "parent_id": "tr_0260",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0263",
+      "name": "Gupta",
+      "name_hi": "गुप्ता",
+      "category": "General",
+      "parent_id": "tr_0260",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0264",
+      "name": "Sen",
+      "name_hi": "सेन",
+      "category": "General",
+      "parent_id": "tr_0260",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0265",
+      "name": "Rakshit",
+      "name_hi": "रक्षित",
+      "category": "General",
+      "parent_id": "tr_0260",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0266",
+      "name": "Kaviraj",
+      "name_hi": "कविराज",
+      "category": "General",
+      "parent_id": "tr_0260",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0267",
+      "name": "Banik / Baniya (Bengali trading castes)",
+      "name_hi": "बनिक / बनिया",
+      "category": "General",
+      "parent_id": null,
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0268",
+      "name": "Subarna Banik",
+      "name_hi": "सुवर्ण बनिक",
+      "category": "General",
+      "parent_id": "tr_0267",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0269",
+      "name": "Gandha Banik",
+      "name_hi": "गंधबनिक",
+      "category": "General",
+      "parent_id": "tr_0267",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0270",
+      "name": "Saha (Shaha, Sunri)",
+      "name_hi": "साहा (शाहा, सुनरी)",
+      "category": "General",
+      "parent_id": "tr_0267",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0271",
+      "name": "Tamuli (Tambuli)",
+      "name_hi": "तामुली (तांबुली)",
+      "category": "General",
+      "parent_id": "tr_0267",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0272",
+      "name": "Kansari",
+      "name_hi": "कंसारी",
+      "category": "General",
+      "parent_id": "tr_0267",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0273",
+      "name": "Swarnakar (Sonar)",
+      "name_hi": "स्वर्णकार (सोनार)",
+      "category": "General",
+      "parent_id": "tr_0267",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0274",
+      "name": "Teli (Bengali)",
+      "name_hi": "तेली (बंगाली)",
+      "category": "General",
+      "parent_id": "tr_0267",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0275",
+      "name": "Sadgop",
+      "name_hi": "सद्गोप",
+      "category": "General",
+      "parent_id": "tr_0267",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0276",
+      "name": "Aguri",
+      "name_hi": "आगुरी",
+      "category": "General",
+      "parent_id": "tr_0267",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0277",
+      "name": "Malakar",
+      "name_hi": "मालाकार",
+      "category": "General",
+      "parent_id": "tr_0267",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0278",
+      "name": "Moira (Halwai)",
+      "name_hi": "मोइरा (हलवाई)",
+      "category": "General",
+      "parent_id": "tr_0267",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0279",
+      "name": "Muslim (General)",
+      "name_hi": "मुस्लिम (सामान्य)",
+      "category": "General",
+      "parent_id": null,
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0280",
+      "name": "Sheikh",
+      "name_hi": "शेख",
+      "category": "General",
+      "parent_id": "tr_0279",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0281",
+      "name": "Syed",
+      "name_hi": "सैयद",
+      "category": "General",
+      "parent_id": "tr_0279",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0282",
+      "name": "Pathan",
+      "name_hi": "पठान",
+      "category": "General",
+      "parent_id": "tr_0279",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0283",
+      "name": "Mughal",
+      "name_hi": "मुगल",
+      "category": "General",
+      "parent_id": "tr_0279",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0284",
+      "name": "Mondol",
+      "name_hi": "मंडल",
+      "category": "General",
+      "parent_id": "tr_0279",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0285",
+      "name": "Chowdhury",
+      "name_hi": "चौधरी",
+      "category": "General",
+      "parent_id": "tr_0279",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0286",
+      "name": "Ansari",
+      "name_hi": "अंसारी",
+      "category": "General",
+      "parent_id": "tr_0279",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0287",
+      "name": "Jolha",
+      "name_hi": "जोलहा",
+      "category": "General",
+      "parent_id": "tr_0279",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0288",
+      "name": "Marwari / Rajasthani",
+      "name_hi": "मारवाड़ी / राजस्थानी",
+      "category": "General",
+      "parent_id": null,
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0289",
+      "name": "Agrawal",
+      "name_hi": "अग्रवाल",
+      "category": "General",
+      "parent_id": "tr_0288",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0290",
+      "name": "Maheshwari",
+      "name_hi": "माहेश्वरी",
+      "category": "General",
+      "parent_id": "tr_0288",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0291",
+      "name": "Oswal",
+      "name_hi": "ओसवाल",
+      "category": "General",
+      "parent_id": "tr_0288",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0292",
+      "name": "Khandelwal",
+      "name_hi": "खंडेलवाल",
+      "category": "General",
+      "parent_id": "tr_0288",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0293",
+      "name": "Jain",
+      "name_hi": "जैन",
+      "category": "General",
+      "parent_id": "tr_0288",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0294",
+      "name": "Gujarati",
+      "name_hi": "गुजराती",
+      "category": "General",
+      "parent_id": "tr_0288",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0295",
+      "name": "Punjabi / Sikh / Sindhi",
+      "name_hi": "पंजाबी / सिख / सिंधी",
+      "category": "General",
+      "parent_id": null,
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0296",
+      "name": "Khatri",
+      "name_hi": "खत्री",
+      "category": "General",
+      "parent_id": "tr_0295",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0297",
+      "name": "Arora",
+      "name_hi": "अरोड़ा",
+      "category": "General",
+      "parent_id": "tr_0295",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0298",
+      "name": "Jat Sikh",
+      "name_hi": "जट सिख",
+      "category": "General",
+      "parent_id": "tr_0295",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0299",
+      "name": "Sindhi",
+      "name_hi": "सिंधी",
+      "category": "General",
+      "parent_id": "tr_0295",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0300",
+      "name": "Bihari / Hindi-belt settlers",
+      "name_hi": "बिहारी / हिंदी-भाषी",
+      "category": "General",
+      "parent_id": null,
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0301",
+      "name": "Bhumihar",
+      "name_hi": "भूमिहार",
+      "category": "General",
+      "parent_id": "tr_0300",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0302",
+      "name": "Rajput",
+      "name_hi": "राजपूत",
+      "category": "General",
+      "parent_id": "tr_0300",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0303",
+      "name": "Bania (Bihari)",
+      "name_hi": "बनिया (बिहारी)",
+      "category": "General",
+      "parent_id": "tr_0300",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0304",
+      "name": "Tripuri Kshatriya / Royal lineage",
+      "name_hi": "त्रिपुरी क्षत्रिय / राजवंश",
+      "category": "General",
+      "parent_id": null,
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0305",
+      "name": "Tripuri Kshatriya",
+      "name_hi": "त्रिपुरी क्षत्रिय",
+      "category": "General",
+      "parent_id": "tr_0304",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0306",
+      "name": "Thakur (Tripura royal family)",
+      "name_hi": "ठाकुर (त्रिपुरा राजवंश)",
+      "category": "General",
+      "parent_id": "tr_0304",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0307",
+      "name": "Manikya",
+      "name_hi": "माणिक्य",
+      "category": "General",
+      "parent_id": "tr_0304",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0308",
+      "name": "Narayan (royal nobles)",
+      "name_hi": "नारायण (राजसी कुलीन)",
+      "category": "General",
+      "parent_id": "tr_0304",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0309",
+      "name": "Christian (non-ST communities)",
+      "name_hi": "ईसाई (गैर-जनजातीय)",
+      "category": "General",
+      "parent_id": null,
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0310",
+      "name": "Indo-Portuguese (Mariamnagar)",
+      "name_hi": "इंडो-पुर्तगाली (मरियमनगर)",
+      "category": "General",
+      "parent_id": "tr_0309",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0311",
+      "name": "Bengali Christian",
+      "name_hi": "बंगाली ईसाई",
+      "category": "General",
+      "parent_id": "tr_0309",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0312",
+      "name": "Anglo-Indian",
+      "name_hi": "एंग्लो-इंडियन",
+      "category": "General",
+      "parent_id": "tr_0309",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0313",
+      "name": "Others",
+      "name_hi": "अन्य",
+      "category": "General",
+      "parent_id": null,
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0314",
+      "name": "Assamese",
+      "name_hi": "असमिया",
+      "category": "General",
+      "parent_id": "tr_0313",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    },
+    {
+      "id": "tr_0315",
+      "name": "Parsi",
+      "name_hi": "पारसी",
+      "category": "General",
+      "parent_id": "tr_0313",
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+    }
+  ],
+  "note": "Rebuilt from official lists. ST: Constitution (Scheduled Tribes) Order Part XVI (19 tribes, 17 Kuki sub-tribes, Halam/Noatia sub-tribes); clans marked as academic are not gazetted. SC: Constitution (Scheduled Castes) Order Part XVII Tripura (33 communities; 'Dhuli, Sabdakar, Badyakar' is shown omitted from SC by Act 18 of 2021 and appears in the OBC list). OBC: Central List of OBCs for Tripura (43 entries) plus 3 state-listed communities pending GoI approval. General has no official list and is compiled. Tripura has no official DNT or Nomadic list. Verify against the latest gazette before use."
+}
