@@ -1,0 +1,2241 @@
+{
+  "version": "1.2",
+  "state": "Andaman and Nicobar Islands",
+  "state_hi": "अंडमान और निकोबार द्वीप समूह",
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "local_language": {
+    "code": "hi",
+    "name": "Hindi",
+    "field": "name_hi"
+  },
+  "local_name_coverage": "388/388",
+  "last_updated": "2026-12-20",
+  "total_root_castes": 27,
+  "total_entries": 388,
+  "categories": {
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
+  },
+  "castes": [
+    {
+      "id": "andamanese_great_andamanese_st",
+      "name": "Andamanese (Great Andamanese)",
+      "name_hi": "अंडमानी (ग्रेट अंडमानी)",
+      "category": "ST",
+      "also_known_as": [
+        "Great Andamanese"
+      ],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "andamanese_great_andamanese_st__chariar",
+          "name": "Chariar",
+          "name_hi": "चारियार",
+          "source": "Named within the Andamanese entry of the ST Order"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__chari",
+          "name": "Chari",
+          "name_hi": "चारी",
+          "source": "Named within the Andamanese entry of the ST Order"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__kora",
+          "name": "Kora",
+          "name_hi": "कोरा",
+          "source": "Named within the Andamanese entry of the ST Order"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__tabo",
+          "name": "Tabo",
+          "name_hi": "ताबो",
+          "source": "Named within the Andamanese entry of the ST Order"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__bo",
+          "name": "Bo",
+          "name_hi": "बो",
+          "source": "Named within the Andamanese entry of the ST Order"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__yere",
+          "name": "Yere",
+          "name_hi": "येरे",
+          "source": "Named within the Andamanese entry of the ST Order"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__kede",
+          "name": "Kede",
+          "name_hi": "केडे",
+          "source": "Named within the Andamanese entry of the ST Order"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__bea",
+          "name": "Bea",
+          "name_hi": "बिया",
+          "source": "Named within the Andamanese entry of the ST Order"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__balawa",
+          "name": "Balawa",
+          "name_hi": "बलावा",
+          "source": "Named within the Andamanese entry of the ST Order"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__bojigiyab",
+          "name": "Bojigiyab",
+          "name_hi": "बोजीगियाब",
+          "source": "Named within the Andamanese entry of the ST Order"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__juwai",
+          "name": "Juwai",
+          "name_hi": "जुवाई",
+          "source": "Named within the Andamanese entry of the ST Order"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__kol",
+          "name": "Kol",
+          "name_hi": "कोल",
+          "source": "Named within the Andamanese entry of the ST Order"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__jeru",
+          "name": "Jeru",
+          "name_hi": "जेरू",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__khora",
+          "name": "Khora",
+          "name_hi": "खोरा",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__sare",
+          "name": "Sare",
+          "name_hi": "सारे",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__pucikwar",
+          "name": "Pucikwar",
+          "name_hi": "पुचिकवार",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "andamanese_great_andamanese_st__jangil",
+          "name": "Jangil",
+          "name_hi": "जंगिल",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Constitution (Andaman and Nicobar Islands) Scheduled Tribes Order, 1959 (C.O. 58), as amended by Act 108 of 1976",
+      "note": "PVTG. Sub-tribe names are those printed in the ST Order; several Great Andamanese groups are now extinct or nearly so."
+    },
+    {
+      "id": "jarawa_st",
+      "name": "Jarawa",
+      "name_hi": "जारवा",
+      "category": "ST",
+      "also_known_as": [
+        "Jarawas"
+      ],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Andaman and Nicobar Islands) Scheduled Tribes Order, 1959 (C.O. 58), as amended by Act 108 of 1976",
+      "note": "PVTG. Order spelling: Jarawas."
+    },
+    {
+      "id": "nicobarese_st",
+      "name": "Nicobarese",
+      "name_hi": "निकोबारी",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "nicobarese_st__car_nicobarese",
+          "name": "Car Nicobarese",
+          "name_hi": "कार निकोबारी",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "nicobarese_st__chowra",
+          "name": "Chowra",
+          "name_hi": "चौरा",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "nicobarese_st__teressa",
+          "name": "Teressa",
+          "name_hi": "तेरेसा",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "nicobarese_st__bompoka",
+          "name": "Bompoka",
+          "name_hi": "बम्पूका",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "nicobarese_st__nancowry",
+          "name": "Nancowry",
+          "name_hi": "नानकौरी",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "nicobarese_st__kamorta_camorta",
+          "name": "Kamorta (Camorta)",
+          "name_hi": "कमोर्ता",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "nicobarese_st__katchal",
+          "name": "Katchal",
+          "name_hi": "कचाल",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "nicobarese_st__trinket",
+          "name": "Trinket",
+          "name_hi": "ट्रिंकेट",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "nicobarese_st__little_nicobarese",
+          "name": "Little Nicobarese",
+          "name_hi": "छोटे निकोबारी",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "nicobarese_st__great_nicobarese",
+          "name": "Great Nicobarese",
+          "name_hi": "बड़े निकोबारी",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Constitution (Andaman and Nicobar Islands) Scheduled Tribes Order, 1959 (C.O. 58), as amended by Act 108 of 1976",
+      "note": "Not a PVTG. Island-group names are census/anthropological groupings, not named in the Order."
+    },
+    {
+      "id": "onge_st",
+      "name": "Onge",
+      "name_hi": "ओंगे",
+      "category": "ST",
+      "also_known_as": [
+        "Onges"
+      ],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Andaman and Nicobar Islands) Scheduled Tribes Order, 1959 (C.O. 58), as amended by Act 108 of 1976",
+      "note": "PVTG. Order spelling: Onges."
+    },
+    {
+      "id": "sentinelese_st",
+      "name": "Sentinelese",
+      "name_hi": "सेंटिनली",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Andaman and Nicobar Islands) Scheduled Tribes Order, 1959 (C.O. 58), as amended by Act 108 of 1976",
+      "note": "PVTG. North Sentinel Island."
+    },
+    {
+      "id": "shom_pen_shompen_st",
+      "name": "Shom Pen (Shompen)",
+      "name_hi": "शोम्पेन",
+      "category": "ST",
+      "also_known_as": [
+        "Shom Pens",
+        "Shompens"
+      ],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Andaman and Nicobar Islands) Scheduled Tribes Order, 1959 (C.O. 58), as amended by Act 108 of 1976",
+      "note": "PVTG. Order spelling: Shom Pens. Great Nicobar Island."
+    },
+    {
+      "id": "karen_obc",
+      "name": "Karen",
+      "name_hi": "करेन",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Andaman and Nicobar Islands (NCBC) - Res. 12011/14/2004-BCC dt 12.03.2007"
+    },
+    {
+      "id": "local_borns_obc",
+      "name": "Local Borns",
+      "name_hi": "स्थानीय जन्मे (लोकल बॉर्न्स)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Andaman and Nicobar Islands (NCBC) - Res. 12015/15/2008-BCC dt 16.06.2011"
+    },
+    {
+      "id": "bhatus_obc",
+      "name": "Bhatus",
+      "name_hi": "भातू",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Andaman and Nicobar Islands (NCBC) - Res. 12015/15/2008-BCC dt 16.06.2011"
+    },
+    {
+      "id": "moplas_obc",
+      "name": "Moplas",
+      "name_hi": "मोपला",
+      "category": "OBC",
+      "also_known_as": [
+        "Moplah",
+        "Mappila"
+      ],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Andaman and Nicobar Islands (NCBC) - Res. 12015/15/2008-BCC dt 16.06.2011"
+    },
+    {
+      "id": "post_1942_bengali_settlers_settled_in_the_islands_under_various_rehabilitation_schemes_of_the_government_of_india_obc",
+      "name": "Post 1942 Bengali Settlers settled in the Islands under various rehabilitation schemes of the Government of India",
+      "name_hi": "1942 के बाद भारत सरकार की विभिन्न पुनर्वास योजनाओं के तहत द्वीपों में बसे बंगाली बसने वाले",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Andaman and Nicobar Islands (NCBC) - Res. 12015/13/2010-BC.II dt 08.12.2011"
+    },
+    {
+      "id": "bengali_hindu_upper_castes_gen",
+      "name": "Bengali Hindu (upper castes)",
+      "name_hi": "बंगाली हिंदू (सवर्ण)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_hindu_upper_castes_gen__rarhi_brahmin",
+          "name": "Rarhi Brahmin",
+          "name_hi": "राढ़ी ब्राह्मण"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__barendra_brahmin",
+          "name": "Barendra Brahmin",
+          "name_hi": "बारेंद्र ब्राह्मण"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__vaidik_brahmin",
+          "name": "Vaidik Brahmin",
+          "name_hi": "वैदिक ब्राह्मण"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__bengali_kayastha",
+          "name": "Bengali Kayastha",
+          "name_hi": "बंगाली कायस्थ"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__baidya_vaidya",
+          "name": "Baidya (Vaidya)",
+          "name_hi": "वैद्य"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__sadgop",
+          "name": "Sadgop",
+          "name_hi": "सद्गोप"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__subarna_banik",
+          "name": "Subarna Banik",
+          "name_hi": "सुवर्ण बनिक"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__saha_shaha",
+          "name": "Saha (Shaha)",
+          "name_hi": "साहा (शाहा)"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__kulin_brahmin",
+          "name": "Kulin Brahmin",
+          "name_hi": "कुलीन ब्राह्मण"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__shrotriya_brahmin",
+          "name": "Shrotriya Brahmin",
+          "name_hi": "श्रोत्रिय ब्राह्मण"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__dakshinatya_vaidik_brahmin",
+          "name": "Dakshinatya Vaidik Brahmin",
+          "name_hi": "दक्षिणात्य वैदिक ब्राह्मण"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__kayastha_ghosh",
+          "name": "Kayastha - Ghosh",
+          "name_hi": "कायस्थ - घोष"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__kayastha_bose",
+          "name": "Kayastha - Bose",
+          "name_hi": "कायस्थ - बोस"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__kayastha_mitra",
+          "name": "Kayastha - Mitra",
+          "name_hi": "कायस्थ - मित्र"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__kayastha_dutta",
+          "name": "Kayastha - Dutta",
+          "name_hi": "कायस्थ - दत्त"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__kayastha_guha",
+          "name": "Kayastha - Guha",
+          "name_hi": "कायस्थ - गुहा"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__kayastha_sen",
+          "name": "Kayastha - Sen",
+          "name_hi": "कायस्थ - सेन"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__kayastha_dey",
+          "name": "Kayastha - Dey",
+          "name_hi": "कायस्थ - दे"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__kayastha_chakraborty",
+          "name": "Kayastha - Chakraborty",
+          "name_hi": "कायस्थ - चक्रवर्ती"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__gandhabanik",
+          "name": "Gandhabanik",
+          "name_hi": "गंधबनिक"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__tamboli_tambuli",
+          "name": "Tamboli (Tambuli)",
+          "name_hi": "तांबुली"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__sankhabanik",
+          "name": "Sankhabanik",
+          "name_hi": "शंखबनिक"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__kansari",
+          "name": "Kansari",
+          "name_hi": "कंसारी"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__sutradhar",
+          "name": "Sutradhar",
+          "name_hi": "सूत्रधार"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__karmakar",
+          "name": "Karmakar",
+          "name_hi": "कर्मकार"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__kumbhakar",
+          "name": "Kumbhakar",
+          "name_hi": "कुम्भकार"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__napit",
+          "name": "Napit",
+          "name_hi": "नापित"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__tili",
+          "name": "Tili",
+          "name_hi": "तिली"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__teli",
+          "name": "Teli",
+          "name_hi": "तेली"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__tanti",
+          "name": "Tanti",
+          "name_hi": "तांती"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__sunri",
+          "name": "Sunri",
+          "name_hi": "सुंरी"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__dhoba",
+          "name": "Dhoba",
+          "name_hi": "धोबा"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__swarnakar",
+          "name": "Swarnakar",
+          "name_hi": "स्वर्णकार"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__jugi_yogi",
+          "name": "Jugi (Yogi)",
+          "name_hi": "जुगी (योगी)"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__aguri",
+          "name": "Aguri",
+          "name_hi": "आगुरी"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__sadgop_chasi_goala",
+          "name": "Sadgop (Chasi Goala)",
+          "name_hi": "सदगोप (चासी गोआला)"
+        },
+        {
+          "id": "bengali_hindu_upper_castes_gen__goala_gope",
+          "name": "Goala (Gope)",
+          "name_hi": "ग्वाला (गोप)"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "bengali_muslim_gen",
+      "name": "Bengali Muslim",
+      "name_hi": "बंगाली मुस्लिम",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_muslim_gen__sheikh",
+          "name": "Sheikh",
+          "name_hi": "शेख"
+        },
+        {
+          "id": "bengali_muslim_gen__syed",
+          "name": "Syed",
+          "name_hi": "सैयद"
+        },
+        {
+          "id": "bengali_muslim_gen__pathan",
+          "name": "Pathan",
+          "name_hi": "पठान"
+        },
+        {
+          "id": "bengali_muslim_gen__mondal",
+          "name": "Mondal",
+          "name_hi": "मंडल"
+        },
+        {
+          "id": "bengali_muslim_gen__chowdhury",
+          "name": "Chowdhury",
+          "name_hi": "चौधरी"
+        },
+        {
+          "id": "bengali_muslim_gen__khan",
+          "name": "Khan",
+          "name_hi": "खान"
+        },
+        {
+          "id": "bengali_muslim_gen__mallick",
+          "name": "Mallick",
+          "name_hi": "मल्लिक"
+        },
+        {
+          "id": "bengali_muslim_gen__biswas",
+          "name": "Biswas",
+          "name_hi": "बिस्वास"
+        },
+        {
+          "id": "bengali_muslim_gen__sarkar",
+          "name": "Sarkar",
+          "name_hi": "सरकार"
+        },
+        {
+          "id": "bengali_muslim_gen__molla",
+          "name": "Molla",
+          "name_hi": "मोल्ला"
+        },
+        {
+          "id": "bengali_muslim_gen__gazi",
+          "name": "Gazi",
+          "name_hi": "गाज़ी"
+        },
+        {
+          "id": "bengali_muslim_gen__dewan",
+          "name": "Dewan",
+          "name_hi": "दीवान"
+        },
+        {
+          "id": "bengali_muslim_gen__pramanik",
+          "name": "Pramanik",
+          "name_hi": "प्रामाणिक"
+        },
+        {
+          "id": "bengali_muslim_gen__munshi",
+          "name": "Munshi",
+          "name_hi": "मुंशी"
+        },
+        {
+          "id": "bengali_muslim_gen__haldar",
+          "name": "Haldar",
+          "name_hi": "हलदार"
+        },
+        {
+          "id": "bengali_muslim_gen__sardar",
+          "name": "Sardar",
+          "name_hi": "सरदार"
+        },
+        {
+          "id": "bengali_muslim_gen__fakir",
+          "name": "Fakir",
+          "name_hi": "फकीर"
+        },
+        {
+          "id": "bengali_muslim_gen__jolaha_julaha",
+          "name": "Jolaha (Julaha)",
+          "name_hi": "जुलाहा"
+        },
+        {
+          "id": "bengali_muslim_gen__kasai_qureshi",
+          "name": "Kasai (Qureshi)",
+          "name_hi": "कसाई (कुरैशी)"
+        },
+        {
+          "id": "bengali_muslim_gen__dhunia_nadaf",
+          "name": "Dhunia (Nadaf)",
+          "name_hi": "धुनिया (नदाफ)"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "tamil_communities_gen",
+      "name": "Tamil communities",
+      "name_hi": "तमिल समुदाय",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "tamil_communities_gen__tamil_brahmin",
+          "name": "Tamil Brahmin",
+          "name_hi": "तमिल ब्राह्मण"
+        },
+        {
+          "id": "tamil_communities_gen__mudaliar",
+          "name": "Mudaliar",
+          "name_hi": "मुदलियार"
+        },
+        {
+          "id": "tamil_communities_gen__chettiar",
+          "name": "Chettiar",
+          "name_hi": "चेट्टियार"
+        },
+        {
+          "id": "tamil_communities_gen__pillai",
+          "name": "Pillai",
+          "name_hi": "पिल्लै"
+        },
+        {
+          "id": "tamil_communities_gen__nadar",
+          "name": "Nadar",
+          "name_hi": "नाडार"
+        },
+        {
+          "id": "tamil_communities_gen__thevar",
+          "name": "Thevar",
+          "name_hi": "थेवर"
+        },
+        {
+          "id": "tamil_communities_gen__vanniyar",
+          "name": "Vanniyar",
+          "name_hi": "वन्नियार"
+        },
+        {
+          "id": "tamil_communities_gen__gounder",
+          "name": "Gounder",
+          "name_hi": "गौंडर"
+        },
+        {
+          "id": "tamil_communities_gen__naicker",
+          "name": "Naicker",
+          "name_hi": "नायकर"
+        },
+        {
+          "id": "tamil_communities_gen__vellalar",
+          "name": "Vellalar",
+          "name_hi": "वेल्लालर"
+        },
+        {
+          "id": "tamil_communities_gen__kallar",
+          "name": "Kallar",
+          "name_hi": "कल्लर"
+        },
+        {
+          "id": "tamil_communities_gen__maravar",
+          "name": "Maravar",
+          "name_hi": "मरावर"
+        },
+        {
+          "id": "tamil_communities_gen__agamudaiyar",
+          "name": "Agamudaiyar",
+          "name_hi": "अगमुडैयार"
+        },
+        {
+          "id": "tamil_communities_gen__yadava_konar_idaiyar",
+          "name": "Yadava (Konar/Idaiyar)",
+          "name_hi": "यादव (कोनार/इडैयर)"
+        },
+        {
+          "id": "tamil_communities_gen__paraiyar",
+          "name": "Paraiyar",
+          "name_hi": "परैयार"
+        },
+        {
+          "id": "tamil_communities_gen__pallar_devendra_kulathar",
+          "name": "Pallar (Devendra Kulathar)",
+          "name_hi": "पल्लर (देवेन्द्र कुलथर)"
+        },
+        {
+          "id": "tamil_communities_gen__arunthathiyar",
+          "name": "Arunthathiyar",
+          "name_hi": "अरुंथथियार"
+        },
+        {
+          "id": "tamil_communities_gen__vishwakarma_kammalar",
+          "name": "Vishwakarma (Kammalar)",
+          "name_hi": "विश्वकर्मा (कम्मालर)"
+        },
+        {
+          "id": "tamil_communities_gen__nattukottai_chettiar",
+          "name": "Nattukottai Chettiar",
+          "name_hi": "नट्टुकोट्टै चेट्टियार"
+        },
+        {
+          "id": "tamil_communities_gen__senguntha_mudaliar",
+          "name": "Senguntha Mudaliar",
+          "name_hi": "सेंगुन्था मुदलियार"
+        },
+        {
+          "id": "tamil_communities_gen__saurashtra",
+          "name": "Saurashtra",
+          "name_hi": "सौराष्ट्र"
+        },
+        {
+          "id": "tamil_communities_gen__reddiar",
+          "name": "Reddiar",
+          "name_hi": "रेड्डियार"
+        },
+        {
+          "id": "tamil_communities_gen__mukkulathor",
+          "name": "Mukkulathor",
+          "name_hi": "मुक्कुलथोर"
+        },
+        {
+          "id": "tamil_communities_gen__valaiyar",
+          "name": "Valaiyar",
+          "name_hi": "वलैयार"
+        },
+        {
+          "id": "tamil_communities_gen__mutharaiyar_muthuraja",
+          "name": "Mutharaiyar (Muthuraja)",
+          "name_hi": "मुथरैयार (मुथुराजा)"
+        },
+        {
+          "id": "tamil_communities_gen__kongu_vellalar",
+          "name": "Kongu Vellalar",
+          "name_hi": "कोंगु वेल्लालर"
+        },
+        {
+          "id": "tamil_communities_gen__pattinavar_fishermen",
+          "name": "Pattinavar (Fishermen)",
+          "name_hi": "पट्टिनवर (मछुआरे)"
+        },
+        {
+          "id": "tamil_communities_gen__parathavar",
+          "name": "Parathavar",
+          "name_hi": "परथवर"
+        },
+        {
+          "id": "tamil_communities_gen__vannar",
+          "name": "Vannar",
+          "name_hi": "वन्नार"
+        },
+        {
+          "id": "tamil_communities_gen__ambalakarar",
+          "name": "Ambalakarar",
+          "name_hi": "अंबलक्कारर"
+        },
+        {
+          "id": "tamil_communities_gen__nadar_hindu",
+          "name": "Nadar (Hindu)",
+          "name_hi": "नाडार (हिन्दू)"
+        },
+        {
+          "id": "tamil_communities_gen__labbai_muslim",
+          "name": "Labbai (Muslim)",
+          "name_hi": "लब्बई (मुस्लिम)"
+        },
+        {
+          "id": "tamil_communities_gen__marakkayar_muslim",
+          "name": "Marakkayar (Muslim)",
+          "name_hi": "मरक्कयार (मुस्लिम)"
+        },
+        {
+          "id": "tamil_communities_gen__rowther_muslim",
+          "name": "Rowther (Muslim)",
+          "name_hi": "रावुथर (मुस्लिम)"
+        },
+        {
+          "id": "tamil_communities_gen__tamil_sheikh_syed_muslim",
+          "name": "Tamil Sheikh/Syed (Muslim)",
+          "name_hi": "तमिल शेख/सैयद (मुस्लिम)"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "telugu_communities_gen",
+      "name": "Telugu communities",
+      "name_hi": "तेलुगु समुदाय",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "telugu_communities_gen__reddy",
+          "name": "Reddy",
+          "name_hi": "रेड्डी"
+        },
+        {
+          "id": "telugu_communities_gen__kamma",
+          "name": "Kamma",
+          "name_hi": "कम्मा"
+        },
+        {
+          "id": "telugu_communities_gen__kapu",
+          "name": "Kapu",
+          "name_hi": "कापू"
+        },
+        {
+          "id": "telugu_communities_gen__naidu",
+          "name": "Naidu",
+          "name_hi": "नायडू"
+        },
+        {
+          "id": "telugu_communities_gen__raju",
+          "name": "Raju",
+          "name_hi": "राजू"
+        },
+        {
+          "id": "telugu_communities_gen__telugu_brahmin",
+          "name": "Telugu Brahmin",
+          "name_hi": "तेलुगु ब्राह्मण"
+        },
+        {
+          "id": "telugu_communities_gen__velama",
+          "name": "Velama",
+          "name_hi": "वेलमा"
+        },
+        {
+          "id": "telugu_communities_gen__balija",
+          "name": "Balija",
+          "name_hi": "बलिजा"
+        },
+        {
+          "id": "telugu_communities_gen__yadava_golla",
+          "name": "Yadava (Golla)",
+          "name_hi": "यादव (गोल्ला)"
+        },
+        {
+          "id": "telugu_communities_gen__mudiraju",
+          "name": "Mudiraju",
+          "name_hi": "मुदिराज"
+        },
+        {
+          "id": "telugu_communities_gen__gowda_goud",
+          "name": "Gowda (Goud)",
+          "name_hi": "गौड़"
+        },
+        {
+          "id": "telugu_communities_gen__vishwakarma_achari",
+          "name": "Vishwakarma (Achari)",
+          "name_hi": "विश्वकर्मा (आचारी)"
+        },
+        {
+          "id": "telugu_communities_gen__mala",
+          "name": "Mala",
+          "name_hi": "माला"
+        },
+        {
+          "id": "telugu_communities_gen__madiga",
+          "name": "Madiga",
+          "name_hi": "मादिगा"
+        },
+        {
+          "id": "telugu_communities_gen__padmasali",
+          "name": "Padmasali",
+          "name_hi": "पद्मशाली"
+        },
+        {
+          "id": "telugu_communities_gen__devanga",
+          "name": "Devanga",
+          "name_hi": "देवांग"
+        },
+        {
+          "id": "telugu_communities_gen__rajaka_chakali",
+          "name": "Rajaka (Chakali)",
+          "name_hi": "रजक (चाकली)"
+        },
+        {
+          "id": "telugu_communities_gen__mangali_nai_brahmin",
+          "name": "Mangali (Nai Brahmin)",
+          "name_hi": "मंगली (नाई ब्राह्मण)"
+        },
+        {
+          "id": "telugu_communities_gen__kummari_kumbhakar",
+          "name": "Kummari (Kumbhakar)",
+          "name_hi": "कुम्मरी (कुम्हार)"
+        },
+        {
+          "id": "telugu_communities_gen__vaishya_arya_vysya_komati",
+          "name": "Vaishya (Arya Vysya/Komati)",
+          "name_hi": "वैश्य (आर्य वैश्य/कोमटी)"
+        },
+        {
+          "id": "telugu_communities_gen__agnikula_kshatriya",
+          "name": "Agnikula Kshatriya",
+          "name_hi": "अग्निकुल क्षत्रिय"
+        },
+        {
+          "id": "telugu_communities_gen__jalari_fishermen",
+          "name": "Jalari (Fishermen)",
+          "name_hi": "जलारी (मछुआरे)"
+        },
+        {
+          "id": "telugu_communities_gen__vadabalija_fishermen",
+          "name": "Vadabalija (Fishermen)",
+          "name_hi": "वडाबलिजा (मछुआरे)"
+        },
+        {
+          "id": "telugu_communities_gen__telugu_muslim_shaik_syed_pathan",
+          "name": "Telugu Muslim (Shaik/Syed/Pathan)",
+          "name_hi": "तेलुगु मुस्लिम (शेख/सैयद/पठान)"
+        },
+        {
+          "id": "telugu_communities_gen__dudekula_muslim",
+          "name": "Dudekula (Muslim)",
+          "name_hi": "दूदेकुला (मुस्लिम)"
+        },
+        {
+          "id": "telugu_communities_gen__telaga",
+          "name": "Telaga",
+          "name_hi": "तेलगा"
+        },
+        {
+          "id": "telugu_communities_gen__sale_devanga_weavers",
+          "name": "Sale (Devanga Weavers)",
+          "name_hi": "साले (देवांग बुनकर)"
+        },
+        {
+          "id": "telugu_communities_gen__mutrasi_mudiraj",
+          "name": "Mutrasi (Mudiraj)",
+          "name_hi": "मुत्रासी (मुदिराज)"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "malayali_communities_gen",
+      "name": "Malayali communities",
+      "name_hi": "मलयाली समुदाय",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "malayali_communities_gen__nair",
+          "name": "Nair",
+          "name_hi": "नायर"
+        },
+        {
+          "id": "malayali_communities_gen__menon",
+          "name": "Menon",
+          "name_hi": "मेनन"
+        },
+        {
+          "id": "malayali_communities_gen__namboodiri",
+          "name": "Namboodiri",
+          "name_hi": "नंबूदिरी"
+        },
+        {
+          "id": "malayali_communities_gen__ezhava_thiyya",
+          "name": "Ezhava (Thiyya)",
+          "name_hi": "एझवा (थिय्या)"
+        },
+        {
+          "id": "malayali_communities_gen__syrian_christian",
+          "name": "Syrian Christian",
+          "name_hi": "सीरियाई ईसाई"
+        },
+        {
+          "id": "malayali_communities_gen__nair_kurup",
+          "name": "Nair - Kurup",
+          "name_hi": "नायर - कुरुप"
+        },
+        {
+          "id": "malayali_communities_gen__nair_nambiar",
+          "name": "Nair - Nambiar",
+          "name_hi": "नायर - नांबियार"
+        },
+        {
+          "id": "malayali_communities_gen__nair_panicker",
+          "name": "Nair - Panicker",
+          "name_hi": "नायर - पणिक्कर"
+        },
+        {
+          "id": "malayali_communities_gen__nair_pillai",
+          "name": "Nair - Pillai",
+          "name_hi": "नायर - पिल्लै"
+        },
+        {
+          "id": "malayali_communities_gen__thiyya",
+          "name": "Thiyya",
+          "name_hi": "थिय्या"
+        },
+        {
+          "id": "malayali_communities_gen__latin_catholic",
+          "name": "Latin Catholic",
+          "name_hi": "लैटिन कैथोलिक"
+        },
+        {
+          "id": "malayali_communities_gen__pulaya",
+          "name": "Pulaya",
+          "name_hi": "पुलया"
+        },
+        {
+          "id": "malayali_communities_gen__pulayar_cheramar",
+          "name": "Pulayar (Cheramar)",
+          "name_hi": "पुलयार (चेरमार)"
+        },
+        {
+          "id": "malayali_communities_gen__parayan",
+          "name": "Parayan",
+          "name_hi": "परयन"
+        },
+        {
+          "id": "malayali_communities_gen__vishwakarma_asari_moosari",
+          "name": "Vishwakarma (Asari/Moosari)",
+          "name_hi": "विश्वकर्मा (आसारी/मूसारी)"
+        },
+        {
+          "id": "malayali_communities_gen__dheevara",
+          "name": "Dheevara",
+          "name_hi": "धीवर"
+        },
+        {
+          "id": "malayali_communities_gen__mukkuvar_fishermen",
+          "name": "Mukkuvar (Fishermen)",
+          "name_hi": "मुक्कुवर (मछुआरे)"
+        },
+        {
+          "id": "malayali_communities_gen__velan",
+          "name": "Velan",
+          "name_hi": "वेलन"
+        },
+        {
+          "id": "malayali_communities_gen__vaniyan",
+          "name": "Vaniyan",
+          "name_hi": "वनियन"
+        },
+        {
+          "id": "malayali_communities_gen__kusavan_potters",
+          "name": "Kusavan (Potters)",
+          "name_hi": "कुसवन (कुम्हार)"
+        },
+        {
+          "id": "malayali_communities_gen__mappila_muslim",
+          "name": "Mappila (Muslim)",
+          "name_hi": "मप्पिला (मुस्लिम)"
+        },
+        {
+          "id": "malayali_communities_gen__ambalavasi",
+          "name": "Ambalavasi",
+          "name_hi": "अंबलवासी"
+        },
+        {
+          "id": "malayali_communities_gen__variyar",
+          "name": "Variyar",
+          "name_hi": "वारियर"
+        },
+        {
+          "id": "malayali_communities_gen__marar",
+          "name": "Marar",
+          "name_hi": "मरार"
+        },
+        {
+          "id": "malayali_communities_gen__pothuval",
+          "name": "Pothuval",
+          "name_hi": "पोथुवाल"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "hindi_belt_settlers_gen",
+      "name": "Hindi-belt settlers",
+      "name_hi": "हिंदी-भाषी बसने वाले",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "hindi_belt_settlers_gen__brahmin_north_indian",
+          "name": "Brahmin (North Indian)",
+          "name_hi": "ब्राह्मण (उत्तर भारतीय)"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__rajput",
+          "name": "Rajput",
+          "name_hi": "राजपूत"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__bania",
+          "name": "Bania",
+          "name_hi": "बनिया"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__kayastha_bihari",
+          "name": "Kayastha (Bihari)",
+          "name_hi": "कायस्थ (बिहारी)"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__bhumihar",
+          "name": "Bhumihar",
+          "name_hi": "भूमिहार"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__jat",
+          "name": "Jat",
+          "name_hi": "जाट"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__yadav",
+          "name": "Yadav",
+          "name_hi": "यादव"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__kanyakubja_brahmin",
+          "name": "Kanyakubja Brahmin",
+          "name_hi": "कान्यकुब्ज ब्राह्मण"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__saryupareen_brahmin",
+          "name": "Saryupareen Brahmin",
+          "name_hi": "सरयूपारीण ब्राह्मण"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__maithil_brahmin",
+          "name": "Maithil Brahmin",
+          "name_hi": "मैथिल ब्राह्मण"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__gaur_brahmin",
+          "name": "Gaur Brahmin",
+          "name_hi": "गौड़ ब्राह्मण"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__thakur_kshatriya",
+          "name": "Thakur (Kshatriya)",
+          "name_hi": "ठाकुर (क्षत्रिय)"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__chauhan",
+          "name": "Chauhan",
+          "name_hi": "चौहान"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__rathore",
+          "name": "Rathore",
+          "name_hi": "राठौर"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__agrawal",
+          "name": "Agrawal",
+          "name_hi": "अग्रवाल"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__maheshwari",
+          "name": "Maheshwari",
+          "name_hi": "माहेश्वरी"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__oswal",
+          "name": "Oswal",
+          "name_hi": "ओसवाल"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__kurmi",
+          "name": "Kurmi",
+          "name_hi": "कुर्मी"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__koeri_kushwaha",
+          "name": "Koeri (Kushwaha)",
+          "name_hi": "कोइरी (कुशवाहा)"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__ahir",
+          "name": "Ahir",
+          "name_hi": "अहीर"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__teli",
+          "name": "Teli",
+          "name_hi": "तेली"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__kahar",
+          "name": "Kahar",
+          "name_hi": "कहार"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__nai_nai_thakur",
+          "name": "Nai (Nai Thakur)",
+          "name_hi": "नाई (नाई ठाकुर)"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__lohar",
+          "name": "Lohar",
+          "name_hi": "लोहार"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__kumhar",
+          "name": "Kumhar",
+          "name_hi": "कुम्हार"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__sonar",
+          "name": "Sonar",
+          "name_hi": "सुनार"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__mallah_nishad",
+          "name": "Mallah (Nishad)",
+          "name_hi": "मल्लाह (निषाद)"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__kewat",
+          "name": "Kewat",
+          "name_hi": "केवट"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__barai_tamboli",
+          "name": "Barai (Tamboli)",
+          "name_hi": "बरई (तंबोली)"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__halwai",
+          "name": "Halwai",
+          "name_hi": "हलवाई"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__kalwar",
+          "name": "Kalwar",
+          "name_hi": "कलवार"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__dhobi",
+          "name": "Dhobi",
+          "name_hi": "धोबी"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__chamar_ravidasia_jatav",
+          "name": "Chamar (Ravidasia/Jatav)",
+          "name_hi": "चमार (रविदासिया/जाटव)"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__pasi",
+          "name": "Pasi",
+          "name_hi": "पासी"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__dusadh_paswan",
+          "name": "Dusadh (Paswan)",
+          "name_hi": "दुसाध (पासवान)"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__musahar",
+          "name": "Musahar",
+          "name_hi": "मुसहर"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__gujjar",
+          "name": "Gujjar",
+          "name_hi": "गुर्जर"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__meena",
+          "name": "Meena",
+          "name_hi": "मीणा"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__lodhi",
+          "name": "Lodhi",
+          "name_hi": "लोधी"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__baghel",
+          "name": "Baghel",
+          "name_hi": "बघेल"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__bhojpuri_muslim",
+          "name": "Bhojpuri Muslim",
+          "name_hi": "भोजपुरी मुस्लिम"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__ansari_momin",
+          "name": "Ansari (Momin)",
+          "name_hi": "अंसारी (मोमिन)"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__qureshi",
+          "name": "Qureshi",
+          "name_hi": "कुरैशी"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "punjabi_and_sikh_gen",
+      "name": "Punjabi and Sikh",
+      "name_hi": "पंजाबी और सिख",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "punjabi_and_sikh_gen__jat_sikh",
+          "name": "Jat Sikh",
+          "name_hi": "जट सिख"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__khatri",
+          "name": "Khatri",
+          "name_hi": "खत्री"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__arora",
+          "name": "Arora",
+          "name_hi": "अरोड़ा"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__sindhi",
+          "name": "Sindhi",
+          "name_hi": "सिंधी"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__ramgarhia",
+          "name": "Ramgarhia",
+          "name_hi": "रामगढ़िया"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__saini",
+          "name": "Saini",
+          "name_hi": "सैनी"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__kamboj",
+          "name": "Kamboj",
+          "name_hi": "कंबोज"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__lubana",
+          "name": "Lubana",
+          "name_hi": "लुबाना"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__mazhabi_sikh",
+          "name": "Mazhabi Sikh",
+          "name_hi": "मज़हबी सिख"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__ravidasia",
+          "name": "Ravidasia",
+          "name_hi": "रविदासिया"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__brahmin_punjabi",
+          "name": "Brahmin (Punjabi)",
+          "name_hi": "ब्राह्मण (पंजाबी)"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__bhatia",
+          "name": "Bhatia",
+          "name_hi": "भाटिया"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__aggarwal_punjabi",
+          "name": "Aggarwal (Punjabi)",
+          "name_hi": "अग्रवाल (पंजाबी)"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__tarkhan_carpenter",
+          "name": "Tarkhan (Carpenter)",
+          "name_hi": "तरखान (बढ़ई)"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__jat_punjabi_hindu",
+          "name": "Jat (Punjabi Hindu)",
+          "name_hi": "जाट (पंजाबी हिन्दू)"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "ranchi_jharkhand_tribal_settlers_gen",
+      "name": "Ranchi (Jharkhand) tribal settlers",
+      "name_hi": "रांची (झारखंड) के आदिवासी बसने वाले",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__oraon",
+          "name": "Oraon",
+          "name_hi": "उरांव"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__munda",
+          "name": "Munda",
+          "name_hi": "मुंडा"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__santhal",
+          "name": "Santhal",
+          "name_hi": "संथाल"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__kharia",
+          "name": "Kharia",
+          "name_hi": "खड़िया"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__ho",
+          "name": "Ho",
+          "name_hi": "हो"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__gond",
+          "name": "Gond",
+          "name_hi": "गोंड"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__khond",
+          "name": "Khond",
+          "name_hi": "खोंड"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__bhumij",
+          "name": "Bhumij",
+          "name_hi": "भूमिज"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__birhor",
+          "name": "Birhor",
+          "name_hi": "बिरहोर"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__kharwar",
+          "name": "Kharwar",
+          "name_hi": "खरवार"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__lohra",
+          "name": "Lohra",
+          "name_hi": "लोहरा"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__mahli",
+          "name": "Mahli",
+          "name_hi": "महली"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__bedia",
+          "name": "Bedia",
+          "name_hi": "बेदिया"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__chik_baraik",
+          "name": "Chik Baraik",
+          "name_hi": "चिक बड़ाइक"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__ghasi",
+          "name": "Ghasi",
+          "name_hi": "घासी"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__korwa",
+          "name": "Korwa",
+          "name_hi": "कोरवा"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__mal_paharia",
+          "name": "Mal Paharia",
+          "name_hi": "माल पहाड़िया"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__asur",
+          "name": "Asur",
+          "name_hi": "असुर"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__baiga",
+          "name": "Baiga",
+          "name_hi": "बैगा"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__gorait",
+          "name": "Gorait",
+          "name_hi": "गोराइत"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__kisan",
+          "name": "Kisan",
+          "name_hi": "किसान"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__savar_sabar",
+          "name": "Savar (Sabar)",
+          "name_hi": "सावर (सबर)"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__kol",
+          "name": "Kol",
+          "name_hi": "कोल"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__bhuiya",
+          "name": "Bhuiya",
+          "name_hi": "भुइयां"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__nagesia",
+          "name": "Nagesia",
+          "name_hi": "नगेसिया"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__karmali",
+          "name": "Karmali",
+          "name_hi": "करमाली"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__turi",
+          "name": "Turi",
+          "name_hi": "तुरी"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__rautia",
+          "name": "Rautia",
+          "name_hi": "राउतिया"
+        },
+        {
+          "id": "ranchi_jharkhand_tribal_settlers_gen__bathudi",
+          "name": "Bathudi",
+          "name_hi": "बथुड़ी"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally",
+      "note": "Settlers from the Chota Nagpur region; these communities are ST in Jharkhand but are NOT notified as ST in Andaman and Nicobar Islands"
+    },
+    {
+      "id": "christian_non_st_communities_gen",
+      "name": "Christian (non-ST communities)",
+      "name_hi": "ईसाई (गैर-जनजातीय समुदाय)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "christian_non_st_communities_gen__tamil_christian",
+          "name": "Tamil Christian",
+          "name_hi": "तमिल ईसाई"
+        },
+        {
+          "id": "christian_non_st_communities_gen__telugu_christian",
+          "name": "Telugu Christian",
+          "name_hi": "तेलुगु ईसाई"
+        },
+        {
+          "id": "christian_non_st_communities_gen__malayali_christian",
+          "name": "Malayali Christian",
+          "name_hi": "मलयाली ईसाई"
+        },
+        {
+          "id": "christian_non_st_communities_gen__bengali_christian",
+          "name": "Bengali Christian",
+          "name_hi": "बंगाली ईसाई"
+        },
+        {
+          "id": "christian_non_st_communities_gen__anglo_indian",
+          "name": "Anglo-Indian",
+          "name_hi": "एंग्लो-इंडियन"
+        },
+        {
+          "id": "christian_non_st_communities_gen__goan_christian",
+          "name": "Goan Christian",
+          "name_hi": "गोवा ईसाई"
+        },
+        {
+          "id": "christian_non_st_communities_gen__mangalorean_christian",
+          "name": "Mangalorean Christian",
+          "name_hi": "मैंगलोरियन ईसाई"
+        },
+        {
+          "id": "christian_non_st_communities_gen__nadar_christian",
+          "name": "Nadar Christian",
+          "name_hi": "नाडार ईसाई"
+        },
+        {
+          "id": "christian_non_st_communities_gen__syrian_christian_orthodox_jacobite",
+          "name": "Syrian Christian (Orthodox/Jacobite)",
+          "name_hi": "सीरियाई ईसाई (ऑर्थोडॉक्स/जैकोबाइट)"
+        },
+        {
+          "id": "christian_non_st_communities_gen__mar_thoma",
+          "name": "Mar Thoma",
+          "name_hi": "मार थोमा"
+        },
+        {
+          "id": "christian_non_st_communities_gen__latin_catholic_fishermen",
+          "name": "Latin Catholic (Fishermen)",
+          "name_hi": "लैटिन कैथोलिक (मछुआरे)"
+        },
+        {
+          "id": "christian_non_st_communities_gen__oraon_christian",
+          "name": "Oraon Christian",
+          "name_hi": "उरांव ईसाई"
+        },
+        {
+          "id": "christian_non_st_communities_gen__munda_christian",
+          "name": "Munda Christian",
+          "name_hi": "मुंडा ईसाई"
+        },
+        {
+          "id": "christian_non_st_communities_gen__karen_christian",
+          "name": "Karen Christian",
+          "name_hi": "करेन ईसाई"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "burmese_and_other_settlers_gen",
+      "name": "Burmese and other settlers",
+      "name_hi": "बर्मी और अन्य बसने वाले",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "burmese_and_other_settlers_gen__burmese",
+          "name": "Burmese",
+          "name_hi": "बर्मी"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__gujarati",
+          "name": "Gujarati",
+          "name_hi": "गुजराती"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__marwari",
+          "name": "Marwari",
+          "name_hi": "मारवाड़ी"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__karen_burmese_karen",
+          "name": "Karen (Burmese Karen)",
+          "name_hi": "करेन (बर्मी करेन)"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__burmese_muslim",
+          "name": "Burmese Muslim",
+          "name_hi": "बर्मी मुस्लिम"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__burmese_buddhist",
+          "name": "Burmese Buddhist",
+          "name_hi": "बर्मी बौद्ध"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__chinese",
+          "name": "Chinese",
+          "name_hi": "चीनी"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__parsi",
+          "name": "Parsi",
+          "name_hi": "पारसी"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__marathi",
+          "name": "Marathi",
+          "name_hi": "मराठी"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__kannadiga",
+          "name": "Kannadiga",
+          "name_hi": "कन्नड़िगा"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__odia",
+          "name": "Odia",
+          "name_hi": "ओड़िया"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__assamese",
+          "name": "Assamese",
+          "name_hi": "असमिया"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__nepali_gorkha",
+          "name": "Nepali (Gorkha)",
+          "name_hi": "नेपाली (गोरखा)"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__konkani",
+          "name": "Konkani",
+          "name_hi": "कोंकणी"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__bohra",
+          "name": "Bohra",
+          "name_hi": "बोहरा"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__memon",
+          "name": "Memon",
+          "name_hi": "मेमन"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__khoja",
+          "name": "Khoja",
+          "name_hi": "खोजा"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__jain",
+          "name": "Jain",
+          "name_hi": "जैन"
+        },
+        {
+          "id": "burmese_and_other_settlers_gen__sindhi",
+          "name": "Sindhi",
+          "name_hi": "सिंधी"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen",
+      "name": "Bengali Hindu (scheduled-caste origin, settled post 1947)",
+      "name_hi": "बंगाली हिन्दू (अनुसूचित जाति मूल, 1947 के बाद बसे)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__namasudra",
+          "name": "Namasudra",
+          "name_hi": "नमःशूद्र"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__rajbanshi",
+          "name": "Rajbanshi",
+          "name_hi": "राजबंशी"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__paundra_kshatriya_pod",
+          "name": "Paundra Kshatriya (Pod)",
+          "name_hi": "पौंड्र क्षत्रिय (पोद)"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__bagdi",
+          "name": "Bagdi",
+          "name_hi": "बागदी"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__bauri",
+          "name": "Bauri",
+          "name_hi": "बाउरी"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__dom",
+          "name": "Dom",
+          "name_hi": "डोम"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__hari",
+          "name": "Hari",
+          "name_hi": "हाड़ी"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__muchi_rishi",
+          "name": "Muchi (Rishi)",
+          "name_hi": "मुची (ऋषि)"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__chamar",
+          "name": "Chamar",
+          "name_hi": "चमार"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__jalia_kaibarta",
+          "name": "Jalia Kaibarta",
+          "name_hi": "जालिया कैवर्त"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__mahishya_halik_kaibarta",
+          "name": "Mahishya (Halik Kaibarta)",
+          "name_hi": "महिष्य (हालिक कैवर्त)"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__kapali",
+          "name": "Kapali",
+          "name_hi": "कपाली"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__malo",
+          "name": "Malo",
+          "name_hi": "मालो"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__patni",
+          "name": "Patni",
+          "name_hi": "पाटनी"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__bhuimali",
+          "name": "Bhuimali",
+          "name_hi": "भुइमाली"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__dhoba_rajak",
+          "name": "Dhoba (Rajak)",
+          "name_hi": "धोबा (रजक)"
+        },
+        {
+          "id": "bengali_hindu_scheduled_caste_origin_settled_post_1947_gen__jele",
+          "name": "Jele",
+          "name_hi": "जेले"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally",
+      "note": "In West Bengal/Bangladesh these communities are Scheduled Castes, but A&N has no Scheduled Castes list; most settlers are covered by the OBC entry 'Post 1942 Bengali Settlers'. Use the person's own home-state caste certificate for reservation."
+    },
+    {
+      "id": "odia_communities_gen",
+      "name": "Odia communities",
+      "name_hi": "ओड़िया समुदाय",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "odia_communities_gen__brahmin_odia",
+          "name": "Brahmin (Odia)",
+          "name_hi": "ब्राह्मण (ओड़िया)"
+        },
+        {
+          "id": "odia_communities_gen__karan",
+          "name": "Karan",
+          "name_hi": "करण"
+        },
+        {
+          "id": "odia_communities_gen__khandayat",
+          "name": "Khandayat",
+          "name_hi": "खंडायत"
+        },
+        {
+          "id": "odia_communities_gen__chasa",
+          "name": "Chasa",
+          "name_hi": "चासा"
+        },
+        {
+          "id": "odia_communities_gen__gauda_gopal",
+          "name": "Gauda (Gopal)",
+          "name_hi": "गौड़ा (गोपाल)"
+        },
+        {
+          "id": "odia_communities_gen__teli_odia",
+          "name": "Teli (Odia)",
+          "name_hi": "तेली (ओड़िया)"
+        },
+        {
+          "id": "odia_communities_gen__keuta_kaibarta",
+          "name": "Keuta (Kaibarta)",
+          "name_hi": "केउट (कैवर्त)"
+        },
+        {
+          "id": "odia_communities_gen__kumbhar",
+          "name": "Kumbhar",
+          "name_hi": "कुम्हार"
+        },
+        {
+          "id": "odia_communities_gen__bhandari",
+          "name": "Bhandari",
+          "name_hi": "भंडारी"
+        },
+        {
+          "id": "odia_communities_gen__dhoba",
+          "name": "Dhoba",
+          "name_hi": "धोबा"
+        },
+        {
+          "id": "odia_communities_gen__pana",
+          "name": "Pana",
+          "name_hi": "पाना"
+        },
+        {
+          "id": "odia_communities_gen__hadi",
+          "name": "Hadi",
+          "name_hi": "हाड़ी"
+        },
+        {
+          "id": "odia_communities_gen__bauri",
+          "name": "Bauri",
+          "name_hi": "बाउरी"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "bihari_and_jharkhandi_communities_gen",
+      "name": "Bihari and Jharkhandi communities",
+      "name_hi": "बिहारी और झारखंडी समुदाय",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__brahmin_bihari",
+          "name": "Brahmin (Bihari)",
+          "name_hi": "ब्राह्मण (बिहारी)"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__rajput_bihari",
+          "name": "Rajput (Bihari)",
+          "name_hi": "राजपूत (बिहारी)"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__bhumihar",
+          "name": "Bhumihar",
+          "name_hi": "भूमिहार"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__kayastha",
+          "name": "Kayastha",
+          "name_hi": "कायस्थ"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__yadav_bihari",
+          "name": "Yadav (Bihari)",
+          "name_hi": "यादव (बिहारी)"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__kurmi",
+          "name": "Kurmi",
+          "name_hi": "कुर्मी"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__koeri",
+          "name": "Koeri",
+          "name_hi": "कोइरी"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__teli",
+          "name": "Teli",
+          "name_hi": "तेली"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__baniya_bihari",
+          "name": "Baniya (Bihari)",
+          "name_hi": "बनिया (बिहारी)"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__mallah",
+          "name": "Mallah",
+          "name_hi": "मल्लाह"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__nonia",
+          "name": "Nonia",
+          "name_hi": "नोनिया"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__dhanuk",
+          "name": "Dhanuk",
+          "name_hi": "धानुक"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__chamar",
+          "name": "Chamar",
+          "name_hi": "चमार"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__dusadh",
+          "name": "Dusadh",
+          "name_hi": "दुसाध"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__musahar",
+          "name": "Musahar",
+          "name_hi": "मुसहर"
+        },
+        {
+          "id": "bihari_and_jharkhandi_communities_gen__dhobi",
+          "name": "Dhobi",
+          "name_hi": "धोबी"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "kannada_and_marathi_settlers_gen",
+      "name": "Kannada and Marathi settlers",
+      "name_hi": "कन्नड़ और मराठी बसने वाले",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "kannada_and_marathi_settlers_gen__lingayat",
+          "name": "Lingayat",
+          "name_hi": "लिंगायत"
+        },
+        {
+          "id": "kannada_and_marathi_settlers_gen__vokkaliga",
+          "name": "Vokkaliga",
+          "name_hi": "वोक्कालिगा"
+        },
+        {
+          "id": "kannada_and_marathi_settlers_gen__kuruba",
+          "name": "Kuruba",
+          "name_hi": "कुरुबा"
+        },
+        {
+          "id": "kannada_and_marathi_settlers_gen__maratha",
+          "name": "Maratha",
+          "name_hi": "मराठा"
+        },
+        {
+          "id": "kannada_and_marathi_settlers_gen__brahmin_deshastha",
+          "name": "Brahmin (Deshastha)",
+          "name_hi": "ब्राह्मण (देशस्थ)"
+        },
+        {
+          "id": "kannada_and_marathi_settlers_gen__brahmin_chitpavan",
+          "name": "Brahmin (Chitpavan)",
+          "name_hi": "ब्राह्मण (चितपावन)"
+        },
+        {
+          "id": "kannada_and_marathi_settlers_gen__konkani_gsb",
+          "name": "Konkani (GSB)",
+          "name_hi": "कोंकणी (जीएसबी)"
+        },
+        {
+          "id": "kannada_and_marathi_settlers_gen__mali",
+          "name": "Mali",
+          "name_hi": "माली"
+        },
+        {
+          "id": "kannada_and_marathi_settlers_gen__teli",
+          "name": "Teli",
+          "name_hi": "तेली"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "gujarati_and_marwari_traders_gen",
+      "name": "Gujarati and Marwari traders",
+      "name_hi": "गुजराती और मारवाड़ी व्यापारी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "gujarati_and_marwari_traders_gen__patel",
+          "name": "Patel",
+          "name_hi": "पटेल"
+        },
+        {
+          "id": "gujarati_and_marwari_traders_gen__lohana",
+          "name": "Lohana",
+          "name_hi": "लोहाणा"
+        },
+        {
+          "id": "gujarati_and_marwari_traders_gen__bhatia",
+          "name": "Bhatia",
+          "name_hi": "भाटिया"
+        },
+        {
+          "id": "gujarati_and_marwari_traders_gen__vania_gujarati_baniya",
+          "name": "Vania (Gujarati Baniya)",
+          "name_hi": "वाणिया (गुजराती बनिया)"
+        },
+        {
+          "id": "gujarati_and_marwari_traders_gen__marwari_agrawal",
+          "name": "Marwari Agrawal",
+          "name_hi": "मारवाड़ी अग्रवाल"
+        },
+        {
+          "id": "gujarati_and_marwari_traders_gen__oswal_jain",
+          "name": "Oswal Jain",
+          "name_hi": "ओसवाल जैन"
+        },
+        {
+          "id": "gujarati_and_marwari_traders_gen__maheshwari",
+          "name": "Maheshwari",
+          "name_hi": "माहेश्वरी"
+        },
+        {
+          "id": "gujarati_and_marwari_traders_gen__khoja_muslim",
+          "name": "Khoja Muslim",
+          "name_hi": "खोजा मुस्लिम"
+        },
+        {
+          "id": "gujarati_and_marwari_traders_gen__memon_muslim",
+          "name": "Memon Muslim",
+          "name_hi": "मेमन मुस्लिम"
+        },
+        {
+          "id": "gujarati_and_marwari_traders_gen__bohra_muslim",
+          "name": "Bohra Muslim",
+          "name_hi": "बोहरा मुस्लिम"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally"
+    },
+    {
+      "id": "local_born_and_andaman_origin_communities_gen",
+      "name": "Local Born and Andaman-origin communities",
+      "name_hi": "स्थानीय जन्मे और अंडमान मूल समुदाय",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andaman and Nicobar Islands"
+      ],
+      "subcastes": [
+        {
+          "id": "local_born_and_andaman_origin_communities_gen__local_born_descendants_of_convicts_and_settlers",
+          "name": "Local Born (descendants of convicts and settlers)",
+          "name_hi": "स्थानीय जन्मे (कैदियों और बसने वालों के वंशज)"
+        },
+        {
+          "id": "local_born_and_andaman_origin_communities_gen__bhatu_bhantu_descendants",
+          "name": "Bhatu (Bhantu) descendants",
+          "name_hi": "भातू (भांतू) वंशज"
+        },
+        {
+          "id": "local_born_and_andaman_origin_communities_gen__moplah_descendants",
+          "name": "Moplah descendants",
+          "name_hi": "मोपला वंशज"
+        },
+        {
+          "id": "local_born_and_andaman_origin_communities_gen__burmese_karen_descendants",
+          "name": "Burmese Karen descendants",
+          "name_hi": "बर्मी करेन वंशज"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler communities; verify locally",
+      "note": "Local Born, Bhatus, Moplas and Karen appear as separate OBC roots (Central List). This root is only for people who prefer to identify by their island-born origin; reservation follows the OBC entries."
+    }
+  ],
+  "source_notes": {
+    "summary": "ST: 6 notified Scheduled Tribes (Andamanese, Jarawa, Nicobarese, Onge, Sentinelese, Shom Pen), the full ST Order list; 5 are PVTGs. OBC: all 5 entries in the Central List of OBCs for A&N. SC: none - no Scheduled Castes list exists for A&N (Census of India). DNT/Nomadic: none notified for A&N. General: expanded in v1.1 to the settler communities of A&N (Bengali, Tamil, Telugu, Malayali, Hindi-belt, Punjabi, Odia, Bihari/Jharkhandi, Kannada/Marathi, Gujarati/Marwari, Christian, Burmese). These are compiled, not an official list; the person's home-state caste certificate decides reservation.",
+    "note_on_ids": "IDs end in _st/_obc/_gen; subcaste IDs are <caste_id>__<slug>.",
+    "verification": "Verified 2026-12-20 against public sources: ST - 6 entries (Andamanese, Jarawas, Nicobarese, Onges, Sentinelese, Shom Pens) per the Constitution (Andaman and Nicobar Islands) Scheduled Tribes Order, 1959; OBC - 5 entries in the NCBC Central List (Karen; Local Borns; Bhatus; Moplas; Post 1942 Bengali Settlers), the same five the A&N Administration notifies. There is no Scheduled Castes list for A&N. The official lists are complete as they stand; all other roots are supplementary settler communities."
+  }
+}
