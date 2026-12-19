@@ -1,6 +1,16 @@
 {
   "version": "1.0",
   "state": "Gujarat",
+  "languages": [
+    "en",
+    "gu"
+  ],
+  "local_language": {
+    "code": "gu",
+    "name": "Gujarati",
+    "field": "name_gu"
+  },
+  "local_name_coverage": "427/427",
   "last_updated": "2026-12-20",
   "total_root_castes": 346,
   "total_entries": 427,
@@ -16,7 +26,6 @@
     {
       "id": "patidar",
       "name": "Patidar / Patel",
-      "name_gu": "પટીદાર / પટેલ",
       "category": "General",
       "also_known_as": [
         "Patel",
@@ -31,7 +40,6 @@
         {
           "id": "leuva_patidar",
           "name": "Leuva Patidar",
-          "name_gu": "લેઉવા પટીદાર",
           "also_known_as": [
             "Leuva Patel",
             "Leva Patidar"
@@ -41,12 +49,12 @@
             "North Gujarat",
             "Mehsana",
             "Patan"
-          ]
+          ],
+          "name_gu": "લેઉવા પટીદાર"
         },
         {
           "id": "kadva_patidar",
           "name": "Kadva Patidar",
-          "name_gu": "કડવા પટીદાર",
           "also_known_as": [
             "Kadwa Patidar",
             "Kadva Patel"
@@ -56,12 +64,12 @@
             "Mehsana",
             "Gandhinagar",
             "Sabarkantha"
-          ]
+          ],
+          "name_gu": "કડવા પટીદાર"
         },
         {
           "id": "charotar_patidar",
           "name": "Charotar Patidar",
-          "name_gu": "ચારોતર પટીદાર",
           "also_known_as": [
             "Charotari Patel",
             "Chha Gam",
@@ -71,12 +79,12 @@
           "regions": [
             "Anand",
             "Kheda"
-          ]
+          ],
+          "name_gu": "ચારોતર પટીદાર"
         },
         {
           "id": "anjana_patidar",
           "name": "Anjana Patidar",
-          "name_gu": "અંજના પટીદાર",
           "also_known_as": [
             "Anjana Patel",
             "Anjana Chaudhary"
@@ -87,12 +95,12 @@
             "Navsari",
             "Valsad",
             "Bharuch"
-          ]
+          ],
+          "name_gu": "અંજના પટીદાર"
         },
         {
           "id": "kutchi_patidar",
           "name": "Kutchi Patidar",
-          "name_gu": "કચ્છી પટીદાર",
           "also_known_as": [
             "Kutch Patel",
             "Kachhi Patidar"
@@ -101,12 +109,12 @@
             "Kutch",
             "Bhuj",
             "Gandhidham"
-          ]
+          ],
+          "name_gu": "કચ્છી પટીદાર"
         },
         {
           "id": "matiya_patidar",
           "name": "Matiya Patidar",
-          "name_gu": "મટીયા પટીદાર",
           "also_known_as": [
             "Matia Patel",
             "Matiya Kanbi"
@@ -115,14 +123,15 @@
             "North Gujarat",
             "Banaskantha",
             "Mehsana"
-          ]
+          ],
+          "name_gu": "મટીયા પટીદાર"
         }
-      ]
+      ],
+      "name_gu": "પટીદાર / પટેલ"
     },
     {
       "id": "brahmin",
       "name": "Brahmin",
-      "name_gu": "બ્રાહ્મણ",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -133,7 +142,6 @@
         {
           "id": "anavil_brahmin",
           "name": "Anavil Brahmin",
-          "name_gu": "અણવિલ બ્રાહ્મણ",
           "also_known_as": [
             "Anvil Brahmin",
             "Anavil Desai",
@@ -145,12 +153,12 @@
             "Navsari",
             "Valsad",
             "Bharuch"
-          ]
+          ],
+          "name_gu": "અણવિલ બ્રાહ્મણ"
         },
         {
           "id": "audichya_brahmin",
           "name": "Audichya Brahmin",
-          "name_gu": "ઔદિચ્ય બ્રાહ્મણ",
           "also_known_as": [
             "Audich Brahmin",
             "Audichya Sahasra"
@@ -160,22 +168,22 @@
             "Mehsana",
             "Patan",
             "Banaskantha"
-          ]
+          ],
+          "name_gu": "ઔદિચ્ય બ્રાહ્મણ"
         },
         {
           "id": "bardai_brahmin",
           "name": "Bardai Brahmin",
-          "name_gu": "બારડાઈ બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Saurashtra",
             "Kutch"
-          ]
+          ],
+          "name_gu": "બારડાઈ બ્રાહ્મણ"
         },
         {
           "id": "nagar_brahmin",
           "name": "Nagar Brahmin",
-          "name_gu": "નાગર બ્રાહ્મણ",
           "also_known_as": [
             "Vadnagara Nagar",
             "Visnagara Nagar",
@@ -186,12 +194,12 @@
             "Ahmedabad",
             "Vadodara",
             "Central Gujarat"
-          ]
+          ],
+          "name_gu": "નાગર બ્રાહ્મણ"
         },
         {
           "id": "shrimali_brahmin",
           "name": "Shrimali Brahmin",
-          "name_gu": "શ્રીમાળી બ્રાહ્મણ",
           "also_known_as": [
             "Srimali"
           ],
@@ -200,22 +208,22 @@
             "Bhavnagar",
             "Rajkot",
             "Kutch"
-          ]
+          ],
+          "name_gu": "શ્રીમાળી બ્રાહ્મણ"
         },
         {
           "id": "tapodhan_brahmin",
           "name": "Tapodhan Brahmin",
-          "name_gu": "તપોધન બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Saurashtra",
             "Kutch"
-          ]
+          ],
+          "name_gu": "તપોધન બ્રાહ્મણ"
         },
         {
           "id": "modh_brahmin",
           "name": "Modh Brahmin",
-          "name_gu": "મોઢ બ્રાહ્મણ",
           "also_known_as": [
             "Modhera Brahmin",
             "Maudh Brahmin"
@@ -224,41 +232,41 @@
             "North Gujarat",
             "Mehsana",
             "Ahmedabad"
-          ]
+          ],
+          "name_gu": "મોઢ બ્રાહ્મણ"
         },
         {
           "id": "saryuparin_brahmin",
           "name": "Saryuparin Brahmin",
-          "name_gu": "સર્યૂપારીણ બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "સર્યૂપારીણ બ્રાહ્મણ"
         },
         {
           "id": "khadayata_brahmin",
           "name": "Khadayata Brahmin",
-          "name_gu": "ખડાયતા બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Saurashtra",
             "Central Gujarat"
-          ]
+          ],
+          "name_gu": "ખડાયતા બ્રાહ્મણ"
         },
         {
           "id": "gugali_brahmin",
           "name": "Gugali Brahmin",
-          "name_gu": "ગુગળી બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat",
             "Rajasthan border"
-          ]
+          ],
+          "name_gu": "ગુગળી બ્રાહ્મણ"
         },
         {
           "id": "mevada_brahmin",
           "name": "Mevada Brahmin",
-          "name_gu": "મેવાડા બ્રાહ્મણ",
           "also_known_as": [
             "Mewada Brahmin"
           ],
@@ -266,51 +274,51 @@
             "Mehsana",
             "Patan",
             "North Gujarat"
-          ]
+          ],
+          "name_gu": "મેવાડા બ્રાહ્મણ"
         },
         {
           "id": "pushkarna_brahmin",
           "name": "Pushkarna Brahmin",
-          "name_gu": "પુષ્કર્ણા બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Kutch",
             "Saurashtra"
-          ]
+          ],
+          "name_gu": "પુષ્કર્ણા બ્રાહ્મણ"
         },
         {
           "id": "bhargav_brahmin",
           "name": "Bhargav Brahmin",
-          "name_gu": "ભાર્ગવ બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "ભાર્ગવ બ્રાહ્મણ"
         },
         {
           "id": "chavil_brahmin",
           "name": "Chavil Brahmin",
-          "name_gu": "ચાવિલ બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "ચાવિલ બ્રાહ્મણ"
         },
         {
           "id": "jharola_brahmin",
           "name": "Jharola Brahmin",
-          "name_gu": "ઝારોળા બ્રાહ્મણ",
           "also_known_as": [
             "Jharola"
           ],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "ઝારોળા બ્રાહ્મણ"
         },
         {
           "id": "khedawal_brahmin",
           "name": "Khedawal Brahmin",
-          "name_gu": "ખેડાવળ બ્રાહ્મણ",
           "also_known_as": [
             "Khedawala",
             "Khedawal Deva",
@@ -320,87 +328,87 @@
             "Kheda",
             "Anand",
             "Central Gujarat"
-          ]
+          ],
+          "name_gu": "ખેડાવળ બ્રાહ્મણ"
         },
         {
           "id": "nandwana_brahmin",
           "name": "Nandwana Brahmin",
-          "name_gu": "નાંદવાણા બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "નાંદવાણા બ્રાહ્મણ"
         },
         {
           "id": "rayakwal_brahmin",
           "name": "Rayakwal Brahmin",
-          "name_gu": "રાયકવાળ બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "રાયકવાળ બ્રાહ્મણ"
         },
         {
           "id": "sajodra_brahmin",
           "name": "Sajodra Brahmin",
-          "name_gu": "સઝોડ્રા બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "સઝોડ્રા બ્રાહ્મણ"
         },
         {
           "id": "valam_brahmin",
           "name": "Valam Brahmin",
-          "name_gu": "વાળમ બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "North Gujarat",
             "Mehsana"
-          ]
+          ],
+          "name_gu": "વાળમ બ્રાહ્મણ"
         },
         {
           "id": "vayada_brahmin",
           "name": "Vayada Brahmin",
-          "name_gu": "વાયડા બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "વાયડા બ્રાહ્મણ"
         },
         {
           "id": "harsola_brahmin",
           "name": "Harsola Brahmin",
-          "name_gu": "હર્સોળા બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "હર્સોળા બ્રાહ્મણ"
         },
         {
           "id": "gomtiwal_brahmin",
           "name": "Gomtiwal Brahmin",
-          "name_gu": "ગોમ્તીવાળ બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "ગોમ્તીવાળ બ્રાહ્મણ"
         },
         {
           "id": "saraswat_brahmin",
           "name": "Saraswat Brahmin",
-          "name_gu": "સારસ્વત બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Kutch",
             "Saurashtra",
             "Surat"
-          ]
+          ],
+          "name_gu": "સારસ્વત બ્રાહ્મણ"
         },
         {
           "id": "rajgor_brahmin",
           "name": "Rajgor Brahmin",
-          "name_gu": "રાજગોર બ્રાહ્મણ",
           "also_known_as": [
             "Rajguru"
           ],
@@ -408,41 +416,42 @@
             "Saurashtra",
             "Rajkot",
             "Junagadh"
-          ]
+          ],
+          "name_gu": "રાજગોર બ્રાહ્મણ"
         },
         {
           "id": "trivedi_brahmin",
           "name": "Trivedi Brahmin",
-          "name_gu": "ત્રિવેદી બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "ત્રિવેદી બ્રાહ્મણ"
         },
         {
           "id": "chaturvedi_brahmin",
           "name": "Chaturvedi Brahmin",
-          "name_gu": "ચતુર્વેદી બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "ચતુર્વેદી બ્રાહ્મણ"
         },
         {
           "id": "dvivedi_brahmin",
           "name": "Dvivedi Brahmin",
-          "name_gu": "દ્વિવેદી બ્રાહ્મણ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "દ્વિવેદી બ્રાહ્મણ"
         }
-      ]
+      ],
+      "name_gu": "બ્રાહ્મણ"
     },
     {
       "id": "rajput",
       "name": "Rajput / Darbar",
-      "name_gu": "રાજપૂત / દરબાર",
       "category": "General",
       "also_known_as": [
         "Darbar",
@@ -457,115 +466,114 @@
         {
           "id": "jadeja_rajput",
           "name": "Jadeja Rajput",
-          "name_gu": "જાડેજા રાજપૂત",
           "also_known_as": [],
           "regions": [
             "Kutch",
             "Saurashtra"
-          ]
+          ],
+          "name_gu": "જાડેજા રાજપૂત"
         },
         {
           "id": "solanki_rajput",
           "name": "Solanki Rajput",
-          "name_gu": "સોલંકી રાજપૂત",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "સોલંકી રાજપૂત"
         },
         {
           "id": "vaghela_rajput",
           "name": "Vaghela Rajput",
-          "name_gu": "વાઘેલા રાજપૂત",
           "also_known_as": [],
           "regions": [
             "Central Gujarat",
             "Ahmedabad"
-          ]
+          ],
+          "name_gu": "વાઘેલા રાજપૂત"
         },
         {
           "id": "chauhan_rajput",
           "name": "Chauhan Rajput",
-          "name_gu": "ચૌહાણ રાજપૂત",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "ચૌહાણ રાજપૂત"
         },
         {
           "id": "parmar_rajput",
           "name": "Parmar Rajput",
-          "name_gu": "પરમાર રાજપૂત",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "પરમાર રાજપૂત"
         },
         {
           "id": "rathod_rajput",
           "name": "Rathod Rajput",
-          "name_gu": "રાઠોડ રાજપૂત",
           "also_known_as": [],
           "regions": [
             "Saurashtra",
             "North Gujarat"
-          ]
+          ],
+          "name_gu": "રાઠોડ રાજપૂત"
         },
         {
           "id": "gohil_rajput",
           "name": "Gohil Rajput",
-          "name_gu": "ગોહિલ રાજપૂત",
           "also_known_as": [],
           "regions": [
             "Saurashtra",
             "Bhavnagar"
-          ]
+          ],
+          "name_gu": "ગોહિલ રાજપૂત"
         },
         {
           "id": "jhala_rajput",
           "name": "Jhala Rajput",
-          "name_gu": "ઝાલા રાજપૂત",
           "also_known_as": [],
           "regions": [
             "Saurashtra",
             "Surendranagar"
-          ]
+          ],
+          "name_gu": "ઝાલા રાજપૂત"
         },
         {
           "id": "chudasama_rajput",
           "name": "Chudasama Rajput",
-          "name_gu": "ચૂડાસામા રાજપૂત",
           "also_known_as": [],
           "regions": [
             "Saurashtra",
             "Junagadh"
-          ]
+          ],
+          "name_gu": "ચૂડાસામા રાજપૂત"
         },
         {
           "id": "sarvaiya_rajput",
           "name": "Sarvaiya Rajput",
-          "name_gu": "સરવૈયા રાજપૂત",
           "also_known_as": [],
           "regions": [
             "Saurashtra"
-          ]
+          ],
+          "name_gu": "સરવૈયા રાજપૂત"
         },
         {
           "id": "garasiya_rajput",
           "name": "Garasiya Rajput",
-          "name_gu": "ગરાસિયા રાજપૂત",
           "also_known_as": [
             "Garasia"
           ],
           "regions": [
             "Saurashtra",
             "Panchmahal"
-          ]
+          ],
+          "name_gu": "ગરાસિયા રાજપૂત"
         },
         {
           "id": "maratha_gujarat",
           "name": "Sarvajanik Maratha",
-          "name_gu": "સર્વજનિક મરાઠા",
           "also_known_as": [
             "Maratha Rajput"
           ],
@@ -573,35 +581,36 @@
             "Vadodara",
             "Surat",
             "South Gujarat"
-          ]
+          ],
+          "name_gu": "સર્વજનિક મરાઠા"
         },
         {
           "id": "brahma_kshatriya",
           "name": "Brahma Kshatriya",
-          "name_gu": "બ્રહ્મ ક્ષત્રિય",
           "also_known_as": [],
           "regions": [
             "South Gujarat",
             "Navsari",
             "Valsad"
-          ]
+          ],
+          "name_gu": "બ્રહ્મ ક્ષત્રિય"
         },
         {
           "id": "makwana_rajput",
           "name": "Makwana Rajput",
-          "name_gu": "મકવાણા રાજપૂત",
           "also_known_as": [],
           "regions": [
             "Saurashtra",
             "Kutch"
-          ]
+          ],
+          "name_gu": "મકવાણા રાજપૂત"
         }
-      ]
+      ],
+      "name_gu": "રાજપૂત / દરબાર"
     },
     {
       "id": "vania",
       "name": "Vania / Bania",
-      "name_gu": "વણિયા / બનિયા",
       "category": "General",
       "also_known_as": [
         "Vani",
@@ -616,28 +625,27 @@
         {
           "id": "khadayata_vania",
           "name": "Khadayata Vania",
-          "name_gu": "ખડાયતા વણિયા",
           "also_known_as": [],
           "regions": [
             "Saurashtra",
             "Central Gujarat"
-          ]
+          ],
+          "name_gu": "ખડાયતા વણિયા"
         },
         {
           "id": "lad_vania",
           "name": "Lad Vania",
-          "name_gu": "લાડ વણિયા",
           "also_known_as": [],
           "regions": [
             "Surat",
             "South Gujarat",
             "Bharuch"
-          ]
+          ],
+          "name_gu": "લાડ વણિયા"
         },
         {
           "id": "modh_vania",
           "name": "Modh Vania",
-          "name_gu": "મોઢ વણિયા",
           "also_known_as": [
             "Modh"
           ],
@@ -645,41 +653,41 @@
             "North Gujarat",
             "Mehsana",
             "Ahmedabad"
-          ]
+          ],
+          "name_gu": "મોઢ વણિયા"
         },
         {
           "id": "nima_vania",
           "name": "Nima Vania",
-          "name_gu": "નીમા વણિયા",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "નીમા વણિયા"
         },
         {
           "id": "porwad_vania",
           "name": "Porwad Vania",
-          "name_gu": "પોરવાડ વણિયા",
           "also_known_as": [],
           "regions": [
             "Kutch",
             "Saurashtra"
-          ]
+          ],
+          "name_gu": "પોરવાડ વણિયા"
         },
         {
           "id": "shrimali_vania",
           "name": "Shrimali Vania",
-          "name_gu": "શ્રીમાળી વણિયા",
           "also_known_as": [],
           "regions": [
             "Saurashtra",
             "North Gujarat"
-          ]
+          ],
+          "name_gu": "શ્રીમાળી વણિયા"
         },
         {
           "id": "kapol_vania",
           "name": "Kapol Vania",
-          "name_gu": "કાપોળ વણિયા",
           "also_known_as": [
             "Kapol"
           ],
@@ -687,61 +695,62 @@
             "Kutch",
             "Saurashtra",
             "Mumbai"
-          ]
+          ],
+          "name_gu": "કાપોળ વણિયા"
         },
         {
           "id": "sorathia_vania",
           "name": "Sorathia Vania",
-          "name_gu": "સૌરાષ્ટ્ર વણિયા",
           "also_known_as": [],
           "regions": [
             "Saurashtra"
-          ]
+          ],
+          "name_gu": "સૌરાષ્ટ્ર વણિયા"
         },
         {
           "id": "vaishnav_vania",
           "name": "Vaishnav Vania",
-          "name_gu": "વૈષ્ણવ વણિયા",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "વૈષ્ણવ વણિયા"
         },
         {
           "id": "disawal_vania",
           "name": "Disawal Vania",
-          "name_gu": "ડીસાવાળ વણિયા",
           "also_known_as": [],
           "regions": [
             "North Gujarat",
             "Mehsana"
-          ]
+          ],
+          "name_gu": "ડીસાવાળ વણિયા"
         },
         {
           "id": "dasa_vania",
           "name": "Dasa Vania",
-          "name_gu": "દાસા વણિયા",
           "also_known_as": [],
           "regions": [
             "Kutch",
             "Saurashtra"
-          ]
+          ],
+          "name_gu": "દાસા વણિયા"
         },
         {
           "id": "visa_vania",
           "name": "Visa Vania",
-          "name_gu": "વીસા વણિયા",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "વીસા વણિયા"
         }
-      ]
+      ],
+      "name_gu": "વણિયા / બનિયા"
     },
     {
       "id": "lohana",
       "name": "Lohana",
-      "name_gu": "લોહાણા",
       "category": "General",
       "also_known_as": [
         "Luhana",
@@ -755,12 +764,12 @@
         "Ahmedabad",
         "Surat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "લોહાણા"
     },
     {
       "id": "bhatia",
       "name": "Bhatia",
-      "name_gu": "ભાટિયા",
       "category": "General",
       "also_known_as": [
         "Bhattia"
@@ -770,12 +779,12 @@
         "Jamnagar",
         "Saurashtra"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ભાટિયા"
     },
     {
       "id": "sompura",
       "name": "Sompura Salat",
-      "name_gu": "સોમપુરા સલાટ",
       "category": "General",
       "also_known_as": [
         "Sompura",
@@ -786,12 +795,12 @@
         "Patan",
         "Mehsana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "સોમપુરા સલાટ"
     },
     {
       "id": "brahmbhatt",
       "name": "Brahmbhatt / Barot",
-      "name_gu": "બ્રહ્મભટ્ટ / બારોટ",
       "category": "General",
       "also_known_as": [
         "Barot",
@@ -801,23 +810,23 @@
         "Gujarat",
         "All regions"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "બ્રહ્મભટ્ટ / બારોટ"
     },
     {
       "id": "kshatriya_soni",
       "name": "Kshatriya Soni",
-      "name_gu": "ક્ષત્રિય સોની",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ક્ષત્રિય સોની"
     },
     {
       "id": "kayastha",
       "name": "Kayastha",
-      "name_gu": "કાયસ્થ",
       "category": "General",
       "also_known_as": [
         "Ambastha",
@@ -829,35 +838,35 @@
         "Gujarat",
         "North India origin"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "કાયસ્થ"
     },
     {
       "id": "raghuvanshi",
       "name": "Raghuvanshi",
-      "name_gu": "રઘુવંશી",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "રઘુવંશી"
     },
     {
       "id": "mahajan",
       "name": "Mahajan",
-      "name_gu": "મહાજન",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Gujarat",
         "All India"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "મહાજન"
     },
     {
       "id": "khatri",
       "name": "Khatri",
-      "name_gu": "ખત્રી",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -865,24 +874,24 @@
         "Ahmedabad",
         "Kutch"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ખત્રી"
     },
     {
       "id": "khadayata",
       "name": "Khadayata",
-      "name_gu": "ખડાયતા",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Saurashtra",
         "Central Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ખડાયતા"
     },
     {
       "id": "agrawal",
       "name": "Agrawal",
-      "name_gu": "અગ્રવાળ",
       "category": "General",
       "also_known_as": [
         "Aggarwal"
@@ -891,48 +900,48 @@
         "Gujarat",
         "All India"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "અગ્રવાળ"
     },
     {
       "id": "maheshwari",
       "name": "Maheshwari",
-      "name_gu": "મહેશ્વરી",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Gujarat",
         "Rajasthan origin"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "મહેશ્વરી"
     },
     {
       "id": "vijaywargiya",
       "name": "Vijaywargiya",
-      "name_gu": "વિજયવર્ગીય",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Gujarat",
         "MP origin"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "વિજયવર્ગીય"
     },
     {
       "id": "porwal",
       "name": "Porwal",
-      "name_gu": "પોરવાળ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Gujarat",
         "Rajasthan border"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "પોરવાળ"
     },
     {
       "id": "gaur",
       "name": "Gaur",
-      "name_gu": "ગૌડ",
       "category": "General",
       "also_known_as": [
         "Gaur Brahmin"
@@ -941,24 +950,24 @@
         "Gujarat",
         "North India origin"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ગૌડ"
     },
     {
       "id": "khandelwal",
       "name": "Khandelwal",
-      "name_gu": "ખાંડેળવાળ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Gujarat",
         "Rajasthan origin"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ખાંડેળવાળ"
     },
     {
       "id": "oswal",
       "name": "Oswal",
-      "name_gu": "ઓસવાળ",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -966,35 +975,35 @@
         "Saurashtra",
         "Rajasthan border"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ઓસવાળ"
     },
     {
       "id": "goghari",
       "name": "Goghari",
-      "name_gu": "ગોઘારી",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ગોઘારી"
     },
     {
       "id": "desai_general",
       "name": "Desai (General)",
-      "name_gu": "દેસાઈ (સામાન્ય)",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "South Gujarat",
         "Central Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "દેસાઈ (સામાન્ય)"
     },
     {
       "id": "sindhi_hindu",
       "name": "Hindu Sindhi",
-      "name_gu": "હિંદુ સિંધી",
       "category": "General",
       "villageOnly": false,
       "also_known_as": [
@@ -1008,12 +1017,12 @@
         "Kutch",
         "Gandhinagar"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "હિંદુ સિંધી"
     },
     {
       "id": "sikh",
       "name": "Sikh",
-      "name_gu": "શીખ",
       "category": "General",
       "also_known_as": [
         "Punjabi Sikh"
@@ -1024,12 +1033,12 @@
         "Vadodara",
         "Rajkot"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "શીખ"
     },
     {
       "id": "gujjar",
       "name": "Gujjar",
-      "name_gu": "ગૂજ્જર",
       "category": "General",
       "also_known_as": [
         "Gurjar"
@@ -1039,12 +1048,12 @@
         "Saurashtra",
         "Sabarkantha"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ગૂજ્જર"
     },
     {
       "id": "bhavsar",
       "name": "Bhavsar Kshatriya",
-      "name_gu": "ભાવસાર ક્ષત્રિય",
       "category": "General",
       "also_known_as": [
         "Bhavsar",
@@ -1056,12 +1065,12 @@
         "Gujarat",
         "All India"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ભાવસાર ક્ષત્રિય"
     },
     {
       "id": "pancholi",
       "name": "Pancholi",
-      "name_gu": "પંચોળી",
       "category": "General",
       "also_known_as": [
         "Kayastha Pancholi",
@@ -1071,24 +1080,24 @@
         "Gujarat",
         "Rajasthan origin"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "પંચોળી"
     },
     {
       "id": "bhansali",
       "name": "Bhansali",
-      "name_gu": "ભાંસાળી",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Gujarat",
         "Rajasthan origin"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ભાંસાળી"
     },
     {
       "id": "kanbhi",
       "name": "Kanbhi / Kanbi",
-      "name_gu": "કણબી / કાનબી",
       "category": "General",
       "also_known_as": [
         "Kanbi",
@@ -1098,12 +1107,12 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "કણબી / કાનબી"
     },
     {
       "id": "parsi",
       "name": "Parsi",
-      "name_gu": "પારસી",
       "category": "General",
       "villageOnly": false,
       "also_known_as": [
@@ -1115,12 +1124,12 @@
         "Ahmedabad",
         "Mumbai"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "પારસી"
     },
     {
       "id": "bene_israel_jew",
       "name": "Bene Israel (Jew)",
-      "name_gu": "બેને ઇઝરાઈલ (યહૂદી)",
       "category": "General",
       "villageOnly": false,
       "also_known_as": [
@@ -1130,12 +1139,12 @@
         "Ahmedabad",
         "Mumbai"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "બેને ઇઝરાઈલ (યહૂદી)"
     },
     {
       "id": "christian",
       "name": "Christian",
-      "name_gu": "ખ્રિસ્તી",
       "category": "General",
       "villageOnly": false,
       "also_known_as": [
@@ -1147,12 +1156,12 @@
         "Gujarat",
         "All regions"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ખ્રિસ્તી"
     },
     {
       "id": "bohri_hindu",
       "name": "Bohri (Hindu)",
-      "name_gu": "બોહ્રી (હિંદુ)",
       "category": "General",
       "villageOnly": false,
       "also_known_as": [],
@@ -1160,12 +1169,12 @@
         "Surat",
         "Vadodara"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "બોહ્રી (હિંદુ)"
     },
     {
       "id": "bania",
       "name": "Bania",
-      "name_gu": "બનિયા",
       "category": "General",
       "also_known_as": [
         "Baniya"
@@ -1174,12 +1183,12 @@
         "Gujarat",
         "All India"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "બનિયા"
     },
     {
       "id": "dhangar",
       "name": "Dhangar",
-      "name_gu": "ધણગર",
       "category": "General",
       "also_known_as": [
         "Shepherd caste"
@@ -1187,12 +1196,12 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ધણગર"
     },
     {
       "id": "nayak_general",
       "name": "Nayak (General)",
-      "name_gu": "નાયક (સામાન્ય)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1200,23 +1209,23 @@
         "Valsad",
         "Navsari"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "નાયક (સામાન્ય)"
     },
     {
       "id": "padmashali_general",
       "name": "Padmashali (General)",
-      "name_gu": "પદ્મશાળી (સામાન્ય)",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "પદ્મશાળી (સામાન્ય)"
     },
     {
       "id": "jain",
       "name": "Jain",
-      "name_gu": "જૈન",
       "category": "General",
       "villageOnly": false,
       "also_known_as": [],
@@ -1228,47 +1237,46 @@
         {
           "id": "digambar_jain",
           "name": "Digambar Jain",
-          "name_gu": "દિગંબર જૈન",
           "also_known_as": [],
           "regions": [
             "Gujarat",
             "All India"
-          ]
+          ],
+          "name_gu": "દિગંબર જૈન"
         },
         {
           "id": "shvetambar_jain",
           "name": "Shvetambar Jain",
-          "name_gu": "શ્વેતાંબર જૈન",
           "also_known_as": [
             "Svetambar"
           ],
           "regions": [
             "Gujarat",
             "All India"
-          ]
+          ],
+          "name_gu": "શ્વેતાંબર જૈન"
         },
         {
           "id": "sthanakvasi_jain",
           "name": "Sthanakvasi Jain",
-          "name_gu": "સ્થાનકવાસી જૈન",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "સ્થાનકવાસી જૈન"
         },
         {
           "id": "terapanthi_jain",
           "name": "Terapanthi Jain",
-          "name_gu": "તેરાપંથી જૈન",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "તેરાપંથી જૈન"
         },
         {
           "id": "oswal_jain",
           "name": "Oswal Jain",
-          "name_gu": "ઓસવાળ જૈન",
           "also_known_as": [
             "Osval"
           ],
@@ -1276,67 +1284,68 @@
             "Kutch",
             "Saurashtra",
             "Rajasthan border"
-          ]
+          ],
+          "name_gu": "ઓસવાળ જૈન"
         },
         {
           "id": "porwal_jain",
           "name": "Porwal Jain",
-          "name_gu": "પોરવાળ જૈન",
           "also_known_as": [],
           "regions": [
             "North Gujarat",
             "Saurashtra"
-          ]
+          ],
+          "name_gu": "પોરવાળ જૈન"
         },
         {
           "id": "shrimali_jain",
           "name": "Shrimali Jain",
-          "name_gu": "શ્રીમાળી જૈન",
           "also_known_as": [
             "Srimali Jain"
           ],
           "regions": [
             "Saurashtra",
             "North Gujarat"
-          ]
+          ],
+          "name_gu": "શ્રીમાળી જૈન"
         },
         {
           "id": "khadayata_jain",
           "name": "Khadayata Jain",
-          "name_gu": "ખડાયતા જૈન",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "ખડાયતા જૈન"
         },
         {
           "id": "lad_jain",
           "name": "Lad Jain",
-          "name_gu": "લાડ જૈન",
           "also_known_as": [],
           "regions": [
             "Surat",
             "South Gujarat"
-          ]
+          ],
+          "name_gu": "લાડ જૈન"
         },
         {
           "id": "modh_jain",
           "name": "Modh Jain",
-          "name_gu": "મોઢ જૈન",
           "also_known_as": [],
           "regions": [
             "North Gujarat",
             "Mehsana"
-          ]
+          ],
+          "name_gu": "મોઢ જૈન"
         }
       ],
       "state_category": "Jain",
-      "community": "Jain"
+      "community": "Jain",
+      "name_gu": "જૈન"
     },
     {
       "id": "syed",
       "name": "Syed",
-      "name_gu": "સૈયદ",
       "category": "General",
       "also_known_as": [
         "Sayyad",
@@ -1348,12 +1357,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "સૈયદ"
     },
     {
       "id": "pathan",
       "name": "Pathan",
-      "name_gu": "પઠાણ",
       "category": "General",
       "also_known_as": [
         "Khan",
@@ -1365,12 +1374,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "પઠાણ"
     },
     {
       "id": "mughal_muslim",
       "name": "Mughal",
-      "name_gu": "મુઘલ",
       "category": "General",
       "also_known_as": [
         "Baig",
@@ -1382,12 +1391,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "મુઘલ"
     },
     {
       "id": "shaikh",
       "name": "Shaikh",
-      "name_gu": "શેખ",
       "category": "General",
       "also_known_as": [
         "Sheikh",
@@ -1401,12 +1410,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "શેખ"
     },
     {
       "id": "memon",
       "name": "Memon",
-      "name_gu": "મેમણ",
       "category": "General",
       "villageOnly": false,
       "also_known_as": [
@@ -1421,12 +1430,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "મેમણ"
     },
     {
       "id": "khoja",
       "name": "Khoja",
-      "name_gu": "ખોજા",
       "category": "General",
       "villageOnly": false,
       "also_known_as": [
@@ -1440,12 +1449,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "ખોજા"
     },
     {
       "id": "dawoodi_bohra",
       "name": "Dawoodi Bohra",
-      "name_gu": "દાઉદી બોહ્રા",
       "category": "General",
       "villageOnly": false,
       "also_known_as": [
@@ -1458,12 +1467,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "દાઉદી બોહ્રા"
     },
     {
       "id": "sulaimani_bohra",
       "name": "Sulaymani Bohra",
-      "name_gu": "સુલૈમાની બોહ્રા",
       "category": "General",
       "villageOnly": false,
       "also_known_as": [],
@@ -1473,12 +1482,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "સુલૈમાની બોહ્રા"
     },
     {
       "id": "alvi_bohra",
       "name": "Alvi Bohra",
-      "name_gu": "અલ્વી બોહ્રા",
       "category": "General",
       "villageOnly": false,
       "also_known_as": [],
@@ -1488,12 +1497,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "અલ્વી બોહ્રા"
     },
     {
       "id": "hafizi_bohra",
       "name": "Hafizi Bohra",
-      "name_gu": "હાફ઼ઝી બોહ્રા",
       "category": "General",
       "villageOnly": false,
       "also_known_as": [],
@@ -1502,12 +1511,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "હાફિઝી બોહરા"
     },
     {
       "id": "malek",
       "name": "Malek",
-      "name_gu": "મલેક",
       "category": "General",
       "also_known_as": [
         "Malik"
@@ -1517,12 +1526,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "મલેક"
     },
     {
       "id": "molesalam_rajput",
       "name": "Molesalam Rajput",
-      "name_gu": "મૉળેસળામ રાજપૂત",
       "category": "General",
       "also_known_as": [
         "Muslim Rajput"
@@ -1533,12 +1542,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "મૉળેસળામ રાજપૂત"
     },
     {
       "id": "kazi",
       "name": "Kazi",
-      "name_gu": "કાઝી",
       "category": "General",
       "also_known_as": [
         "Qazi"
@@ -1549,12 +1558,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "કાઝી"
     },
     {
       "id": "mirza",
       "name": "Mirza",
-      "name_gu": "મિર્ઝા",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1563,12 +1572,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "મિર્ઝા"
     },
     {
       "id": "pirzada",
       "name": "Pirzada",
-      "name_gu": "પીરઝાદા",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1576,12 +1585,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "પીરઝાદા"
     },
     {
       "id": "siddiqui",
       "name": "Siddiqui",
-      "name_gu": "સિદ્દીકી",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1590,12 +1599,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "સિદ્દીકી"
     },
     {
       "id": "alvi",
       "name": "Alvi",
-      "name_gu": "અલ્વી",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1603,12 +1612,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "અલ્વી"
     },
     {
       "id": "attar",
       "name": "Attar",
-      "name_gu": "અત્તાર",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1616,12 +1625,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "અત્તાર"
     },
     {
       "id": "agwan",
       "name": "Agwan",
-      "name_gu": "અગ્વાન",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1629,12 +1638,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "અગ્વાન"
     },
     {
       "id": "iraqi",
       "name": "Iraqi",
-      "name_gu": "ઈરાકી",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1642,12 +1651,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "ઈરાકી"
     },
     {
       "id": "randeria_muslim",
       "name": "Randeria Muslim",
-      "name_gu": "રાંદેર મુસ્લિમ",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1656,12 +1665,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "રાંદેર મુસ્લિમ"
     },
     {
       "id": "surati_muslim",
       "name": "Surati Muslim",
-      "name_gu": "સૂરતી મુસ્લિમ",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1669,12 +1678,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "સૂરતી મુસ્લિમ"
     },
     {
       "id": "baig",
       "name": "Baig",
-      "name_gu": "બૈગ",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1682,12 +1691,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "બૈગ"
     },
     {
       "id": "chughtai",
       "name": "Chughtai",
-      "name_gu": "ચૂઘ્તૈ",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1695,12 +1704,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "ચૂઘ્તૈ"
     },
     {
       "id": "asar",
       "name": "Asar",
-      "name_gu": "અસ઼ઁ",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1708,12 +1717,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "આસર"
     },
     {
       "id": "khatiawadi_muslim",
       "name": "Khatiawadi Muslim",
-      "name_gu": "ખારિયાવાડ઼ી મુસ્લિમ",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1721,12 +1730,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "કાઠિયાવાડી મુસ્લિમ"
     },
     {
       "id": "ansari",
       "name": "Ansari",
-      "name_gu": "અન્સારી",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1735,12 +1744,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "અન્સારી"
     },
     {
       "id": "qureshi",
       "name": "Qureshi",
-      "name_gu": "કુરૈશી",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1749,12 +1758,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "કુરૈશી"
     },
     {
       "id": "vohra",
       "name": "Vohra",
-      "name_gu": "વ઼ોહ઼ઁ",
       "category": "General",
       "also_known_as": [
         "Bohra Vohra"
@@ -1764,12 +1773,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "વહોરા"
     },
     {
       "id": "ghori",
       "name": "Ghori",
-      "name_gu": "ઘ઼ોઁ",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1777,12 +1786,12 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "ઘોરી"
     },
     {
       "id": "luhana_muslim",
       "name": "Luhana Muslim",
-      "name_gu": "લ઼ઙ઼ઁ",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -1791,24 +1800,24 @@
       ],
       "subcastes": [],
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_gu": "લુહાણા મુસ્લિમ"
     },
     {
       "id": "agri",
       "name": "Agri",
-      "name_gu": "અગ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "આગરી"
     },
     {
       "id": "ahir",
       "name": "Ahir",
-      "name_gu": "આહ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Ayar-Boricha",
@@ -1835,21 +1844,21 @@
         {
           "id": "yadav",
           "name": "Yadav",
-          "name_gu": "ય઼ઁ",
           "also_known_as": [
             "Ahir"
           ],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "યાદવ"
         }
       ],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "આહિર"
     },
     {
       "id": "barot_sebc",
       "name": "Barot / Vahivancha Charan-Gadhvi",
-      "name_gu": "બ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Vahivancha Barot",
@@ -1859,12 +1868,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "બારોટ / વહીવંચા ચારણ-ગઢવી"
     },
     {
       "id": "bafan_sebc",
       "name": "Bafan (Muslim)",
-      "name_gu": "બ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Bafan"
@@ -1873,12 +1882,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "બાફણ (મુસ્લિમ)"
     },
     {
       "id": "bavri",
       "name": "Bavri / Baori",
-      "name_gu": "બ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Baori"
@@ -1887,12 +1896,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "બાવરી / બાઉરી"
     },
     {
       "id": "bawa",
       "name": "Bawa / Goswami",
-      "name_gu": "બ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Atit Bawa",
@@ -1917,24 +1926,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "બાવા / ગોસ્વામી"
     },
     {
       "id": "bhalia",
       "name": "Bhalia",
-      "name_gu": "ભ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ભાલિયા"
     },
     {
       "id": "bhamta",
       "name": "Bhamta",
-      "name_gu": "ભ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Pardesi Bhamta"
@@ -1943,12 +1952,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ભામટા"
     },
     {
       "id": "bharwad",
       "name": "Bharwad",
-      "name_gu": "ભ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Motabhai Bharwad",
@@ -1959,12 +1968,12 @@
         "Central Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ભરવાડ"
     },
     {
       "id": "kabari",
       "name": "Kabari",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Baria Motabhai",
@@ -1975,12 +1984,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કબારી"
     },
     {
       "id": "bhoi",
       "name": "Bhoi",
-      "name_gu": "ભ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Bhoiraj",
@@ -1999,12 +2008,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ભોઈ"
     },
     {
       "id": "charan",
       "name": "Charan / Gadhvi",
-      "name_gu": "ચ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Gadhvi"
@@ -2015,12 +2024,12 @@
         "North Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ચારણ / ગઢવી"
     },
     {
       "id": "bhat_sebc",
       "name": "Bhat",
-      "name_gu": "ભ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Bhat Brahmin"
@@ -2029,12 +2038,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ભાટ"
     },
     {
       "id": "chhara",
       "name": "Chhara",
-      "name_gu": "છ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Adodiya Sansi",
@@ -2045,60 +2054,60 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "છારા"
     },
     {
       "id": "chunara",
       "name": "Chunara",
-      "name_gu": "ચ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ચુનારા"
     },
     {
       "id": "chuvalia_koli",
       "name": "Chuvalia Koli",
-      "name_gu": "ચ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ચુંવાળિયા કોળી"
     },
     {
       "id": "dabgar",
       "name": "Dabgar",
-      "name_gu": "ડ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "દાબગર"
     },
     {
       "id": "divecha_koli",
       "name": "Divecha Koli",
-      "name_gu": "દ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "દિવેચા કોળી"
     },
     {
       "id": "dafer",
       "name": "Dafer",
-      "name_gu": "ડ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Hindu and Muslim"
@@ -2107,12 +2116,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "દફેર"
     },
     {
       "id": "dhobi",
       "name": "Dhobi",
-      "name_gu": "ધ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Washerman",
@@ -2122,36 +2131,36 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ધોબી"
     },
     {
       "id": "fakir_sebc",
       "name": "Fakir (Muslim)",
-      "name_gu": "ફ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ફકીર (મુસ્લિમ)"
     },
     {
       "id": "gadhai_sebc",
       "name": "Gadhai (Muslim)",
-      "name_gu": "ગ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ગધાઈ (મુસ્લિમ)"
     },
     {
       "id": "gadalia",
       "name": "Gadalia / Gadiluharia",
-      "name_gu": "ગ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Gadiluharia"
@@ -2163,45 +2172,45 @@
         {
           "id": "luhariya",
           "name": "Luhariya / Luvaria",
-          "name_gu": "લ઼ઁ",
           "also_known_as": [
             "Luvaria"
           ],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "લુહારિયા / લુવારિયા"
         }
       ],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ગાડલિયા / ગાડીલુહારિયા"
     },
     {
       "id": "galiara_sebc",
       "name": "Galiara (Muslim)",
-      "name_gu": "ગ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ગાલિયારા (મુસ્લિમ)"
     },
     {
       "id": "ghanchi_muslim_sebc",
       "name": "Ghanchi (Muslim)",
-      "name_gu": "ઘ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ઘાંચી (મુસ્લિમ)"
     },
     {
       "id": "teli",
       "name": "Teli / Modh Ghanchi",
-      "name_gu": "ત઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Teli",
@@ -2211,60 +2220,60 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "તેલી / મોઢ ઘાંચી"
     },
     {
       "id": "ghedia_koli",
       "name": "Ghedia Koli",
-      "name_gu": "ઘ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ઘેડિયા કોળી"
     },
     {
       "id": "gola_rana",
       "name": "Gola-Rana",
-      "name_gu": "ગ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ગોલા-રાણા"
     },
     {
       "id": "hingora_muslim",
       "name": "Hingora (Muslim)",
-      "name_gu": "હ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "હિંગોરા (મુસ્લિમ)"
     },
     {
       "id": "hingora_hindu",
       "name": "Hingora (Hindu)",
-      "name_gu": "હ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "હિંગોરા (હિંદુ)"
     },
     {
       "id": "julaya",
       "name": "Julaya / Garana / Taria",
-      "name_gu": "જ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Garana",
@@ -2276,24 +2285,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "જુલાયા / ગરાણા / તારીયા"
     },
     {
       "id": "jilaya",
       "name": "Jilaya (Muslim)",
-      "name_gu": "જ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "જીલાયા (મુસ્લિમ)"
     },
     {
       "id": "tariya_tai",
       "name": "Tariya / Tai (Muslim)",
-      "name_gu": "ત઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Tariya-Tai"
@@ -2302,60 +2311,60 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "તારીયા / તાઈ (મુસ્લિમ)"
     },
     {
       "id": "jat_muslim",
       "name": "Jat (Muslim)",
-      "name_gu": "જ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "જત (મુસ્લિમ)"
     },
     {
       "id": "kaikadi",
       "name": "Kaikadi",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કાયકાડી"
     },
     {
       "id": "kambadia_bhagat",
       "name": "Kambadia Bhagat",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કાંબડિયા ભગત"
     },
     {
       "id": "kangasia",
       "name": "Kangasia",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કાંગસિયા"
     },
     {
       "id": "khatki_sebc",
       "name": "Khatki / Kasai (Muslim)",
-      "name_gu": "ખ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Chamadia Khatki",
@@ -2365,24 +2374,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ખટકી / કસાઈ (મુસ્લિમ)"
     },
     {
       "id": "khatik",
       "name": "Khatik",
-      "name_gu": "ખ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ખટીક"
     },
     {
       "id": "khant",
       "name": "Khant",
-      "name_gu": "ખ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Khant Kshatriya",
@@ -2392,12 +2401,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ખાંટ"
     },
     {
       "id": "kharwa_bhadela",
       "name": "Kharwa-Bhadela",
-      "name_gu": "ખ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Kharva"
@@ -2407,12 +2416,12 @@
         "Kutch"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ખારવા-ભાદેલા"
     },
     {
       "id": "kristi_christian",
       "name": "Kristi Gujarati-Christian (SC converts)",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Converts from Scheduled Castes only"
@@ -2421,12 +2430,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ક્રિસ્તી ગુજરાતી-ખ્રિસ્તી (SC ધર્માંતરિત)"
     },
     {
       "id": "koli",
       "name": "Koli",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Idaria Koli",
@@ -2443,7 +2452,6 @@
         {
           "id": "koli_malhar",
           "name": "Koli Malhar / Dongar Koli",
-          "name_gu": "ક઼ઁ",
           "also_known_as": [
             "Koli-Malhar",
             "Koli-Mahadev",
@@ -2451,15 +2459,16 @@
           ],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "કોળી મલ્હાર / ડોંગર કોળી"
         }
       ],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કોળી"
     },
     {
       "id": "labana",
       "name": "Labana",
-      "name_gu": "લ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Mheravat",
@@ -2475,24 +2484,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "લબાના"
     },
     {
       "id": "lodha",
       "name": "Lodha",
-      "name_gu": "લ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "લોધા"
     },
     {
       "id": "mir_sebc",
       "name": "Mir / Dhadhi / Langha / Mirasi (Muslim)",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Dhadhi",
@@ -2503,12 +2512,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "મીર / ઢાઢી / લંઘા / મીરાસી (મુસ્લિમ)"
     },
     {
       "id": "machhi",
       "name": "Machhi / Kharwa",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Kharwa",
@@ -2526,12 +2535,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "માછી / ખારવા"
     },
     {
       "id": "madari",
       "name": "Madari / Nath",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Nath",
@@ -2541,12 +2550,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "મદારી / નાથ"
     },
     {
       "id": "majothi_kumbhar",
       "name": "Majothi Kumbhar (Muslim)",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Majothi",
@@ -2556,12 +2565,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "મજોઠી કુંભાર (મુસ્લિમ)"
     },
     {
       "id": "makrani_sebc",
       "name": "Makrani (Muslim)",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2569,12 +2578,12 @@
         "Saurashtra"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "મકરાણી (મુસ્લિમ)"
     },
     {
       "id": "matwa_sebc",
       "name": "Matwa / Kureshi (Muslim)",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Matwa-Kureshi",
@@ -2584,36 +2593,36 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "માટવા / કુરેશી (મુસ્લિમ)"
     },
     {
       "id": "me_meta",
       "name": "Me / Meta",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "મે / મેતા"
     },
     {
       "id": "mena_bhil",
       "name": "Mena (Bhil)",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "મેના (ભીલ)"
     },
     {
       "id": "mer",
       "name": "Mer",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2622,12 +2631,12 @@
         "Jamnagar"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "મેર"
     },
     {
       "id": "miyana_muslim",
       "name": "Miyana (Muslim)",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Miana"
@@ -2636,24 +2645,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "મિયાણા (મુસ્લિમ)"
     },
     {
       "id": "miyana_hindu",
       "name": "Miyana (Hindu)",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "મિયાણા (હિંદુ)"
     },
     {
       "id": "mochi_sebc",
       "name": "Mochi",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Jansali",
@@ -2671,12 +2680,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "મોચી"
     },
     {
       "id": "nat",
       "name": "Nat",
-      "name_gu": "ન઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Bajania",
@@ -2687,36 +2696,36 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "નટ"
     },
     {
       "id": "od",
       "name": "Od",
-      "name_gu": "ઓ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ઓડ"
     },
     {
       "id": "padmashali",
       "name": "Padmashali-Patushali",
-      "name_gu": "પ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "પદ્મશાળી-પટુશાળી"
     },
     {
       "id": "pinjara",
       "name": "Pinjara (Muslim)",
-      "name_gu": "પ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Ganchi-Pinjara",
@@ -2726,24 +2735,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "પીંજારા (મુસ્લિમ)"
     },
     {
       "id": "mansari_sebc",
       "name": "Mansari (Muslim)",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "માનસરી (મુસ્લિમ)"
     },
     {
       "id": "rabari",
       "name": "Rabari",
-      "name_gu": "ર઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Bhopa",
@@ -2759,12 +2768,12 @@
         "North Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "રબારી"
     },
     {
       "id": "charalia",
       "name": "Charalia / Charmta",
-      "name_gu": "ચ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Charmta",
@@ -2778,24 +2787,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ચારલિયા / ચરમટા"
     },
     {
       "id": "rathodia",
       "name": "Rathodia",
-      "name_gu": "ર઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "રાઠોડિયા"
     },
     {
       "id": "raval",
       "name": "Raval / Jati / Ravalyogi",
-      "name_gu": "ર઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Jati",
@@ -2806,12 +2815,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "રાવળ / જતિ / રાવળયોગી"
     },
     {
       "id": "padat",
       "name": "Padat / Ravar / Rawalia",
-      "name_gu": "પ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Ravar",
@@ -2821,12 +2830,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "પદાટ / રાવર / રાવળિયા"
     },
     {
       "id": "salat",
       "name": "Salat",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "excluding Sompura Salat",
@@ -2836,60 +2845,60 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સલાટ"
     },
     {
       "id": "sandhi_muslim",
       "name": "Sandhi (Muslim)",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સંધી (મુસ્લિમ)"
     },
     {
       "id": "sandhi_hindu",
       "name": "Sandhi (Hindu)",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સંધી (હિંદુ)"
     },
     {
       "id": "sarania",
       "name": "Sarania",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સરાણિયા"
     },
     {
       "id": "sargara",
       "name": "Sargara",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સરગરા"
     },
     {
       "id": "shrawan",
       "name": "Shrawan / Sarwan",
-      "name_gu": "શ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Sarwan"
@@ -2898,24 +2907,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "શ્રાવણ / સરવણ"
     },
     {
       "id": "shikligar",
       "name": "Shikligar",
-      "name_gu": "શ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "શીકલીગર"
     },
     {
       "id": "siddi_sebc",
       "name": "Siddi",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Habshi"
@@ -2925,12 +2934,12 @@
         "Junagadh"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સીદી"
     },
     {
       "id": "sipai_sebc",
       "name": "Sipai / Patni Jamat / Turk Jamat (Muslim)",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Patni Jamat",
@@ -2940,12 +2949,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સિપાઈ / પટણી જમાત / તુર્ક જમાત (મુસ્લિમ)"
     },
     {
       "id": "talpada_koli",
       "name": "Talpada Koli / Tarbada Koli",
-      "name_gu": "ત઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Tarbada Koli"
@@ -2955,24 +2964,24 @@
         "South Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "તળપદા કોળી / તરબદા કોળી"
     },
     {
       "id": "tankar",
       "name": "Tankar",
-      "name_gu": "ત઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ટાંકર"
     },
     {
       "id": "targala",
       "name": "Targala / Bhavaiya / Nayak / Bhojak",
-      "name_gu": "ત઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Bhavaiya",
@@ -2983,12 +2992,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "તરગાળા / ભવાયા / નાયક / ભોજક"
     },
     {
       "id": "thakor",
       "name": "Thakor",
-      "name_gu": "ઠ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Thakarda",
@@ -3010,31 +3019,31 @@
         {
           "id": "palanwadia",
           "name": "Palanwadia",
-          "name_gu": "પ઼ઁ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "પાલનવાડિયા"
         }
       ],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ઠાકોર"
     },
     {
       "id": "theba_sebc",
       "name": "Theba (Muslim)",
-      "name_gu": "ઠ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "થેબા (મુસ્લિમ)"
     },
     {
       "id": "vadi",
       "name": "Vadi",
-      "name_gu": "વ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3044,31 +3053,31 @@
         {
           "id": "jogi_vadi",
           "name": "Jogi Vadi",
-          "name_gu": "જ઼ઁ",
           "also_known_as": [],
           "regions": [
             "Gujarat"
-          ]
+          ],
+          "name_gu": "જોગી વાદી"
         }
       ],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "વાદી"
     },
     {
       "id": "vahivancha_charan",
       "name": "Vahivancha Charan-Gadhvi of Harijan Vankar and Chamar",
-      "name_gu": "વ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "વહીવંચા ચારણ-ગઢવી (હરિજન વણકર અને ચમાર)"
     },
     {
       "id": "valand",
       "name": "Valand / Nayi / Barbar / Hajam / Khalipha",
-      "name_gu": "વ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Nayi",
@@ -3080,36 +3089,36 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "વાળંદ / નાયી / બાર્બર / હજામ / ખલીફા"
     },
     {
       "id": "vale",
       "name": "Vale (Hindu)",
-      "name_gu": "વ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "વાલે (હિંદુ)"
     },
     {
       "id": "vankar_sadhu",
       "name": "Vankar-Sadhu",
-      "name_gu": "વ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "વણકર-સાધુ"
     },
     {
       "id": "vansfoda",
       "name": "Vansfoda / Vansfodia / Vanza",
-      "name_gu": "વ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Vansfodia",
@@ -3122,19 +3131,19 @@
         {
           "id": "vanza_saurashtra",
           "name": "Vanza (Saurashtra)",
-          "name_gu": "વ઼ઁ",
           "also_known_as": [],
           "regions": [
             "Saurashtra"
-          ]
+          ],
+          "name_gu": "વંઝા (સૌરાષ્ટ્ર)"
         }
       ],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "વાંસફોડા / વાંસફોડિયા / વંઝા"
     },
     {
       "id": "vanzara",
       "name": "Vanzara",
-      "name_gu": "વ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Shinagwala",
@@ -3151,12 +3160,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "વણઝારા"
     },
     {
       "id": "waghari",
       "name": "Waghari",
-      "name_gu": "વ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Dataniya Waghari",
@@ -3176,12 +3185,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "વાઘરી"
     },
     {
       "id": "wagher",
       "name": "Wagher",
-      "name_gu": "વ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Hindu and Muslim"
@@ -3190,72 +3199,72 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "વાઘેર"
     },
     {
       "id": "wandhara",
       "name": "Wandhara",
-      "name_gu": "વ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "વાંઢારા"
     },
     {
       "id": "arab_sebc",
       "name": "Arab (Muslim)",
-      "name_gu": "અ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "અરબ (મુસ્લિમ)"
     },
     {
       "id": "bhand_sebc",
       "name": "Bhand",
-      "name_gu": "ભ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ભાંડ"
     },
     {
       "id": "burud",
       "name": "Burud",
-      "name_gu": "બ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "બુરુડ"
     },
     {
       "id": "chakrawadya_dasar",
       "name": "Chakrawadya Dasar",
-      "name_gu": "ચ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ચક્રવાદ્ય દાસર"
     },
     {
       "id": "chaudhary_sebc",
       "name": "Chaudhary / Hindu Anjana",
-      "name_gu": "ચ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Anjana Patel",
@@ -3273,132 +3282,132 @@
         "Sabarkantha"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ચૌધરી / હિંદુ અંજના"
     },
     {
       "id": "chamtha",
       "name": "Chamtha",
-      "name_gu": "ચ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ચમથા"
     },
     {
       "id": "dakaleru",
       "name": "Dakaleru",
-      "name_gu": "ડ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ડાકલેરુ"
     },
     {
       "id": "depala",
       "name": "Depala",
-      "name_gu": "ડ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "દેપાળા"
     },
     {
       "id": "ghantia",
       "name": "Ghantia",
-      "name_gu": "ઘ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ઘંટિયા"
     },
     {
       "id": "ghancha",
       "name": "Ghancha",
-      "name_gu": "ઘ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ઘાંચા"
     },
     {
       "id": "galkadra",
       "name": "Galkadra",
-      "name_gu": "ગ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ગલકાદ્રા"
     },
     {
       "id": "hati",
       "name": "Hati",
-      "name_gu": "હ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "હાટી"
     },
     {
       "id": "jachak",
       "name": "Jachak",
-      "name_gu": "જ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "જાચક"
     },
     {
       "id": "kalhodhia",
       "name": "Kalhodhia",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કલહોડિયા"
     },
     {
       "id": "kotwal_sebc",
       "name": "Kotwal",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કોટવાળ"
     },
     {
       "id": "kumbhar",
       "name": "Kumbhar / Prajapati",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Prajapati",
@@ -3420,24 +3429,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કુંભાર / પ્રજાપતિ"
     },
     {
       "id": "kharak",
       "name": "Kharak",
-      "name_gu": "ખ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ખારક"
     },
     {
       "id": "khavas",
       "name": "Khavas / Sorathiya Rajput",
-      "name_gu": "ખ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Sorathiya Rajput"
@@ -3446,12 +3455,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ખવાસ / સોરઠિયા રાજપૂત"
     },
     {
       "id": "karadiya_rajput",
       "name": "Karadiya Rajput / Nadoda",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Karadiya-Nadoda",
@@ -3465,24 +3474,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કારડિયા રાજપૂત / નાડોદા"
     },
     {
       "id": "khasiya",
       "name": "Khasiya",
-      "name_gu": "ખ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ખસિયા"
     },
     {
       "id": "suthar",
       "name": "Suthar / Mistri",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Mistri",
@@ -3499,36 +3508,36 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સુથાર / મિસ્ત્રી"
     },
     {
       "id": "munda",
       "name": "Munda",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "મુંડા"
     },
     {
       "id": "madhaviya",
       "name": "Madhaviya",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "માધવિયા"
     },
     {
       "id": "mali",
       "name": "Mali",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Mali Rami",
@@ -3544,72 +3553,72 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "માળી"
     },
     {
       "id": "maiya",
       "name": "Maiya / Mahiya",
-      "name_gu": "મ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "માઈયા / મહિયા"
     },
     {
       "id": "palwadia",
       "name": "Palwadia",
-      "name_gu": "પ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "પાલવડિયા"
     },
     {
       "id": "padhariya",
       "name": "Padhariya",
-      "name_gu": "પ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "પઢારિયા"
     },
     {
       "id": "pakhali",
       "name": "Pakhali",
-      "name_gu": "પ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "પખાલી"
     },
     {
       "id": "sangheda",
       "name": "Sangheda",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સંઘેડા"
     },
     {
       "id": "shingadiya",
       "name": "Shingadiya / Shingdav",
-      "name_gu": "શ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Shingdav"
@@ -3618,24 +3627,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "શિંગાડિયા / શિંગડાવ"
     },
     {
       "id": "sochi",
       "name": "Sochi",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સોચી"
     },
     {
       "id": "sumra_sebc",
       "name": "Sumra (Muslim)",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3643,24 +3652,24 @@
         "Saurashtra"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સુમરા (મુસ્લિમ)"
     },
     {
       "id": "sagar",
       "name": "Sagar",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સાગર"
     },
     {
       "id": "sathwara",
       "name": "Sathwara / Satvara / Dalwadi / Kadiya",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Satvara",
@@ -3673,60 +3682,60 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સથવારા / સાતવારા / દલવાડી / કડિયા"
     },
     {
       "id": "thakur_non_rajput",
       "name": "Thakur (Non Rajput)",
-      "name_gu": "ઠ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ઠાકુર (બિન રાજપૂત)"
     },
     {
       "id": "timali",
       "name": "Timali",
-      "name_gu": "ત઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ટિમાલી"
     },
     {
       "id": "tarak_sebc",
       "name": "Tarak (Muslim)",
-      "name_gu": "ત઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "તારક (મુસ્લિમ)"
     },
     {
       "id": "vajir",
       "name": "Vajir",
-      "name_gu": "વ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "વજીર"
     },
     {
       "id": "kathi",
       "name": "Kathi",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3734,12 +3743,12 @@
         "Kutch"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કાઠી"
     },
     {
       "id": "lakhara",
       "name": "Lakhara / Lakhavara / Lakshakar",
-      "name_gu": "લ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Lakhavara",
@@ -3749,228 +3758,228 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "લખારા / લખાવરા / લક્ષકાર"
     },
     {
       "id": "kalal_muslim",
       "name": "Kalal (Muslim)",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કલાલ (મુસ્લિમ)"
     },
     {
       "id": "jagri",
       "name": "Jagri",
-      "name_gu": "જ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "જાગરી"
     },
     {
       "id": "jogi",
       "name": "Jogi",
-      "name_gu": "જ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "જોગી"
     },
     {
       "id": "bahvaiya_sebc",
       "name": "Bahvaiya (Muslim)",
-      "name_gu": "બ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "બહવૈયા (મુસ્લિમ)"
     },
     {
       "id": "nizama_sebc",
       "name": "Nizama (Hindu)",
-      "name_gu": "ન઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "નિઝામા (હિંદુ)"
     },
     {
       "id": "gadriya",
       "name": "Gadriya",
-      "name_gu": "ગ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ગાડરિયા"
     },
     {
       "id": "kamaliya_pujara",
       "name": "Kamaliya-Pujara",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કમળિયા-પૂજારા"
     },
     {
       "id": "gari",
       "name": "Gari",
-      "name_gu": "ગ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ગારી"
     },
     {
       "id": "sorthi",
       "name": "Sorthi",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સોરઠી"
     },
     {
       "id": "kamli",
       "name": "Kamli",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કામળી"
     },
     {
       "id": "tamboli",
       "name": "Tamboli",
-      "name_gu": "ત઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "તંબોળી"
     },
     {
       "id": "garvi",
       "name": "Garvi",
-      "name_gu": "ગ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ગરવી"
     },
     {
       "id": "gurav",
       "name": "Gurav",
-      "name_gu": "ગ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ગુરવ"
     },
     {
       "id": "kalal_hindu",
       "name": "Kalal (Hindu)",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કલાલ (હિંદુ)"
     },
     {
       "id": "sanghar",
       "name": "Sanghar (Hindu)",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સંઘાર (હિંદુ)"
     },
     {
       "id": "nagarchi",
       "name": "Nagarchi",
-      "name_gu": "ન઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "નગારચી"
     },
     {
       "id": "kayasth_sebc",
       "name": "Kayasth (Surveyed by State Commission)",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કાયસ્થ (સર્વેક્ષિત દ્વારા રાજ્ય પંચ)"
     },
     {
       "id": "gandharv",
       "name": "Gandharv (Hindu)",
-      "name_gu": "ગ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ગંધર્વ (હિંદુ)"
     },
     {
       "id": "darji",
       "name": "Darji",
-      "name_gu": "ડ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Tailor",
@@ -3980,24 +3989,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "દરજી"
     },
     {
       "id": "bhandari",
       "name": "Bhandari",
-      "name_gu": "ભ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ભંડારી"
     },
     {
       "id": "kathi_rajgor",
       "name": "Kathi Rajgor / Ahir Gor / Parajiya Rajgor",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Parajiya Rajgor",
@@ -4007,36 +4016,36 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કાઠી રાજગોર / આહિર ગોર / પરજિયા રાજગોર"
     },
     {
       "id": "kuruhin_shetty",
       "name": "Kuruhin Shetty",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કુરુહિન શેટ્ટી"
     },
     {
       "id": "hajuri_rajput",
       "name": "Hajuri (Rajput)",
-      "name_gu": "હ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "હજૂરી (રાજપૂત)"
     },
     {
       "id": "koli_rajput",
       "name": "Koli Rajput",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4045,12 +4054,12 @@
         "Mehsana"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કોળી રાજપૂત"
     },
     {
       "id": "prajapati",
       "name": "Prajapati",
-      "name_gu": "પ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Kumhar",
@@ -4061,12 +4070,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "પ્રજાપતિ"
     },
     {
       "id": "soni",
       "name": "Soni",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Goldsmith",
@@ -4076,12 +4085,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સોની"
     },
     {
       "id": "luhar",
       "name": "Luhar",
-      "name_gu": "લ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Lohar",
@@ -4091,24 +4100,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "લુહાર"
     },
     {
       "id": "panchal",
       "name": "Panchal",
-      "name_gu": "પ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "પંચાલ"
     },
     {
       "id": "devipujak",
       "name": "Devipujak",
-      "name_gu": "ડ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Waghari sub-group"
@@ -4118,12 +4127,12 @@
         "Vadodara"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "દેવીપૂજક"
     },
     {
       "id": "ghanchi_hindu",
       "name": "Ghanchi (Hindu)",
-      "name_gu": "ઘ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Teli",
@@ -4133,12 +4142,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ઘાંચી (હિંદુ)"
     },
     {
       "id": "kachhia",
       "name": "Kachhia / Kachhi",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Kachhi",
@@ -4150,60 +4159,60 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કાછિયા / કાછી"
     },
     {
       "id": "koshti",
       "name": "Koshti",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "કોષ્ટી"
     },
     {
       "id": "swakul_sali",
       "name": "Swakul Sali / Sali",
-      "name_gu": "સ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "સ્વકુળ સાળી / સાળી"
     },
     {
       "id": "bhadabhuja",
       "name": "Bhadabhuja",
-      "name_gu": "ભ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ભાડભુંજા"
     },
     {
       "id": "chhipa",
       "name": "Chhipa",
-      "name_gu": "છ઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "છીપા"
     },
     {
       "id": "hajam",
       "name": "Hajam / Nai",
-      "name_gu": "હ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Barber",
@@ -4214,12 +4223,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "હજામ / નાઈ"
     },
     {
       "id": "bavcha_sebc",
       "name": "Bavcha (now ST)",
-      "name_gu": "બ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Now reclassified as ST"
@@ -4228,12 +4237,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "બાવચા (હવે ST)"
     },
     {
       "id": "bhil_sebc",
       "name": "Bhil (now ST)",
-      "name_gu": "ભ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Now reclassified as ST - kept for historical reference"
@@ -4242,12 +4251,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ભીલ (હવે ST)"
     },
     {
       "id": "padhara_sebc",
       "name": "Padha (now ST)",
-      "name_gu": "પ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Now reclassified as ST"
@@ -4256,12 +4265,12 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "પઢા (હવે ST)"
     },
     {
       "id": "gavli",
       "name": "Gavli",
-      "name_gu": "ગ઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Dhangar",
@@ -4271,24 +4280,24 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ગવળી"
     },
     {
       "id": "kshatriya_koli",
       "name": "Kshatriya Koli",
-      "name_gu": "ક઼ઁ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "ક્ષત્રિય કોળી"
     },
     {
       "id": "rathwa_koli",
       "name": "Rathwa Koli",
-      "name_gu": "ર઼ઁ",
       "category": "OBC",
       "also_known_as": [
         "Rathva",
@@ -4298,34 +4307,34 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_gu": "રાઠવા કોળી"
     },
     {
       "id": "ager_sc",
       "name": "Ager",
-      "name_gu": "અ઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "અગર"
     },
     {
       "id": "bakad_bant",
       "name": "Bakad / Bunt",
-      "name_gu": "બ઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "બકડ / બંટ"
     },
     {
       "id": "bawa_dedh",
       "name": "Bawa-Dedh / Dhedh-Sadhu",
-      "name_gu": "બ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Dedh-Sadhu",
@@ -4336,12 +4345,12 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "બાવા-ડેડ / ઢેઢ-સાધુ"
     },
     {
       "id": "bhambi",
       "name": "Bhambi / Chamar / Rohit",
-      "name_gu": "ભ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Bhambhi",
@@ -4369,12 +4378,12 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ભાંબી / ચમાર / રોહિત"
     },
     {
       "id": "chuhra_valmiki",
       "name": "Chuhra / Valmiki",
-      "name_gu": "ચ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Valmiki",
@@ -4391,12 +4400,12 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ચૂહડા / વાલ્મીકિ"
     },
     {
       "id": "chalvadi",
       "name": "Chalvadi / Channayya",
-      "name_gu": "ચ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Channayya"
@@ -4404,12 +4413,12 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ચલવાડી / ચન્નૈયા"
     },
     {
       "id": "holeya",
       "name": "Holeya / Chenna Dasar",
-      "name_gu": "હ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Chenna Dasar",
@@ -4419,24 +4428,24 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "હોલેયા / ચેન્ના દાસર"
     },
     {
       "id": "dangashia_sc",
       "name": "Dangashia",
-      "name_gu": "ડ઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Dang",
         "South Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ડાંગાશિયા"
     },
     {
       "id": "dhor",
       "name": "Dhor / Kankayya",
-      "name_gu": "ઘ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Kankayya"
@@ -4444,23 +4453,23 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ઢોર / કંકૈયા"
     },
     {
       "id": "garmatang",
       "name": "Garmatang",
-      "name_gu": "ગ઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ગરમાતંગ"
     },
     {
       "id": "garoda",
       "name": "Garoda / Garo",
-      "name_gu": "ગ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Garo",
@@ -4470,23 +4479,23 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ગારોડા / ગારો"
     },
     {
       "id": "halleer",
       "name": "Halleer",
-      "name_gu": "હ઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "હલ્લીર"
     },
     {
       "id": "halsar",
       "name": "Halsar / Haslar",
-      "name_gu": "હ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Haslar",
@@ -4496,12 +4505,12 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "હળસર / હસ્લર"
     },
     {
       "id": "holar",
       "name": "Holar / Valhar",
-      "name_gu": "હ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Valhar"
@@ -4509,23 +4518,23 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "હોલાર / વાલ્હાર"
     },
     {
       "id": "lingader",
       "name": "Lingader",
-      "name_gu": "લ઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "લિંગાદર"
     },
     {
       "id": "mahyavanshi",
       "name": "Mahyavanshi / Dhedh / Maru Vankar",
-      "name_gu": "મ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Dhed",
@@ -4537,12 +4546,12 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "માહ્યાવંશી / ઢેઢ / મારૂ વણકર"
     },
     {
       "id": "mang",
       "name": "Mang / Matang",
-      "name_gu": "મ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Matang",
@@ -4552,23 +4561,23 @@
         "South Gujarat",
         "Vadodara"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "માંગ / માતંગ"
     },
     {
       "id": "mang_garudi",
       "name": "Mang-Garudi",
-      "name_gu": "મ઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "માંગ-ગારુડી"
     },
     {
       "id": "meghwal",
       "name": "Meghwal / Meghvanshi",
-      "name_gu": "મ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Meghawal",
@@ -4584,45 +4593,45 @@
         "North Gujarat",
         "Banaskantha"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "મેઘવાળ / મેઘવંશી"
     },
     {
       "id": "mukri",
       "name": "Mukri",
-      "name_gu": "મ઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "મુકરી"
     },
     {
       "id": "nadia_hadi",
       "name": "Nadia / Hadi",
-      "name_gu": "ન઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "નાડિયા / હાડી"
     },
     {
       "id": "pasi_sc",
       "name": "Pasi",
-      "name_gu": "પ઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "પાસી"
     },
     {
       "id": "senva",
       "name": "Shenva / Chenva / Senva",
-      "name_gu": "સ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Chenva",
@@ -4635,34 +4644,34 @@
         "Saurashtra",
         "Kutch"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "શેણવા / ચેણવા / સેણવા"
     },
     {
       "id": "shemalia",
       "name": "Shemalia",
-      "name_gu": "શ઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "શેમલિયા"
     },
     {
       "id": "thori_sc",
       "name": "Thori",
-      "name_gu": "ઠ઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "થોરી"
     },
     {
       "id": "tirgar",
       "name": "Tirgar / Tirbanda",
-      "name_gu": "ત઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Tirbanda"
@@ -4670,34 +4679,34 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "તીરગર / તીરબંદા"
     },
     {
       "id": "turi",
       "name": "Turi",
-      "name_gu": "ત઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "તૂરી"
     },
     {
       "id": "turi_barot",
       "name": "Turi Barot / Dedh Barot",
-      "name_gu": "ત઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "તૂરી બારોટ / ડેડ બારોટ"
     },
     {
       "id": "balai",
       "name": "Balai / Balayi",
-      "name_gu": "બ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Balayi",
@@ -4707,12 +4716,12 @@
         "Gujarat",
         "Rajasthan border"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "બલાઈ / બલાયી"
     },
     {
       "id": "bhangi_mehtar",
       "name": "Bhangi / Mehtar",
-      "name_gu": "ભ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Mehtar"
@@ -4720,12 +4729,12 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ભંગી / મેહતર"
     },
     {
       "id": "chak_chikwa",
       "name": "Chak / Chikwa / Chikvi",
-      "name_gu": "ચ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Chikwa",
@@ -4734,34 +4743,34 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ચાક / ચીકવા / ચીકવી"
     },
     {
       "id": "koli_kori_sc",
       "name": "Koli / Kori (SC)",
-      "name_gu": "ક઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "કોળી / કોરી (SC)"
     },
     {
       "id": "kotwal_sc",
       "name": "Kotwal (SC)",
-      "name_gu": "ક઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "કોટવાળ (SC)"
     },
     {
       "id": "mahar",
       "name": "Mahar",
-      "name_gu": "મ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Taral",
@@ -4770,23 +4779,23 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "મહાર"
     },
     {
       "id": "parmar_sc",
       "name": "Parmar (SC)",
-      "name_gu": "પ઼ઁ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "પરમાર (SC)"
     },
     {
       "id": "vankar",
       "name": "Vankar",
-      "name_gu": "વ઼ઁ",
       "category": "SC",
       "also_known_as": [
         "Vanakar",
@@ -4795,24 +4804,24 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "વણકર"
     },
     {
       "id": "barda_st",
       "name": "Barda",
-      "name_gu": "બ઼ઁ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Saurashtra",
         "Gir Somnath"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "બરડા"
     },
     {
       "id": "bavacha_st",
       "name": "Bavacha / Bamcha",
-      "name_gu": "બ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Bamcha"
@@ -4820,12 +4829,12 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "બાવચા / બામચા"
     },
     {
       "id": "bharwad_st",
       "name": "Bharwad (Forest - Alech/Barda/Gir)",
-      "name_gu": "ભ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Forest Nesses only"
@@ -4834,12 +4843,12 @@
         "Saurashtra",
         "Gir"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ભરવાડ (જંગલ - અલેચ/બરડા/ગીર)"
     },
     {
       "id": "bhil_st",
       "name": "Bhil",
-      "name_gu": "ભ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Bhil Garasia",
@@ -4867,7 +4876,6 @@
         {
           "id": "bhilala_st",
           "name": "Bhilala",
-          "name_gu": "ભ઼ઁ",
           "also_known_as": [
             "Barela",
             "Patelia"
@@ -4875,12 +4883,12 @@
           "regions": [
             "East Gujarat",
             "Chhota Udaipur"
-          ]
+          ],
+          "name_gu": "ભીલાલા"
         },
         {
           "id": "tadvi_st",
           "name": "Tadvi / Bawra / Vasave",
-          "name_gu": "ત઼ઁ",
           "also_known_as": [
             "Bawra",
             "Vasave"
@@ -4889,46 +4897,47 @@
             "South Gujarat",
             "Bharuch",
             "Narmada"
-          ]
+          ],
+          "name_gu": "તડવી / બાવરા / વસાવે"
         },
         {
           "id": "dungri_bhil_st",
           "name": "Dungri Bhil",
-          "name_gu": "ઘ઼ઁ",
           "also_known_as": [],
           "regions": [
             "North Gujarat",
             "Sabarkantha",
             "Banaskantha"
-          ]
+          ],
+          "name_gu": "ડુંગરી ભીલ"
         },
         {
           "id": "dungri_garasia_st",
           "name": "Dungri Garasia",
-          "name_gu": "ઘ઼ઁ",
           "also_known_as": [],
           "regions": [
             "North Gujarat",
             "Sabarkantha"
-          ]
+          ],
+          "name_gu": "ડુંગરી ગરાસિયા"
         },
         {
           "id": "mewasi_bhil_st",
           "name": "Mewasi Bhil",
-          "name_gu": "મ઼ઁ",
           "also_known_as": [],
           "regions": [
             "North Gujarat",
             "Sabarkantha",
             "Banaskantha"
-          ]
+          ],
+          "name_gu": "મેવાસી ભીલ"
         }
-      ]
+      ],
+      "name_gu": "ભીલ"
     },
     {
       "id": "charan_st",
       "name": "Charan (Forest - Alech/Barada/Gir)",
-      "name_gu": "ચ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Forest Nesses only"
@@ -4937,36 +4946,36 @@
         "Saurashtra",
         "Gir"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ચારણ (જંગલ - અલેચ/બરડા/ગીર)"
     },
     {
       "id": "chaudhri_st",
       "name": "Chaudhri (Surat/Valsad)",
-      "name_gu": "ચ઼ઁ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Surat",
         "Valsad"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ચૌધરી (સુરત/વલસાડ)"
     },
     {
       "id": "chodhara_st",
       "name": "Chodhara",
-      "name_gu": "ચ઼ઁ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "South Gujarat",
         "Tapi"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ચોધરા"
     },
     {
       "id": "dhanka_st",
       "name": "Dhanka / Tadvi / Tetaria / Valvi",
-      "name_gu": "ઘ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Tadvi",
@@ -4978,12 +4987,12 @@
         "Bharuch",
         "Narmada"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ધાનકા / તડવી / તેતરિયા / વળવી"
     },
     {
       "id": "dhodia_st",
       "name": "Dhodia",
-      "name_gu": "ઘ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Dhodi"
@@ -4994,12 +5003,12 @@
         "Valsad",
         "Surat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ધોડિયા"
     },
     {
       "id": "dubla_st",
       "name": "Dubla / Talavia / Halpati",
-      "name_gu": "ઘ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Talavia",
@@ -5011,12 +5020,12 @@
         "Valsad",
         "Surat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ડુબલા / તલાવિયા / હળપતિ"
     },
     {
       "id": "gamit_st",
       "name": "Gamit / Gamta / Gavit / Mavchi / Padvi / Valvi",
-      "name_gu": "ગ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Gamta",
@@ -5031,23 +5040,23 @@
         "Surat",
         "Navsari"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ગામિત / ગામતા / ગાવિત / માવચી / પાડવી / વળવી"
     },
     {
       "id": "gond_st",
       "name": "Gond / Rajgond",
-      "name_gu": "ગ઼ઁ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "ગોંડ / રાજગોંડ"
     },
     {
       "id": "kathodi_st",
       "name": "Kathodi / Katkari",
-      "name_gu": "ક઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Katkari",
@@ -5059,12 +5068,12 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "કાથોડી / કાતકરી"
     },
     {
       "id": "kokna_st",
       "name": "Kokna / Kokni / Kukna",
-      "name_gu": "ક઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Kokni",
@@ -5075,12 +5084,12 @@
         "Valsad",
         "Navsari"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "કોકણા / કોકણી / કુકણા"
     },
     {
       "id": "koli_dhor_st",
       "name": "Koli Dhor / Rathva Koli / Tokre Koli",
-      "name_gu": "ક઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Rathva Koli",
@@ -5092,23 +5101,23 @@
         "East Gujarat",
         "Chhota Udaipur"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "કોળી ઢોર / રાઠવા કોળી / ટોકરે કોળી"
     },
     {
       "id": "kunbi_dangs",
       "name": "Kunbi (Dang District)",
-      "name_gu": "ક઼ઁ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Dang"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "કુણબી (ડાંગ જિલ્લો)"
     },
     {
       "id": "naikda_st",
       "name": "Naikda / Nayaka",
-      "name_gu": "ન઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Cholivala Nayaka",
@@ -5121,23 +5130,23 @@
         "Panchmahal",
         "Dahod"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "નાયકડા / નાયકા"
     },
     {
       "id": "padhar_st",
       "name": "Padhar",
-      "name_gu": "પ઼ઁ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "પાધર"
     },
     {
       "id": "pardhi_st",
       "name": "Pardhi / Advichincher / Phanse Pardhi",
-      "name_gu": "પ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Advichincher",
@@ -5146,12 +5155,12 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "પારધી / આદિવિચિંચર / ફાંસે પારધી"
     },
     {
       "id": "patelia_st",
       "name": "Patelia",
-      "name_gu": "પ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Barela",
@@ -5160,23 +5169,23 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "પટેલિયા"
     },
     {
       "id": "pomla_st",
       "name": "Pomla",
-      "name_gu": "પ઼ઁ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "પોમલા"
     },
     {
       "id": "rathawa_st",
       "name": "Rathawa / Rathva",
-      "name_gu": "ર઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Rathva"
@@ -5186,12 +5195,12 @@
         "Chhota Udaipur",
         "Vadodara"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "રાઠવા / રાઠવા"
     },
     {
       "id": "siddi_st",
       "name": "Siddi / Siddi-Badshan",
-      "name_gu": "સ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Siddi-Badshan",
@@ -5202,12 +5211,12 @@
         "Junagadh",
         "Gir Somnath"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "સીદી / સીદી-બાદશાન"
     },
     {
       "id": "varli_st",
       "name": "Varli / Warli",
-      "name_gu": "વ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Warli"
@@ -5217,12 +5226,12 @@
         "Valsad",
         "Navsari"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "વારલી / વારલી"
     },
     {
       "id": "vitola_st",
       "name": "Vitola / Kotwalia / Barodia",
-      "name_gu": "વ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Kotwalia",
@@ -5231,24 +5240,24 @@
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "વિટોલા / કોટવાળિયા / બારોડિયા"
     },
     {
       "id": "padvi_st",
       "name": "Padvi",
-      "name_gu": "પ઼ઁ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "South Gujarat",
         "Bharuch"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "પાડવી"
     },
     {
       "id": "vasava_st",
       "name": "Vasava",
-      "name_gu": "વ઼ઁ",
       "category": "ST",
       "also_known_as": [
         "Vasawa",
@@ -5260,467 +5269,467 @@
         "Narmada",
         "Tapi"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "વસાવા"
     },
     {
       "id": "bavcha_st",
       "name": "Bavcha",
-      "name_gu": "બ઼ઁ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_gu": "બાવચા"
     },
     {
       "id": "bafan_dt",
       "name": "Bafan (Muslim) - DT",
-      "name_gu": "Bafan (Muslim) - DT",
       "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "DT"
+      "state_category": "DT",
+      "name_gu": "બાફણ (મુસ્લિમ) - DT"
     },
     {
       "id": "chhara_dt",
       "name": "Chhara - DT",
-      "name_gu": "Chhara - DT",
       "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "DT"
+      "state_category": "DT",
+      "name_gu": "છારા - DT"
     },
     {
       "id": "chuvalia_koli_dt",
       "name": "Chuvalia Koli - DT",
-      "name_gu": "Chuvalia Koli - DT",
       "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "DT"
+      "state_category": "DT",
+      "name_gu": "ચુંવાળિયા કોળી - DT"
     },
     {
       "id": "dafer_dt",
       "name": "Dafer - DT",
-      "name_gu": "Dafer - DT",
       "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "DT"
+      "state_category": "DT",
+      "name_gu": "દફેર - DT"
     },
     {
       "id": "hingora_dt",
       "name": "Hingora - DT",
-      "name_gu": "Hingora - DT",
       "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "DT"
+      "state_category": "DT",
+      "name_gu": "હિંગોરા - DT"
     },
     {
       "id": "koli_kutch_dt",
       "name": "Koli (Kutch Rapar/Bhachau) - DT",
-      "name_gu": "Koli (Kutch Rapar/Bhachau) - DT",
       "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "DT"
+      "state_category": "DT",
+      "name_gu": "કોળી (કચ્છ રાપર/ભચાઉ) - DT"
     },
     {
       "id": "me_dt",
       "name": "Me - DT",
-      "name_gu": "Me - DT",
       "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "DT"
+      "state_category": "DT",
+      "name_gu": "મે - DT"
     },
     {
       "id": "miyana_dt",
       "name": "Miyana - DT",
-      "name_gu": "Miyana - DT",
       "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "DT"
+      "state_category": "DT",
+      "name_gu": "મિયાણા - DT"
     },
     {
       "id": "sandhi_dt",
       "name": "Sandhi - DT",
-      "name_gu": "Sandhi - DT",
       "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "DT"
+      "state_category": "DT",
+      "name_gu": "સંધી - DT"
     },
     {
       "id": "theba_dt",
       "name": "Theba - DT",
-      "name_gu": "Theba - DT",
       "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "DT"
+      "state_category": "DT",
+      "name_gu": "થેબા - DT"
     },
     {
       "id": "vaghari_dt",
       "name": "Vaghari - DT",
-      "name_gu": "Vaghari - DT",
       "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "DT"
+      "state_category": "DT",
+      "name_gu": "વાઘરી - DT"
     },
     {
       "id": "bajania_nt",
       "name": "Bajania - NT",
-      "name_gu": "Bajania - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "બજાણિયા - NT"
     },
     {
       "id": "bawa_vairagi_nt",
       "name": "Bawa-Vairagi - NT",
-      "name_gu": "Bawa-Vairagi - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "બાવા-વૈરાગી - NT"
     },
     {
       "id": "bhand_nt",
       "name": "Bhand - NT",
-      "name_gu": "Bhand - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "ભાંડ - NT"
     },
     {
       "id": "bhavaiya_nt",
       "name": "Bhavaiya - NT",
-      "name_gu": "Bhavaiya - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "ભવાયા - NT"
     },
     {
       "id": "bhopa_nt",
       "name": "Bhopa - NT",
-      "name_gu": "Bhopa - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "ભોપા - NT"
     },
     {
       "id": "chamtha_nt",
       "name": "Chamtha - NT",
-      "name_gu": "Chamtha - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "ચમથા - NT"
     },
     {
       "id": "charan_gadhvi_nt",
       "name": "Charan-Gadhvi (Vadodara) - NT",
-      "name_gu": "Charan-Gadhvi (Vadodara) - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "ચારણ-ગઢવી (વડોદરા) - NT"
     },
     {
       "id": "gadlia_nt",
       "name": "Gadlia - NT",
-      "name_gu": "Gadlia - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "ગાડલિયા - NT"
     },
     {
       "id": "garo_nt",
       "name": "Garo - NT",
-      "name_gu": "Garo - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "ગારો - NT"
     },
     {
       "id": "garudi_nt",
       "name": "Garudi - NT",
-      "name_gu": "Garudi - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "ગારુડી - NT"
     },
     {
       "id": "ghantia_nt",
       "name": "Ghantia - NT",
-      "name_gu": "Ghantia - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "ઘંટિયા - NT"
     },
     {
       "id": "jogi_nt",
       "name": "Jogi - NT",
-      "name_gu": "Jogi - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "જોગી - NT"
     },
     {
       "id": "kangsia_nt",
       "name": "Kangsia - NT",
-      "name_gu": "Kangsia - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "કાંગસિયા - NT"
     },
     {
       "id": "kathodi_nt",
       "name": "Kathodi - NT",
-      "name_gu": "Kathodi - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "કાથોડી - NT"
     },
     {
       "id": "kotwalia_nt",
       "name": "Kotwalia - NT",
-      "name_gu": "Kotwalia - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "કોટવાળિયા - NT"
     },
     {
       "id": "marwada_waghari_nt",
       "name": "Marwada-Waghari - NT",
-      "name_gu": "Marwada-Waghari - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "મારવાડા-વાઘરી - NT"
     },
     {
       "id": "nath_nt",
       "name": "Nath - NT",
-      "name_gu": "Nath - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "નાથ - NT"
     },
     {
       "id": "ode_nt",
       "name": "Ode - NT",
-      "name_gu": "Ode - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "ઓડ - NT"
     },
     {
       "id": "pardhi_nt",
       "name": "Pardhi - NT",
-      "name_gu": "Pardhi - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "પારધી - NT"
     },
     {
       "id": "ravalia_nt",
       "name": "Ravalia - NT",
-      "name_gu": "Ravalia - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "રાવળિયા - NT"
     },
     {
       "id": "salat_ghera_nt",
       "name": "Salat Ghera - NT",
-      "name_gu": "Salat Ghera - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "સલાટ ઘેરા - NT"
     },
     {
       "id": "sarania_nt",
       "name": "Sarania - NT",
-      "name_gu": "Sarania - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "સરાણિયા - NT"
     },
     {
       "id": "shikligar_nt",
       "name": "Shikligar - NT",
-      "name_gu": "Shikligar - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "શીકલીગર - NT"
     },
     {
       "id": "turi_nt",
       "name": "Turi - NT",
-      "name_gu": "Turi - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "તૂરી - NT"
     },
     {
       "id": "vadi_nt",
       "name": "Vadi - NT",
-      "name_gu": "Vadi - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "વાદી - NT"
     },
     {
       "id": "vansfoda_nt",
       "name": "Vansfoda - NT",
-      "name_gu": "Vansfoda - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "વાંસફોડા - NT"
     },
     {
       "id": "vanzara_nt",
       "name": "Vanzara - NT",
-      "name_gu": "Vanzara - NT",
       "category": "Nomadic",
       "also_known_as": [
         "Shinangwala",
@@ -5730,19 +5739,20 @@
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "વણઝારા - NT"
     },
     {
       "id": "vitolia_nt",
       "name": "Vitolia - NT",
-      "name_gu": "Vitolia - NT",
       "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Gujarat"
       ],
       "subcastes": [],
-      "state_category": "NT"
+      "state_category": "NT",
+      "name_gu": "વિટોલિયા - NT"
     }
   ],
   "source_notes": {

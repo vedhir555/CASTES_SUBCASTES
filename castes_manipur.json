@@ -1,7 +1,11 @@
 {
   "version": "1.0",
   "state": "Manipur",
-  "state_hi": "मणिपुर",
+  "languages": [
+    "en"
+  ],
+  "local_language": null,
+  "local_name_coverage": "0/389",
   "last_updated": "2026-12-20",
   "total_root_castes": 68,
   "total_entries": 389,
@@ -15,8 +19,6 @@
     {
       "id": "dhupi_sc",
       "name": "Dhupi",
-      "name_gu": "Dhupi",
-      "name_hi": "धूपी",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -25,9 +27,7 @@
       "subcastes": [
         {
           "id": "dhupi_sc__dhobi",
-          "name": "Dhobi",
-          "name_gu": "Dhobi",
-          "name_hi": "धोबी"
+          "name": "Dhobi"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order 1950, Part XI Manipur (7 entries)"
@@ -35,8 +35,6 @@
     {
       "id": "lois_sc",
       "name": "Lois",
-      "name_gu": "Lois",
-      "name_hi": "लोई",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -48,8 +46,6 @@
     {
       "id": "muchi_sc",
       "name": "Muchi",
-      "name_gu": "Muchi",
-      "name_hi": "मुची",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -58,9 +54,7 @@
       "subcastes": [
         {
           "id": "muchi_sc__ravidas",
-          "name": "Ravidas",
-          "name_gu": "Ravidas",
-          "name_hi": "रविदास"
+          "name": "Ravidas"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order 1950, Part XI Manipur (7 entries)"
@@ -68,8 +62,6 @@
     {
       "id": "namasudra_sc",
       "name": "Namasudra",
-      "name_gu": "Namasudra",
-      "name_hi": "नमशूद्र",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -81,8 +73,6 @@
     {
       "id": "patni_sc",
       "name": "Patni",
-      "name_gu": "Patni",
-      "name_hi": "पाटनी",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -94,8 +84,6 @@
     {
       "id": "sutradhar_sc",
       "name": "Sutradhar",
-      "name_gu": "Sutradhar",
-      "name_hi": "सूत्रधार",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -107,8 +95,6 @@
     {
       "id": "yaithibi_sc",
       "name": "Yaithibi",
-      "name_gu": "Yaithibi",
-      "name_hi": "यैथिबी",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -120,8 +106,6 @@
     {
       "id": "aimol_st",
       "name": "Aimol",
-      "name_gu": "Aimol",
-      "name_hi": "ऐमोल",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -133,8 +117,6 @@
     {
       "id": "anal_st",
       "name": "Anal",
-      "name_gu": "Anal",
-      "name_hi": "अनल",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -146,8 +128,6 @@
     {
       "id": "angami_st",
       "name": "Angami",
-      "name_gu": "Angami",
-      "name_hi": "अंगामी",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -159,8 +139,6 @@
     {
       "id": "chiru_st",
       "name": "Chiru",
-      "name_gu": "Chiru",
-      "name_hi": "चिरु",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -172,8 +150,6 @@
     {
       "id": "chothe_st",
       "name": "Chothe",
-      "name_gu": "Chothe",
-      "name_hi": "चोथे",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -185,8 +161,6 @@
     {
       "id": "gangte_st",
       "name": "Gangte",
-      "name_gu": "Gangte",
-      "name_hi": "गंगते",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -198,8 +172,6 @@
     {
       "id": "hmar_st",
       "name": "Hmar",
-      "name_gu": "Hmar",
-      "name_hi": "ह्मार",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -211,8 +183,6 @@
     {
       "id": "kabui_st",
       "name": "Kabui",
-      "name_gu": "Kabui",
-      "name_hi": "काबुई",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -222,15 +192,11 @@
         {
           "id": "kabui_st__inpui",
           "name": "Inpui",
-          "name_gu": "Inpui",
-          "name_hi": "इनपुई",
           "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended) (included group)"
         },
         {
           "id": "kabui_st__rongmei",
           "name": "Rongmei",
-          "name_gu": "Rongmei",
-          "name_hi": "रोंगमेई",
           "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended) (included group)"
         }
       ],
@@ -239,8 +205,6 @@
     {
       "id": "kacha_naga_st",
       "name": "Kacha Naga",
-      "name_gu": "Kacha Naga",
-      "name_hi": "काचा नागा",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -250,15 +214,11 @@
         {
           "id": "kacha_naga_st__liangmai",
           "name": "Liangmai",
-          "name_gu": "Liangmai",
-          "name_hi": "लियांगमई",
           "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended) (included group)"
         },
         {
           "id": "kacha_naga_st__zeme",
           "name": "Zeme",
-          "name_gu": "Zeme",
-          "name_hi": "ज़ेमे",
           "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended) (included group)"
         }
       ],
@@ -267,8 +227,6 @@
     {
       "id": "koirao_st",
       "name": "Koirao",
-      "name_gu": "Koirao",
-      "name_hi": "कोईराओ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -278,8 +236,6 @@
         {
           "id": "koirao_st__thangal",
           "name": "Thangal",
-          "name_gu": "Thangal",
-          "name_hi": "थांगल",
           "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended) (included group)"
         }
       ],
@@ -288,8 +244,6 @@
     {
       "id": "koireng_st",
       "name": "Koireng",
-      "name_gu": "Koireng",
-      "name_hi": "कोइरेंग",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -301,8 +255,6 @@
     {
       "id": "kom_st",
       "name": "Kom",
-      "name_gu": "Kom",
-      "name_hi": "कोम",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -314,8 +266,6 @@
     {
       "id": "lamgang_st",
       "name": "Lamgang",
-      "name_gu": "Lamgang",
-      "name_hi": "लामगांग",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -327,8 +277,6 @@
     {
       "id": "mao_st",
       "name": "Mao",
-      "name_gu": "Mao",
-      "name_hi": "माओ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -340,8 +288,6 @@
     {
       "id": "maram_st",
       "name": "Maram",
-      "name_gu": "Maram",
-      "name_hi": "मारम",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -353,8 +299,6 @@
     {
       "id": "maring_st",
       "name": "Maring",
-      "name_gu": "Maring",
-      "name_hi": "मारिंग",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -366,8 +310,6 @@
     {
       "id": "any_mizo_lushai_tribes_st",
       "name": "Any Mizo (Lushai) Tribes",
-      "name_gu": "Any Mizo (Lushai) Tribes",
-      "name_hi": "कोई मिज़ो (लुशाई) जनजातियाँ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -379,8 +321,6 @@
     {
       "id": "monsang_st",
       "name": "Monsang",
-      "name_gu": "Monsang",
-      "name_hi": "मोनसांग",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -392,8 +332,6 @@
     {
       "id": "moyon_st",
       "name": "Moyon",
-      "name_gu": "Moyon",
-      "name_hi": "मोयोन",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -405,8 +343,6 @@
     {
       "id": "paite_st",
       "name": "Paite",
-      "name_gu": "Paite",
-      "name_hi": "पाइते",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -418,8 +354,6 @@
     {
       "id": "purum_st",
       "name": "Purum",
-      "name_gu": "Purum",
-      "name_hi": "पुरुम",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -431,8 +365,6 @@
     {
       "id": "ralte_st",
       "name": "Ralte",
-      "name_gu": "Ralte",
-      "name_hi": "राल्ते",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -444,8 +376,6 @@
     {
       "id": "sema_st",
       "name": "Sema",
-      "name_gu": "Sema",
-      "name_hi": "सेमा",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -457,8 +387,6 @@
     {
       "id": "simte_st",
       "name": "Simte",
-      "name_gu": "Simte",
-      "name_hi": "सिमते",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -470,8 +398,6 @@
     {
       "id": "suhte_st",
       "name": "Suhte",
-      "name_gu": "Suhte",
-      "name_hi": "सुहते",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -483,8 +409,6 @@
     {
       "id": "tangkhul_st",
       "name": "Tangkhul",
-      "name_gu": "Tangkhul",
-      "name_hi": "तांगखुल",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -496,8 +420,6 @@
     {
       "id": "thadou_st",
       "name": "Thadou",
-      "name_gu": "Thadou",
-      "name_hi": "थाडौ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -509,8 +431,6 @@
     {
       "id": "vaiphei_st",
       "name": "Vaiphei",
-      "name_gu": "Vaiphei",
-      "name_hi": "वैफेई",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -522,8 +442,6 @@
     {
       "id": "zou_st",
       "name": "Zou",
-      "name_gu": "Zou",
-      "name_hi": "ज़ोउ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -535,8 +453,6 @@
     {
       "id": "poumai_naga_st",
       "name": "Poumai Naga",
-      "name_gu": "Poumai Naga",
-      "name_hi": "पौमई नागा",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -548,8 +464,6 @@
     {
       "id": "tarao_st",
       "name": "Tarao",
-      "name_gu": "Tarao",
-      "name_hi": "तराओ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -561,8 +475,6 @@
     {
       "id": "kharam_st",
       "name": "Kharam",
-      "name_gu": "Kharam",
-      "name_hi": "खराम",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -574,8 +486,6 @@
     {
       "id": "any_kuki_tribes_st",
       "name": "Any Kuki Tribes",
-      "name_gu": "Any Kuki Tribes",
-      "name_hi": "कोई कुकी जनजातियाँ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -585,197 +495,141 @@
         {
           "id": "any_kuki_tribes_st__haokip",
           "name": "Haokip",
-          "name_gu": "Haokip",
-          "name_hi": "हाओकिप",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__chongloi",
           "name": "Chongloi",
-          "name_gu": "Chongloi",
-          "name_hi": "चोंगलोई",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__doungel",
           "name": "Doungel",
-          "name_gu": "Doungel",
-          "name_hi": "डोंगेल",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__guite",
           "name": "Guite",
-          "name_gu": "Guite",
-          "name_hi": "गुइते",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__hangshing",
           "name": "Hangshing",
-          "name_gu": "Hangshing",
-          "name_hi": "हांगशिंग",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__khongsai",
           "name": "Khongsai",
-          "name_gu": "Khongsai",
-          "name_hi": "खोंगसाई",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__kipgen",
           "name": "Kipgen",
-          "name_gu": "Kipgen",
-          "name_hi": "किपगेन",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__mancheng",
           "name": "Mancheng",
-          "name_gu": "Mancheng",
-          "name_hi": "मांचेंग",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__milhem",
           "name": "Milhem",
-          "name_gu": "Milhem",
-          "name_hi": "मिलहेम",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__biate",
           "name": "Biate",
-          "name_gu": "Biate",
-          "name_hi": "बियाते",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__singson",
           "name": "Singson",
-          "name_gu": "Singson",
-          "name_hi": "सिंगसन",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__thangngeu",
           "name": "Thangngeu",
-          "name_gu": "Thangngeu",
-          "name_hi": "थांग्न्यू",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__touthang",
           "name": "Touthang",
-          "name_gu": "Touthang",
-          "name_hi": "तौथांग",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__lhouvum",
           "name": "Lhouvum",
-          "name_gu": "Lhouvum",
-          "name_hi": "लौवुम",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__baite",
           "name": "Baite",
-          "name_gu": "Baite",
-          "name_hi": "बाइते",
           "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
         },
         {
           "id": "any_kuki_tribes_st__mangvung",
           "name": "Mangvung",
-          "name_gu": "Mangvung",
-          "name_hi": "मांगवुंग",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         },
         {
           "id": "any_kuki_tribes_st__lupho",
           "name": "Lupho",
-          "name_gu": "Lupho",
-          "name_hi": "लुफो",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         },
         {
           "id": "any_kuki_tribes_st__hanneng",
           "name": "Hanneng",
-          "name_gu": "Hanneng",
-          "name_hi": "हन्नेंग",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         },
         {
           "id": "any_kuki_tribes_st__changsan",
           "name": "Changsan",
-          "name_gu": "Changsan",
-          "name_hi": "चांगसन",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         },
         {
           "id": "any_kuki_tribes_st__misao",
           "name": "Misao",
-          "name_gu": "Misao",
-          "name_hi": "मिसाओ",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         },
         {
           "id": "any_kuki_tribes_st__lengthang",
           "name": "Lengthang",
-          "name_gu": "Lengthang",
-          "name_hi": "लेंगथांग",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         },
         {
           "id": "any_kuki_tribes_st__sitlhou",
           "name": "Sitlhou",
-          "name_gu": "Sitlhou",
-          "name_hi": "सित्ल्हौ",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         },
         {
           "id": "any_kuki_tribes_st__sukte",
           "name": "Sukte",
-          "name_gu": "Sukte",
-          "name_hi": "सुक्ते",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         },
         {
           "id": "any_kuki_tribes_st__thado",
           "name": "Thado",
-          "name_gu": "Thado",
-          "name_hi": "थाडो",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         },
         {
           "id": "any_kuki_tribes_st__kholhou",
           "name": "Kholhou",
-          "name_gu": "Kholhou",
-          "name_hi": "खोल्हौ",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         },
         {
           "id": "any_kuki_tribes_st__jongbe",
           "name": "Jongbe",
-          "name_gu": "Jongbe",
-          "name_hi": "जोंगबे",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         },
         {
           "id": "any_kuki_tribes_st__hrangkhol",
           "name": "Hrangkhol",
-          "name_gu": "Hrangkhol",
-          "name_hi": "ह्रांगखोल",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         },
         {
           "id": "any_kuki_tribes_st__lhangum",
           "name": "Lhangum",
-          "name_gu": "Lhangum",
-          "name_hi": "ल्हांगुम",
           "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
         }
       ],
@@ -784,8 +638,6 @@
     {
       "id": "mate_st",
       "name": "Mate",
-      "name_gu": "Mate",
-      "name_hi": "माते",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -797,8 +649,6 @@
     {
       "id": "meitei_obc",
       "name": "Meitei",
-      "name_gu": "Meitei",
-      "name_hi": "मैतेई",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -808,1292 +658,956 @@
         {
           "id": "meitei_obc__mangang",
           "name": "Mangang",
-          "name_gu": "Mangang",
-          "name_hi": "मांगांग",
           "source": "Academic - seven Meitei salai (clans); not gazetted"
         },
         {
           "id": "meitei_obc__luwang",
           "name": "Luwang",
-          "name_gu": "Luwang",
-          "name_hi": "लुवांग",
           "source": "Academic - seven Meitei salai (clans); not gazetted"
         },
         {
           "id": "meitei_obc__khuman",
           "name": "Khuman",
-          "name_gu": "Khuman",
-          "name_hi": "खुमान",
           "source": "Academic - seven Meitei salai (clans); not gazetted"
         },
         {
           "id": "meitei_obc__angom",
           "name": "Angom",
-          "name_gu": "Angom",
-          "name_hi": "आंगोम",
           "source": "Academic - seven Meitei salai (clans); not gazetted"
         },
         {
           "id": "meitei_obc__moirang",
           "name": "Moirang",
-          "name_gu": "Moirang",
-          "name_hi": "मोइरांग",
           "source": "Academic - seven Meitei salai (clans); not gazetted"
         },
         {
           "id": "meitei_obc__kha_nganba",
           "name": "Kha Nganba",
-          "name_gu": "Kha Nganba",
-          "name_hi": "खा न्गांबा",
           "source": "Academic - seven Meitei salai (clans); not gazetted"
         },
         {
           "id": "meitei_obc__sarang_leishangthem",
           "name": "Sarang Leishangthem",
-          "name_gu": "Sarang Leishangthem",
-          "name_hi": "सरांग लीशांगथेम",
           "source": "Academic - seven Meitei salai (clans); not gazetted"
         },
         {
           "id": "meitei_obc__khundrakpam",
           "name": "Khundrakpam",
-          "name_gu": "Khundrakpam",
-          "name_hi": "खुंद्राकपम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__thokchom",
           "name": "Thokchom",
-          "name_gu": "Thokchom",
-          "name_hi": "थोकचोम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__heisnam",
           "name": "Heisnam",
-          "name_gu": "Heisnam",
-          "name_hi": "हैस्नाम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__ningthoujam",
           "name": "Ningthoujam",
-          "name_gu": "Ningthoujam",
-          "name_hi": "निंगथौजम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__maibam",
           "name": "Maibam",
-          "name_gu": "Maibam",
-          "name_hi": "मैबाम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__laishram",
           "name": "Laishram",
-          "name_gu": "Laishram",
-          "name_hi": "लैश्राम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__elangbam",
           "name": "Elangbam",
-          "name_gu": "Elangbam",
-          "name_hi": "एलांगबम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__chingakham",
           "name": "Chingakham",
-          "name_gu": "Chingakham",
-          "name_hi": "चिंगाखम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__wahengbam",
           "name": "Wahengbam",
-          "name_gu": "Wahengbam",
-          "name_hi": "वाहेंगबम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__yumnam",
           "name": "Yumnam",
-          "name_gu": "Yumnam",
-          "name_hi": "युमनाम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__sagolsem",
           "name": "Sagolsem",
-          "name_gu": "Sagolsem",
-          "name_hi": "सगोलसेम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__oinam",
           "name": "Oinam",
-          "name_gu": "Oinam",
-          "name_hi": "ओइनम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__thangjam",
           "name": "Thangjam",
-          "name_gu": "Thangjam",
-          "name_hi": "थांगजम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__pukhrambam",
           "name": "Pukhrambam",
-          "name_gu": "Pukhrambam",
-          "name_hi": "पुखरामबम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__haobam",
           "name": "Haobam",
-          "name_gu": "Haobam",
-          "name_hi": "हाओबम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__khwairakpam",
           "name": "Khwairakpam",
-          "name_gu": "Khwairakpam",
-          "name_hi": "ख्वैराकपम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__nongmaithem",
           "name": "Nongmaithem",
-          "name_gu": "Nongmaithem",
-          "name_hi": "नोंगमैथेम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__salam",
           "name": "Salam",
-          "name_gu": "Salam",
-          "name_hi": "सलाम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__sorokhaibam",
           "name": "Sorokhaibam",
-          "name_gu": "Sorokhaibam",
-          "name_hi": "सोरोखैबम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__konthoujam",
           "name": "Konthoujam",
-          "name_gu": "Konthoujam",
-          "name_hi": "कोंथौजम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__irengbam",
           "name": "Irengbam",
-          "name_gu": "Irengbam",
-          "name_hi": "इरेंगबम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__mayanglambam",
           "name": "Mayanglambam",
-          "name_gu": "Mayanglambam",
-          "name_hi": "मयांगलाम्बम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__potsangbam",
           "name": "Potsangbam",
-          "name_gu": "Potsangbam",
-          "name_hi": "पोत्सांगबम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__leishangthem",
           "name": "Leishangthem",
-          "name_gu": "Leishangthem",
-          "name_hi": "लैशांगथेम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__moirangthem",
           "name": "Moirangthem",
-          "name_gu": "Moirangthem",
-          "name_hi": "मोइरांगथेम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__chongtham",
           "name": "Chongtham",
-          "name_gu": "Chongtham",
-          "name_hi": "चोंगथम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__takhellambam",
           "name": "Takhellambam",
-          "name_gu": "Takhellambam",
-          "name_hi": "ताखेल्लाम्बम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__naorem",
           "name": "Naorem",
-          "name_gu": "Naorem",
-          "name_hi": "नाओरेम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__soibam",
           "name": "Soibam",
-          "name_gu": "Soibam",
-          "name_hi": "सोइबाम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__phurailatpam",
           "name": "Phurailatpam",
-          "name_gu": "Phurailatpam",
-          "name_hi": "फुरैलातपम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__ngangbam",
           "name": "Ngangbam",
-          "name_gu": "Ngangbam",
-          "name_hi": "न्गांगबम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__akoijam",
           "name": "Akoijam",
-          "name_gu": "Akoijam",
-          "name_hi": "अकोइजम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__keisham",
           "name": "Keisham",
-          "name_gu": "Keisham",
-          "name_hi": "केइशम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__yengkhom",
           "name": "Yengkhom",
-          "name_gu": "Yengkhom",
-          "name_hi": "येंगखोम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__thiyam",
           "name": "Thiyam",
-          "name_gu": "Thiyam",
-          "name_hi": "थियाम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__lourembam",
           "name": "Lourembam",
-          "name_gu": "Lourembam",
-          "name_hi": "लौरेम्बम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__sanasam",
           "name": "Sanasam",
-          "name_gu": "Sanasam",
-          "name_hi": "सनासम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__hijam",
           "name": "Hijam",
-          "name_gu": "Hijam",
-          "name_hi": "हिजाम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__yendrembam",
           "name": "Yendrembam",
-          "name_gu": "Yendrembam",
-          "name_hi": "येंद्रेम्बम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__thounaojam",
           "name": "Thounaojam",
-          "name_gu": "Thounaojam",
-          "name_hi": "थौनाओजम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__haorongbam",
           "name": "Haorongbam",
-          "name_gu": "Haorongbam",
-          "name_hi": "हाओरोंगबम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__nameirakpam",
           "name": "Nameirakpam",
-          "name_gu": "Nameirakpam",
-          "name_hi": "नामेइराकपम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__heigrujam",
           "name": "Heigrujam",
-          "name_gu": "Heigrujam",
-          "name_hi": "हेइग्रुजम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__waikhom",
           "name": "Waikhom",
-          "name_gu": "Waikhom",
-          "name_hi": "वाइखोम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__mangsatabam",
           "name": "Mangsatabam",
-          "name_gu": "Mangsatabam",
-          "name_hi": "मांगसाताबम",
           "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
         },
         {
           "id": "meitei_obc__abujam",
           "name": "Abujam",
-          "name_gu": "Abujam",
-          "name_hi": "अबुजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__achoibam",
           "name": "Achoibam",
-          "name_gu": "Achoibam",
-          "name_hi": "अचोइबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__angambam",
           "name": "Angambam",
-          "name_gu": "Angambam",
-          "name_hi": "अंगंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__arambam",
           "name": "Arambam",
-          "name_gu": "Arambam",
-          "name_hi": "अरंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__arekpam",
           "name": "Arekpam",
-          "name_gu": "Arekpam",
-          "name_hi": "अरेकपम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__arubam",
           "name": "Arubam",
-          "name_gu": "Arubam",
-          "name_hi": "अरुबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__asangbam",
           "name": "Asangbam",
-          "name_gu": "Asangbam",
-          "name_hi": "असंगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__asangwangbam",
           "name": "Asangwangbam",
-          "name_gu": "Asangwangbam",
-          "name_hi": "असंगवंगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__athokcham",
           "name": "Athokcham",
-          "name_gu": "Athokcham",
-          "name_hi": "अथोकचम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__ayekpam",
           "name": "Ayekpam",
-          "name_gu": "Ayekpam",
-          "name_hi": "अयेकपम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__chingjabam",
           "name": "Chingjabam",
-          "name_gu": "Chingjabam",
-          "name_hi": "चिंगजबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__chinggaibam",
           "name": "Chinggaibam",
-          "name_gu": "Chinggaibam",
-          "name_hi": "चिंगगैबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__chongtham2",
           "name": "Chongtham",
-          "name_gu": "Chongtham",
-          "name_hi": "चोंगथम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__haorongbam2",
           "name": "Haorongbam",
-          "name_gu": "Haorongbam",
-          "name_hi": "हाओरोंगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__haikham",
           "name": "Haikham",
-          "name_gu": "Haikham",
-          "name_hi": "हैखम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__heikham",
           "name": "Heikham",
-          "name_gu": "Heikham",
-          "name_hi": "हेइखम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__heikam",
           "name": "Heikam",
-          "name_gu": "Heikam",
-          "name_hi": "हेइकम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__hijam2",
           "name": "Hijam",
-          "name_gu": "Hijam",
-          "name_hi": "हिजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__hinaosabam",
           "name": "Hinaosabam",
-          "name_gu": "Hinaosabam",
-          "name_hi": "हिनाओसबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__hingkhangbam",
           "name": "Hingkhangbam",
-          "name_gu": "Hingkhangbam",
-          "name_hi": "हिंगखंगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__huirongbam_salam",
           "name": "Huirongbam Salam",
-          "name_gu": "Huirongbam Salam",
-          "name_hi": "हुइरोंगबम सलम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__ichom",
           "name": "Ichom",
-          "name_gu": "Ichom",
-          "name_hi": "इचोम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__kambongmayum",
           "name": "Kambongmayum",
-          "name_gu": "Kambongmayum",
-          "name_hi": "कंबोंगमयुम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__khoibam",
           "name": "Khoibam",
-          "name_gu": "Khoibam",
-          "name_hi": "खोइबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__khoknam",
           "name": "Khoknam",
-          "name_gu": "Khoknam",
-          "name_hi": "खोकनम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__khugam",
           "name": "Khugam",
-          "name_gu": "Khugam",
-          "name_hi": "खुगम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__khujammayum",
           "name": "Khujammayum",
-          "name_gu": "Khujammayum",
-          "name_hi": "खुजंमयुम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__khumukcham",
           "name": "Khumukcham",
-          "name_gu": "Khumukcham",
-          "name_hi": "खुमुकचम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__koijam",
           "name": "Koijam",
-          "name_gu": "Koijam",
-          "name_hi": "कोइजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__kongpacham",
           "name": "Kongpacham",
-          "name_gu": "Kongpacham",
-          "name_hi": "कोंगपचम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__laikangbam",
           "name": "Laikangbam",
-          "name_gu": "Laikangbam",
-          "name_hi": "लैकंगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__laaikhonglembam",
           "name": "Laaikhonglembam",
-          "name_gu": "Laaikhonglembam",
-          "name_hi": "लऐखोंगलेंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__lairenjam",
           "name": "Lairenjam",
-          "name_gu": "Lairenjam",
-          "name_hi": "लैरेंजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__lairongjam",
           "name": "Lairongjam",
-          "name_gu": "Lairongjam",
-          "name_hi": "लैरोंगजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__laisom",
           "name": "Laisom",
-          "name_gu": "Laisom",
-          "name_hi": "लैसोम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__lakpamsabam",
           "name": "Lakpamsabam",
-          "name_gu": "Lakpamsabam",
-          "name_hi": "लकपंसबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__lierongjam",
           "name": "Lierongjam",
-          "name_gu": "Lierongjam",
-          "name_hi": "लिएरोंगजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__lorengbam",
           "name": "Lorengbam",
-          "name_gu": "Lorengbam",
-          "name_hi": "लोरेंगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__loukhambam",
           "name": "Loukhambam",
-          "name_gu": "Loukhambam",
-          "name_hi": "लौखंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__loupam",
           "name": "Loupam",
-          "name_gu": "Loupam",
-          "name_hi": "लौपम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__lusangbam",
           "name": "Lusangbam",
-          "name_gu": "Lusangbam",
-          "name_hi": "लुसंगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__luwangsangbam",
           "name": "Luwangsangbam",
-          "name_gu": "Luwangsangbam",
-          "name_hi": "लुवंगसंगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__mayengbam",
           "name": "Mayengbam",
-          "name_gu": "Mayengbam",
-          "name_hi": "मयेंगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__maisnam",
           "name": "Maisnam",
-          "name_gu": "Maisnam",
-          "name_hi": "मैसनम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__meisnam",
           "name": "Meisnam",
-          "name_gu": "Meisnam",
-          "name_hi": "मेइसनम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__meitram",
           "name": "Meitram",
-          "name_gu": "Meitram",
-          "name_hi": "मेइत्रम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__ngoubam",
           "name": "Ngoubam",
-          "name_gu": "Ngoubam",
-          "name_hi": "न्गौबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__nahakpam",
           "name": "Nahakpam",
-          "name_gu": "Nahakpam",
-          "name_hi": "नहकपम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__nambam",
           "name": "Nambam",
-          "name_gu": "Nambam",
-          "name_hi": "नंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__naoroibam",
           "name": "Naoroibam",
-          "name_gu": "Naoroibam",
-          "name_hi": "नाओरोइबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__naoroijam",
           "name": "Naoroijam",
-          "name_gu": "Naoroijam",
-          "name_hi": "नाओरोइजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__ningchitpam",
           "name": "Ningchitpam",
-          "name_gu": "Ningchitpam",
-          "name_hi": "निंगचितपम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__ningachikpam",
           "name": "Ningachikpam",
-          "name_gu": "Ningachikpam",
-          "name_hi": "निंगचिकपम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__ngangbam2",
           "name": "Ngangbam",
-          "name_gu": "Ngangbam",
-          "name_hi": "न्गांगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__nganglom",
           "name": "Nganglom",
-          "name_gu": "Nganglom",
-          "name_hi": "न्गांगलोम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__ngangom",
           "name": "Ngangom",
-          "name_gu": "Ngangom",
-          "name_hi": "न्गांगोम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__nongpokpam",
           "name": "Nongpokpam",
-          "name_gu": "Nongpokpam",
-          "name_hi": "नोंगपोकपम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__nongthombam",
           "name": "Nongthombam",
-          "name_gu": "Nongthombam",
-          "name_hi": "नोंगथोंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__phamihanbam",
           "name": "Phamihanbam",
-          "name_gu": "Phamihanbam",
-          "name_hi": "फमिहंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__phampibam",
           "name": "Phampibam",
-          "name_gu": "Phampibam",
-          "name_hi": "फंपिबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__pheiroijam",
           "name": "Pheiroijam",
-          "name_gu": "Pheiroijam",
-          "name_hi": "फेइरोइजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__pungkraijam",
           "name": "Pungkraijam",
-          "name_gu": "Pungkraijam",
-          "name_hi": "पुंगक्रैजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__sakokpam",
           "name": "Sakokpam",
-          "name_gu": "Sakokpam",
-          "name_hi": "सकोकपम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__salam2",
           "name": "Salam",
-          "name_gu": "Salam",
-          "name_hi": "सलम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__sambakram",
           "name": "Sambakram",
-          "name_gu": "Sambakram",
-          "name_hi": "संबक्रम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__sambangsam",
           "name": "Sambangsam",
-          "name_gu": "Sambangsam",
-          "name_hi": "संबंगसम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__selam",
           "name": "Selam",
-          "name_gu": "Selam",
-          "name_hi": "सेलम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__senjam",
           "name": "Senjam",
-          "name_gu": "Senjam",
-          "name_hi": "सेंजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__shithangkham",
           "name": "Shithangkham",
-          "name_gu": "Shithangkham",
-          "name_hi": "शिथंगखम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__soram",
           "name": "Soram",
-          "name_gu": "Soram",
-          "name_hi": "सोरम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__soubam",
           "name": "Soubam",
-          "name_gu": "Soubam",
-          "name_hi": "सौबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__takhelmayum",
           "name": "Takhelmayum",
-          "name_gu": "Takhelmayum",
-          "name_hi": "तखेलमयुम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__thamangcham",
           "name": "Thamangcham",
-          "name_gu": "Thamangcham",
-          "name_hi": "थमंगचम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__thamangbam",
           "name": "Thamangbam",
-          "name_gu": "Thamangbam",
-          "name_hi": "थमंगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__thanangcham",
           "name": "Thanangcham",
-          "name_gu": "Thanangcham",
-          "name_hi": "थनंगचम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__thangjam2",
           "name": "Thangjam",
-          "name_gu": "Thangjam",
-          "name_hi": "थंगजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__thangjamsoram",
           "name": "Thangjamsoram",
-          "name_gu": "Thangjamsoram",
-          "name_hi": "थंगजंसोरम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__thangjamhumukcham",
           "name": "Thangjamhumukcham",
-          "name_gu": "Thangjamhumukcham",
-          "name_hi": "थंगजंहुमुकचम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__thaoroijam",
           "name": "Thaoroijam",
-          "name_gu": "Thaoroijam",
-          "name_hi": "थाओरोइजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__thaoteibam",
           "name": "Thaoteibam",
-          "name_gu": "Thaoteibam",
-          "name_hi": "थाओतेइबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__thiyam2",
           "name": "Thiyam",
-          "name_gu": "Thiyam",
-          "name_hi": "थियम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__thounaojam2",
           "name": "Thounaojam",
-          "name_gu": "Thounaojam",
-          "name_hi": "थौनाओजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__tinbijam",
           "name": "Tinbijam",
-          "name_gu": "Tinbijam",
-          "name_hi": "तिंबिजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__toibijam",
           "name": "Toibijam",
-          "name_gu": "Toibijam",
-          "name_hi": "तोइबिजम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__toijham",
           "name": "Toijham",
-          "name_gu": "Toijham",
-          "name_hi": "तोइझम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__toumom",
           "name": "Toumom",
-          "name_gu": "Toumom",
-          "name_hi": "तौमोम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__tourem",
           "name": "Tourem",
-          "name_gu": "Tourem",
-          "name_hi": "तौरेम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__urikkhinbam",
           "name": "Urikkhinbam",
-          "name_gu": "Urikkhinbam",
-          "name_hi": "उरिकखिंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__urepkhinbam",
           "name": "Urepkhinbam",
-          "name_gu": "Urepkhinbam",
-          "name_hi": "उरेपखिंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__usham",
           "name": "Usham",
-          "name_gu": "Usham",
-          "name_hi": "उशम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__wahengbam2",
           "name": "Wahengbam",
-          "name_gu": "Wahengbam",
-          "name_hi": "वहेंगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__waikhom2",
           "name": "Waikhom",
-          "name_gu": "Waikhom",
-          "name_hi": "वैखोम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__wakonthem",
           "name": "Wakonthem",
-          "name_gu": "Wakonthem",
-          "name_hi": "वकोंथेम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__wanglenbam",
           "name": "Wanglenbam",
-          "name_gu": "Wanglenbam",
-          "name_hi": "वंगलेंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__wanglelbam",
           "name": "Wanglelbam",
-          "name_gu": "Wanglelbam",
-          "name_hi": "वंगलेलबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__wanglempam",
           "name": "Wanglempam",
-          "name_gu": "Wanglempam",
-          "name_hi": "वंगलेंपम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__yangambam",
           "name": "Yangambam",
-          "name_gu": "Yangambam",
-          "name_hi": "यंगंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__yangkampam",
           "name": "Yangkampam",
-          "name_gu": "Yangkampam",
-          "name_hi": "यंगकंपम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__yangkopam",
           "name": "Yangkopam",
-          "name_gu": "Yangkopam",
-          "name_hi": "यंगकोपम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__yelangbam",
           "name": "Yelangbam",
-          "name_gu": "Yelangbam",
-          "name_hi": "येलंगबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__yendrembam2",
           "name": "Yendrembam",
-          "name_gu": "Yendrembam",
-          "name_hi": "येंद्रेंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__yoirelkbam",
           "name": "Yoirelkbam",
-          "name_gu": "Yoirelkbam",
-          "name_hi": "योइरेलकबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__yumlembam",
           "name": "Yumlembam",
-          "name_gu": "Yumlembam",
-          "name_hi": "युंलेंबम",
           "group": "Luwang",
           "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__aheibam",
           "name": "Aheibam",
-          "name_gu": "Aheibam",
-          "name_hi": "अहेइबम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__akhom",
           "name": "Akhom",
-          "name_gu": "Akhom",
-          "name_hi": "अखोम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__chanambam",
           "name": "Chanambam",
-          "name_gu": "Chanambam",
-          "name_hi": "चनंबम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__chirom",
           "name": "Chirom",
-          "name_gu": "Chirom",
-          "name_hi": "चिरोम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__hodam",
           "name": "Hodam",
-          "name_gu": "Hodam",
-          "name_hi": "होदम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__irengbam2",
           "name": "Irengbam",
-          "name_gu": "Irengbam",
-          "name_hi": "इरेंगबम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__irom",
           "name": "Irom",
-          "name_gu": "Irom",
-          "name_hi": "इरोम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__keithellakpam",
           "name": "Keithellakpam",
-          "name_gu": "Keithellakpam",
-          "name_hi": "केइथेललकपम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__khamnam",
           "name": "Khamnam",
-          "name_gu": "Khamnam",
-          "name_hi": "खंनम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__konsam",
           "name": "Konsam",
-          "name_gu": "Konsam",
-          "name_hi": "कोंसम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__loitam",
           "name": "Loitam",
-          "name_gu": "Loitam",
-          "name_hi": "लोइतम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__lukram",
           "name": "Lukram",
-          "name_gu": "Lukram",
-          "name_hi": "लुक्रम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         },
         {
           "id": "meitei_obc__mutum",
           "name": "Mutum",
-          "name_gu": "Mutum",
-          "name_hi": "मुतुम",
           "group": "Mangang",
           "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
         }
@@ -2103,8 +1617,6 @@
     {
       "id": "meitei_brahmin_bamon_obc",
       "name": "Meitei Brahmin (Bamon)",
-      "name_gu": "Meitei Brahmin (Bamon)",
-      "name_hi": "मैतेई ब्राह्मण (बामोन)",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2114,50 +1626,36 @@
         {
           "id": "meitei_brahmin_bamon_obc__kashyapa",
           "name": "Kashyapa",
-          "name_gu": "Kashyapa",
-          "name_hi": "कश्यप",
           "source": "Brahmin gotra - community sources, not gazetted"
         },
         {
           "id": "meitei_brahmin_bamon_obc__bharadwaja",
           "name": "Bharadwaja",
-          "name_gu": "Bharadwaja",
-          "name_hi": "भारद्वाज",
           "source": "Brahmin gotra - community sources, not gazetted"
         },
         {
           "id": "meitei_brahmin_bamon_obc__gautama",
           "name": "Gautama",
-          "name_gu": "Gautama",
-          "name_hi": "गौतम",
           "source": "Brahmin gotra - community sources, not gazetted"
         },
         {
           "id": "meitei_brahmin_bamon_obc__atreya",
           "name": "Atreya",
-          "name_gu": "Atreya",
-          "name_hi": "आत्रेय",
           "source": "Brahmin gotra - community sources, not gazetted"
         },
         {
           "id": "meitei_brahmin_bamon_obc__vasishtha",
           "name": "Vasishtha",
-          "name_gu": "Vasishtha",
-          "name_hi": "वसिष्ठ",
           "source": "Brahmin gotra - community sources, not gazetted"
         },
         {
           "id": "meitei_brahmin_bamon_obc__shandilya",
           "name": "Shandilya",
-          "name_gu": "Shandilya",
-          "name_hi": "शांडिल्य",
           "source": "Brahmin gotra - community sources, not gazetted"
         },
         {
           "id": "meitei_brahmin_bamon_obc__parashara",
           "name": "Parashara",
-          "name_gu": "Parashara",
-          "name_hi": "पराशर",
           "source": "Brahmin gotra - community sources, not gazetted"
         }
       ],
@@ -2166,8 +1664,6 @@
     {
       "id": "meitei_pangal_muslim_obc",
       "name": "Meitei Pangal (Muslim)",
-      "name_gu": "Meitei Pangal (Muslim)",
-      "name_hi": "मैतेई पांगल (मुस्लिम)",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2177,29 +1673,21 @@
         {
           "id": "meitei_pangal_muslim_obc__sheikh",
           "name": "Sheikh",
-          "name_gu": "Sheikh",
-          "name_hi": "शेख",
           "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
         },
         {
           "id": "meitei_pangal_muslim_obc__sayyid",
           "name": "Sayyid",
-          "name_gu": "Sayyid",
-          "name_hi": "सैयद",
           "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
         },
         {
           "id": "meitei_pangal_muslim_obc__pathan",
           "name": "Pathan",
-          "name_gu": "Pathan",
-          "name_hi": "पठान",
           "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
         },
         {
           "id": "meitei_pangal_muslim_obc__moghul",
           "name": "Moghul",
-          "name_gu": "Moghul",
-          "name_hi": "मुग़ल",
           "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
         }
       ],
@@ -2208,8 +1696,6 @@
     {
       "id": "bengali_hindu_gen",
       "name": "Bengali (Hindu)",
-      "name_gu": "Bengali (Hindu)",
-      "name_hi": "बंगाली (हिंदू)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2218,45 +1704,31 @@
       "subcastes": [
         {
           "id": "bengali_hindu_gen__rarhi_brahmin",
-          "name": "Rarhi Brahmin",
-          "name_gu": "Rarhi Brahmin",
-          "name_hi": "राढ़ी ब्राह्मण"
+          "name": "Rarhi Brahmin"
         },
         {
           "id": "bengali_hindu_gen__barendra_brahmin",
-          "name": "Barendra Brahmin",
-          "name_gu": "Barendra Brahmin",
-          "name_hi": "बारेंद्र ब्राह्मण"
+          "name": "Barendra Brahmin"
         },
         {
           "id": "bengali_hindu_gen__vaidik_brahmin",
-          "name": "Vaidik Brahmin",
-          "name_gu": "Vaidik Brahmin",
-          "name_hi": "वैदिक ब्राह्मण"
+          "name": "Vaidik Brahmin"
         },
         {
           "id": "bengali_hindu_gen__bangaja_kayastha",
-          "name": "Bangaja Kayastha",
-          "name_gu": "Bangaja Kayastha",
-          "name_hi": "बंगज कायस्थ"
+          "name": "Bangaja Kayastha"
         },
         {
           "id": "bengali_hindu_gen__dakshin_rarhi_kayastha",
-          "name": "Dakshin Rarhi Kayastha",
-          "name_gu": "Dakshin Rarhi Kayastha",
-          "name_hi": "दक्षिण राढ़ी कायस्थ"
+          "name": "Dakshin Rarhi Kayastha"
         },
         {
           "id": "bengali_hindu_gen__uttar_rarhi_kayastha",
-          "name": "Uttar Rarhi Kayastha",
-          "name_gu": "Uttar Rarhi Kayastha",
-          "name_hi": "उत्तर राढ़ी कायस्थ"
+          "name": "Uttar Rarhi Kayastha"
         },
         {
           "id": "bengali_hindu_gen__baidya",
-          "name": "Baidya",
-          "name_gu": "Baidya",
-          "name_hi": "बैद्य"
+          "name": "Baidya"
         }
       ],
       "supplementary": true,
@@ -2265,8 +1737,6 @@
     {
       "id": "marwari_baniya_gen",
       "name": "Marwari (Baniya)",
-      "name_gu": "Marwari (Baniya)",
-      "name_hi": "मारवाड़ी (बनिया)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2275,45 +1745,31 @@
       "subcastes": [
         {
           "id": "marwari_baniya_gen__agarwal",
-          "name": "Agarwal",
-          "name_gu": "Agarwal",
-          "name_hi": "अग्रवाल"
+          "name": "Agarwal"
         },
         {
           "id": "marwari_baniya_gen__maheshwari",
-          "name": "Maheshwari",
-          "name_gu": "Maheshwari",
-          "name_hi": "माहेश्वरी"
+          "name": "Maheshwari"
         },
         {
           "id": "marwari_baniya_gen__oswal_jain",
-          "name": "Oswal (Jain)",
-          "name_gu": "Oswal (Jain)",
-          "name_hi": "ओसवाल (जैन)"
+          "name": "Oswal (Jain)"
         },
         {
           "id": "marwari_baniya_gen__khandelwal",
-          "name": "Khandelwal",
-          "name_gu": "Khandelwal",
-          "name_hi": "खंडेलवाल"
+          "name": "Khandelwal"
         },
         {
           "id": "marwari_baniya_gen__porwal",
-          "name": "Porwal",
-          "name_gu": "Porwal",
-          "name_hi": "पोरवाल"
+          "name": "Porwal"
         },
         {
           "id": "marwari_baniya_gen__shrimali",
-          "name": "Shrimali",
-          "name_gu": "Shrimali",
-          "name_hi": "श्रीमाली"
+          "name": "Shrimali"
         },
         {
           "id": "marwari_baniya_gen__rajasthani_rajput",
-          "name": "Rajasthani Rajput",
-          "name_gu": "Rajasthani Rajput",
-          "name_hi": "राजस्थानी राजपूत"
+          "name": "Rajasthani Rajput"
         }
       ],
       "supplementary": true,
@@ -2322,8 +1778,6 @@
     {
       "id": "nepali_gorkha_gen",
       "name": "Nepali (Gorkha)",
-      "name_gu": "Nepali (Gorkha)",
-      "name_hi": "नेपाली (गोरखा)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2332,81 +1786,55 @@
       "subcastes": [
         {
           "id": "nepali_gorkha_gen__bahun_brahmin",
-          "name": "Bahun (Brahmin)",
-          "name_gu": "Bahun (Brahmin)",
-          "name_hi": "बाहुन (ब्राह्मण)"
+          "name": "Bahun (Brahmin)"
         },
         {
           "id": "nepali_gorkha_gen__chhetri",
-          "name": "Chhetri",
-          "name_gu": "Chhetri",
-          "name_hi": "क्षेत्री"
+          "name": "Chhetri"
         },
         {
           "id": "nepali_gorkha_gen__thakuri",
-          "name": "Thakuri",
-          "name_gu": "Thakuri",
-          "name_hi": "ठकुरी"
+          "name": "Thakuri"
         },
         {
           "id": "nepali_gorkha_gen__newar",
-          "name": "Newar",
-          "name_gu": "Newar",
-          "name_hi": "नेवार"
+          "name": "Newar"
         },
         {
           "id": "nepali_gorkha_gen__gurung",
-          "name": "Gurung",
-          "name_gu": "Gurung",
-          "name_hi": "गुरुंग"
+          "name": "Gurung"
         },
         {
           "id": "nepali_gorkha_gen__magar",
-          "name": "Magar",
-          "name_gu": "Magar",
-          "name_hi": "मगर"
+          "name": "Magar"
         },
         {
           "id": "nepali_gorkha_gen__rai",
-          "name": "Rai",
-          "name_gu": "Rai",
-          "name_hi": "राई"
+          "name": "Rai"
         },
         {
           "id": "nepali_gorkha_gen__limbu",
-          "name": "Limbu",
-          "name_gu": "Limbu",
-          "name_hi": "लिम्बू"
+          "name": "Limbu"
         },
         {
           "id": "nepali_gorkha_gen__tamang",
-          "name": "Tamang",
-          "name_gu": "Tamang",
-          "name_hi": "तमांग"
+          "name": "Tamang"
         },
         {
           "id": "nepali_gorkha_gen__sherpa",
-          "name": "Sherpa",
-          "name_gu": "Sherpa",
-          "name_hi": "शेरपा"
+          "name": "Sherpa"
         },
         {
           "id": "nepali_gorkha_gen__kami",
-          "name": "Kami",
-          "name_gu": "Kami",
-          "name_hi": "कामी"
+          "name": "Kami"
         },
         {
           "id": "nepali_gorkha_gen__damai",
-          "name": "Damai",
-          "name_gu": "Damai",
-          "name_hi": "दमाई"
+          "name": "Damai"
         },
         {
           "id": "nepali_gorkha_gen__sarki",
-          "name": "Sarki",
-          "name_gu": "Sarki",
-          "name_hi": "सार्की"
+          "name": "Sarki"
         }
       ],
       "supplementary": true,
@@ -2415,8 +1843,6 @@
     {
       "id": "punjabi_sikh_gen",
       "name": "Punjabi / Sikh",
-      "name_gu": "Punjabi / Sikh",
-      "name_hi": "पंजाबी / सिख",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2425,39 +1851,27 @@
       "subcastes": [
         {
           "id": "punjabi_sikh_gen__khatri",
-          "name": "Khatri",
-          "name_gu": "Khatri",
-          "name_hi": "खत्री"
+          "name": "Khatri"
         },
         {
           "id": "punjabi_sikh_gen__arora",
-          "name": "Arora",
-          "name_gu": "Arora",
-          "name_hi": "अरोड़ा"
+          "name": "Arora"
         },
         {
           "id": "punjabi_sikh_gen__jat_sikh",
-          "name": "Jat Sikh",
-          "name_gu": "Jat Sikh",
-          "name_hi": "जाट सिख"
+          "name": "Jat Sikh"
         },
         {
           "id": "punjabi_sikh_gen__ramgarhia",
-          "name": "Ramgarhia",
-          "name_gu": "Ramgarhia",
-          "name_hi": "रामगढ़िया"
+          "name": "Ramgarhia"
         },
         {
           "id": "punjabi_sikh_gen__saini",
-          "name": "Saini",
-          "name_gu": "Saini",
-          "name_hi": "सैनी"
+          "name": "Saini"
         },
         {
           "id": "punjabi_sikh_gen__punjabi_brahmin",
-          "name": "Punjabi Brahmin",
-          "name_gu": "Punjabi Brahmin",
-          "name_hi": "पंजाबी ब्राह्मण"
+          "name": "Punjabi Brahmin"
         }
       ],
       "supplementary": true,
@@ -2466,8 +1880,6 @@
     {
       "id": "bihari_hindi_belt_hindu_gen",
       "name": "Bihari / Hindi-belt Hindu",
-      "name_gu": "Bihari / Hindi-belt Hindu",
-      "name_hi": "बिहारी / हिंदी-भाषी हिंदू",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2476,33 +1888,23 @@
       "subcastes": [
         {
           "id": "bihari_hindi_belt_hindu_gen__brahmin",
-          "name": "Brahmin",
-          "name_gu": "Brahmin",
-          "name_hi": "ब्राह्मण"
+          "name": "Brahmin"
         },
         {
           "id": "bihari_hindi_belt_hindu_gen__rajput",
-          "name": "Rajput",
-          "name_gu": "Rajput",
-          "name_hi": "राजपूत"
+          "name": "Rajput"
         },
         {
           "id": "bihari_hindi_belt_hindu_gen__bhumihar",
-          "name": "Bhumihar",
-          "name_gu": "Bhumihar",
-          "name_hi": "भूमिहार"
+          "name": "Bhumihar"
         },
         {
           "id": "bihari_hindi_belt_hindu_gen__kayastha",
-          "name": "Kayastha",
-          "name_gu": "Kayastha",
-          "name_hi": "कायस्थ"
+          "name": "Kayastha"
         },
         {
           "id": "bihari_hindi_belt_hindu_gen__baniya",
-          "name": "Baniya",
-          "name_gu": "Baniya",
-          "name_hi": "बनिया"
+          "name": "Baniya"
         }
       ],
       "supplementary": true,
@@ -2511,8 +1913,6 @@
     {
       "id": "tamil_gen",
       "name": "Tamil",
-      "name_gu": "Tamil",
-      "name_hi": "तमिल",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2521,15 +1921,11 @@
       "subcastes": [
         {
           "id": "tamil_gen__iyer",
-          "name": "Iyer",
-          "name_gu": "Iyer",
-          "name_hi": "अय्यर"
+          "name": "Iyer"
         },
         {
           "id": "tamil_gen__iyengar",
-          "name": "Iyengar",
-          "name_gu": "Iyengar",
-          "name_hi": "अय्यंगार"
+          "name": "Iyengar"
         }
       ],
       "supplementary": true,
@@ -2538,8 +1934,6 @@
     {
       "id": "muslim_bengali_deshi_other_gen",
       "name": "Muslim (Bengali / Deshi / Other)",
-      "name_gu": "Muslim (Bengali / Deshi / Other)",
-      "name_hi": "मुस्लिम (बंगाली / देशी / अन्य)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2548,33 +1942,23 @@
       "subcastes": [
         {
           "id": "muslim_bengali_deshi_other_gen__sheikh",
-          "name": "Sheikh",
-          "name_gu": "Sheikh",
-          "name_hi": "शेख"
+          "name": "Sheikh"
         },
         {
           "id": "muslim_bengali_deshi_other_gen__syed",
-          "name": "Syed",
-          "name_gu": "Syed",
-          "name_hi": "सैयद"
+          "name": "Syed"
         },
         {
           "id": "muslim_bengali_deshi_other_gen__pathan",
-          "name": "Pathan",
-          "name_gu": "Pathan",
-          "name_hi": "पठान"
+          "name": "Pathan"
         },
         {
           "id": "muslim_bengali_deshi_other_gen__mughal",
-          "name": "Mughal",
-          "name_gu": "Mughal",
-          "name_hi": "मुग़ल"
+          "name": "Mughal"
         },
         {
           "id": "muslim_bengali_deshi_other_gen__mondal",
-          "name": "Mondal",
-          "name_gu": "Mondal",
-          "name_hi": "मंडल"
+          "name": "Mondal"
         }
       ],
       "supplementary": true,
@@ -2583,8 +1967,6 @@
     {
       "id": "christian_non_tribal_gen",
       "name": "Christian (non-tribal)",
-      "name_gu": "Christian (non-tribal)",
-      "name_hi": "ईसाई (गैर-जनजातीय)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2593,21 +1975,15 @@
       "subcastes": [
         {
           "id": "christian_non_tribal_gen__catholic",
-          "name": "Catholic",
-          "name_gu": "Catholic",
-          "name_hi": "कैथोलिक"
+          "name": "Catholic"
         },
         {
           "id": "christian_non_tribal_gen__presbyterian",
-          "name": "Presbyterian",
-          "name_gu": "Presbyterian",
-          "name_hi": "प्रेस्बिटेरियन"
+          "name": "Presbyterian"
         },
         {
           "id": "christian_non_tribal_gen__baptist",
-          "name": "Baptist",
-          "name_gu": "Baptist",
-          "name_hi": "बैपटिस्ट"
+          "name": "Baptist"
         }
       ],
       "supplementary": true,
@@ -2616,8 +1992,6 @@
     {
       "id": "gujarati_gen",
       "name": "Gujarati",
-      "name_gu": "Gujarati",
-      "name_hi": "गुजराती",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2626,15 +2000,11 @@
       "subcastes": [
         {
           "id": "gujarati_gen__gujarati_brahmin",
-          "name": "Gujarati Brahmin",
-          "name_gu": "Gujarati Brahmin",
-          "name_hi": "गुजराती ब्राह्मण"
+          "name": "Gujarati Brahmin"
         },
         {
           "id": "gujarati_gen__gujarati_baniya",
-          "name": "Gujarati Baniya",
-          "name_gu": "Gujarati Baniya",
-          "name_hi": "गुजराती बनिया"
+          "name": "Gujarati Baniya"
         }
       ],
       "supplementary": true,
@@ -2643,8 +2013,6 @@
     {
       "id": "malayali_gen",
       "name": "Malayali",
-      "name_gu": "Malayali",
-      "name_hi": "मलयाली",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2653,15 +2021,11 @@
       "subcastes": [
         {
           "id": "malayali_gen__nair",
-          "name": "Nair",
-          "name_gu": "Nair",
-          "name_hi": "नायर"
+          "name": "Nair"
         },
         {
           "id": "malayali_gen__namboodiri",
-          "name": "Namboodiri",
-          "name_gu": "Namboodiri",
-          "name_hi": "नम्बूदिरी"
+          "name": "Namboodiri"
         }
       ],
       "supplementary": true,
@@ -2670,8 +2034,6 @@
     {
       "id": "telugu_gen",
       "name": "Telugu",
-      "name_gu": "Telugu",
-      "name_hi": "तेलुगु",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2684,8 +2046,6 @@
     {
       "id": "jain_gen",
       "name": "Jain",
-      "name_gu": "Jain",
-      "name_hi": "जैन",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2694,15 +2054,11 @@
       "subcastes": [
         {
           "id": "jain_gen__digambar",
-          "name": "Digambar",
-          "name_gu": "Digambar",
-          "name_hi": "दिगंबर"
+          "name": "Digambar"
         },
         {
           "id": "jain_gen__shwetambar",
-          "name": "Shwetambar",
-          "name_gu": "Shwetambar",
-          "name_hi": "श्वेतांबर"
+          "name": "Shwetambar"
         }
       ],
       "supplementary": true,
@@ -2711,8 +2067,6 @@
     {
       "id": "buddhist_non_tribal_gen",
       "name": "Buddhist (non-tribal)",
-      "name_gu": "Buddhist (non-tribal)",
-      "name_hi": "बौद्ध (गैर-जनजातीय)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2725,8 +2079,6 @@
     {
       "id": "assamese_hindu_gen",
       "name": "Assamese (Hindu)",
-      "name_gu": "Assamese (Hindu)",
-      "name_hi": "असमिया (हिंदू)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2735,27 +2087,19 @@
       "subcastes": [
         {
           "id": "assamese_hindu_gen__assamese_brahmin",
-          "name": "Assamese Brahmin",
-          "name_gu": "Assamese Brahmin",
-          "name_hi": "असमिया ब्राह्मण"
+          "name": "Assamese Brahmin"
         },
         {
           "id": "assamese_hindu_gen__kalita",
-          "name": "Kalita",
-          "name_gu": "Kalita",
-          "name_hi": "कलिता"
+          "name": "Kalita"
         },
         {
           "id": "assamese_hindu_gen__assamese_kayastha",
-          "name": "Assamese Kayastha",
-          "name_gu": "Assamese Kayastha",
-          "name_hi": "असमिया कायस्थ"
+          "name": "Assamese Kayastha"
         },
         {
           "id": "assamese_hindu_gen__ahom",
-          "name": "Ahom",
-          "name_gu": "Ahom",
-          "name_hi": "अहोम"
+          "name": "Ahom"
         }
       ],
       "supplementary": true,
@@ -2764,8 +2108,6 @@
     {
       "id": "brahmin_pan_indian_settled_gen",
       "name": "Brahmin (pan-Indian, settled)",
-      "name_gu": "Brahmin (pan-Indian, settled)",
-      "name_hi": "ब्राह्मण (प्रवासी)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2774,63 +2116,43 @@
       "subcastes": [
         {
           "id": "brahmin_pan_indian_settled_gen__kanyakubja",
-          "name": "Kanyakubja",
-          "name_gu": "Kanyakubja",
-          "name_hi": "कान्यकुब्ज"
+          "name": "Kanyakubja"
         },
         {
           "id": "brahmin_pan_indian_settled_gen__saryupareen",
-          "name": "Saryupareen",
-          "name_gu": "Saryupareen",
-          "name_hi": "सरयूपारीण"
+          "name": "Saryupareen"
         },
         {
           "id": "brahmin_pan_indian_settled_gen__maithil",
-          "name": "Maithil",
-          "name_gu": "Maithil",
-          "name_hi": "मैथिल"
+          "name": "Maithil"
         },
         {
           "id": "brahmin_pan_indian_settled_gen__gaur",
-          "name": "Gaur",
-          "name_gu": "Gaur",
-          "name_hi": "गौड़"
+          "name": "Gaur"
         },
         {
           "id": "brahmin_pan_indian_settled_gen__saraswat",
-          "name": "Saraswat",
-          "name_gu": "Saraswat",
-          "name_hi": "सारस्वत"
+          "name": "Saraswat"
         },
         {
           "id": "brahmin_pan_indian_settled_gen__kashmiri_pandit",
-          "name": "Kashmiri Pandit",
-          "name_gu": "Kashmiri Pandit",
-          "name_hi": "कश्मीरी पंडित"
+          "name": "Kashmiri Pandit"
         },
         {
           "id": "brahmin_pan_indian_settled_gen__utkal_brahmin",
-          "name": "Utkal Brahmin",
-          "name_gu": "Utkal Brahmin",
-          "name_hi": "उत्कल ब्राह्मण"
+          "name": "Utkal Brahmin"
         },
         {
           "id": "brahmin_pan_indian_settled_gen__deshastha",
-          "name": "Deshastha",
-          "name_gu": "Deshastha",
-          "name_hi": "देशस्थ"
+          "name": "Deshastha"
         },
         {
           "id": "brahmin_pan_indian_settled_gen__chitpavan",
-          "name": "Chitpavan",
-          "name_gu": "Chitpavan",
-          "name_hi": "चितपावन"
+          "name": "Chitpavan"
         },
         {
           "id": "brahmin_pan_indian_settled_gen__namboodiri",
-          "name": "Namboodiri",
-          "name_gu": "Namboodiri",
-          "name_hi": "नम्बूदिरी"
+          "name": "Namboodiri"
         }
       ],
       "supplementary": true,
@@ -2839,8 +2161,6 @@
     {
       "id": "rajput_settled_gen",
       "name": "Rajput (settled)",
-      "name_gu": "Rajput (settled)",
-      "name_hi": "राजपूत (प्रवासी)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2849,51 +2169,35 @@
       "subcastes": [
         {
           "id": "rajput_settled_gen__chauhan",
-          "name": "Chauhan",
-          "name_gu": "Chauhan",
-          "name_hi": "चौहान"
+          "name": "Chauhan"
         },
         {
           "id": "rajput_settled_gen__rathore",
-          "name": "Rathore",
-          "name_gu": "Rathore",
-          "name_hi": "राठौड़"
+          "name": "Rathore"
         },
         {
           "id": "rajput_settled_gen__sisodia",
-          "name": "Sisodia",
-          "name_gu": "Sisodia",
-          "name_hi": "सिसोदिया"
+          "name": "Sisodia"
         },
         {
           "id": "rajput_settled_gen__parmar",
-          "name": "Parmar",
-          "name_gu": "Parmar",
-          "name_hi": "परमार"
+          "name": "Parmar"
         },
         {
           "id": "rajput_settled_gen__kachhwaha",
-          "name": "Kachhwaha",
-          "name_gu": "Kachhwaha",
-          "name_hi": "कछवाहा"
+          "name": "Kachhwaha"
         },
         {
           "id": "rajput_settled_gen__tomar",
-          "name": "Tomar",
-          "name_gu": "Tomar",
-          "name_hi": "तोमर"
+          "name": "Tomar"
         },
         {
           "id": "rajput_settled_gen__bais",
-          "name": "Bais",
-          "name_gu": "Bais",
-          "name_hi": "बैस"
+          "name": "Bais"
         },
         {
           "id": "rajput_settled_gen__solanki",
-          "name": "Solanki",
-          "name_gu": "Solanki",
-          "name_hi": "सोलंकी"
+          "name": "Solanki"
         }
       ],
       "supplementary": true,
@@ -2902,8 +2206,6 @@
     {
       "id": "kayastha_pan_indian_gen",
       "name": "Kayastha (pan-Indian)",
-      "name_gu": "Kayastha (pan-Indian)",
-      "name_hi": "कायस्थ (प्रवासी)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2912,69 +2214,47 @@
       "subcastes": [
         {
           "id": "kayastha_pan_indian_gen__srivastava",
-          "name": "Srivastava",
-          "name_gu": "Srivastava",
-          "name_hi": "श्रीवास्तव"
+          "name": "Srivastava"
         },
         {
           "id": "kayastha_pan_indian_gen__mathur",
-          "name": "Mathur",
-          "name_gu": "Mathur",
-          "name_hi": "माथुर"
+          "name": "Mathur"
         },
         {
           "id": "kayastha_pan_indian_gen__saxena",
-          "name": "Saxena",
-          "name_gu": "Saxena",
-          "name_hi": "सक्सेना"
+          "name": "Saxena"
         },
         {
           "id": "kayastha_pan_indian_gen__gaur_kayastha",
-          "name": "Gaur Kayastha",
-          "name_gu": "Gaur Kayastha",
-          "name_hi": "गौड़ कायस्थ"
+          "name": "Gaur Kayastha"
         },
         {
           "id": "kayastha_pan_indian_gen__nigam",
-          "name": "Nigam",
-          "name_gu": "Nigam",
-          "name_hi": "निगम"
+          "name": "Nigam"
         },
         {
           "id": "kayastha_pan_indian_gen__ambastha",
-          "name": "Ambastha",
-          "name_gu": "Ambastha",
-          "name_hi": "अम्बष्ठ"
+          "name": "Ambastha"
         },
         {
           "id": "kayastha_pan_indian_gen__suryadhwaj",
-          "name": "Suryadhwaj",
-          "name_gu": "Suryadhwaj",
-          "name_hi": "सूर्यध्वज"
+          "name": "Suryadhwaj"
         },
         {
           "id": "kayastha_pan_indian_gen__bhatnagar",
-          "name": "Bhatnagar",
-          "name_gu": "Bhatnagar",
-          "name_hi": "भटनागर"
+          "name": "Bhatnagar"
         },
         {
           "id": "kayastha_pan_indian_gen__karan",
-          "name": "Karan",
-          "name_gu": "Karan",
-          "name_hi": "करण"
+          "name": "Karan"
         },
         {
           "id": "kayastha_pan_indian_gen__kulshreshtha",
-          "name": "Kulshreshtha",
-          "name_gu": "Kulshreshtha",
-          "name_hi": "कुलश्रेष्ठ"
+          "name": "Kulshreshtha"
         },
         {
           "id": "kayastha_pan_indian_gen__asthana",
-          "name": "Asthana",
-          "name_gu": "Asthana",
-          "name_hi": "अस्थाना"
+          "name": "Asthana"
         }
       ],
       "supplementary": true,
@@ -2983,8 +2263,6 @@
     {
       "id": "baniya_vaishya_pan_indian_gen",
       "name": "Baniya / Vaishya (pan-Indian)",
-      "name_gu": "Baniya / Vaishya (pan-Indian)",
-      "name_hi": "बनिया / वैश्य",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -2993,45 +2271,31 @@
       "subcastes": [
         {
           "id": "baniya_vaishya_pan_indian_gen__gupta",
-          "name": "Gupta",
-          "name_gu": "Gupta",
-          "name_hi": "गुप्ता"
+          "name": "Gupta"
         },
         {
           "id": "baniya_vaishya_pan_indian_gen__jaiswal",
-          "name": "Jaiswal",
-          "name_gu": "Jaiswal",
-          "name_hi": "जायसवाल"
+          "name": "Jaiswal"
         },
         {
           "id": "baniya_vaishya_pan_indian_gen__rastogi",
-          "name": "Rastogi",
-          "name_gu": "Rastogi",
-          "name_hi": "रस्तोगी"
+          "name": "Rastogi"
         },
         {
           "id": "baniya_vaishya_pan_indian_gen__barnwal",
-          "name": "Barnwal",
-          "name_gu": "Barnwal",
-          "name_hi": "बर्नवाल"
+          "name": "Barnwal"
         },
         {
           "id": "baniya_vaishya_pan_indian_gen__kasarwani",
-          "name": "Kasarwani",
-          "name_gu": "Kasarwani",
-          "name_hi": "कसरवानी"
+          "name": "Kasarwani"
         },
         {
           "id": "baniya_vaishya_pan_indian_gen__gahoi",
-          "name": "Gahoi",
-          "name_gu": "Gahoi",
-          "name_hi": "गहोई"
+          "name": "Gahoi"
         },
         {
           "id": "baniya_vaishya_pan_indian_gen__umre",
-          "name": "Umre",
-          "name_gu": "Umre",
-          "name_hi": "उमरे"
+          "name": "Umre"
         }
       ],
       "supplementary": true,
@@ -3040,8 +2304,6 @@
     {
       "id": "maratha_gen",
       "name": "Maratha",
-      "name_gu": "Maratha",
-      "name_hi": "मराठा",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -3050,39 +2312,27 @@
       "subcastes": [
         {
           "id": "maratha_gen__jadhav",
-          "name": "Jadhav",
-          "name_gu": "Jadhav",
-          "name_hi": "जाधव"
+          "name": "Jadhav"
         },
         {
           "id": "maratha_gen__pawar",
-          "name": "Pawar",
-          "name_gu": "Pawar",
-          "name_hi": "पवार"
+          "name": "Pawar"
         },
         {
           "id": "maratha_gen__bhosale",
-          "name": "Bhosale",
-          "name_gu": "Bhosale",
-          "name_hi": "भोसले"
+          "name": "Bhosale"
         },
         {
           "id": "maratha_gen__shinde",
-          "name": "Shinde",
-          "name_gu": "Shinde",
-          "name_hi": "शिंदे"
+          "name": "Shinde"
         },
         {
           "id": "maratha_gen__chavan",
-          "name": "Chavan",
-          "name_gu": "Chavan",
-          "name_hi": "चव्हाण"
+          "name": "Chavan"
         },
         {
           "id": "maratha_gen__more",
-          "name": "More",
-          "name_gu": "More",
-          "name_hi": "मोरे"
+          "name": "More"
         }
       ],
       "supplementary": true,
@@ -3091,8 +2341,6 @@
     {
       "id": "sindhi_gen",
       "name": "Sindhi",
-      "name_gu": "Sindhi",
-      "name_hi": "सिंधी",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -3101,27 +2349,19 @@
       "subcastes": [
         {
           "id": "sindhi_gen__lohana",
-          "name": "Lohana",
-          "name_gu": "Lohana",
-          "name_hi": "लोहाना"
+          "name": "Lohana"
         },
         {
           "id": "sindhi_gen__bhatia",
-          "name": "Bhatia",
-          "name_gu": "Bhatia",
-          "name_hi": "भाटिया"
+          "name": "Bhatia"
         },
         {
           "id": "sindhi_gen__amil",
-          "name": "Amil",
-          "name_gu": "Amil",
-          "name_hi": "अमील"
+          "name": "Amil"
         },
         {
           "id": "sindhi_gen__sahiti",
-          "name": "Sahiti",
-          "name_gu": "Sahiti",
-          "name_hi": "साहिती"
+          "name": "Sahiti"
         }
       ],
       "supplementary": true,
@@ -3130,8 +2370,6 @@
     {
       "id": "odia_non_tribal_gen",
       "name": "Odia (non-tribal)",
-      "name_gu": "Odia (non-tribal)",
-      "name_hi": "ओड़िया (गैर-जनजातीय)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -3140,21 +2378,15 @@
       "subcastes": [
         {
           "id": "odia_non_tribal_gen__odia_brahmin",
-          "name": "Odia Brahmin",
-          "name_gu": "Odia Brahmin",
-          "name_hi": "ओड़िया ब्राह्मण"
+          "name": "Odia Brahmin"
         },
         {
           "id": "odia_non_tribal_gen__karan",
-          "name": "Karan",
-          "name_gu": "Karan",
-          "name_hi": "करण"
+          "name": "Karan"
         },
         {
           "id": "odia_non_tribal_gen__khandayat",
-          "name": "Khandayat",
-          "name_gu": "Khandayat",
-          "name_hi": "खंडायत"
+          "name": "Khandayat"
         }
       ],
       "supplementary": true,
@@ -3163,8 +2395,6 @@
     {
       "id": "parsi_gen",
       "name": "Parsi",
-      "name_gu": "Parsi",
-      "name_hi": "पारसी",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -3177,8 +2407,6 @@
     {
       "id": "anglo_indian_gen",
       "name": "Anglo-Indian",
-      "name_gu": "Anglo-Indian",
-      "name_hi": "एंग्लो-इंडियन",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -3191,8 +2419,6 @@
     {
       "id": "tibetan_settled_gen",
       "name": "Tibetan (settled)",
-      "name_gu": "Tibetan (settled)",
-      "name_hi": "तिब्बती (बसे हुए)",
       "category": "General",
       "also_known_as": [],
       "regions": [

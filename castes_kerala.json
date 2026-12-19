@@ -1,6 +1,16 @@
 {
   "version": "1.0",
   "state": "Kerala",
+  "languages": [
+    "en",
+    "ml"
+  ],
+  "local_language": {
+    "code": "ml",
+    "name": "Malayalam",
+    "field": "name_ml"
+  },
+  "local_name_coverage": "717/717",
   "last_updated": "2026-12-20",
   "total_root_castes": 272,
   "total_entries": 717,
@@ -14,116 +24,105 @@
     {
       "id": "adi_andhra_sc",
       "name": "Adi Andhra",
-      "name_gu": "Adi Andhra",
-      "name_ml": "ആദി ആന്ധ്ര",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ആദി ആന്ധ്ര"
     },
     {
       "id": "adi_dravida_sc",
       "name": "Adi Dravida",
-      "name_gu": "Adi Dravida",
-      "name_ml": "ആദി ദ്രാവിഡ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ആദി ദ്രാവിഡ"
     },
     {
       "id": "adi_karnataka_sc",
       "name": "Adi Karnataka",
-      "name_gu": "Adi Karnataka",
-      "name_ml": "ആദി കർണാടക",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ആദി കർണാടക"
     },
     {
       "id": "ajila_sc",
       "name": "Ajila",
-      "name_gu": "Ajila",
-      "name_ml": "അജില",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "അജില"
     },
     {
       "id": "arunthathiyar_sc",
       "name": "Arunthathiyar",
-      "name_gu": "Arunthathiyar",
-      "name_ml": "അരുന്തതിയാർ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "അരുന്തതിയാർ"
     },
     {
       "id": "ayyanavar_sc",
       "name": "Ayyanavar",
-      "name_gu": "Ayyanavar",
-      "name_ml": "അയ്യനവർ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "അയ്യനവർ"
     },
     {
       "id": "baira_sc",
       "name": "Baira",
-      "name_gu": "Baira",
-      "name_ml": "ബൈര",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ബൈര"
     },
     {
       "id": "bakuda_sc",
       "name": "Bakuda",
-      "name_gu": "Bakuda",
-      "name_ml": "ബകുഡ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ബകുഡ"
     },
     {
       "id": "bathada_sc",
       "name": "Bathada",
-      "name_gu": "Bathada",
-      "name_ml": "ബതാഡ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ബതാഡ"
     },
     {
       "id": "bharathar_paravan_sc",
       "name": "Bharathar / Paravan",
-      "name_gu": "Bharathar / Paravan",
-      "name_ml": "ഭരതർ / പറവൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -133,34 +132,30 @@
         {
           "id": "bharathar_paravan_sc__bharathar",
           "name": "Bharathar",
-          "name_gu": "Bharathar",
           "name_ml": "ഭരതർ"
         },
         {
           "id": "bharathar_paravan_sc__paravan",
           "name": "Paravan",
-          "name_gu": "Paravan",
           "name_ml": "പറവൻ"
         }
-      ]
+      ],
+      "name_ml": "ഭരതർ / പറവൻ"
     },
     {
       "id": "chakkiliyan_sc",
       "name": "Chakkiliyan",
-      "name_gu": "Chakkiliyan",
-      "name_ml": "ചക്കിലിയൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ചക്കിലിയൻ"
     },
     {
       "id": "chamar_muchi_sc",
       "name": "Chamar / Muchi",
-      "name_gu": "Chamar / Muchi",
-      "name_ml": "ചമർ / മുച്ചി",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -170,106 +165,96 @@
         {
           "id": "chamar_muchi_sc__chamar",
           "name": "Chamar",
-          "name_gu": "Chamar",
           "name_ml": "ചമർ"
         },
         {
           "id": "chamar_muchi_sc__muchi",
           "name": "Muchi",
-          "name_gu": "Muchi",
           "name_ml": "മുച്ചി"
         }
-      ]
+      ],
+      "name_ml": "ചമർ / മുച്ചി"
     },
     {
       "id": "chandala_sc",
       "name": "Chandala",
-      "name_gu": "Chandala",
-      "name_ml": "ചണ്ഡാല",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ചണ്ഡാല"
     },
     {
       "id": "cheruman_sc",
       "name": "Cheruman",
-      "name_gu": "Cheruman",
-      "name_ml": "ചെറുമൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ചെറുമൻ"
     },
     {
       "id": "domban_sc",
       "name": "Domban",
-      "name_gu": "Domban",
-      "name_ml": "ഡൊമ്പൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഡൊമ്പൻ"
     },
     {
       "id": "gosangi_sc",
       "name": "Gosangi",
-      "name_gu": "Gosangi",
-      "name_ml": "ഗോസംഗി",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഗോസംഗി"
     },
     {
       "id": "hasla_sc",
       "name": "Hasla",
-      "name_gu": "Hasla",
-      "name_ml": "ഹസ്ല",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഹസ്ല"
     },
     {
       "id": "holeya_sc",
       "name": "Holeya",
-      "name_gu": "Holeya",
-      "name_ml": "ഹൊലെയ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഹൊലെയ"
     },
     {
       "id": "kadaiyan_sc",
       "name": "Kadaiyan",
-      "name_gu": "Kadaiyan",
-      "name_ml": "കടയൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കടയൻ"
     },
     {
       "id": "kakkalan_kakkan_sc",
       "name": "Kakkalan / Kakkan",
-      "name_gu": "Kakkalan / Kakkan",
-      "name_ml": "കാക്കാലൻ / കാക്കൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -279,34 +264,30 @@
         {
           "id": "kakkalan_kakkan_sc__kakkalan",
           "name": "Kakkalan",
-          "name_gu": "Kakkalan",
           "name_ml": "കാക്കാലൻ"
         },
         {
           "id": "kakkalan_kakkan_sc__kakkan",
           "name": "Kakkan",
-          "name_gu": "Kakkan",
           "name_ml": "കാക്കൻ"
         }
-      ]
+      ],
+      "name_ml": "കാക്കാലൻ / കാക്കൻ"
     },
     {
       "id": "kalladi_sc",
       "name": "Kalladi",
-      "name_gu": "Kalladi",
-      "name_ml": "കല്ലാടി",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കല്ലാടി"
     },
     {
       "id": "kanakkan_padanna_padannan_sc",
       "name": "Kanakkan / Padanna / Padannan",
-      "name_gu": "Kanakkan / Padanna / Padannan",
-      "name_ml": "കണക്കൻ / പടന്ന / പടന്നൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -316,46 +297,41 @@
         {
           "id": "kanakkan_padanna_padannan_sc__padanna",
           "name": "Padanna",
-          "name_gu": "Padanna",
           "name_ml": "പടന്ന"
         },
         {
           "id": "kanakkan_padanna_padannan_sc__padannan",
           "name": "Padannan",
-          "name_gu": "Padannan",
           "name_ml": "പടന്നൻ"
         }
-      ]
+      ],
+      "name_ml": "കണക്കൻ / പടന്ന / പടന്നൻ"
     },
     {
       "id": "kavara_sc",
       "name": "Kavara",
-      "name_gu": "Kavara",
-      "name_ml": "കവര",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കവര"
     },
     {
       "id": "koosa_sc",
       "name": "Koosa",
-      "name_gu": "Koosa",
-      "name_ml": "കൂസ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കൂസ"
     },
     {
       "id": "kootan_koodan_sc",
       "name": "Kootan / Koodan",
-      "name_gu": "Kootan / Koodan",
-      "name_ml": "കൂടൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -365,28 +341,25 @@
         {
           "id": "kootan_koodan_sc__koodan",
           "name": "Koodan",
-          "name_gu": "Koodan",
           "name_ml": "കൂടൻ"
         }
-      ]
+      ],
+      "name_ml": "കൂടൻ"
     },
     {
       "id": "kudumban_sc",
       "name": "Kudumban",
-      "name_gu": "Kudumban",
-      "name_ml": "കുടുമ്പൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കുടുമ്പൻ"
     },
     {
       "id": "kuravan_sidhanar_sc",
       "name": "Kuravan / Sidhanar",
-      "name_gu": "Kuravan / Sidhanar",
-      "name_ml": "കുറവൻ / സിദ്ധനർ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -396,58 +369,51 @@
         {
           "id": "kuravan_sidhanar_sc__sidhanar",
           "name": "Sidhanar",
-          "name_gu": "Sidhanar",
           "name_ml": "സിദ്ധനർ"
         },
         {
           "id": "kuravan_sidhanar_sc__kuravar",
           "name": "Kuravar",
-          "name_gu": "Kuravar",
           "name_ml": "കുറവർ"
         },
         {
           "id": "kuravan_sidhanar_sc__kurava",
           "name": "Kurava",
-          "name_gu": "Kurava",
           "name_ml": "കുറവ"
         },
         {
           "id": "kuravan_sidhanar_sc__sidhana",
           "name": "Sidhana",
-          "name_gu": "Sidhana",
           "name_ml": "സിദ്ധന"
         }
-      ]
+      ],
+      "name_ml": "കുറവൻ / സിദ്ധനർ"
     },
     {
       "id": "maila_sc",
       "name": "Maila",
-      "name_gu": "Maila",
-      "name_ml": "മൈല",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മൈല"
     },
     {
       "id": "malayan_kannur_kasaragod_kozhikode_wayanad_sc",
       "name": "Malayan (Kannur, Kasaragod, Kozhikode, Wayanad)",
-      "name_gu": "Malayan (Kannur, Kasaragod, Kozhikode, Wayanad)",
-      "name_ml": "മലയൻ (കണ്ണൂർ, കാസർഗോഡ്, കോഴിക്കോട്, വയനാട്)",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മലയൻ (കണ്ണൂർ, കാസർഗോഡ്, കോഴിക്കോട്, വയനാട്)"
     },
     {
       "id": "mannan_pathiyan_perumannan_peruvannan_vannan_velan_sc",
       "name": "Mannan / Pathiyan / Perumannan / Peruvannan / Vannan / Velan",
-      "name_gu": "Mannan / Pathiyan / Perumannan / Peruvannan / Vannan / Velan",
-      "name_ml": "മണ്ണാൻ / പതിയൻ / പെരുമണ്ണാൻ / പെരുവണ്ണാൻ / വണ്ണാൻ / വേലൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -457,118 +423,105 @@
         {
           "id": "mannan_pathiyan_perumannan_peruvannan_vannan_velan_sc__mannan",
           "name": "Mannan",
-          "name_gu": "Mannan",
           "name_ml": "മണ്ണാൻ"
         },
         {
           "id": "mannan_pathiyan_perumannan_peruvannan_vannan_velan_sc__pathiyan",
           "name": "Pathiyan",
-          "name_gu": "Pathiyan",
           "name_ml": "പതിയൻ"
         },
         {
           "id": "mannan_pathiyan_perumannan_peruvannan_vannan_velan_sc__perumannan",
           "name": "Perumannan",
-          "name_gu": "Perumannan",
           "name_ml": "പെരുമണ്ണാൻ"
         },
         {
           "id": "mannan_pathiyan_perumannan_peruvannan_vannan_velan_sc__peruvannan",
           "name": "Peruvannan",
-          "name_gu": "Peruvannan",
           "name_ml": "പെരുവണ്ണാൻ"
         },
         {
           "id": "mannan_pathiyan_perumannan_peruvannan_vannan_velan_sc__vannan",
           "name": "Vannan",
-          "name_gu": "Vannan",
           "name_ml": "വണ്ണാൻ"
         },
         {
           "id": "mannan_pathiyan_perumannan_peruvannan_vannan_velan_sc__velan",
           "name": "Velan",
-          "name_gu": "Velan",
           "name_ml": "വേലൻ"
         }
-      ]
+      ],
+      "name_ml": "മണ്ണാൻ / പതിയൻ / പെരുമണ്ണാൻ / പെരുവണ്ണാൻ / വണ്ണാൻ / വേലൻ"
     },
     {
       "id": "moger_sc",
       "name": "Moger",
-      "name_gu": "Moger",
-      "name_ml": "മൊഗർ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മൊഗർ"
     },
     {
       "id": "mundala_sc",
       "name": "Mundala",
-      "name_gu": "Mundala",
-      "name_ml": "മുണ്ടല",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മുണ്ടല"
     },
     {
       "id": "nalakeyava_sc",
       "name": "Nalakeyava",
-      "name_gu": "Nalakeyava",
-      "name_ml": "നളകെയവ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "നളകെയവ"
     },
     {
       "id": "nalkadaya_sc",
       "name": "Nalkadaya",
-      "name_gu": "Nalkadaya",
-      "name_ml": "നൽകടയ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "നൽകടയ"
     },
     {
       "id": "nayadi_sc",
       "name": "Nayadi",
-      "name_gu": "Nayadi",
-      "name_ml": "നായാടി",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "നായാടി"
     },
     {
       "id": "pallan_sc",
       "name": "Pallan",
-      "name_gu": "Pallan",
-      "name_ml": "പള്ളൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "പള്ളൻ"
     },
     {
       "id": "palluvan_pulluvan_sc",
       "name": "Palluvan / Pulluvan",
-      "name_gu": "Palluvan / Pulluvan",
-      "name_ml": "പള്ളുവൻ / പുള്ളുവൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -578,40 +531,36 @@
         {
           "id": "palluvan_pulluvan_sc__pulluvan",
           "name": "Pulluvan",
-          "name_gu": "Pulluvan",
           "name_ml": "പുള്ളുവൻ"
         }
-      ]
+      ],
+      "name_ml": "പള്ളുവൻ / പുള്ളുവൻ"
     },
     {
       "id": "pambada_sc",
       "name": "Pambada",
-      "name_gu": "Pambada",
-      "name_ml": "പാമ്പാട",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "പാമ്പാട"
     },
     {
       "id": "panan_sc",
       "name": "Panan",
-      "name_gu": "Panan",
-      "name_ml": "പാണൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "പാണൻ"
     },
     {
       "id": "paraiyan_parayan_sambavar_sc",
       "name": "Paraiyan / Parayan / Sambavar",
-      "name_gu": "Paraiyan / Parayan / Sambavar",
-      "name_ml": "പറയൻ / സാംബവർ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -621,58 +570,49 @@
         {
           "id": "paraiyan_parayan_sambavar_sc__paraiyan",
           "name": "Paraiyan",
-          "name_gu": "Paraiyan",
           "name_ml": "പറയൻ"
         },
         {
           "id": "paraiyan_parayan_sambavar_sc__parayan",
           "name": "Parayan",
-          "name_gu": "Parayan",
           "name_ml": "പറയൻ"
         },
         {
           "id": "paraiyan_parayan_sambavar_sc__sambavar",
           "name": "Sambavar",
-          "name_gu": "Sambavar",
           "name_ml": "സാംബവർ"
         },
         {
           "id": "paraiyan_parayan_sambavar_sc__sambavan",
           "name": "Sambavan",
-          "name_gu": "Sambavan",
           "name_ml": "സാംബവൻ"
         },
         {
           "id": "paraiyan_parayan_sambavar_sc__sambava",
           "name": "Sambava",
-          "name_gu": "Sambava",
           "name_ml": "സാംബവ"
         },
         {
           "id": "paraiyan_parayan_sambavar_sc__paraya",
           "name": "Paraya",
-          "name_gu": "Paraya",
           "name_ml": "പറയ"
         },
         {
           "id": "paraiyan_parayan_sambavar_sc__paraiya",
           "name": "Paraiya",
-          "name_gu": "Paraiya",
           "name_ml": "പറയ"
         },
         {
           "id": "paraiyan_parayan_sambavar_sc__parayar",
           "name": "Parayar",
-          "name_gu": "Parayar",
           "name_ml": "പറയർ"
         }
-      ]
+      ],
+      "name_ml": "പറയൻ / സാംബവർ"
     },
     {
       "id": "pulayan_cheramar_sc",
       "name": "Pulayan / Cheramar",
-      "name_gu": "Pulayan / Cheramar",
-      "name_ml": "പുലയൻ / ചേരമർ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -682,106 +622,93 @@
         {
           "id": "pulayan_cheramar_sc__cheramar",
           "name": "Cheramar",
-          "name_gu": "Cheramar",
           "name_ml": "ചേരമർ"
         },
         {
           "id": "pulayan_cheramar_sc__pulaya",
           "name": "Pulaya",
-          "name_gu": "Pulaya",
           "name_ml": "പുലയ"
         },
         {
           "id": "pulayan_cheramar_sc__pulayar",
           "name": "Pulayar",
-          "name_gu": "Pulayar",
           "name_ml": "പുലയർ"
         },
         {
           "id": "pulayan_cheramar_sc__cherama",
           "name": "Cherama",
-          "name_gu": "Cherama",
           "name_ml": "ചേരമ"
         },
         {
           "id": "pulayan_cheramar_sc__cheraman",
           "name": "Cheraman",
-          "name_gu": "Cheraman",
           "name_ml": "ചേരമൻ"
         },
         {
           "id": "pulayan_cheramar_sc__wayanad_pulayan",
           "name": "Wayanad Pulayan",
-          "name_gu": "Wayanad Pulayan",
           "name_ml": "വയനാടൻ പുലയൻ"
         },
         {
           "id": "pulayan_cheramar_sc__matha",
           "name": "Matha",
-          "name_gu": "Matha",
           "name_ml": "മത"
         },
         {
           "id": "pulayan_cheramar_sc__matha_pulayan",
           "name": "Matha Pulayan",
-          "name_gu": "Matha Pulayan",
           "name_ml": "മത പുലയൻ"
         }
-      ]
+      ],
+      "name_ml": "പുലയൻ / ചേരമർ"
     },
     {
       "id": "puthirai_vannan_sc",
       "name": "Puthirai Vannan",
-      "name_gu": "Puthirai Vannan",
-      "name_ml": "പുതിരൈ വണ്ണാൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "പുതിരൈ വണ്ണാൻ"
     },
     {
       "id": "raneyar_sc",
       "name": "Raneyar",
-      "name_gu": "Raneyar",
-      "name_ml": "റാനെയർ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "റാനെയർ"
     },
     {
       "id": "samagara_sc",
       "name": "Samagara",
-      "name_gu": "Samagara",
-      "name_ml": "സമഗര",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "സമഗര"
     },
     {
       "id": "samban_sc",
       "name": "Samban",
-      "name_gu": "Samban",
-      "name_ml": "സമ്പൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "സമ്പൻ"
     },
     {
       "id": "semman_chemman_chemmar_sc",
       "name": "Semman / Chemman / Chemmar",
-      "name_gu": "Semman / Chemman / Chemmar",
-      "name_ml": "ചെമ്മാൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -791,22 +718,19 @@
         {
           "id": "semman_chemman_chemmar_sc__chemman",
           "name": "Chemman",
-          "name_gu": "Chemman",
           "name_ml": "ചെമ്മാൻ"
         },
         {
           "id": "semman_chemman_chemmar_sc__chemmar",
           "name": "Chemmar",
-          "name_gu": "Chemmar",
           "name_ml": "ചെമ്മാർ"
         }
-      ]
+      ],
+      "name_ml": "ചെമ്മാൻ"
     },
     {
       "id": "thandan_thachar_other_than_carpenters_sc",
       "name": "Thandan / Thachar (other than carpenters)",
-      "name_gu": "Thandan / Thachar (other than carpenters)",
-      "name_ml": "തണ്ടാൻ / തച്ചർ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -816,70 +740,63 @@
         {
           "id": "thandan_thachar_other_than_carpenters_sc__thandan",
           "name": "Thandan",
-          "name_gu": "Thandan",
           "name_ml": "തണ്ടാൻ"
         },
         {
           "id": "thandan_thachar_other_than_carpenters_sc__thachar",
           "name": "Thachar",
-          "name_gu": "Thachar",
           "name_ml": "തച്ചർ"
         }
-      ]
+      ],
+      "name_ml": "തണ്ടാൻ / തച്ചർ"
     },
     {
       "id": "thoti_sc",
       "name": "Thoti",
-      "name_gu": "Thoti",
-      "name_ml": "തോട്ടി",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "തോട്ടി"
     },
     {
       "id": "vallon_sc",
       "name": "Vallon",
-      "name_gu": "Vallon",
-      "name_ml": "വല്ലോൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "വല്ലോൻ"
     },
     {
       "id": "valluvan_sc",
       "name": "Valluvan",
-      "name_gu": "Valluvan",
-      "name_ml": "വള്ളുവൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "വള്ളുവൻ"
     },
     {
       "id": "vetan_sc",
       "name": "Vetan",
-      "name_gu": "Vetan",
-      "name_ml": "വേടൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "വേടൻ"
     },
     {
       "id": "vettuvan_pulaya_vettuvan_sc",
       "name": "Vettuvan / Pulaya Vettuvan",
-      "name_gu": "Vettuvan / Pulaya Vettuvan",
-      "name_ml": "വേട്ടുവൻ / പുലയ വേട്ടുവൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -889,64 +806,58 @@
         {
           "id": "vettuvan_pulaya_vettuvan_sc__pulaya_vettuvan",
           "name": "Pulaya Vettuvan",
-          "name_gu": "Pulaya Vettuvan",
           "name_ml": "പുലയ വേട്ടുവൻ"
         }
-      ]
+      ],
+      "name_ml": "വേട്ടുവൻ / പുലയ വേട്ടുവൻ"
     },
     {
       "id": "nerian_sc",
       "name": "Nerian",
-      "name_gu": "Nerian",
-      "name_ml": "നേരിയൻ",
       "category": "SC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "നേരിയൻ"
     },
     {
       "id": "adiyan_st",
       "name": "Adiyan",
-      "name_gu": "Adiyan",
-      "name_ml": "അടിയൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "അടിയൻ"
     },
     {
       "id": "arandan_st",
       "name": "Arandan",
-      "name_gu": "Arandan",
-      "name_ml": "അരണ്ടൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "അരണ്ടൻ"
     },
     {
       "id": "eravallan_st",
       "name": "Eravallan",
-      "name_gu": "Eravallan",
-      "name_ml": "ഏരവല്ലൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഏരവല്ലൻ"
     },
     {
       "id": "hill_pulaya_mala_pulayan_st",
       "name": "Hill Pulaya / Mala Pulayan",
-      "name_gu": "Hill Pulaya / Mala Pulayan",
-      "name_ml": "മലപ്പുലയൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -956,46 +867,40 @@
         {
           "id": "hill_pulaya_mala_pulayan_st__mala_pulayan",
           "name": "Mala Pulayan",
-          "name_gu": "Mala Pulayan",
           "name_ml": "മലപ്പുലയൻ"
         },
         {
           "id": "hill_pulaya_mala_pulayan_st__kurumba_pulayan",
           "name": "Kurumba Pulayan",
-          "name_gu": "Kurumba Pulayan",
           "name_ml": "കുറുമ്പ പുലയൻ"
         },
         {
           "id": "hill_pulaya_mala_pulayan_st__kuravazhi_pulayan",
           "name": "Kuravazhi Pulayan",
-          "name_gu": "Kuravazhi Pulayan",
           "name_ml": "കുറവഴി പുലയൻ"
         },
         {
           "id": "hill_pulaya_mala_pulayan_st__pamba_pulayan",
           "name": "Pamba Pulayan",
-          "name_gu": "Pamba Pulayan",
           "name_ml": "പമ്പ പുലയൻ"
         }
-      ]
+      ],
+      "name_ml": "മലപ്പുലയൻ"
     },
     {
       "id": "irular_irulan_st",
       "name": "Irular / Irulan",
-      "name_gu": "Irular / Irulan",
-      "name_ml": "ഇരുളർ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഇരുളർ"
     },
     {
       "id": "kadar_st",
       "name": "Kadar",
-      "name_gu": "Kadar",
-      "name_ml": "കാടർ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1005,76 +910,69 @@
         {
           "id": "kadar_st__wayanad_kadar",
           "name": "Wayanad Kadar",
-          "name_gu": "Wayanad Kadar",
           "name_ml": "വയനാട് കാടർ"
         }
-      ]
+      ],
+      "name_ml": "കാടർ"
     },
     {
       "id": "kanikkaran_kanikkar_st",
       "name": "Kanikkaran / Kanikkar",
-      "name_gu": "Kanikkaran / Kanikkar",
-      "name_ml": "കാണിക്കാരൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കാണിക്കാരൻ"
     },
     {
       "id": "kattunayakan_st",
       "name": "Kattunayakan",
-      "name_gu": "Kattunayakan",
-      "name_ml": "കാട്ടുനായ്ക്കൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കാട്ടുനായ്ക്കൻ"
     },
     {
       "id": "kochuvelan_st",
       "name": "Kochuvelan",
-      "name_gu": "Kochuvelan",
-      "name_ml": "കൊച്ചുവേലൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കൊച്ചുവേലൻ"
     },
     {
       "id": "koraga_st",
       "name": "Koraga",
-      "name_gu": "Koraga",
-      "name_ml": "കൊറഗ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കൊറഗ"
     },
     {
       "id": "kudiya_melakudi_st",
       "name": "Kudiya / Melakudi",
-      "name_gu": "Kudiya / Melakudi",
-      "name_ml": "കുടിയ / മേലക്കുടി",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കുടിയ / മേലക്കുടി"
     },
     {
       "id": "kurichchan_st",
       "name": "Kurichchan",
-      "name_gu": "Kurichchan",
-      "name_ml": "കുറിച്യൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1084,16 +982,14 @@
         {
           "id": "kurichchan_st__kurichiyan",
           "name": "Kurichiyan",
-          "name_gu": "Kurichiyan",
           "name_ml": "കുറിച്യൻ"
         }
-      ]
+      ],
+      "name_ml": "കുറിച്യൻ"
     },
     {
       "id": "kuruman_st",
       "name": "Kuruman",
-      "name_gu": "Kuruman",
-      "name_ml": "കുറുമൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1103,28 +999,24 @@
         {
           "id": "kuruman_st__mullu_kuruman",
           "name": "Mullu Kuruman",
-          "name_gu": "Mullu Kuruman",
           "name_ml": "മുള്ളു കുറുമൻ"
         },
         {
           "id": "kuruman_st__mulla_kuruman",
           "name": "Mulla Kuruman",
-          "name_gu": "Mulla Kuruman",
           "name_ml": "മുള്ള കുറുമൻ"
         },
         {
           "id": "kuruman_st__mala_kuruman",
           "name": "Mala Kuruman",
-          "name_gu": "Mala Kuruman",
           "name_ml": "മല കുറുമൻ"
         }
-      ]
+      ],
+      "name_ml": "കുറുമൻ"
     },
     {
       "id": "kurumbas_st",
       "name": "Kurumbas",
-      "name_gu": "Kurumbas",
-      "name_ml": "കുറുമ്പർ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1134,34 +1026,30 @@
         {
           "id": "kurumbas_st__kurumbar",
           "name": "Kurumbar",
-          "name_gu": "Kurumbar",
           "name_ml": "കുറുമ്പർ"
         },
         {
           "id": "kurumbas_st__kurumban",
           "name": "Kurumban",
-          "name_gu": "Kurumban",
           "name_ml": "കുറുമ്പൻ"
         }
-      ]
+      ],
+      "name_ml": "കുറുമ്പർ"
     },
     {
       "id": "maha_malasar_st",
       "name": "Maha Malasar",
-      "name_gu": "Maha Malasar",
-      "name_ml": "മഹാ മലസർ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മഹാ മലസർ"
     },
     {
       "id": "malai_arayan_st",
       "name": "Malai Arayan",
-      "name_gu": "Malai Arayan",
-      "name_ml": "മലയരയൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1171,28 +1059,25 @@
         {
           "id": "malai_arayan_st__mala_arayan",
           "name": "Mala Arayan",
-          "name_gu": "Mala Arayan",
           "name_ml": "മലയരയൻ"
         }
-      ]
+      ],
+      "name_ml": "മലയരയൻ"
     },
     {
       "id": "malai_pandaram_st",
       "name": "Malai Pandaram",
-      "name_gu": "Malai Pandaram",
-      "name_ml": "മലൈ പണ്ടാരം",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മലൈ പണ്ടാരം"
     },
     {
       "id": "malai_vedan_st",
       "name": "Malai Vedan",
-      "name_gu": "Malai Vedan",
-      "name_ml": "മലവേടൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1202,40 +1087,36 @@
         {
           "id": "malai_vedan_st__malavedan",
           "name": "Malavedan",
-          "name_gu": "Malavedan",
           "name_ml": "മലവേടൻ"
         }
-      ]
+      ],
+      "name_ml": "മലവേടൻ"
     },
     {
       "id": "malakkuravan_st",
       "name": "Malakkuravan",
-      "name_gu": "Malakkuravan",
-      "name_ml": "മലക്കുറവൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മലക്കുറവൻ"
     },
     {
       "id": "malasar_st",
       "name": "Malasar",
-      "name_gu": "Malasar",
-      "name_ml": "മലസർ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മലസർ"
     },
     {
       "id": "malayan_other_districts_st",
       "name": "Malayan (other districts)",
-      "name_gu": "Malayan (other districts)",
-      "name_ml": "മലയൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1245,82 +1126,74 @@
         {
           "id": "malayan_other_districts_st__nattu_malayan",
           "name": "Nattu Malayan",
-          "name_gu": "Nattu Malayan",
           "name_ml": "നാട്ടുമലയൻ"
         },
         {
           "id": "malayan_other_districts_st__konga_malayan",
           "name": "Konga Malayan",
-          "name_gu": "Konga Malayan",
           "name_ml": "കൊങ്ക മലയൻ"
         }
-      ]
+      ],
+      "name_ml": "മലയൻ"
     },
     {
       "id": "malayarayar_st",
       "name": "Malayarayar",
-      "name_gu": "Malayarayar",
-      "name_ml": "മലയരയർ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മലയരയർ"
     },
     {
       "id": "mannan_st",
       "name": "Mannan",
-      "name_gu": "Mannan",
-      "name_ml": "മന്നാൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മന്നാൻ"
     },
     {
       "id": "muthuvan_mudugar_muduvan_st",
       "name": "Muthuvan / Mudugar / Muduvan",
-      "name_gu": "Muthuvan / Mudugar / Muduvan",
-      "name_ml": "മുതുവാൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മുതുവാൻ"
     },
     {
       "id": "palleyan_palliyan_palliyar_paliyan_st",
       "name": "Palleyan / Palliyan / Palliyar / Paliyan",
-      "name_gu": "Palleyan / Palliyan / Palliyar / Paliyan",
-      "name_ml": "പളിയൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "പളിയൻ"
     },
     {
       "id": "paniyan_st",
       "name": "Paniyan",
-      "name_gu": "Paniyan",
-      "name_ml": "പണിയൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "പണിയൻ"
     },
     {
       "id": "ulladan_st",
       "name": "Ulladan",
-      "name_gu": "Ulladan",
-      "name_ml": "ഉള്ളാടൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1330,136 +1203,124 @@
         {
           "id": "ulladan_st__ullatan",
           "name": "Ullatan",
-          "name_gu": "Ullatan",
           "name_ml": "ഉള്ളാടൻ"
         }
-      ]
+      ],
+      "name_ml": "ഉള്ളാടൻ"
     },
     {
       "id": "uraly_st",
       "name": "Uraly",
-      "name_gu": "Uraly",
-      "name_ml": "ഊരാളി",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഊരാളി"
     },
     {
       "id": "mala_vettuvan_st",
       "name": "Mala Vettuvan",
-      "name_gu": "Mala Vettuvan",
-      "name_ml": "മലവേട്ടുവൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മലവേട്ടുവൻ"
     },
     {
       "id": "ten_kurumban_jenu_kurumban_st",
       "name": "Ten Kurumban / Jenu Kurumban",
-      "name_gu": "Ten Kurumban / Jenu Kurumban",
-      "name_ml": "തേൻ കുറുമ്പൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "തേൻ കുറുമ്പൻ"
     },
     {
       "id": "thachanadan_thachanadan_moopan_st",
       "name": "Thachanadan / Thachanadan Moopan",
-      "name_gu": "Thachanadan / Thachanadan Moopan",
-      "name_ml": "തച്ചനാടൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "തച്ചനാടൻ"
     },
     {
       "id": "cholanaickan_st",
       "name": "Cholanaickan",
-      "name_gu": "Cholanaickan",
-      "name_ml": "ചോലനായ്ക്കൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ചോലനായ്ക്കൻ"
     },
     {
       "id": "mavilan_st",
       "name": "Mavilan",
-      "name_gu": "Mavilan",
-      "name_ml": "മാവിലൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മാവിലൻ"
     },
     {
       "id": "karimpalan_st",
       "name": "Karimpalan",
-      "name_gu": "Karimpalan",
-      "name_ml": "കരിമ്പാലൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കരിമ്പാലൻ"
     },
     {
       "id": "vetta_kuruman_st",
       "name": "Vetta Kuruman",
-      "name_gu": "Vetta Kuruman",
-      "name_ml": "വേട്ട കുറുമൻ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "വേട്ട കുറുമൻ"
     },
     {
       "id": "mala_panikkar_st",
       "name": "Mala Panikkar",
-      "name_gu": "Mala Panikkar",
-      "name_ml": "മലപ്പണിക്കർ",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മലപ്പണിക്കർ"
     },
     {
       "id": "marati_kasaragod_and_hosdurg_taluk_st",
       "name": "Marati (Kasaragod and Hosdurg Taluk)",
-      "name_gu": "Marati (Kasaragod and Hosdurg Taluk)",
-      "name_ml": "മറാട്ടി (കാസർഗോഡ്, ഹോസ്ദുർഗ് താലൂക്ക്)",
       "category": "ST",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മറാട്ടി (കാസർഗോഡ്, ഹോസ്ദുർഗ് താലൂക്ക്)"
     },
     {
       "id": "ezhava_thiyya_billava_obc",
       "name": "Ezhava / Thiyya / Billava",
-      "name_gu": "Ezhava / Thiyya / Billava",
-      "name_ml": "ഈഴവ / തിയ്യ / ബില്ലവ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -1469,154 +1330,129 @@
         {
           "id": "ezhava_thiyya_billava_obc__ezhava",
           "name": "Ezhava",
-          "name_gu": "Ezhava",
           "name_ml": "ഈഴവ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__thiyya",
           "name": "Thiyya",
-          "name_gu": "Thiyya",
           "name_ml": "തിയ്യ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__ishuvan",
           "name": "Ishuvan",
-          "name_gu": "Ishuvan",
           "name_ml": "ഈഴുവൻ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__izhuvan",
           "name": "Izhuvan",
-          "name_gu": "Izhuvan",
           "name_ml": "ഈഴുവൻ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__illuvan",
           "name": "Illuvan",
-          "name_gu": "Illuvan",
           "name_ml": "ഇല്ലുവൻ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__billava",
           "name": "Billava",
-          "name_gu": "Billava",
           "name_ml": "ബില്ലവ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__ezhavas",
           "name": "Ezhavas",
-          "name_gu": "Ezhavas",
           "name_ml": "ഈഴവർ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__thiyyas",
           "name": "Thiyyas",
-          "name_gu": "Thiyyas",
           "name_ml": "തിയ്യർ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__izhavan",
           "name": "Izhavan",
-          "name_gu": "Izhavan",
           "name_ml": "ഇഴവൻ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__ishavan",
           "name": "Ishavan",
-          "name_gu": "Ishavan",
           "name_ml": "ഇഷവൻ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__ezhavan",
           "name": "Ezhavan",
-          "name_gu": "Ezhavan",
           "name_ml": "ഏഴവൻ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__ezhuva",
           "name": "Ezhuva",
-          "name_gu": "Ezhuva",
           "name_ml": "ഏഴുവ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__izhuva",
           "name": "Izhuva",
-          "name_gu": "Izhuva",
           "name_ml": "ഇഴുവ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__ishuva",
           "name": "Ishuva",
-          "name_gu": "Ishuva",
           "name_ml": "ഇഷുവ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__izhava",
           "name": "Izhava",
-          "name_gu": "Izhava",
           "name_ml": "ഇഴവ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__illuva",
           "name": "Illuva",
-          "name_gu": "Illuva",
           "name_ml": "ഇല്ലുവ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__irava",
           "name": "Irava",
-          "name_gu": "Irava",
           "name_ml": "ഇറവ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__iruva",
           "name": "Iruva",
-          "name_gu": "Iruva",
           "name_ml": "ഇരുവ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__dasa",
           "name": "Dasa",
-          "name_gu": "Dasa",
           "name_ml": "ദാസ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__chekavar",
           "name": "Chekavar",
-          "name_gu": "Chekavar",
           "name_ml": "ചേകവർ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__panicker",
           "name": "Panicker",
-          "name_gu": "Panicker",
           "name_ml": "പണിക്കർ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__eelavar",
           "name": "Eelavar",
-          "name_gu": "Eelavar",
           "name_ml": "ഈളവർ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__mannanar",
           "name": "Mannanar",
-          "name_gu": "Mannanar",
           "name_ml": "മണ്ണനാർ"
         },
         {
           "id": "ezhava_thiyya_billava_obc__tuluva_billava",
           "name": "Tuluva Billava",
-          "name_gu": "Tuluva Billava",
           "name_ml": "തുളുവ ബില്ലവ"
         }
-      ]
+      ],
+      "name_ml": "ഈഴവ / തിയ്യ / ബില്ലവ"
     },
     {
       "id": "muslim_obc",
       "name": "Muslim",
-      "name_gu": "Muslim",
-      "name_ml": "മുസ്ലിം",
       "category": "OBC",
       "also_known_as": [
         "Mappila"
@@ -1628,118 +1464,99 @@
         {
           "id": "muslim_obc__mappila",
           "name": "Mappila",
-          "name_gu": "Mappila",
           "name_ml": "മാപ്പിള"
         },
         {
           "id": "muslim_obc__rowther",
           "name": "Rowther",
-          "name_gu": "Rowther",
           "name_ml": "റാവുത്തർ"
         },
         {
           "id": "muslim_obc__labba",
           "name": "Labba",
-          "name_gu": "Labba",
           "name_ml": "ലബ്ബ"
         },
         {
           "id": "muslim_obc__marakkar",
           "name": "Marakkar",
-          "name_gu": "Marakkar",
           "name_ml": "മരയ്ക്കാർ"
         },
         {
           "id": "muslim_obc__thangal_sayyid",
           "name": "Thangal (Sayyid)",
-          "name_gu": "Thangal (Sayyid)",
           "name_ml": "തങ്ങൾ"
         },
         {
           "id": "muslim_obc__pathan",
           "name": "Pathan",
-          "name_gu": "Pathan",
           "name_ml": "പത്താൻ"
         },
         {
           "id": "muslim_obc__ossan",
           "name": "Ossan",
-          "name_gu": "Ossan",
           "name_ml": "ഒസ്സാൻ"
         },
         {
           "id": "muslim_obc__dakhni",
           "name": "Dakhni",
-          "name_gu": "Dakhni",
           "name_ml": "ദഖ്നി"
         },
         {
           "id": "muslim_obc__koya_keyi",
           "name": "Koya (Keyi)",
-          "name_gu": "Koya (Keyi)",
           "name_ml": "കോയ (കെയ്യി)"
         },
         {
           "id": "muslim_obc__barami",
           "name": "Barami",
-          "name_gu": "Barami",
           "name_ml": "ബറാമി"
         },
         {
           "id": "muslim_obc__themim",
           "name": "Themim",
-          "name_gu": "Themim",
           "name_ml": "തെമീം"
         },
         {
           "id": "muslim_obc__pusalar",
           "name": "Pusalar",
-          "name_gu": "Pusalar",
           "name_ml": "പുസലർ"
         },
         {
           "id": "muslim_obc__sait",
           "name": "Sait",
-          "name_gu": "Sait",
           "name_ml": "സെയ്ത്"
         },
         {
           "id": "muslim_obc__afghani",
           "name": "Afghani",
-          "name_gu": "Afghani",
           "name_ml": "അഫ്ഗാനി"
         },
         {
           "id": "muslim_obc__nawayat",
           "name": "Nawayat",
-          "name_gu": "Nawayat",
           "name_ml": "നവായത്"
         },
         {
           "id": "muslim_obc__bahri",
           "name": "Bahri",
-          "name_gu": "Bahri",
           "name_ml": "ബഹ്‌രി"
         },
         {
           "id": "muslim_obc__beary",
           "name": "Beary",
-          "name_gu": "Beary",
           "name_ml": "ബ്യാരി"
         },
         {
           "id": "muslim_obc__sayyid",
           "name": "Sayyid",
-          "name_gu": "Sayyid",
           "name_ml": "സയ്യിദ്"
         }
-      ]
+      ],
+      "name_ml": "മുസ്ലിം"
     },
     {
       "id": "latin_catholic_anglo_indian_obc",
       "name": "Latin Catholic / Anglo-Indian",
-      "name_gu": "Latin Catholic / Anglo-Indian",
-      "name_ml": "ലത്തീൻ കത്തോലിക്ക / ആംഗ്ലോ ഇന്ത്യൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -1749,22 +1566,19 @@
         {
           "id": "latin_catholic_anglo_indian_obc__latin_catholic",
           "name": "Latin Catholic",
-          "name_gu": "Latin Catholic",
           "name_ml": "ലത്തീൻ കത്തോലിക്ക"
         },
         {
           "id": "latin_catholic_anglo_indian_obc__anglo_indian",
           "name": "Anglo-Indian",
-          "name_gu": "Anglo-Indian",
           "name_ml": "ആംഗ്ലോ ഇന്ത്യൻ"
         }
-      ]
+      ],
+      "name_ml": "ലത്തീൻ കത്തോലിക്ക / ആംഗ്ലോ ഇന്ത്യൻ"
     },
     {
       "id": "dheevara_obc",
       "name": "Dheevara",
-      "name_gu": "Dheevara",
-      "name_ml": "ധീവര",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -1774,106 +1588,89 @@
         {
           "id": "dheevara_obc__dheevaran",
           "name": "Dheevaran",
-          "name_gu": "Dheevaran",
           "name_ml": "ധീവരൻ"
         },
         {
           "id": "dheevara_obc__araya",
           "name": "Araya",
-          "name_gu": "Araya",
           "name_ml": "അരയ"
         },
         {
           "id": "dheevara_obc__arayan",
           "name": "Arayan",
-          "name_gu": "Arayan",
           "name_ml": "അരയൻ"
         },
         {
           "id": "dheevara_obc__valan",
           "name": "Valan",
-          "name_gu": "Valan",
           "name_ml": "വലൻ"
         },
         {
           "id": "dheevara_obc__nulayan",
           "name": "Nulayan",
-          "name_gu": "Nulayan",
           "name_ml": "നുളയൻ"
         },
         {
           "id": "dheevara_obc__mukkuvan",
           "name": "Mukkuvan",
-          "name_gu": "Mukkuvan",
           "name_ml": "മുക്കുവൻ"
         },
         {
           "id": "dheevara_obc__arayavathi",
           "name": "Arayavathi",
-          "name_gu": "Arayavathi",
           "name_ml": "അരയവതി"
         },
         {
           "id": "dheevara_obc__valinjiar",
           "name": "Valinjiar",
-          "name_gu": "Valinjiar",
           "name_ml": "വലഞ്ഞിയാർ"
         },
         {
           "id": "dheevara_obc__paniakkal",
           "name": "Paniakkal",
-          "name_gu": "Paniakkal",
           "name_ml": "പണിയക്കൽ"
         },
         {
           "id": "dheevara_obc__mukaya",
           "name": "Mukaya",
-          "name_gu": "Mukaya",
           "name_ml": "മുകയ"
         },
         {
           "id": "dheevara_obc__bovi",
           "name": "Bovi",
-          "name_gu": "Bovi",
           "name_ml": "ബോവി"
         },
         {
           "id": "dheevara_obc__mukayar",
           "name": "Mukayar",
-          "name_gu": "Mukayar",
           "name_ml": "മുകയർ"
         },
         {
           "id": "dheevara_obc__mukaveeran",
           "name": "Mukaveeran",
-          "name_gu": "Mukaveeran",
           "name_ml": "മുകവീരൻ"
         },
         {
           "id": "dheevara_obc__mogaveera",
           "name": "Mogaveera",
-          "name_gu": "Mogaveera",
           "name_ml": "മൊഗവീര"
         },
         {
           "id": "dheevara_obc__mogavirar",
           "name": "Mogavirar",
-          "name_gu": "Mogavirar",
           "name_ml": "മൊഗവീരർ"
         },
         {
           "id": "dheevara_obc__mogayan",
           "name": "Mogayan",
-          "name_gu": "Mogayan",
           "name_ml": "മൊഗയൻ"
         }
-      ]
+      ],
+      "name_ml": "ധീവര"
     },
     {
       "id": "viswakarma_obc",
       "name": "Viswakarma",
-      "name_gu": "Viswakarma",
-      "name_ml": "വിശ്വകർമ്മ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -1883,148 +1680,124 @@
         {
           "id": "viswakarma_obc__asari",
           "name": "Asari",
-          "name_gu": "Asari",
           "name_ml": "ആശാരി"
         },
         {
           "id": "viswakarma_obc__chaptegra",
           "name": "Chaptegra",
-          "name_gu": "Chaptegra",
           "name_ml": "ചപ്തെഗ്ര"
         },
         {
           "id": "viswakarma_obc__kallassari",
           "name": "Kallassari",
-          "name_gu": "Kallassari",
           "name_ml": "കല്ലാശാരി"
         },
         {
           "id": "viswakarma_obc__kalthachan",
           "name": "Kalthachan",
-          "name_gu": "Kalthachan",
           "name_ml": "കൽത്തച്ചൻ"
         },
         {
           "id": "viswakarma_obc__kammala",
           "name": "Kammala",
-          "name_gu": "Kammala",
           "name_ml": "കമ്മാള"
         },
         {
           "id": "viswakarma_obc__kamsala",
           "name": "Kamsala",
-          "name_gu": "Kamsala",
           "name_ml": "കംസല"
         },
         {
           "id": "viswakarma_obc__kannan",
           "name": "Kannan",
-          "name_gu": "Kannan",
           "name_ml": "കണ്ണൻ"
         },
         {
           "id": "viswakarma_obc__karuvan",
           "name": "Karuvan",
-          "name_gu": "Karuvan",
           "name_ml": "കരുവാൻ"
         },
         {
           "id": "viswakarma_obc__kitaran",
           "name": "Kitaran",
-          "name_gu": "Kitaran",
           "name_ml": "കിടാരൻ"
         },
         {
           "id": "viswakarma_obc__kollan",
           "name": "Kollan",
-          "name_gu": "Kollan",
           "name_ml": "കൊല്ലൻ"
         },
         {
           "id": "viswakarma_obc__malayala_kammala",
           "name": "Malayala Kammala",
-          "name_gu": "Malayala Kammala",
           "name_ml": "മലയാള കമ്മാള"
         },
         {
           "id": "viswakarma_obc__moosari",
           "name": "Moosari",
-          "name_gu": "Moosari",
           "name_ml": "മൂശാരി"
         },
         {
           "id": "viswakarma_obc__pandikammala",
           "name": "Pandikammala",
-          "name_gu": "Pandikammala",
           "name_ml": "പാണ്ടികമ്മാള"
         },
         {
           "id": "viswakarma_obc__pandithattan",
           "name": "Pandithattan",
-          "name_gu": "Pandithattan",
           "name_ml": "പണ്ഡിതട്ടൻ"
         },
         {
           "id": "viswakarma_obc__perumkollan",
           "name": "Perumkollan",
-          "name_gu": "Perumkollan",
           "name_ml": "പെരുങ്കൊല്ലൻ"
         },
         {
           "id": "viswakarma_obc__thachan",
           "name": "Thachan",
-          "name_gu": "Thachan",
           "name_ml": "തച്ചൻ"
         },
         {
           "id": "viswakarma_obc__thattan",
           "name": "Thattan",
-          "name_gu": "Thattan",
           "name_ml": "തട്ടാൻ"
         },
         {
           "id": "viswakarma_obc__vilkurup",
           "name": "Vilkurup",
-          "name_gu": "Vilkurup",
           "name_ml": "വില്ക്കുറുപ്പ്"
         },
         {
           "id": "viswakarma_obc__villasan",
           "name": "Villasan",
-          "name_gu": "Villasan",
           "name_ml": "വില്ലാശാൻ"
         },
         {
           "id": "viswakarma_obc__viswabrahmanan",
           "name": "Viswabrahmanan",
-          "name_gu": "Viswabrahmanan",
           "name_ml": "വിശ്വബ്രാഹ്മണൻ"
         },
         {
           "id": "viswakarma_obc__viswakarmala",
           "name": "Viswakarmala",
-          "name_gu": "Viswakarmala",
           "name_ml": "വിശ്വകർമ്മല"
         },
         {
           "id": "viswakarma_obc__palisa_perumkollan",
           "name": "Palisa Perumkollan",
-          "name_gu": "Palisa Perumkollan",
           "name_ml": "പാലിസ പെരുങ്കൊല്ലൻ"
         },
         {
           "id": "viswakarma_obc__kadachi_kollan",
           "name": "Kadachi Kollan",
-          "name_gu": "Kadachi Kollan",
           "name_ml": "കടച്ചി കൊല്ലൻ"
         }
-      ]
+      ],
+      "name_ml": "വിശ്വകർമ്മ"
     },
     {
       "id": "kusavan_obc",
       "name": "Kusavan",
-      "name_gu": "Kusavan",
-      "name_ml": "കുശവൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2034,76 +1807,65 @@
         {
           "id": "kusavan_obc__kulalan",
           "name": "Kulalan",
-          "name_gu": "Kulalan",
           "name_ml": "കുലാലൻ"
         },
         {
           "id": "kusavan_obc__kulala_nair",
           "name": "Kulala Nair",
-          "name_gu": "Kulala Nair",
           "name_ml": "കുലാല നായർ"
         },
         {
           "id": "kusavan_obc__kumbaran",
           "name": "Kumbaran",
-          "name_gu": "Kumbaran",
           "name_ml": "കുമ്പാരൻ"
         },
         {
           "id": "kusavan_obc__velaan",
           "name": "Velaan",
-          "name_gu": "Velaan",
           "name_ml": "വേളാൻ"
         },
         {
           "id": "kusavan_obc__velaar",
           "name": "Velaar",
-          "name_gu": "Velaar",
           "name_ml": "വേളാർ"
         },
         {
           "id": "kusavan_obc__odan",
           "name": "Odan",
-          "name_gu": "Odan",
           "name_ml": "ഓടൻ"
         },
         {
           "id": "kusavan_obc__kulala",
           "name": "Kulala",
-          "name_gu": "Kulala",
           "name_ml": "കുലാല"
         },
         {
           "id": "kusavan_obc__andhra_nair",
           "name": "Andhra Nair",
-          "name_gu": "Andhra Nair",
           "name_ml": "ആന്ധ്ര നായർ"
         },
         {
           "id": "kusavan_obc__anthuru_nair",
           "name": "Anthuru Nair",
-          "name_gu": "Anthuru Nair",
           "name_ml": "അന്തുരു നായർ"
         }
-      ]
+      ],
+      "name_ml": "കുശവൻ"
     },
     {
       "id": "siuc_nadar_obc",
       "name": "SIUC Nadar",
-      "name_gu": "SIUC Nadar",
-      "name_ml": "എസ്.ഐ.യു.സി. നാടാർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "എസ്.ഐ.യു.സി. നാടാർ"
     },
     {
       "id": "scheduled_caste_converts_to_christianity_obc",
       "name": "Scheduled Caste converts to Christianity",
-      "name_gu": "Scheduled Caste converts to Christianity",
-      "name_ml": "പട്ടികജാതിയിൽ നിന്ന് ക്രിസ്തുമതം സ്വീകരിച്ചവർ",
       "category": "OBC",
       "also_known_as": [
         "SCCC"
@@ -2111,74 +1873,68 @@
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "പട്ടികജാതിയിൽ നിന്ന് ക്രിസ്തുമതം സ്വീകരിച്ചവർ"
     },
     {
       "id": "nadar_christian_other_than_siuc_obc",
       "name": "Nadar (Christian, other than SIUC)",
-      "name_gu": "Nadar (Christian, other than SIUC)",
-      "name_ml": "നാടാർ (ക്രിസ്ത്യൻ, എസ്.ഐ.യു.സി. ഒഴികെ)",
-      "category": "OBC",
-      "also_known_as": [],
-      "regions": [
-        "Kerala"
-      ],
-      "subcastes": []
-    },
-    {
-      "id": "kudumbi_obc",
-      "name": "Kudumbi",
-      "name_gu": "Kudumbi",
-      "name_ml": "കുടുംബി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "name_ml": "നാടാർ (ക്രിസ്ത്യൻ, എസ്.ഐ.യു.സി. ഒഴികെ)"
+    },
+    {
+      "id": "kudumbi_obc",
+      "name": "Kudumbi",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Kerala"
+      ],
+      "subcastes": [],
+      "oec": true,
+      "name_ml": "കുടുംബി"
     },
     {
       "id": "agasa_obc",
       "name": "Agasa",
-      "name_gu": "Agasa",
-      "name_ml": "അഗസ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "അഗസ"
     },
     {
       "id": "kharvi_obc",
       "name": "Kharvi",
-      "name_gu": "Kharvi",
-      "name_ml": "ഖർവി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഖർവി"
     },
     {
       "id": "aremahrati_obc",
       "name": "Aremahrati",
-      "name_gu": "Aremahrati",
-      "name_ml": "അരേമറാത്തി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "അരേമറാത്തി"
     },
     {
       "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc",
       "name": "Devanga / Kaikolan / Pattariya / Saliya / Sourashtra / Khatri / Patnukaran / Illathu Pillai",
-      "name_gu": "Devanga / Kaikolan / Pattariya / Saliya / Sourashtra / Khatri / Patnukaran / Illathu Pillai",
-      "name_ml": "ദേവാംഗ / കൈക്കോളൻ / പട്ടാര്യ / സാലിയ / സൗരാഷ്ട്ര / ഖത്രി / പട്ടുനൂൽക്കാരൻ / ഇല്ലത്തു പിള്ള",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2188,196 +1944,169 @@
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__arya",
           "name": "Arya",
-          "name_gu": "Arya",
           "name_ml": "ആര്യ"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__atagara",
           "name": "Atagara",
-          "name_gu": "Atagara",
           "name_ml": "അടഗര"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__devanga",
           "name": "Devanga",
-          "name_gu": "Devanga",
           "name_ml": "ദേവാംഗ"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__kaikolan_sengunthar",
           "name": "Kaikolan (Sengunthar)",
-          "name_gu": "Kaikolan (Sengunthar)",
           "name_ml": "കൈക്കോളൻ (ചെങ്കുന്തർ)"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__pattarya",
           "name": "Pattarya",
-          "name_gu": "Pattarya",
           "name_ml": "പട്ടാര്യ"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__pattariyas",
           "name": "Pattariyas",
-          "name_gu": "Pattariyas",
           "name_ml": "പട്ടാര്യർ"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__saliya_chaliya_chaliyan",
           "name": "Saliya (Chaliya, Chaliyan)",
-          "name_gu": "Saliya (Chaliya, Chaliyan)",
           "name_ml": "ശാലിയ (ചാലിയ)"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__padmasali",
           "name": "Padmasali",
-          "name_gu": "Padmasali",
           "name_ml": "പദ്മശാലി"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__pattusali",
           "name": "Pattusali",
-          "name_gu": "Pattusali",
           "name_ml": "പട്ടുശാലി"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__thogatta",
           "name": "Thogatta",
-          "name_gu": "Thogatta",
           "name_ml": "തൊഗട്ട"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__karanibhakatula",
           "name": "Karanibhakatula",
-          "name_gu": "Karanibhakatula",
           "name_ml": "കരണിഭക്തുല"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__senapathula",
           "name": "Senapathula",
-          "name_gu": "Senapathula",
           "name_ml": "സേനാപതുല"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__sali",
           "name": "Sali",
-          "name_gu": "Sali",
           "name_ml": "സാലി"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__sale",
           "name": "Sale",
-          "name_gu": "Sale",
           "name_ml": "സാലെ"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__karikalabhakulu",
           "name": "Karikalabhakulu",
-          "name_gu": "Karikalabhakulu",
           "name_ml": "കരികാലഭകുളു"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__sourashtra",
           "name": "Sourashtra",
-          "name_gu": "Sourashtra",
           "name_ml": "സൗരാഷ്ട്ര"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__khatri",
           "name": "Khatri",
-          "name_gu": "Khatri",
           "name_ml": "ഖത്രി"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__patnukaran",
           "name": "Patnukaran",
-          "name_gu": "Patnukaran",
           "name_ml": "പട്ടുനൂൽക്കാരൻ"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__illathu_pillai",
           "name": "Illathu Pillai",
-          "name_gu": "Illathu Pillai",
           "name_ml": "ഇല്ലത്തു പിള്ള"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__illa_vellalar",
           "name": "Illa Vellalar",
-          "name_gu": "Illa Vellalar",
           "name_ml": "ഇല്ല വെള്ളാളർ"
         },
         {
           "id": "devanga_kaikolan_pattariya_saliya_sourashtra_khatri_patnukar_obc__illathar",
           "name": "Illathar",
-          "name_gu": "Illathar",
           "name_ml": "ഇല്ലത്താർ"
         }
-      ]
+      ],
+      "name_ml": "ദേവാംഗ / കൈക്കോളൻ / പട്ടാര്യ / സാലിയ / സൗരാഷ്ട്ര / ഖത്രി / പട്ടുനൂൽക്കാരൻ / ഇല്ലത്തു പിള്ള"
     },
     {
       "id": "bestha_obc",
       "name": "Bestha",
-      "name_gu": "Bestha",
-      "name_ml": "ബെസ്ഥ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ബെസ്ഥ"
     },
     {
       "id": "bhandari_bhondari_obc",
       "name": "Bhandari / Bhondari",
-      "name_gu": "Bhandari / Bhondari",
-      "name_ml": "ഭണ്ഡാരി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഭണ്ഡാരി"
     },
     {
       "id": "boya_obc",
       "name": "Boya",
-      "name_gu": "Boya",
-      "name_ml": "ബോയ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ബോയ"
     },
     {
       "id": "boyan_obc",
       "name": "Boyan",
-      "name_gu": "Boyan",
-      "name_ml": "ബോയൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ബോയൻ"
     },
     {
       "id": "chavalakkaran_obc",
       "name": "Chavalakkaran",
-      "name_gu": "Chavalakkaran",
-      "name_ml": "ചവളക്കാരൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ചവളക്കാരൻ"
     },
     {
       "id": "chakkala_nair_obc",
       "name": "Chakkala Nair",
-      "name_gu": "Chakkala Nair",
-      "name_ml": "ചക്കാല നായർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2387,40 +2116,36 @@
         {
           "id": "chakkala_nair_obc__chakkala",
           "name": "Chakkala",
-          "name_gu": "Chakkala",
           "name_ml": "ചക്കാല"
         }
-      ]
+      ],
+      "name_ml": "ചക്കാല നായർ"
     },
     {
       "id": "devadiga_obc",
       "name": "Devadiga",
-      "name_gu": "Devadiga",
-      "name_ml": "ദേവാഡിഗ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ദേവാഡിഗ"
     },
     {
       "id": "ezhavathi_vathi_obc",
       "name": "Ezhavathi / Vathi",
-      "name_gu": "Ezhavathi / Vathi",
-      "name_ml": "ഈഴവത്തി / വാതി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഈഴവത്തി / വാതി"
     },
     {
       "id": "ezhuthachan_kadupattan_obc",
       "name": "Ezhuthachan / Kadupattan",
-      "name_gu": "Ezhuthachan / Kadupattan",
-      "name_ml": "എഴുത്തച്ഛൻ / കടുപ്പട്ടൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2430,172 +2155,156 @@
         {
           "id": "ezhuthachan_kadupattan_obc__ezhuthachan",
           "name": "Ezhuthachan",
-          "name_gu": "Ezhuthachan",
           "name_ml": "എഴുത്തച്ഛൻ"
         },
         {
           "id": "ezhuthachan_kadupattan_obc__kadupattan",
           "name": "Kadupattan",
-          "name_gu": "Kadupattan",
           "name_ml": "കടുപ്പട്ടൻ"
         },
         {
           "id": "ezhuthachan_kadupattan_obc__ezhuthassan",
           "name": "Ezhuthassan",
-          "name_gu": "Ezhuthassan",
           "name_ml": "എഴുത്തച്ഛൻ"
         }
-      ]
+      ],
+      "name_ml": "എഴുത്തച്ഛൻ / കടുപ്പട്ടൻ"
     },
     {
       "id": "gudigara_obc",
       "name": "Gudigara",
-      "name_gu": "Gudigara",
-      "name_ml": "ഗുഡിഗര",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഗുഡിഗര"
     },
     {
       "id": "galada_konkani_obc",
       "name": "Galada Konkani",
-      "name_gu": "Galada Konkani",
-      "name_ml": "ഗാലട കൊങ്കണി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഗാലട കൊങ്കണി"
     },
     {
       "id": "ganjam_reddies_obc",
       "name": "Ganjam Reddies",
-      "name_gu": "Ganjam Reddies",
-      "name_ml": "ഗഞ്ചാം റെഡ്ഡി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഗഞ്ചാം റെഡ്ഡി"
     },
     {
       "id": "gatti_obc",
       "name": "Gatti",
-      "name_gu": "Gatti",
-      "name_ml": "ഗട്ടി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഗട്ടി"
     },
     {
       "id": "gowda_obc",
       "name": "Gowda",
-      "name_gu": "Gowda",
-      "name_ml": "ഗൗഡ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഗൗഡ"
     },
     {
       "id": "ganika_nagavamsom_obc",
       "name": "Ganika / Nagavamsom",
-      "name_gu": "Ganika / Nagavamsom",
-      "name_ml": "ഗാണിക / നാഗവംശം",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഗാണിക / നാഗവംശം"
     },
     {
       "id": "hegde_obc",
       "name": "Hegde",
-      "name_gu": "Hegde",
-      "name_ml": "ഹെഗ്ഡെ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഹെഗ്ഡെ"
     },
     {
       "id": "hindu_nadar_obc",
       "name": "Hindu Nadar",
-      "name_gu": "Hindu Nadar",
-      "name_ml": "ഹിന്ദു നാടാർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഹിന്ദു നാടാർ"
     },
     {
       "id": "idiga_settibalija_obc",
       "name": "Idiga / Settibalija",
-      "name_gu": "Idiga / Settibalija",
-      "name_ml": "ഇടിഗ / സെട്ടിബലിജ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഇടിഗ / സെട്ടിബലിജ"
     },
     {
       "id": "jangam_obc",
       "name": "Jangam",
-      "name_gu": "Jangam",
-      "name_ml": "ജംഗം",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ജംഗം"
     },
     {
       "id": "jogi_obc",
       "name": "Jogi",
-      "name_gu": "Jogi",
-      "name_ml": "ജോഗി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ജോഗി"
     },
     {
       "id": "jhetty_obc",
       "name": "Jhetty",
-      "name_gu": "Jhetty",
-      "name_ml": "ജെട്ടി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ജെട്ടി"
     },
     {
       "id": "kanisu_kaniyar_panicker_kaniyan_ganaka_obc",
       "name": "Kanisu / Kaniyar Panicker / Kaniyan / Ganaka",
-      "name_gu": "Kanisu / Kaniyar Panicker / Kaniyan / Ganaka",
-      "name_ml": "കണിശു / കണിയാർ പണിക്കർ / കണിയാൻ / ഗണകൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2605,358 +2314,324 @@
         {
           "id": "kanisu_kaniyar_panicker_kaniyan_ganaka_obc__kaniyar_panicker",
           "name": "Kaniyar-Panicker",
-          "name_gu": "Kaniyar-Panicker",
           "name_ml": "കണിയാർ പണിക്കർ"
         },
         {
           "id": "kanisu_kaniyar_panicker_kaniyan_ganaka_obc__kaniyan",
           "name": "Kaniyan",
-          "name_gu": "Kaniyan",
           "name_ml": "കണിയാൻ"
         },
         {
           "id": "kanisu_kaniyar_panicker_kaniyan_ganaka_obc__kanisan",
           "name": "Kanisan",
-          "name_gu": "Kanisan",
           "name_ml": "കണിശൻ"
         },
         {
           "id": "kanisu_kaniyar_panicker_kaniyan_ganaka_obc__kamnan",
           "name": "Kamnan",
-          "name_gu": "Kamnan",
           "name_ml": "കമ്നൻ"
         },
         {
           "id": "kanisu_kaniyar_panicker_kaniyan_ganaka_obc__kannian",
           "name": "Kannian",
-          "name_gu": "Kannian",
           "name_ml": "കണ്ണിയൻ"
         },
         {
           "id": "kanisu_kaniyar_panicker_kaniyan_ganaka_obc__kani",
           "name": "Kani",
-          "name_gu": "Kani",
           "name_ml": "കണി"
         },
         {
           "id": "kanisu_kaniyar_panicker_kaniyan_ganaka_obc__ganaka",
           "name": "Ganaka",
-          "name_gu": "Ganaka",
           "name_ml": "ഗണകൻ"
         },
         {
           "id": "kanisu_kaniyar_panicker_kaniyan_ganaka_obc__kaniyar",
           "name": "Kaniyar",
-          "name_gu": "Kaniyar",
           "name_ml": "കണിയാർ"
         }
-      ]
+      ],
+      "name_ml": "കണിശു / കണിയാർ പണിക്കർ / കണിയാൻ / ഗണകൻ"
     },
     {
       "id": "kalari_kurup_kalari_panicker_obc",
       "name": "Kalari Kurup / Kalari Panicker",
-      "name_gu": "Kalari Kurup / Kalari Panicker",
-      "name_ml": "കളരിക്കുറുപ്പ് / കളരി പണിക്കർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കളരിക്കുറുപ്പ് / കളരി പണിക്കർ"
     },
     {
       "id": "kerala_muthali_kerala_mudalis_obc",
       "name": "Kerala Muthali / Kerala Mudalis",
-      "name_gu": "Kerala Muthali / Kerala Mudalis",
-      "name_ml": "കേരള മുതലി / കേരള മുതലിയാർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കേരള മുതലി / കേരള മുതലിയാർ"
     },
     {
       "id": "oudan_odda_vodde_vadde_veddai_obc",
       "name": "Oudan / Odda / Vodde / Vadde / Veddai",
-      "name_gu": "Oudan / Odda / Vodde / Vadde / Veddai",
-      "name_ml": "ഒഡ്ഡൻ / വഡ്ഡെ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഒഡ്ഡൻ / വഡ്ഡെ"
     },
     {
       "id": "kalavanthula_obc",
       "name": "Kalavanthula",
-      "name_gu": "Kalavanthula",
-      "name_ml": "കലാവന്തുല",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കലാവന്തുല"
     },
     {
       "id": "kallan_isanattu_kallar_obc",
       "name": "Kallan / Isanattu Kallar",
-      "name_gu": "Kallan / Isanattu Kallar",
-      "name_ml": "കള്ളൻ / ഈശാനാട്ട് കള്ളർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കള്ളൻ / ഈശാനാട്ട് കള്ളർ"
     },
     {
       "id": "kabera_obc",
       "name": "Kabera",
-      "name_gu": "Kabera",
-      "name_ml": "കബേര",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കബേര"
     },
     {
       "id": "korachas_obc",
       "name": "Korachas",
-      "name_gu": "Korachas",
-      "name_ml": "കൊറച്ചർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കൊറച്ചർ"
     },
     {
       "id": "kannadiyans_obc",
       "name": "Kannadiyans",
-      "name_gu": "Kannadiyans",
-      "name_ml": "കന്നഡിയൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കന്നഡിയൻ"
     },
     {
       "id": "kavuthiyan_kavuthiya_obc",
       "name": "Kavuthiyan / Kavuthiya",
-      "name_gu": "Kavuthiyan / Kavuthiya",
-      "name_ml": "കാവുതിയൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കാവുതിയൻ"
     },
     {
       "id": "kavudiyaru_obc",
       "name": "Kavudiyaru",
-      "name_gu": "Kavudiyaru",
-      "name_ml": "കാവുടിയാരു",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കാവുടിയാരു"
     },
     {
       "id": "kelasi_kalasi_panicker_obc",
       "name": "Kelasi / Kalasi Panicker",
-      "name_gu": "Kelasi / Kalasi Panicker",
-      "name_ml": "കേളസി / കലസി പണിക്കർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കേളസി / കലസി പണിക്കർ"
     },
     {
       "id": "koppala_velamas_obc",
       "name": "Koppala Velamas",
-      "name_gu": "Koppala Velamas",
-      "name_ml": "കൊപ്പല വെലമ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കൊപ്പല വെലമ"
     },
     {
       "id": "krishnanvaka_obc",
       "name": "Krishnanvaka",
-      "name_gu": "Krishnanvaka",
-      "name_ml": "കൃഷ്ണൻവക",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കൃഷ്ണൻവക"
     },
     {
       "id": "kuruba_obc",
       "name": "Kuruba",
-      "name_gu": "Kuruba",
-      "name_ml": "കുറുബ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കുറുബ"
     },
     {
       "id": "kurumba_obc",
       "name": "Kurumba",
-      "name_gu": "Kurumba",
-      "name_ml": "കുറുമ്പ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കുറുമ്പ"
     },
     {
       "id": "maravan_maravar_obc",
       "name": "Maravan / Maravar",
-      "name_gu": "Maravan / Maravar",
-      "name_ml": "മറവൻ / മറവർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മറവൻ / മറവർ"
     },
     {
       "id": "madivala_obc",
       "name": "Madivala",
-      "name_gu": "Madivala",
-      "name_ml": "മഡിവാള",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മഡിവാള"
     },
     {
       "id": "maruthuvar_obc",
       "name": "Maruthuvar",
-      "name_gu": "Maruthuvar",
-      "name_ml": "മരുത്തുവർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മരുത്തുവർ"
     },
     {
       "id": "mahratta_non_brahman_obc",
       "name": "Mahratta (Non-Brahman)",
-      "name_gu": "Mahratta (Non-Brahman)",
-      "name_ml": "മറാത്ത (അബ്രാഹ്മണൻ)",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മറാത്ത (അബ്രാഹ്മണൻ)"
     },
     {
       "id": "melakudi_kudiyan_obc",
       "name": "Melakudi / Kudiyan",
-      "name_gu": "Melakudi / Kudiyan",
-      "name_ml": "മേലക്കുടി / കുടിയൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മേലക്കുടി / കുടിയൻ"
     },
     {
       "id": "moili_obc",
       "name": "Moili",
-      "name_gu": "Moili",
-      "name_ml": "മൊയ്ലി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മൊയ്ലി"
     },
     {
       "id": "mukhari_obc",
       "name": "Mukhari",
-      "name_gu": "Mukhari",
-      "name_ml": "മുഖാരി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മുഖാരി"
     },
     {
       "id": "modibanda_obc",
       "name": "Modibanda",
-      "name_gu": "Modibanda",
-      "name_ml": "മോദിബന്ദ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മോദിബന്ദ"
     },
     {
       "id": "moovari_obc",
       "name": "Moovari",
-      "name_gu": "Moovari",
-      "name_ml": "മൂവാരി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മൂവാരി"
     },
     {
       "id": "moniagar_obc",
       "name": "Moniagar",
-      "name_gu": "Moniagar",
-      "name_ml": "മോണിയഗാർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മോണിയഗാർ"
     },
     {
       "id": "naicken_naikkans_obc",
       "name": "Naicken / Naikkans",
-      "name_gu": "Naicken / Naikkans",
-      "name_ml": "നായ്ക്കൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2966,64 +2641,57 @@
         {
           "id": "naicken_naikkans_obc__tholuva_naicker",
           "name": "Tholuva Naicker",
-          "name_gu": "Tholuva Naicker",
           "name_ml": "തോലുവ നായ്ക്കർ"
         },
         {
           "id": "naicken_naikkans_obc__vettilakkara_naicker",
           "name": "Vettilakkara Naicker",
-          "name_gu": "Vettilakkara Naicker",
           "name_ml": "വെറ്റിലക്കാര നായ്ക്കർ"
         },
         {
           "id": "naicken_naikkans_obc__naikkans",
           "name": "Naikkans",
-          "name_gu": "Naikkans",
           "name_ml": "നായ്ക്കൻ"
         }
-      ]
+      ],
+      "name_ml": "നായ്ക്കൻ"
     },
     {
       "id": "padyachi_villayankuppam_obc",
       "name": "Padyachi / Villayankuppam",
-      "name_gu": "Padyachi / Villayankuppam",
-      "name_ml": "പടയാച്ചി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "പടയാച്ചി"
     },
     {
       "id": "palli_obc",
       "name": "Palli",
-      "name_gu": "Palli",
-      "name_ml": "പള്ളി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "പള്ളി"
     },
     {
       "id": "panniyar_pannayar_obc",
       "name": "Panniyar / Pannayar",
-      "name_gu": "Panniyar / Pannayar",
-      "name_ml": "പണിയാർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "പണിയാർ"
     },
     {
       "id": "parkavakulam_obc",
       "name": "Parkavakulam",
-      "name_gu": "Parkavakulam",
-      "name_ml": "പാർക്കവകുലം",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3033,52 +2701,45 @@
         {
           "id": "parkavakulam_obc__surithiman",
           "name": "Surithiman",
-          "name_gu": "Surithiman",
           "name_ml": "സുരിതിമൻ"
         },
         {
           "id": "parkavakulam_obc__malayaman",
           "name": "Malayaman",
-          "name_gu": "Malayaman",
           "name_ml": "മലയമാൻ"
         },
         {
           "id": "parkavakulam_obc__nathaman",
           "name": "Nathaman",
-          "name_gu": "Nathaman",
           "name_ml": "നാതമൻ"
         },
         {
           "id": "parkavakulam_obc__moopanar",
           "name": "Moopanar",
-          "name_gu": "Moopanar",
           "name_ml": "മൂപ്പനാർ"
         },
         {
           "id": "parkavakulam_obc__nainar",
           "name": "Nainar",
-          "name_gu": "Nainar",
           "name_ml": "നൈനാർ"
         }
-      ]
+      ],
+      "name_ml": "പാർക്കവകുലം"
     },
     {
       "id": "rajapuri_obc",
       "name": "Rajapuri",
-      "name_gu": "Rajapuri",
-      "name_ml": "രാജപുരി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "രാജപുരി"
     },
     {
       "id": "sakravar_chakravar_obc",
       "name": "Sakravar / Chakravar",
-      "name_gu": "Sakravar / Chakravar",
-      "name_ml": "ശക്രവർ / ചക്രവർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3088,16 +2749,14 @@
         {
           "id": "sakravar_chakravar_obc__kavathi",
           "name": "Kavathi",
-          "name_gu": "Kavathi",
           "name_ml": "കവതി"
         }
-      ]
+      ],
+      "name_ml": "ശക്രവർ / ചക്രവർ"
     },
     {
       "id": "senaithalaivar_obc",
       "name": "Senaithalaivar",
-      "name_gu": "Senaithalaivar",
-      "name_ml": "സേനൈത്തലൈവർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3107,22 +2766,19 @@
         {
           "id": "senaithalaivar_obc__elavania",
           "name": "Elavania",
-          "name_gu": "Elavania",
           "name_ml": "ഇളവണിയ"
         },
         {
           "id": "senaithalaivar_obc__senaikudayam",
           "name": "Senaikudayam",
-          "name_gu": "Senaikudayam",
           "name_ml": "സേനൈക്കുടയം"
         }
-      ]
+      ],
+      "name_ml": "സേനൈത്തലൈവർ"
     },
     {
       "id": "chetty_chetties_obc",
       "name": "Chetty / Chetties",
-      "name_gu": "Chetty / Chetties",
-      "name_ml": "ചെട്ടി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3132,196 +2788,172 @@
         {
           "id": "chetty_chetties_obc__kottar_chetties",
           "name": "Kottar Chetties",
-          "name_gu": "Kottar Chetties",
           "name_ml": "കോട്ടാർ ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__parakka_chetties",
           "name": "Parakka Chetties",
-          "name_gu": "Parakka Chetties",
           "name_ml": "പറക്ക ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__elur_chetties",
           "name": "Elur Chetties",
-          "name_gu": "Elur Chetties",
           "name_ml": "ഏലൂർ ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__attingal_chetties",
           "name": "Attingal Chetties",
-          "name_gu": "Attingal Chetties",
           "name_ml": "ആറ്റിങ്ങൽ ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__pudukkada_chetties",
           "name": "Pudukkada Chetties",
-          "name_gu": "Pudukkada Chetties",
           "name_ml": "പുതുക്കാട് ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__iraniel_chetties",
           "name": "Iraniel Chetties",
-          "name_gu": "Iraniel Chetties",
           "name_ml": "ഇരണിയൽ ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__sri_pandara_chetties",
           "name": "Sri Pandara Chetties",
-          "name_gu": "Sri Pandara Chetties",
           "name_ml": "ശ്രീ പണ്ടാര ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__telugu_chetties",
           "name": "Telugu Chetties",
-          "name_gu": "Telugu Chetties",
           "name_ml": "തെലുങ്ക് ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__udiyankulangara_chetties",
           "name": "Udiyankulangara Chetties",
-          "name_gu": "Udiyankulangara Chetties",
           "name_ml": "ഉദിയൻകുളങ്ങര ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__peroorkada_chetties",
           "name": "Peroorkada Chetties",
-          "name_gu": "Peroorkada Chetties",
           "name_ml": "പേരൂർക്കട ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__sadhu_chetties",
           "name": "Sadhu Chetties",
-          "name_gu": "Sadhu Chetties",
           "name_ml": "സാധു ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__24_mana_chetties",
           "name": "24 Mana Chetties",
-          "name_gu": "24 Mana Chetties",
           "name_ml": "24 മനൈ ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__wayanadan_chetties",
           "name": "Wayanadan Chetties",
-          "name_gu": "Wayanadan Chetties",
           "name_ml": "വയനാടൻ ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__kalavara_chetties",
           "name": "Kalavara Chetties",
-          "name_gu": "Kalavara Chetties",
           "name_ml": "കലവറ ചെട്ടി"
         },
         {
           "id": "chetty_chetties_obc__24_mana_telugu_chetties",
           "name": "24 Mana Telugu Chetties",
-          "name_gu": "24 Mana Telugu Chetties",
           "name_ml": "24 മനൈ തെലുങ്ക് ചെട്ടി"
         }
-      ]
+      ],
+      "name_ml": "ചെട്ടി"
     },
     {
       "id": "tholkolan_obc",
       "name": "Tholkolan",
-      "name_gu": "Tholkolan",
-      "name_ml": "തോൽക്കൊല്ലൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "തോൽക്കൊല്ലൻ"
     },
     {
       "id": "thottiyan_thottian_obc",
       "name": "Thottiyan / Thottian",
-      "name_gu": "Thottiyan / Thottian",
-      "name_ml": "തോട്ടിയൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "തോട്ടിയൻ"
     },
     {
       "id": "uppara_sagara_obc",
       "name": "Uppara / Sagara",
-      "name_gu": "Uppara / Sagara",
-      "name_ml": "ഉപ്പാര / സാഗര",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഉപ്പാര / സാഗര"
     },
     {
       "id": "ural_goundan_obc",
       "name": "Ural Goundan",
-      "name_gu": "Ural Goundan",
-      "name_ml": "ഊരാളി ഗൗണ്ടൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ഊരാളി ഗൗണ്ടൻ"
     },
     {
       "id": "valaiyan_obc",
       "name": "Valaiyan",
-      "name_gu": "Valaiyan",
-      "name_ml": "വളയൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "വളയൻ"
     },
     {
       "id": "vada_balija_obc",
       "name": "Vada Balija",
-      "name_gu": "Vada Balija",
-      "name_ml": "വടബലിജ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "വടബലിജ"
     },
     {
       "id": "vakkaliga_obc",
       "name": "Vakkaliga",
-      "name_gu": "Vakkaliga",
-      "name_ml": "വൊക്കലിഗ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "വൊക്കലിഗ"
     },
     {
       "id": "vaduvan_vadugan_vaduka_vadukan_vadugar_obc",
       "name": "Vaduvan / Vadugan / Vaduka / Vadukan / Vadugar",
-      "name_gu": "Vaduvan / Vadugan / Vaduka / Vadukan / Vadugar",
-      "name_ml": "വടുകൻ / വടുവൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "വടുകൻ / വടുവൻ"
     },
     {
       "id": "veera_saivas_obc",
       "name": "Veera Saivas",
-      "name_gu": "Veera Saivas",
-      "name_ml": "വീരശൈവർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3331,70 +2963,59 @@
         {
           "id": "veera_saivas_obc__pandaram",
           "name": "Pandaram",
-          "name_gu": "Pandaram",
           "name_ml": "പണ്ടാരം"
         },
         {
           "id": "veera_saivas_obc__vairavi",
           "name": "Vairavi",
-          "name_gu": "Vairavi",
           "name_ml": "വൈരവി"
         },
         {
           "id": "veera_saivas_obc__vairagi",
           "name": "Vairagi",
-          "name_gu": "Vairagi",
           "name_ml": "വൈരാഗി"
         },
         {
           "id": "veera_saivas_obc__yogeeswar",
           "name": "Yogeeswar",
-          "name_gu": "Yogeeswar",
           "name_ml": "യോഗീശ്വർ"
         },
         {
           "id": "veera_saivas_obc__yogeeswara",
           "name": "Yogeeswara",
-          "name_gu": "Yogeeswara",
           "name_ml": "യോഗീശ്വര"
         },
         {
           "id": "veera_saivas_obc__poopandaram",
           "name": "Poopandaram",
-          "name_gu": "Poopandaram",
           "name_ml": "പൂപണ്ടാരം"
         },
         {
           "id": "veera_saivas_obc__malapandaram",
           "name": "Malapandaram",
-          "name_gu": "Malapandaram",
           "name_ml": "മലപണ്ടാരം"
         },
         {
           "id": "veera_saivas_obc__pandaran",
           "name": "Pandaran",
-          "name_gu": "Pandaran",
           "name_ml": "പണ്ടാരൻ"
         },
         {
           "id": "veera_saivas_obc__matapathi",
           "name": "Matapathi",
-          "name_gu": "Matapathi",
           "name_ml": "മഠപതി"
         },
         {
           "id": "veera_saivas_obc__yogi",
           "name": "Yogi",
-          "name_gu": "Yogi",
           "name_ml": "യോഗി"
         }
-      ]
+      ],
+      "name_ml": "വീരശൈവർ"
     },
     {
       "id": "veluthedathu_nair_obc",
       "name": "Veluthedathu Nair",
-      "name_gu": "Veluthedathu Nair",
-      "name_ml": "വെളുത്തേടത്ത് നായർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3404,28 +3025,24 @@
         {
           "id": "veluthedathu_nair_obc__vannathan",
           "name": "Vannathan",
-          "name_gu": "Vannathan",
           "name_ml": "വണ്ണത്താൻ"
         },
         {
           "id": "veluthedathu_nair_obc__veluthedan",
           "name": "Veluthedan",
-          "name_gu": "Veluthedan",
           "name_ml": "വെളുത്തേടൻ"
         },
         {
           "id": "veluthedathu_nair_obc__rajaka",
           "name": "Rajaka",
-          "name_gu": "Rajaka",
           "name_ml": "രജക"
         }
-      ]
+      ],
+      "name_ml": "വെളുത്തേടത്ത് നായർ"
     },
     {
       "id": "vilakkithala_nair_obc",
       "name": "Vilakkithala Nair",
-      "name_gu": "Vilakkithala Nair",
-      "name_ml": "വിളക്കിത്തല നായർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3435,40 +3052,34 @@
         {
           "id": "vilakkithala_nair_obc__vilakkathalavan",
           "name": "Vilakkathalavan",
-          "name_gu": "Vilakkathalavan",
           "name_ml": "വിളക്കത്തലവൻ"
         },
         {
           "id": "vilakkithala_nair_obc__ambattan",
           "name": "Ambattan",
-          "name_gu": "Ambattan",
           "name_ml": "അമ്പട്ടൻ"
         },
         {
           "id": "vilakkithala_nair_obc__pranopakari",
           "name": "Pranopakari",
-          "name_gu": "Pranopakari",
           "name_ml": "പ്രാണോപകാരി"
         },
         {
           "id": "vilakkithala_nair_obc__pandithar",
           "name": "Pandithar",
-          "name_gu": "Pandithar",
           "name_ml": "പണ്ഡിതർ"
         },
         {
           "id": "vilakkithala_nair_obc__nusuvan",
           "name": "Nusuvan",
-          "name_gu": "Nusuvan",
           "name_ml": "നുസുവൻ"
         }
-      ]
+      ],
+      "name_ml": "വിളക്കിത്തല നായർ"
     },
     {
       "id": "vaniya_obc",
       "name": "Vaniya",
-      "name_gu": "Vaniya",
-      "name_ml": "വാണിയൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3478,64 +3089,54 @@
         {
           "id": "vaniya_obc__vanika",
           "name": "Vanika",
-          "name_gu": "Vanika",
           "name_ml": "വണിക"
         },
         {
           "id": "vaniya_obc__vanika_vaisya",
           "name": "Vanika Vaisya",
-          "name_gu": "Vanika Vaisya",
           "name_ml": "വണിക വൈശ്യ"
         },
         {
           "id": "vaniya_obc__vaisya_chetty",
           "name": "Vaisya Chetty",
-          "name_gu": "Vaisya Chetty",
           "name_ml": "വൈശ്യ ചെട്ടി"
         },
         {
           "id": "vaniya_obc__vanibha_chetty",
           "name": "Vanibha Chetty",
-          "name_gu": "Vanibha Chetty",
           "name_ml": "വാണിഭ ചെട്ടി"
         },
         {
           "id": "vaniya_obc__ayiravar",
           "name": "Ayiravar",
-          "name_gu": "Ayiravar",
           "name_ml": "ആയിരവർ"
         },
         {
           "id": "vaniya_obc__nagarathar",
           "name": "Nagarathar",
-          "name_gu": "Nagarathar",
           "name_ml": "നഗരത്താർ"
         },
         {
           "id": "vaniya_obc__vaniyan",
           "name": "Vaniyan",
-          "name_gu": "Vaniyan",
           "name_ml": "വാണിയൻ"
         },
         {
           "id": "vaniya_obc__vaniya_chetty",
           "name": "Vaniya Chetty",
-          "name_gu": "Vaniya Chetty",
           "name_ml": "വാണിയ ചെട്ടി"
         },
         {
           "id": "vaniya_obc__vaniar",
           "name": "Vaniar",
-          "name_gu": "Vaniar",
           "name_ml": "വാണിയാർ"
         }
-      ]
+      ],
+      "name_ml": "വാണിയൻ"
     },
     {
       "id": "yadava_obc",
       "name": "Yadava",
-      "name_gu": "Yadava",
-      "name_ml": "യാദവ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3545,268 +3146,242 @@
         {
           "id": "yadava_obc__kolaya",
           "name": "Kolaya",
-          "name_gu": "Kolaya",
           "name_ml": "കൊലയ"
         },
         {
           "id": "yadava_obc__ayar",
           "name": "Ayar",
-          "name_gu": "Ayar",
           "name_ml": "ആയർ"
         },
         {
           "id": "yadava_obc__mayar",
           "name": "Mayar",
-          "name_gu": "Mayar",
           "name_ml": "മായർ"
         },
         {
           "id": "yadava_obc__maniyani",
           "name": "Maniyani",
-          "name_gu": "Maniyani",
           "name_ml": "മണിയാണി"
         },
         {
           "id": "yadava_obc__eruman",
           "name": "Eruman",
-          "name_gu": "Eruman",
           "name_ml": "ഈരുമൻ"
         },
         {
           "id": "yadava_obc__iruman",
           "name": "Iruman",
-          "name_gu": "Iruman",
           "name_ml": "ഇരുമൻ"
         },
         {
           "id": "yadava_obc__erumakkar",
           "name": "Erumakkar",
-          "name_gu": "Erumakkar",
           "name_ml": "ഇരുമക്കാർ"
         },
         {
           "id": "yadava_obc__golla",
           "name": "Golla",
-          "name_gu": "Golla",
           "name_ml": "ഗൊല്ല"
         },
         {
           "id": "yadava_obc__kolaries",
           "name": "Kolaries",
-          "name_gu": "Kolaries",
           "name_ml": "കൊലാരി"
         }
-      ]
+      ],
+      "name_ml": "യാദവ"
     },
     {
       "id": "chakkamar_obc",
       "name": "Chakkamar",
-      "name_gu": "Chakkamar",
-      "name_ml": "ചക്കാമർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "ചക്കാമർ"
     },
     {
       "id": "moger_kasaragod_taluk_obc",
       "name": "Moger (Kasaragod Taluk)",
-      "name_gu": "Moger (Kasaragod Taluk)",
-      "name_ml": "മൊഗേർ (കാസർഗോഡ് താലൂക്ക്)",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മൊഗേർ (കാസർഗോഡ് താലൂക്ക്)"
     },
     {
       "id": "reddiar_obc",
       "name": "Reddiar",
-      "name_gu": "Reddiar",
-      "name_ml": "റെഡ്ഡിയാർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "റെഡ്ഡിയാർ"
     },
     {
       "id": "mooppar_kallan_moopan_obc",
       "name": "Mooppar / Kallan Moopan",
-      "name_gu": "Mooppar / Kallan Moopan",
-      "name_ml": "മൂപ്പർ / കള്ളൻ മൂപ്പൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മൂപ്പർ / കള്ളൻ മൂപ്പൻ"
     },
     {
       "id": "allar_alan_obc",
       "name": "Allar / Alan",
-      "name_gu": "Allar / Alan",
-      "name_ml": "അള്ളാർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "oec": true,
+      "name_ml": "അള്ളാർ"
     },
     {
       "id": "chingathan_obc",
       "name": "Chingathan",
-      "name_gu": "Chingathan",
-      "name_ml": "ചിങ്ങത്താൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "oec": true,
+      "name_ml": "ചിങ്ങത്താൻ"
     },
     {
       "id": "irivavan_obc",
       "name": "Irivavan",
-      "name_gu": "Irivavan",
-      "name_ml": "ഇരിവാവൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "oec": true,
+      "name_ml": "ഇരിവാവൻ"
     },
     {
       "id": "kalanadi_obc",
       "name": "Kalanadi",
-      "name_gu": "Kalanadi",
-      "name_ml": "കളനാടി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "oec": true,
+      "name_ml": "കളനാടി"
     },
     {
       "id": "kundu_vadiyan_obc",
       "name": "Kundu-Vadiyan",
-      "name_gu": "Kundu-Vadiyan",
-      "name_ml": "കുണ്ടുവടിയൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "oec": true,
+      "name_ml": "കുണ്ടുവടിയൻ"
     },
     {
       "id": "kunnuvarmannadi_obc",
       "name": "Kunnuvarmannadi",
-      "name_gu": "Kunnuvarmannadi",
-      "name_ml": "കുന്നുവാരമണ്ണാടി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "oec": true,
+      "name_ml": "കുന്നുവാരമണ്ണാടി"
     },
     {
       "id": "malamuthan_obc",
       "name": "Malamuthan",
-      "name_gu": "Malamuthan",
-      "name_ml": "മലമുത്തൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "oec": true,
+      "name_ml": "മലമുത്തൻ"
     },
     {
       "id": "malavettuvar_except_kasargod_and_kannur_obc",
       "name": "Malavettuvar (except Kasargod and Kannur)",
-      "name_gu": "Malavettuvar (except Kasargod and Kannur)",
-      "name_ml": "മലവേട്ടുവർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "oec": true,
+      "name_ml": "മലവേട്ടുവർ"
     },
     {
       "id": "panimalayan_obc",
       "name": "Panimalayan",
-      "name_gu": "Panimalayan",
-      "name_ml": "പണിമലയൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "oec": true,
+      "name_ml": "പണിമലയൻ"
     },
     {
       "id": "pathiyan_other_than_dhobies_obc",
       "name": "Pathiyan (other than Dhobies)",
-      "name_gu": "Pathiyan (other than Dhobies)",
-      "name_ml": "പതിയൻ (അലക്കുകാർ ഒഴികെ)",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "oec": true,
+      "name_ml": "പതിയൻ (അലക്കുകാർ ഒഴികെ)"
     },
     {
       "id": "hindu_malayali_obc",
       "name": "Hindu-Malayali",
-      "name_gu": "Hindu-Malayali",
-      "name_ml": "ഹിന്ദു മലയാളി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "oec": true,
+      "name_ml": "ഹിന്ദു മലയാളി"
     },
     {
       "id": "madiga_obc",
       "name": "Madiga",
-      "name_gu": "Madiga",
-      "name_ml": "മാദിഗ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "oec": true
+      "oec": true,
+      "name_ml": "മാദിഗ"
     },
     {
       "id": "nair_gen",
       "name": "Nair",
-      "name_gu": "Nair",
-      "name_ml": "നായർ",
       "category": "General",
       "also_known_as": [
         "Nayar"
@@ -3818,371 +3393,310 @@
         {
           "id": "nair_gen__kiriyathil_nair",
           "name": "Kiriyathil Nair",
-          "name_gu": "Kiriyathil Nair",
           "name_ml": "കിരിയത്തിൽ നായർ"
         },
         {
           "id": "nair_gen__illathu_nair",
           "name": "Illathu Nair",
-          "name_gu": "Illathu Nair",
           "name_ml": "ഇല്ലത്തു നായർ"
         },
         {
           "id": "nair_gen__swaroopathil_nair",
           "name": "Swaroopathil Nair",
-          "name_gu": "Swaroopathil Nair",
           "name_ml": "സ്വരൂപത്തിൽ നായർ"
         },
         {
           "id": "nair_gen__akathu_charna_nair",
           "name": "Akathu Charna Nair",
-          "name_gu": "Akathu Charna Nair",
           "name_ml": "അകത്തു ചാർണ നായർ"
         },
         {
           "id": "nair_gen__purathu_charna_nair",
           "name": "Purathu Charna Nair",
-          "name_gu": "Purathu Charna Nair",
           "name_ml": "പുറത്തു ചാർണ നായർ"
         },
         {
           "id": "nair_gen__pattola_nair",
           "name": "Pattola Nair",
-          "name_gu": "Pattola Nair",
           "name_ml": "പട്ടോല നായർ"
         },
         {
           "id": "nair_gen__padamangalam_nair",
           "name": "Padamangalam Nair",
-          "name_gu": "Padamangalam Nair",
           "name_ml": "പടമംഗലം നായർ"
         },
         {
           "id": "nair_gen__pallichan_nair",
           "name": "Pallichan Nair",
-          "name_gu": "Pallichan Nair",
           "name_ml": "പള്ളിച്ചൻ നായർ"
         },
         {
           "id": "nair_gen__marayan",
           "name": "Marayan",
-          "name_gu": "Marayan",
           "name_ml": "മാരായൻ"
         },
         {
           "id": "nair_gen__samantan_nair",
           "name": "Samantan Nair",
-          "name_gu": "Samantan Nair",
           "name_ml": "സാമന്തൻ നായർ"
         },
         {
           "id": "nair_gen__idachery_nair",
           "name": "Idachery Nair",
-          "name_gu": "Idachery Nair",
           "name_ml": "ഇടച്ചേരി നായർ"
         },
         {
           "id": "nair_gen__chembukotti_nair",
           "name": "Chembukotti Nair",
-          "name_gu": "Chembukotti Nair",
           "name_ml": "ചെമ്പുകൊട്ടി നായർ"
         },
         {
           "id": "nair_gen__odathu_nair",
           "name": "Odathu Nair",
-          "name_gu": "Odathu Nair",
           "name_ml": "ഓടത്തു നായർ"
         },
         {
           "id": "nair_gen__kalamkotti_nair",
           "name": "Kalamkotti Nair",
-          "name_gu": "Kalamkotti Nair",
           "name_ml": "കളംകൊട്ടി നായർ"
         },
         {
           "id": "nair_gen__athikurichi_nair",
           "name": "Athikurichi Nair",
-          "name_gu": "Athikurichi Nair",
           "name_ml": "അതികുറിശ്ശി നായർ"
         },
         {
           "id": "nair_gen__menon",
           "name": "Menon",
-          "name_gu": "Menon",
           "name_ml": "മേനോൻ"
         },
         {
           "id": "nair_gen__parisha_menon",
           "name": "Parisha Menon",
-          "name_gu": "Parisha Menon",
           "name_ml": "പരിഷ മേനോൻ"
         },
         {
           "id": "nair_gen__pattola_menon",
           "name": "Pattola Menon",
-          "name_gu": "Pattola Menon",
           "name_ml": "പട്ടോല മേനോൻ"
         },
         {
           "id": "nair_gen__menoky",
           "name": "Menoky",
-          "name_gu": "Menoky",
           "name_ml": "മേനോക്കി"
         },
         {
           "id": "nair_gen__pillai",
           "name": "Pillai",
-          "name_gu": "Pillai",
           "name_ml": "പിള്ള"
         },
         {
           "id": "nair_gen__kurup",
           "name": "Kurup",
-          "name_gu": "Kurup",
           "name_ml": "കുറുപ്പ്"
         },
         {
           "id": "nair_gen__nambiar",
           "name": "Nambiar",
-          "name_gu": "Nambiar",
           "name_ml": "നമ്പ്യാർ"
         },
         {
           "id": "nair_gen__panicker",
           "name": "Panicker",
-          "name_gu": "Panicker",
           "name_ml": "പണിക്കർ"
         },
         {
           "id": "nair_gen__kartha",
           "name": "Kartha",
-          "name_gu": "Kartha",
           "name_ml": "കർത്ത"
         },
         {
           "id": "nair_gen__kaimal",
           "name": "Kaimal",
-          "name_gu": "Kaimal",
           "name_ml": "കൈമൾ"
         },
         {
           "id": "nair_gen__unnithan",
           "name": "Unnithan",
-          "name_gu": "Unnithan",
           "name_ml": "ഉണ്ണിത്താൻ"
         },
         {
           "id": "nair_gen__valiathan",
           "name": "Valiathan",
-          "name_gu": "Valiathan",
           "name_ml": "വലിയത്താൻ"
         },
         {
           "id": "nair_gen__thampi",
           "name": "Thampi",
-          "name_gu": "Thampi",
           "name_ml": "തമ്പി"
         },
         {
           "id": "nair_gen__thampan",
           "name": "Thampan",
-          "name_gu": "Thampan",
           "name_ml": "തമ്പാൻ"
         },
         {
           "id": "nair_gen__nayanar",
           "name": "Nayanar",
-          "name_gu": "Nayanar",
           "name_ml": "നായനാർ"
         },
         {
           "id": "nair_gen__moopil_nair",
           "name": "Moopil Nair",
-          "name_gu": "Moopil Nair",
           "name_ml": "മൂപ്പിൽ നായർ"
         },
         {
           "id": "nair_gen__eradi",
           "name": "Eradi",
-          "name_gu": "Eradi",
           "name_ml": "ഏറാടി"
         },
         {
           "id": "nair_gen__pilla",
           "name": "Pilla",
-          "name_gu": "Pilla",
           "name_ml": "പിള്ള"
         },
         {
           "id": "nair_gen__chembakaraman",
           "name": "Chembakaraman",
-          "name_gu": "Chembakaraman",
           "name_ml": "ചെമ്പകരാമൻ"
         },
         {
           "id": "nair_gen__kuruppu",
           "name": "Kuruppu",
-          "name_gu": "Kuruppu",
           "name_ml": "കുറുപ്പ്"
         },
         {
           "id": "nair_gen__chempotti",
           "name": "Chempotti",
-          "name_gu": "Chempotti",
           "name_ml": "ചെമ്പോട്ടി"
         },
         {
           "id": "nair_gen__tharakan",
           "name": "Tharakan",
-          "name_gu": "Tharakan",
           "name_ml": "തരകൻ"
         },
         {
           "id": "nair_gen__thalayanair",
           "name": "Thalayanair",
-          "name_gu": "Thalayanair",
           "name_ml": "തലയണനായർ"
         },
         {
           "id": "nair_gen__pallichan",
           "name": "Pallichan",
-          "name_gu": "Pallichan",
           "name_ml": "പള്ളിച്ചാൻ"
         },
         {
           "id": "nair_gen__pulvanair",
           "name": "Pulvanair",
-          "name_gu": "Pulvanair",
           "name_ml": "പുൽവാനായർ"
         },
         {
           "id": "nair_gen__pothuval",
           "name": "Pothuval",
-          "name_gu": "Pothuval",
           "name_ml": "പൊതുവാൾ"
         },
         {
           "id": "nair_gen__marar",
           "name": "Marar",
-          "name_gu": "Marar",
           "name_ml": "മാരാർ"
         },
         {
           "id": "nair_gen__nair_kuruppu",
           "name": "Nair Kuruppu",
-          "name_gu": "Nair Kuruppu",
           "name_ml": "നായർ കുറുപ്പ്"
         },
         {
           "id": "nair_gen__mannadiyar",
           "name": "Mannadiyar",
-          "name_gu": "Mannadiyar",
           "name_ml": "മന്നാടിയാർ"
         },
         {
           "id": "nair_gen__madambi",
           "name": "Madambi",
-          "name_gu": "Madambi",
           "name_ml": "മടമ്പി"
         },
         {
           "id": "nair_gen__moothan",
           "name": "Moothan",
-          "name_gu": "Moothan",
           "name_ml": "മൂത്താൻ"
         },
         {
           "id": "nair_gen__vettakkattu_nair",
           "name": "Vettakkattu Nair",
-          "name_gu": "Vettakkattu Nair",
           "name_ml": "വേട്ടക്കാട്ടു നായർ"
         },
         {
           "id": "nair_gen__kiriyathu_nair",
           "name": "Kiriyathu Nair",
-          "name_gu": "Kiriyathu Nair",
           "name_ml": "കിരിയത്ത് നായർ"
         },
         {
           "id": "nair_gen__devamangalathu_nair",
           "name": "Devamangalathu Nair",
-          "name_gu": "Devamangalathu Nair",
           "name_ml": "ദേവമംഗലത്തു നായർ"
         },
         {
           "id": "nair_gen__shoodrar",
           "name": "Shoodrar",
-          "name_gu": "Shoodrar",
           "name_ml": "ശൂദ്രർ"
         },
         {
           "id": "nair_gen__ooralinair",
           "name": "Ooralinair",
-          "name_gu": "Ooralinair",
           "name_ml": "ഊരാളി നായർ"
         },
         {
           "id": "nair_gen__pathukkudi_tharakan",
           "name": "Pathukkudi Tharakan",
-          "name_gu": "Pathukkudi Tharakan",
           "name_ml": "പത്തുകുടി തരകൻ"
         },
         {
           "id": "nair_gen__pathukkudi_mandadiyar",
           "name": "Pathukkudi Mandadiyar",
-          "name_gu": "Pathukkudi Mandadiyar",
           "name_ml": "പത്തുകുടി മന്നാടിയാർ"
         },
         {
           "id": "nair_gen__gurukkal_chittothidam",
           "name": "Gurukkal (Chittothidam)",
-          "name_gu": "Gurukkal (Chittothidam)",
           "name_ml": "ഗുരുക്കൾ (ചിറ്റോത്തിടം)"
         },
         {
           "id": "nair_gen__nayanar_karakkattidam_puthiyadam",
           "name": "Nayanar (Karakkattidam, Puthiyadam)",
-          "name_gu": "Nayanar (Karakkattidam, Puthiyadam)",
           "name_ml": "നായനാർ (കാരക്കാട്ടിടം, പുതിയിടം)"
         },
         {
           "id": "nair_gen__vazhunnavar_kizhuridam",
           "name": "Vazhunnavar (Kizhuridam)",
-          "name_gu": "Vazhunnavar (Kizhuridam)",
           "name_ml": "വാഴുന്നവർ (കീഴൂരിടം)"
         },
         {
           "id": "nair_gen__maranmar",
           "name": "Maranmar",
-          "name_gu": "Maranmar",
           "name_ml": "മാരൻമാർ"
         },
         {
           "id": "nair_gen__athikurichi",
           "name": "Athikurichi",
-          "name_gu": "Athikurichi",
           "name_ml": "അതികുറിശ്ശി"
         },
         {
           "id": "nair_gen__pallichal_nair",
           "name": "Pallichal Nair",
-          "name_gu": "Pallichal Nair",
           "name_ml": "പള്ളിച്ചാൽ നായർ"
         },
         {
           "id": "nair_gen__chalia_nair",
           "name": "Chalia Nair",
-          "name_gu": "Chalia Nair",
           "name_ml": "ചാലിയ നായർ"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "നായർ"
     },
     {
       "id": "namboothiri_gen",
       "name": "Namboothiri",
-      "name_gu": "Namboothiri",
-      "name_ml": "നമ്പൂതിരി",
       "category": "General",
       "also_known_as": [
         "Nambudiri",
@@ -4195,41 +3709,35 @@
         {
           "id": "namboothiri_gen__adhyan",
           "name": "Adhyan",
-          "name_gu": "Adhyan",
           "name_ml": "ആഢ്യൻ"
         },
         {
           "id": "namboothiri_gen__asyan",
           "name": "Asyan",
-          "name_gu": "Asyan",
           "name_ml": "ആസ്യൻ"
         },
         {
           "id": "namboothiri_gen__potti",
           "name": "Potti",
-          "name_gu": "Potti",
           "name_ml": "പോറ്റി"
         },
         {
           "id": "namboothiri_gen__embrandiri",
           "name": "Embrandiri",
-          "name_gu": "Embrandiri",
           "name_ml": "എമ്പ്രാന്തിരി"
         },
         {
           "id": "namboothiri_gen__moothathu",
           "name": "Moothathu",
-          "name_gu": "Moothathu",
           "name_ml": "മൂസ്സത്"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "നമ്പൂതിരി"
     },
     {
       "id": "ambalavasi_gen",
       "name": "Ambalavasi",
-      "name_gu": "Ambalavasi",
-      "name_ml": "അമ്പലവാസി",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -4239,143 +3747,120 @@
         {
           "id": "ambalavasi_gen__warrier",
           "name": "Warrier",
-          "name_gu": "Warrier",
           "name_ml": "വാര്യർ"
         },
         {
           "id": "ambalavasi_gen__pisharody",
           "name": "Pisharody",
-          "name_gu": "Pisharody",
           "name_ml": "പിഷാരടി"
         },
         {
           "id": "ambalavasi_gen__marar",
           "name": "Marar",
-          "name_gu": "Marar",
           "name_ml": "മാരാർ"
         },
         {
           "id": "ambalavasi_gen__pothuval",
           "name": "Pothuval",
-          "name_gu": "Pothuval",
           "name_ml": "പൊതുവാൾ"
         },
         {
           "id": "ambalavasi_gen__chakyar",
           "name": "Chakyar",
-          "name_gu": "Chakyar",
           "name_ml": "ചാക്യാർ"
         },
         {
           "id": "ambalavasi_gen__nambiar_ambalavasi",
           "name": "Nambiar (Ambalavasi)",
-          "name_gu": "Nambiar (Ambalavasi)",
           "name_ml": "നമ്പ്യാർ"
         },
         {
           "id": "ambalavasi_gen__nambeeshan",
           "name": "Nambeeshan",
-          "name_gu": "Nambeeshan",
           "name_ml": "നമ്പീശൻ"
         },
         {
           "id": "ambalavasi_gen__nambidi",
           "name": "Nambidi",
-          "name_gu": "Nambidi",
           "name_ml": "നമ്പിടി"
         },
         {
           "id": "ambalavasi_gen__pushpaka_brahmin",
           "name": "Pushpaka Brahmin",
-          "name_gu": "Pushpaka Brahmin",
           "name_ml": "പുഷ്പക ബ്രാഹ്മണൻ"
         },
         {
           "id": "ambalavasi_gen__moothathu",
           "name": "Moothathu",
-          "name_gu": "Moothathu",
           "name_ml": "മൂത്തത്"
         },
         {
           "id": "ambalavasi_gen__ilayathu",
           "name": "Ilayathu",
-          "name_gu": "Ilayathu",
           "name_ml": "ഇളയത്"
         },
         {
           "id": "ambalavasi_gen__kurukkal",
           "name": "Kurukkal",
-          "name_gu": "Kurukkal",
           "name_ml": "കുരുക്കൾ"
         },
         {
           "id": "ambalavasi_gen__theeyattunni",
           "name": "Theeyattunni",
-          "name_gu": "Theeyattunni",
           "name_ml": "തീയാട്ടുണ്ണി"
         },
         {
           "id": "ambalavasi_gen__unni",
           "name": "Unni",
-          "name_gu": "Unni",
           "name_ml": "ഉണ്ണി"
         },
         {
           "id": "ambalavasi_gen__gurukkal",
           "name": "Gurukkal",
-          "name_gu": "Gurukkal",
           "name_ml": "ഗുരുക്കൾ"
         },
         {
           "id": "ambalavasi_gen__pushpakaunni",
           "name": "Pushpakaunni",
-          "name_gu": "Pushpakaunni",
           "name_ml": "പുഷ്പകഉണ്ണി"
         },
         {
           "id": "ambalavasi_gen__adikal",
           "name": "Adikal",
-          "name_gu": "Adikal",
           "name_ml": "അടികൾ"
         },
         {
           "id": "ambalavasi_gen__kallattukuruppu",
           "name": "Kallattukuruppu",
-          "name_gu": "Kallattukuruppu",
           "name_ml": "കല്ലാട്ടുകുറുപ്പ്"
         },
         {
           "id": "ambalavasi_gen__poojari",
           "name": "Poojari",
-          "name_gu": "Poojari",
           "name_ml": "പൂജാരി"
         },
         {
           "id": "ambalavasi_gen__thiyattunni",
           "name": "Thiyattunni",
-          "name_gu": "Thiyattunni",
           "name_ml": "തീയാട്ടുണ്ണി"
         },
         {
           "id": "ambalavasi_gen__nattupattar",
           "name": "Nattupattar",
-          "name_gu": "Nattupattar",
           "name_ml": "നാട്ടുപട്ടർ"
         },
         {
           "id": "ambalavasi_gen__ammukudakan",
           "name": "Ammukudakan",
-          "name_gu": "Ammukudakan",
           "name_ml": "അമ്മുക്കുടക്കൻ"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "അമ്പലവാസി"
     },
     {
       "id": "tamil_brahmin_gen",
       "name": "Tamil Brahmin",
-      "name_gu": "Tamil Brahmin",
-      "name_ml": "തമിഴ് ബ്രാഹ്മണൻ",
       "category": "General",
       "also_known_as": [
         "Pattar"
@@ -4387,35 +3872,30 @@
         {
           "id": "tamil_brahmin_gen__iyer",
           "name": "Iyer",
-          "name_gu": "Iyer",
           "name_ml": "അയ്യർ"
         },
         {
           "id": "tamil_brahmin_gen__iyengar",
           "name": "Iyengar",
-          "name_gu": "Iyengar",
           "name_ml": "അയ്യങ്കാർ"
         },
         {
           "id": "tamil_brahmin_gen__vadakalai_iyengar",
           "name": "Vadakalai Iyengar",
-          "name_gu": "Vadakalai Iyengar",
           "name_ml": "വടകലൈ അയ്യങ്കാർ"
         },
         {
           "id": "tamil_brahmin_gen__thenkalai_iyengar",
           "name": "Thenkalai Iyengar",
-          "name_gu": "Thenkalai Iyengar",
           "name_ml": "തെങ്കലൈ അയ്യങ്കാർ"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "തമിഴ് ബ്രാഹ്മണൻ"
     },
     {
       "id": "konkani_brahmin_gowda_saraswat_brahmin_gen",
       "name": "Konkani Brahmin (Gowda Saraswat Brahmin)",
-      "name_gu": "Konkani Brahmin (Gowda Saraswat Brahmin)",
-      "name_ml": "കൊങ്കണി ബ്രാഹ്മണൻ (ഗൗഡ സാരസ്വത ബ്രാഹ്മണൻ)",
       "category": "General",
       "also_known_as": [
         "GSB"
@@ -4424,13 +3904,12 @@
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കൊങ്കണി ബ്രാഹ്മണൻ (ഗൗഡ സാരസ്വത ബ്രാഹ്മണൻ)"
     },
     {
       "id": "tulu_brahmin_shivalli_havyaka_gen",
       "name": "Tulu Brahmin (Shivalli / Havyaka)",
-      "name_gu": "Tulu Brahmin (Shivalli / Havyaka)",
-      "name_ml": "തുളു ബ്രാഹ്മണൻ (ശിവള്ളി / ഹവ്യക)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -4440,36 +3919,32 @@
         {
           "id": "tulu_brahmin_shivalli_havyaka_gen__shivalli",
           "name": "Shivalli",
-          "name_gu": "Shivalli",
           "name_ml": "ശിവള്ളി"
         },
         {
           "id": "tulu_brahmin_shivalli_havyaka_gen__havyaka",
           "name": "Havyaka",
-          "name_gu": "Havyaka",
           "name_ml": "ഹവ്യക"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "തുളു ബ്രാഹ്മണൻ (ശിവള്ളി / ഹവ്യക)"
     },
     {
       "id": "bunt_nadava_gen",
       "name": "Bunt (Nadava)",
-      "name_gu": "Bunt (Nadava)",
-      "name_ml": "ബണ്ട് (നാഡവ)",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ബണ്ട് (നാഡവ)"
     },
     {
       "id": "syrian_christian_nasrani_gen",
       "name": "Syrian Christian (Nasrani)",
-      "name_gu": "Syrian Christian (Nasrani)",
-      "name_ml": "സിറിയൻ ക്രിസ്ത്യൻ (നസ്രാണി)",
       "category": "General",
       "also_known_as": [
         "Nasrani",
@@ -4482,168 +3957,142 @@
         {
           "id": "syrian_christian_nasrani_gen__syro_malabar_catholic",
           "name": "Syro-Malabar Catholic",
-          "name_gu": "Syro-Malabar Catholic",
           "name_ml": "സീറോ മലബാർ കത്തോലിക്ക"
         },
         {
           "id": "syrian_christian_nasrani_gen__syro_malankara_catholic",
           "name": "Syro-Malankara Catholic",
-          "name_gu": "Syro-Malankara Catholic",
           "name_ml": "സീറോ മലങ്കര കത്തോലിക്ക"
         },
         {
           "id": "syrian_christian_nasrani_gen__malankara_orthodox",
           "name": "Malankara Orthodox",
-          "name_gu": "Malankara Orthodox",
           "name_ml": "മലങ്കര ഓർത്തഡോക്സ്"
         },
         {
           "id": "syrian_christian_nasrani_gen__jacobite",
           "name": "Jacobite",
-          "name_gu": "Jacobite",
           "name_ml": "യാക്കോബായ"
         },
         {
           "id": "syrian_christian_nasrani_gen__mar_thoma",
           "name": "Mar Thoma",
-          "name_gu": "Mar Thoma",
           "name_ml": "മാർത്തോമ്മ"
         },
         {
           "id": "syrian_christian_nasrani_gen__knanaya",
           "name": "Knanaya",
-          "name_gu": "Knanaya",
           "name_ml": "ക്നാനായ"
         },
         {
           "id": "syrian_christian_nasrani_gen__chaldean_syrian",
           "name": "Chaldean Syrian",
-          "name_gu": "Chaldean Syrian",
           "name_ml": "കൽദായ സുറിയാനി"
         },
         {
           "id": "syrian_christian_nasrani_gen__csi_syrian",
           "name": "CSI Syrian",
-          "name_gu": "CSI Syrian",
           "name_ml": "സി.എസ്.ഐ. സുറിയാനി"
         },
         {
           "id": "syrian_christian_nasrani_gen__chaldean_syrian_christian",
           "name": "Chaldean Syrian Christian",
-          "name_gu": "Chaldean Syrian Christian",
           "name_ml": "കൽദായ സുറിയാനി ക്രിസ്ത്യൻ"
         },
         {
           "id": "syrian_christian_nasrani_gen__csi_christian",
           "name": "CSI Christian",
-          "name_gu": "CSI Christian",
           "name_ml": "സി.എസ്.ഐ. ക്രിസ്ത്യൻ"
         },
         {
           "id": "syrian_christian_nasrani_gen__evangelical_church",
           "name": "Evangelical Church",
-          "name_gu": "Evangelical Church",
           "name_ml": "ഇവാഞ്ചലിക്കൽ സഭ"
         },
         {
           "id": "syrian_christian_nasrani_gen__swathanthra_syrian_christian",
           "name": "Swathanthra Syrian Christian",
-          "name_gu": "Swathanthra Syrian Christian",
           "name_ml": "സ്വതന്ത്ര സുറിയാനി ക്രിസ്ത്യൻ"
         },
         {
           "id": "syrian_christian_nasrani_gen__pentecost",
           "name": "Pentecost",
-          "name_gu": "Pentecost",
           "name_ml": "പെന്തക്കോസ്ത്"
         },
         {
           "id": "syrian_christian_nasrani_gen__malankara_jacobite_syrian_christian",
           "name": "Malankara Jacobite Syrian Christian",
-          "name_gu": "Malankara Jacobite Syrian Christian",
           "name_ml": "മലങ്കര യാക്കോബായ സുറിയാനി"
         },
         {
           "id": "syrian_christian_nasrani_gen__marthoma_christian",
           "name": "Marthoma Christian",
-          "name_gu": "Marthoma Christian",
           "name_ml": "മാർത്തോമ്മ"
         },
         {
           "id": "syrian_christian_nasrani_gen__syrian_catholic_converted",
           "name": "Syrian Catholic (Converted)",
-          "name_gu": "Syrian Catholic (Converted)",
           "name_ml": "സുറിയാനി കത്തോലിക്ക (പരിവർത്തിത)"
         },
         {
           "id": "syrian_christian_nasrani_gen__brethren_sabha",
           "name": "Brethren Sabha",
-          "name_gu": "Brethren Sabha",
           "name_ml": "ബ്രദറൻ സഭ"
         },
         {
           "id": "syrian_christian_nasrani_gen__yahova_sakshikal_jehovah_s_witnesses",
           "name": "Yahova Sakshikal (Jehovah's Witnesses)",
-          "name_gu": "Yahova Sakshikal (Jehovah's Witnesses)",
           "name_ml": "യഹോവ സാക്ഷികൾ"
         },
         {
           "id": "syrian_christian_nasrani_gen__knanaya_catholic",
           "name": "Knanaya Catholic",
-          "name_gu": "Knanaya Catholic",
           "name_ml": "ക്നാനായ കത്തോലിക്ക"
         },
         {
           "id": "syrian_christian_nasrani_gen__knanaya_jacobite",
           "name": "Knanaya Jacobite",
-          "name_gu": "Knanaya Jacobite",
           "name_ml": "ക്നാനായ യാക്കോബായ"
         },
         {
           "id": "syrian_christian_nasrani_gen__malankara_catholic",
           "name": "Malankara Catholic",
-          "name_gu": "Malankara Catholic",
           "name_ml": "മലങ്കര കത്തോലിക്ക"
         },
         {
           "id": "syrian_christian_nasrani_gen__malankara_orthodox_syrian_christian",
           "name": "Malankara Orthodox Syrian Christian",
-          "name_gu": "Malankara Orthodox Syrian Christian",
           "name_ml": "മലങ്കര ഓർത്തഡോക്സ് സുറിയാനി"
         },
         {
           "id": "syrian_christian_nasrani_gen__syrian_catholic_syro_malabar_catholic",
           "name": "Syrian Catholic (Syro Malabar Catholic)",
-          "name_gu": "Syrian Catholic (Syro Malabar Catholic)",
           "name_ml": "സീറോ മലബാർ കത്തോലിക്ക"
         },
         {
           "id": "syrian_christian_nasrani_gen__seventh_day_adventist",
           "name": "Seventh Day Adventist",
-          "name_gu": "Seventh Day Adventist",
           "name_ml": "സെവന്ത് ഡേ അഡ്വെന്റിസ്റ്റ്"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "സിറിയൻ ക്രിസ്ത്യൻ (നസ്രാണി)"
     },
     {
       "id": "jain_gen",
       "name": "Jain",
-      "name_gu": "Jain",
-      "name_ml": "ജൈനൻ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ജൈനൻ"
     },
     {
       "id": "cochin_jew_malabari_paradesi_gen",
       "name": "Cochin Jew (Malabari / Paradesi)",
-      "name_gu": "Cochin Jew (Malabari / Paradesi)",
-      "name_ml": "കൊച്ചി ജൂതൻ",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -4653,23 +4102,20 @@
         {
           "id": "cochin_jew_malabari_paradesi_gen__malabari_jew",
           "name": "Malabari Jew",
-          "name_gu": "Malabari Jew",
           "name_ml": "മലബാറി ജൂതൻ"
         },
         {
           "id": "cochin_jew_malabari_paradesi_gen__paradesi_jew",
           "name": "Paradesi Jew",
-          "name_gu": "Paradesi Jew",
           "name_ml": "പരദേശി ജൂതൻ"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കൊച്ചി ജൂതൻ"
     },
     {
       "id": "kshatriya_gen",
       "name": "Kshatriya",
-      "name_gu": "Kshatriya",
-      "name_ml": "ക്ഷത്രിയൻ",
       "category": "General",
       "also_known_as": [
         "Kshathriya"
@@ -4681,71 +4127,60 @@
         {
           "id": "kshatriya_gen__kshathriyaar",
           "name": "Kshathriyaar",
-          "name_gu": "Kshathriyaar",
           "name_ml": "ക്ഷത്രിയർ"
         },
         {
           "id": "kshatriya_gen__thampuran",
           "name": "Thampuran",
-          "name_gu": "Thampuran",
           "name_ml": "തമ്പുരാൻ"
         },
         {
           "id": "kshatriya_gen__thirumulpaadu",
           "name": "Thirumulpaadu",
-          "name_gu": "Thirumulpaadu",
           "name_ml": "തിരുമുൽപ്പാട്"
         },
         {
           "id": "kshatriya_gen__raja",
           "name": "Raja",
-          "name_gu": "Raja",
           "name_ml": "രാജ"
         },
         {
           "id": "kshatriya_gen__ramakshathriya",
           "name": "Ramakshathriya",
-          "name_gu": "Ramakshathriya",
           "name_ml": "രാമക്ഷത്രിയ"
         },
         {
           "id": "kshatriya_gen__thampan",
           "name": "Thampan",
-          "name_gu": "Thampan",
           "name_ml": "തമ്പാൻ"
         },
         {
           "id": "kshatriya_gen__kshathriya_unnithiri",
           "name": "Kshathriya Unnithiri",
-          "name_gu": "Kshathriya Unnithiri",
           "name_ml": "ക്ഷത്രിയ ഉണ്ണിത്തിരി"
         },
         {
           "id": "kshatriya_gen__kodikshathriya",
           "name": "Kodikshathriya",
-          "name_gu": "Kodikshathriya",
           "name_ml": "കൊടിക്ഷത്രിയ"
         },
         {
           "id": "kshatriya_gen__kumara_kshathriya",
           "name": "Kumara Kshathriya",
-          "name_gu": "Kumara Kshathriya",
           "name_ml": "കുമാര ക്ഷത്രിയ"
         },
         {
           "id": "kshatriya_gen__varma",
           "name": "Varma",
-          "name_gu": "Varma",
           "name_ml": "വർമ്മ"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ക്ഷത്രിയൻ"
     },
     {
       "id": "samantha_gen",
       "name": "Samantha",
-      "name_gu": "Samantha",
-      "name_ml": "സാമന്തൻ",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -4755,29 +4190,25 @@
         {
           "id": "samantha_gen__samantha",
           "name": "Samantha",
-          "name_gu": "Samantha",
           "name_ml": "സാമന്ത"
         },
         {
           "id": "samantha_gen__saamantha",
           "name": "Saamantha",
-          "name_gu": "Saamantha",
           "name_ml": "സാമന്ത"
         },
         {
           "id": "samantha_gen__saamantharaja",
           "name": "Saamantharaja",
-          "name_gu": "Saamantharaja",
           "name_ml": "സാമന്തരാജ"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "സാമന്തൻ"
     },
     {
       "id": "nedungadi_gen",
       "name": "Nedungadi",
-      "name_gu": "Nedungadi",
-      "name_ml": "നെടുങ്ങാടി",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -4787,53 +4218,45 @@
         {
           "id": "nedungadi_gen__nedungadi",
           "name": "Nedungadi",
-          "name_gu": "Nedungadi",
           "name_ml": "നെടുങ്ങാടി"
         },
         {
           "id": "nedungadi_gen__adiyodi",
           "name": "Adiyodi",
-          "name_gu": "Adiyodi",
           "name_ml": "അടിയോടി"
         },
         {
           "id": "nedungadi_gen__unniyathiri",
           "name": "Unniyathiri",
-          "name_gu": "Unniyathiri",
           "name_ml": "ഉണ്ണിയാതിരി"
         },
         {
           "id": "nedungadi_gen__eradi",
           "name": "Eradi",
-          "name_gu": "Eradi",
           "name_ml": "ഏറാടി"
         },
         {
           "id": "nedungadi_gen__kittavu_kidavu",
           "name": "Kittavu (Kidavu)",
-          "name_gu": "Kittavu (Kidavu)",
           "name_ml": "കിടാവ്"
         },
         {
           "id": "nedungadi_gen__pandala",
           "name": "Pandala",
-          "name_gu": "Pandala",
           "name_ml": "പന്തളം"
         },
         {
           "id": "nedungadi_gen__vellodi",
           "name": "Vellodi",
-          "name_gu": "Vellodi",
           "name_ml": "വെള്ളോടി"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "നെടുങ്ങാടി"
     },
     {
       "id": "brahmin_kerala_gen",
       "name": "Brahmin (Kerala)",
-      "name_gu": "Brahmin (Kerala)",
-      "name_ml": "ബ്രാഹ്മണൻ (കേരളം)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -4843,125 +4266,105 @@
         {
           "id": "brahmin_kerala_gen__brahmin",
           "name": "Brahmin",
-          "name_gu": "Brahmin",
           "name_ml": "ബ്രാഹ്മണൻ"
         },
         {
           "id": "brahmin_kerala_gen__namboothiri_namboothippadu",
           "name": "Namboothiri / Namboothippadu",
-          "name_gu": "Namboothiri / Namboothippadu",
           "name_ml": "നമ്പൂതിരി / നമ്പൂതിരിപ്പാട്"
         },
         {
           "id": "brahmin_kerala_gen__potty",
           "name": "Potty",
-          "name_gu": "Potty",
           "name_ml": "പോറ്റി"
         },
         {
           "id": "brahmin_kerala_gen__bhattathiri_bhattathirippadu",
           "name": "Bhattathiri / Bhattathirippadu",
-          "name_gu": "Bhattathiri / Bhattathirippadu",
           "name_ml": "ഭട്ടതിരി / ഭട്ടതിരിപ്പാട്"
         },
         {
           "id": "brahmin_kerala_gen__embran",
           "name": "Embran",
-          "name_gu": "Embran",
           "name_ml": "എമ്പ്രാൻ"
         },
         {
           "id": "brahmin_kerala_gen__embranthiri",
           "name": "Embranthiri",
-          "name_gu": "Embranthiri",
           "name_ml": "എമ്പ്രാന്തിരി"
         },
         {
           "id": "brahmin_kerala_gen__nambi",
           "name": "Nambi",
-          "name_gu": "Nambi",
           "name_ml": "നമ്പി"
         },
         {
           "id": "brahmin_kerala_gen__ilayathu",
           "name": "Ilayathu",
-          "name_gu": "Ilayathu",
           "name_ml": "ഇളയത്"
         },
         {
           "id": "brahmin_kerala_gen__moothathu",
           "name": "Moothathu",
-          "name_gu": "Moothathu",
           "name_ml": "മൂത്തത്"
         },
         {
           "id": "brahmin_kerala_gen__moosathu",
           "name": "Moosathu",
-          "name_gu": "Moosathu",
           "name_ml": "മൂസ്സത്"
         },
         {
           "id": "brahmin_kerala_gen__thulu_brahmin",
           "name": "Thulu Brahmin",
-          "name_gu": "Thulu Brahmin",
           "name_ml": "തുളു ബ്രാഹ്മണൻ"
         },
         {
           "id": "brahmin_kerala_gen__gowda_saraswatha_brahmin",
           "name": "Gowda Saraswatha Brahmin",
-          "name_gu": "Gowda Saraswatha Brahmin",
           "name_ml": "ഗൗഡ സാരസ്വത ബ്രാഹ്മണൻ"
         },
         {
           "id": "brahmin_kerala_gen__tamil_brahmin",
           "name": "Tamil Brahmin",
-          "name_gu": "Tamil Brahmin",
           "name_ml": "തമിഴ് ബ്രാഹ്മണൻ"
         },
         {
           "id": "brahmin_kerala_gen__karnataka_kota_brahmin",
           "name": "Karnataka Kota Brahmin",
-          "name_gu": "Karnataka Kota Brahmin",
           "name_ml": "കർണാടക കോട്ട ബ്രാഹ്മണൻ"
         },
         {
           "id": "brahmin_kerala_gen__nambyathiri",
           "name": "Nambyathiri",
-          "name_gu": "Nambyathiri",
           "name_ml": "നമ്പ്യാതിരി"
         },
         {
           "id": "brahmin_kerala_gen__ballal",
           "name": "Ballal",
-          "name_gu": "Ballal",
           "name_ml": "ബല്ലാൾ"
         },
         {
           "id": "brahmin_kerala_gen__bavuri",
           "name": "Bavuri",
-          "name_gu": "Bavuri",
           "name_ml": "ബാവുരി"
         },
         {
           "id": "brahmin_kerala_gen__bhattu",
           "name": "Bhattu",
-          "name_gu": "Bhattu",
           "name_ml": "ഭട്ട്"
         },
         {
           "id": "brahmin_kerala_gen__adikaari",
           "name": "Adikaari",
-          "name_gu": "Adikaari",
           "name_ml": "അധികാരി"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ബ്രാഹ്മണൻ (കേരളം)"
     },
     {
       "id": "vellala_gen",
       "name": "Vellala",
-      "name_gu": "Vellala",
-      "name_ml": "വെള്ളാളർ",
       "category": "General",
       "also_known_as": [
         "Vellalla"
@@ -4973,295 +4376,270 @@
         {
           "id": "vellala_gen__vellalla",
           "name": "Vellalla",
-          "name_gu": "Vellalla",
           "name_ml": "വെള്ളാള"
         },
         {
           "id": "vellala_gen__saiva_vellalla_palakkad_district_only",
           "name": "Saiva Vellalla (Palakkad District only)",
-          "name_gu": "Saiva Vellalla (Palakkad District only)",
           "name_ml": "ശൈവ വെള്ളാള (പാലക്കാട്)"
         },
         {
           "id": "vellala_gen__saivapilla",
           "name": "Saivapilla",
-          "name_gu": "Saivapilla",
           "name_ml": "ശൈവപിള്ള"
         },
         {
           "id": "vellala_gen__eesaivellalla",
           "name": "Eesaivellalla",
-          "name_gu": "Eesaivellalla",
           "name_ml": "ഈശവെള്ളാള"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "വെള്ളാളർ"
     },
     {
       "id": "navithar_gen",
       "name": "Navithar",
-      "name_gu": "Navithar",
-      "name_ml": "നാവിതർ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "നാവിതർ"
     },
     {
       "id": "madappathi_gen",
       "name": "Madappathi",
-      "name_gu": "Madappathi",
-      "name_ml": "മടപ്പതി",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "മടപ്പതി"
     },
     {
       "id": "mukkulam_gen",
       "name": "Mukkulam",
-      "name_gu": "Mukkulam",
-      "name_ml": "മുക്കുലം",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "മുക്കുലം"
     },
     {
       "id": "muniyani_gen",
       "name": "Muniyani",
-      "name_gu": "Muniyani",
-      "name_ml": "മുനിയാണി",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "മുനിയാണി"
     },
     {
       "id": "muthuraja_gen",
       "name": "Muthuraja",
-      "name_gu": "Muthuraja",
-      "name_ml": "മുത്തുരാജ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "മുത്തുരാജ"
     },
     {
       "id": "muliyaas_gen",
       "name": "Muliyaas",
-      "name_gu": "Muliyaas",
-      "name_ml": "മുളിയാസ്",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "മുളിയാസ്"
     },
     {
       "id": "lingayath_gen",
       "name": "Lingayath",
-      "name_gu": "Lingayath",
-      "name_ml": "ലിംഗായത്ത്",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ലിംഗായത്ത്"
     },
     {
       "id": "ambalakkaran_gen",
       "name": "Ambalakkaran",
-      "name_gu": "Ambalakkaran",
-      "name_ml": "അമ്പലക്കാരൻ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "അമ്പലക്കാരൻ"
     },
     {
       "id": "valayanjazhi_gen",
       "name": "Valayanjazhi",
-      "name_gu": "Valayanjazhi",
-      "name_ml": "വലയഞ്ഞഴി",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "വലയഞ്ഞഴി"
     },
     {
       "id": "vaisyan_hindu_vaisya_gen",
       "name": "Vaisyan / Hindu Vaisya",
-      "name_gu": "Vaisyan / Hindu Vaisya",
-      "name_ml": "വൈശ്യൻ / ഹിന്ദു വൈശ്യ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "വൈശ്യൻ / ഹിന്ദു വൈശ്യ"
     },
     {
       "id": "shenkuthar_gen",
       "name": "Shenkuthar",
-      "name_gu": "Shenkuthar",
-      "name_ml": "ശെങ്കുന്തർ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ശെങ്കുന്തർ"
     },
     {
       "id": "karthavu_gen",
       "name": "Karthavu",
-      "name_gu": "Karthavu",
-      "name_ml": "കർത്താവ്",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കർത്താവ്"
     },
     {
       "id": "servagaara_gen",
       "name": "Servagaara",
-      "name_gu": "Servagaara",
-      "name_ml": "സർവഗാര",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "സർവഗാര"
     },
     {
       "id": "kongini_gen",
       "name": "Kongini",
-      "name_gu": "Kongini",
-      "name_ml": "കൊങ്ങിണി",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കൊങ്ങിണി"
     },
     {
       "id": "sri_sagara_hindumatha_gen",
       "name": "Sri Sagara Hindumatha",
-      "name_gu": "Sri Sagara Hindumatha",
-      "name_ml": "ശ്രീ സാഗര ഹിന്ദുമതം",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ശ്രീ സാഗര ഹിന്ദുമതം"
     },
     {
       "id": "bandu_gen",
       "name": "Bandu",
-      "name_gu": "Bandu",
-      "name_ml": "ബന്ധു",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ബന്ധു"
     },
     {
       "id": "panji_gen",
       "name": "Panji",
-      "name_gu": "Panji",
-      "name_ml": "പഞ്ചി",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "പഞ്ചി"
     },
     {
       "id": "paradesi_gen",
       "name": "Paradesi",
-      "name_gu": "Paradesi",
-      "name_ml": "പരദേശി",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "പരദേശി"
     },
     {
       "id": "pariyaari_gen",
       "name": "Pariyaari",
-      "name_gu": "Pariyaari",
-      "name_ml": "പരിയാരി",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "പരിയാരി"
     },
     {
       "id": "pandibudara_gen",
       "name": "Pandibudara",
-      "name_gu": "Pandibudara",
-      "name_ml": "",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "പണ്ടിബുദാര"
     },
     {
       "id": "pathukkudi_gen",
       "name": "Pathukkudi",
-      "name_gu": "Pathukkudi",
-      "name_ml": "പത്തുകുടി",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -5271,399 +4649,367 @@
         {
           "id": "pathukkudi_gen__pathukkudi_tharakan",
           "name": "Pathukkudi Tharakan",
-          "name_gu": "Pathukkudi Tharakan",
           "name_ml": "പത്തുകുടി തരകൻ"
         },
         {
           "id": "pathukkudi_gen__pathukkudi_mandadiyar",
           "name": "Pathukkudi Mandadiyar",
-          "name_gu": "Pathukkudi Mandadiyar",
           "name_ml": "പത്തുകുടി മന്നാടിയാർ"
         }
       ],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "പത്തുകുടി"
     },
     {
       "id": "purusha_gen",
       "name": "Purusha",
-      "name_gu": "Purusha",
-      "name_ml": "പുരുഷ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "പുരുഷ"
     },
     {
       "id": "maniyan_gen",
       "name": "Maniyan",
-      "name_gu": "Maniyan",
-      "name_ml": "മണിയൻ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "മണിയൻ"
     },
     {
       "id": "malayipanikkar_gen",
       "name": "Malayipanikkar",
-      "name_gu": "Malayipanikkar",
-      "name_ml": "മലയിപ്പണിക്കർ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "മലയിപ്പണിക്കർ"
     },
     {
       "id": "mallar_gen",
       "name": "Mallar",
-      "name_gu": "Mallar",
-      "name_ml": "മല്ലർ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "മല്ലർ"
     },
     {
       "id": "koorg_gen",
       "name": "Koorg",
-      "name_gu": "Koorg",
-      "name_ml": "കൂർഗ്",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കൂർഗ്"
     },
     {
       "id": "kodigar_gen",
       "name": "Kodigar",
-      "name_gu": "Kodigar",
-      "name_ml": "",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കൊടിഗർ"
     },
     {
       "id": "kodiyaava_gen",
       "name": "Kodiyaava",
-      "name_gu": "Kodiyaava",
-      "name_ml": "",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കൊടിയാവ"
     },
     {
       "id": "kodigaara_gen",
       "name": "Kodigaara",
-      "name_gu": "Kodigaara",
-      "name_ml": "",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കൊടിഗാര"
     },
     {
       "id": "kodaya_gen",
       "name": "Kodaya",
-      "name_gu": "Kodaya",
-      "name_ml": "",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കൊടയ"
     },
     {
       "id": "konaar_gen",
       "name": "Konaar",
-      "name_gu": "Konaar",
-      "name_ml": "",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കോനാർ"
     },
     {
       "id": "kolan_gen",
       "name": "Kolan",
-      "name_gu": "Kolan",
-      "name_ml": "കോലൻ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കോലൻ"
     },
     {
       "id": "komaran_gen",
       "name": "Komaran",
-      "name_gu": "Komaran",
-      "name_ml": "",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കോമരൻ"
     },
     {
       "id": "golla_gen",
       "name": "Golla",
-      "name_gu": "Golla",
-      "name_ml": "ഗൊല്ല",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ഗൊല്ല"
     },
     {
       "id": "gowdar_gen",
       "name": "Gowdar",
-      "name_gu": "Gowdar",
-      "name_ml": "ഗൗഡർ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ഗൗഡർ"
     },
     {
       "id": "gupthan_gen",
       "name": "Gupthan",
-      "name_gu": "Gupthan",
-      "name_ml": "ഗുപ്തൻ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ഗുപ്തൻ"
     },
     {
       "id": "ksheeragaara_gen",
       "name": "Ksheeragaara",
-      "name_gu": "Ksheeragaara",
-      "name_ml": "ക്ഷീരഗാര",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ക്ഷീരഗാര"
     },
     {
       "id": "chakkavar_gen",
       "name": "Chakkavar",
-      "name_gu": "Chakkavar",
-      "name_ml": "ചക്കവർ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ചക്കവർ"
     },
     {
       "id": "chalavar_gen",
       "name": "Chalavar",
-      "name_gu": "Chalavar",
-      "name_ml": "ചലവർ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ചലവർ"
     },
     {
       "id": "chettiyar_gen",
       "name": "Chettiyar",
-      "name_gu": "Chettiyar",
-      "name_ml": "ചെട്ടിയാർ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ചെട്ടിയാർ"
     },
     {
       "id": "choyi_gen",
       "name": "Choyi",
-      "name_gu": "Choyi",
-      "name_ml": "ചോയി",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ചോയി"
     },
     {
       "id": "chorthapanikkar_gen",
       "name": "Chorthapanikkar",
-      "name_gu": "Chorthapanikkar",
-      "name_ml": "ചോർത്തപ്പണിക്കർ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ചോർത്തപ്പണിക്കർ"
     },
     {
       "id": "tharagan_gen",
       "name": "Tharagan",
-      "name_gu": "Tharagan",
-      "name_ml": "തരകൻ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "തരകൻ"
     },
     {
       "id": "devadasi_gen",
       "name": "Devadasi",
-      "name_gu": "Devadasi",
-      "name_ml": "ദേവദാസി",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ദേവദാസി"
     },
     {
       "id": "arya_samajist_gen",
       "name": "Arya Samajist",
-      "name_gu": "Arya Samajist",
-      "name_ml": "ആര്യസമാജിസ്റ്റ്",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ആര്യസമാജിസ്റ്റ്"
     },
     {
       "id": "aandi_gen",
       "name": "Aandi",
-      "name_gu": "Aandi",
-      "name_ml": "ആണ്ടി",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ആണ്ടി"
     },
     {
       "id": "irayar_gen",
       "name": "Irayar",
-      "name_gu": "Irayar",
-      "name_ml": "ഇറയാർ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "ഇറയാർ"
     },
     {
       "id": "kammalar_gen",
       "name": "Kammalar",
-      "name_gu": "Kammalar",
-      "name_ml": "കമ്മാളർ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "കമ്മാളർ"
     },
     {
       "id": "melekkaraar_gen",
       "name": "Melekkaraar",
-      "name_gu": "Melekkaraar",
-      "name_ml": "മേലേക്കാരൻ",
       "category": "General",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
       "subcastes": [],
-      "supplementary": true
+      "supplementary": true,
+      "name_ml": "മേലേക്കാരൻ"
     },
     {
       "id": "anchunadu_vellalar_obc",
       "name": "Anchunadu Vellalar",
-      "name_gu": "Anchunadu Vellalar",
-      "name_ml": "അഞ്ചുനാട് വെള്ളാളർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "അഞ്ചുനാട് വെള്ളാളർ"
     },
     {
       "id": "moundadan_chetty_edanadan_chetty_obc",
       "name": "Moundadan Chetty / Edanadan Chetty",
-      "name_gu": "Moundadan Chetty / Edanadan Chetty",
-      "name_ml": "മൊണ്ടാടൻ ചെട്ടി / എടനാടൻ ചെട്ടി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -5673,34 +5019,30 @@
         {
           "id": "moundadan_chetty_edanadan_chetty_obc__moundadan_chetty",
           "name": "Moundadan Chetty",
-          "name_gu": "Moundadan Chetty",
           "name_ml": "മൊണ്ടാടൻ ചെട്ടി"
         },
         {
           "id": "moundadan_chetty_edanadan_chetty_obc__edanadan_chetty",
           "name": "Edanadan Chetty",
-          "name_gu": "Edanadan Chetty",
           "name_ml": "എടനാടൻ ചെട്ടി"
         }
-      ]
+      ],
+      "name_ml": "മൊണ്ടാടൻ ചെട്ടി / എടനാടൻ ചെട്ടി"
     },
     {
       "id": "kammara_obc",
       "name": "Kammara",
-      "name_gu": "Kammara",
-      "name_ml": "കമ്മാര",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കമ്മാര"
     },
     {
       "id": "kongu_navithan_vettuva_navithan_aduthon_obc",
       "name": "Kongu Navithan / Vettuva Navithan / Aduthon",
-      "name_gu": "Kongu Navithan / Vettuva Navithan / Aduthon",
-      "name_ml": "കൊങ്ങു നാവിതൻ / വെട്ടുവ നാവിതൻ / അടുത്തോൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -5710,28 +5052,24 @@
         {
           "id": "kongu_navithan_vettuva_navithan_aduthon_obc__kongu_navithan",
           "name": "Kongu Navithan",
-          "name_gu": "Kongu Navithan",
           "name_ml": "കൊങ്ങു നാവിതൻ"
         },
         {
           "id": "kongu_navithan_vettuva_navithan_aduthon_obc__vettuva_navithan",
           "name": "Vettuva Navithan",
-          "name_gu": "Vettuva Navithan",
           "name_ml": "വെട്ടുവ നാവിതൻ"
         },
         {
           "id": "kongu_navithan_vettuva_navithan_aduthon_obc__aduthon",
           "name": "Aduthon",
-          "name_gu": "Aduthon",
           "name_ml": "അടുത്തോൻ"
         }
-      ]
+      ],
+      "name_ml": "കൊങ്ങു നാവിതൻ / വെട്ടുവ നാവിതൻ / അടുത്തോൻ"
     },
     {
       "id": "kongu_vellala_gounder_obc",
       "name": "Kongu Vellala Gounder",
-      "name_gu": "Kongu Vellala Gounder",
-      "name_ml": "കൊങ്ങു വെള്ളാള ഗൗണ്ടർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -5741,88 +5079,78 @@
         {
           "id": "kongu_vellala_gounder_obc__vellala_gounder",
           "name": "Vellala Gounder",
-          "name_gu": "Vellala Gounder",
           "name_ml": "വെള്ളാള ഗൗണ്ടർ"
         },
         {
           "id": "kongu_vellala_gounder_obc__nattu_gounder",
           "name": "Nattu Gounder",
-          "name_gu": "Nattu Gounder",
           "name_ml": "നാട്ടു ഗൗണ്ടർ"
         },
         {
           "id": "kongu_vellala_gounder_obc__pala_gounder",
           "name": "Pala Gounder",
-          "name_gu": "Pala Gounder",
           "name_ml": "പാല ഗൗണ്ടർ"
         },
         {
           "id": "kongu_vellala_gounder_obc__poosari_gounder",
           "name": "Poosari Gounder",
-          "name_gu": "Poosari Gounder",
           "name_ml": "പൂശാരി ഗൗണ്ടർ"
         },
         {
           "id": "kongu_vellala_gounder_obc__pala_vellala_gounder",
           "name": "Pala Vellala Gounder",
-          "name_gu": "Pala Vellala Gounder",
           "name_ml": "പാല വെള്ളാള ഗൗണ്ടർ"
         }
-      ]
+      ],
+      "name_ml": "കൊങ്ങു വെള്ളാള ഗൗണ്ടർ"
     },
     {
       "id": "koteyar_obc",
       "name": "Koteyar",
-      "name_gu": "Koteyar",
-      "name_ml": "കോടേയർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കോടേയർ"
     },
     {
       "id": "kunnuvar_mannadi_obc",
       "name": "Kunnuvar Mannadi",
-      "name_gu": "Kunnuvar Mannadi",
-      "name_ml": "കുന്നുവാർ മന്നാടി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കുന്നുവാർ മന്നാടി"
     },
     {
       "id": "naidu_obc",
       "name": "Naidu",
-      "name_gu": "Naidu",
-      "name_ml": "നായിഡു",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "നായിഡു"
     },
     {
       "id": "kodangi_naicken_south_kerala_obc",
       "name": "Kodangi Naicken (South Kerala)",
-      "name_gu": "Kodangi Naicken (South Kerala)",
-      "name_ml": "കോടങ്ങി നായ്ക്കൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "കോടങ്ങി നായ്ക്കൻ"
     },
     {
       "id": "pooluva_gounder_vettuva_gounder_padayachi_gounder_kavaliya_g_obc",
       "name": "Pooluva Gounder / Vettuva Gounder / Padayachi Gounder / Kavaliya Gounder",
-      "name_gu": "Pooluva Gounder / Vettuva Gounder / Padayachi Gounder / Kavaliya Gounder",
-      "name_ml": "പൂളുവ ഗൗണ്ടർ / വെട്ടുവ ഗൗണ്ടർ / പടയാച്ചി ഗൗണ്ടർ / കവലിയ ഗൗണ്ടർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -5832,34 +5160,29 @@
         {
           "id": "pooluva_gounder_vettuva_gounder_padayachi_gounder_kavaliya_g_obc__pooluva_gounder",
           "name": "Pooluva Gounder",
-          "name_gu": "Pooluva Gounder",
           "name_ml": "പൂളുവ ഗൗണ്ടർ"
         },
         {
           "id": "pooluva_gounder_vettuva_gounder_padayachi_gounder_kavaliya_g_obc__vettuva_gounder",
           "name": "Vettuva Gounder",
-          "name_gu": "Vettuva Gounder",
           "name_ml": "വെട്ടുവ ഗൗണ്ടർ"
         },
         {
           "id": "pooluva_gounder_vettuva_gounder_padayachi_gounder_kavaliya_g_obc__padayachi_gounder",
           "name": "Padayachi Gounder",
-          "name_gu": "Padayachi Gounder",
           "name_ml": "പടയാച്ചി ഗൗണ്ടർ"
         },
         {
           "id": "pooluva_gounder_vettuva_gounder_padayachi_gounder_kavaliya_g_obc__kavaliya_gounder",
           "name": "Kavaliya Gounder",
-          "name_gu": "Kavaliya Gounder",
           "name_ml": "കവലിയ ഗൗണ്ടർ"
         }
-      ]
+      ],
+      "name_ml": "പൂളുവ ഗൗണ്ടർ / വെട്ടുവ ഗൗണ്ടർ / പടയാച്ചി ഗൗണ്ടർ / കവലിയ ഗൗണ്ടർ"
     },
     {
       "id": "senai_thalavar_elavaniar_elavaniya_obc",
       "name": "Senai Thalavar / Elavaniar / Elavaniya",
-      "name_gu": "Senai Thalavar / Elavaniar / Elavaniya",
-      "name_ml": "സേനൈ തലവർ / ഇളവണിയാർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -5869,40 +5192,35 @@
         {
           "id": "senai_thalavar_elavaniar_elavaniya_obc__senai_thalavar",
           "name": "Senai Thalavar",
-          "name_gu": "Senai Thalavar",
           "name_ml": "സേനൈ തലവർ"
         },
         {
           "id": "senai_thalavar_elavaniar_elavaniya_obc__elavaniar",
           "name": "Elavaniar",
-          "name_gu": "Elavaniar",
           "name_ml": "ഇളവണിയാർ"
         },
         {
           "id": "senai_thalavar_elavaniar_elavaniya_obc__elavaniya",
           "name": "Elavaniya",
-          "name_gu": "Elavaniya",
           "name_ml": "ഇളവണിയ"
         }
-      ]
+      ],
+      "name_ml": "സേനൈ തലവർ / ഇളവണിയാർ"
     },
     {
       "id": "thachar_carpenters_obc",
       "name": "Thachar (carpenters)",
-      "name_gu": "Thachar (carpenters)",
-      "name_ml": "തച്ചർ (ആശാരിമാർ)",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "തച്ചർ (ആശാരിമാർ)"
     },
     {
       "id": "vaduga_vaduva_vadukar_obc",
       "name": "Vaduga / Vaduva / Vadukar",
-      "name_gu": "Vaduga / Vaduva / Vadukar",
-      "name_ml": "വടുക / വടുവ / വടുകർ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -5912,70 +5230,60 @@
         {
           "id": "vaduga_vaduva_vadukar_obc__vaduga",
           "name": "Vaduga",
-          "name_gu": "Vaduga",
           "name_ml": "വടുക"
         },
         {
           "id": "vaduga_vaduva_vadukar_obc__vaduva",
           "name": "Vaduva",
-          "name_gu": "Vaduva",
           "name_ml": "വടുവ"
         },
         {
           "id": "vaduga_vaduva_vadukar_obc__vadukar",
           "name": "Vadukar",
-          "name_gu": "Vadukar",
           "name_ml": "വടുകർ"
         },
         {
           "id": "vaduga_vaduva_vadukar_obc__vaduvans",
           "name": "Vaduvans",
-          "name_gu": "Vaduvans",
           "name_ml": "വടുവൻ"
         },
         {
           "id": "vaduga_vaduva_vadukar_obc__vadugans",
           "name": "Vadugans",
-          "name_gu": "Vadugans",
           "name_ml": "വടുകൻ"
         },
         {
           "id": "vaduga_vaduva_vadukar_obc__vadukars",
           "name": "Vadukars",
-          "name_gu": "Vadukars",
           "name_ml": "വടുകർ"
         },
         {
           "id": "vaduga_vaduva_vadukar_obc__vadukas",
           "name": "Vadukas",
-          "name_gu": "Vadukas",
           "name_ml": "വടുക"
         },
         {
           "id": "vaduga_vaduva_vadukar_obc__vadukans",
           "name": "Vadukans",
-          "name_gu": "Vadukans",
           "name_ml": "വടുകൻ"
         }
-      ]
+      ],
+      "name_ml": "വടുക / വടുവ / വടുകർ"
     },
     {
       "id": "vanians_obc",
       "name": "Vanians",
-      "name_gu": "Vanians",
-      "name_ml": "വാണിയൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "വാണിയൻ"
     },
     {
       "id": "yogis_kurukkal_gurukkal_chettiar_hindu_chetty_pappada_chetty_obc",
       "name": "Yogis / Kurukkal / Gurukkal / Chettiar / Hindu Chetty / Pappada Chetty",
-      "name_gu": "Yogis / Kurukkal / Gurukkal / Chettiar / Hindu Chetty / Pappada Chetty",
-      "name_ml": "യോഗി / കുരുക്കൾ / ഗുരുക്കൾ / ചെട്ടിയാർ / ഹിന്ദു ചെട്ടി / പപ്പടച്ചെട്ടി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -5985,46 +5293,39 @@
         {
           "id": "yogis_kurukkal_gurukkal_chettiar_hindu_chetty_pappada_chetty_obc__yogis",
           "name": "Yogis",
-          "name_gu": "Yogis",
           "name_ml": "യോഗി"
         },
         {
           "id": "yogis_kurukkal_gurukkal_chettiar_hindu_chetty_pappada_chetty_obc__kurukkal",
           "name": "Kurukkal",
-          "name_gu": "Kurukkal",
           "name_ml": "കുരുക്കൾ"
         },
         {
           "id": "yogis_kurukkal_gurukkal_chettiar_hindu_chetty_pappada_chetty_obc__gurukkal",
           "name": "Gurukkal",
-          "name_gu": "Gurukkal",
           "name_ml": "ഗുരുക്കൾ"
         },
         {
           "id": "yogis_kurukkal_gurukkal_chettiar_hindu_chetty_pappada_chetty_obc__chettiar",
           "name": "Chettiar",
-          "name_gu": "Chettiar",
           "name_ml": "ചെട്ടിയാർ"
         },
         {
           "id": "yogis_kurukkal_gurukkal_chettiar_hindu_chetty_pappada_chetty_obc__hindu_chetty",
           "name": "Hindu Chetty",
-          "name_gu": "Hindu Chetty",
           "name_ml": "ഹിന്ദു ചെട്ടി"
         },
         {
           "id": "yogis_kurukkal_gurukkal_chettiar_hindu_chetty_pappada_chetty_obc__pappada_chetty",
           "name": "Pappada Chetty",
-          "name_gu": "Pappada Chetty",
           "name_ml": "പപ്പടച്ചെട്ടി"
         }
-      ]
+      ],
+      "name_ml": "യോഗി / കുരുക്കൾ / ഗുരുക്കൾ / ചെട്ടിയാർ / ഹിന്ദു ചെട്ടി / പപ്പടച്ചെട്ടി"
     },
     {
       "id": "mahendra_medara_obc",
       "name": "Mahendra / Medara",
-      "name_gu": "Mahendra / Medara",
-      "name_ml": "മഹേന്ദ്ര / മേദര",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -6034,46 +5335,41 @@
         {
           "id": "mahendra_medara_obc__mahendra",
           "name": "Mahendra",
-          "name_gu": "Mahendra",
           "name_ml": "മഹേന്ദ്ര"
         },
         {
           "id": "mahendra_medara_obc__medara",
           "name": "Medara",
-          "name_gu": "Medara",
           "name_ml": "മേദര"
         }
-      ]
+      ],
+      "name_ml": "മഹേന്ദ്ര / മേദര"
     },
     {
       "id": "vishavan_malabar_obc",
       "name": "Vishavan (Malabar)",
-      "name_gu": "Vishavan (Malabar)",
-      "name_ml": "വിശവൻ",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "വിശവൻ"
     },
     {
       "id": "malayekandi_except_malabar_obc",
       "name": "Malayekandi (except Malabar)",
-      "name_gu": "Malayekandi (except Malabar)",
-      "name_ml": "മലയേക്കണ്ടി",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Kerala"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "name_ml": "മലയേക്കണ്ടി"
     },
     {
       "id": "saiva_vellala_cherakula_karkartha_chozhiya_pillai_palakkad_obc",
       "name": "Saiva Vellala (Cherakula / Karkartha / Chozhiya / Pillai) - Palakkad",
-      "name_gu": "Saiva Vellala (Cherakula / Karkartha / Chozhiya / Pillai) - Palakkad",
-      "name_ml": "ശൈവ വെള്ളാള (പാലക്കാട്)",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -6083,28 +5379,25 @@
         {
           "id": "saiva_vellala_cherakula_karkartha_chozhiya_pillai_palakkad_obc__cherakula_vellala",
           "name": "Cherakula Vellala",
-          "name_gu": "Cherakula Vellala",
           "name_ml": "ചേരകുല വെള്ളാള"
         },
         {
           "id": "saiva_vellala_cherakula_karkartha_chozhiya_pillai_palakkad_obc__karkartha_vellala",
           "name": "Karkartha Vellala",
-          "name_gu": "Karkartha Vellala",
           "name_ml": "കാർകാർത്ത വെള്ളാള"
         },
         {
           "id": "saiva_vellala_cherakula_karkartha_chozhiya_pillai_palakkad_obc__chozhiya_vellala",
           "name": "Chozhiya Vellala",
-          "name_gu": "Chozhiya Vellala",
           "name_ml": "ചോഴിയ വെള്ളാള"
         },
         {
           "id": "saiva_vellala_cherakula_karkartha_chozhiya_pillai_palakkad_obc__pillai",
           "name": "Pillai",
-          "name_gu": "Pillai",
           "name_ml": "പിള്ള"
         }
-      ]
+      ],
+      "name_ml": "ശൈവ വെള്ളാള (പാലക്കാട്)"
     }
   ],
   "source_notes": {

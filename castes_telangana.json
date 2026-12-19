@@ -1,6 +1,16 @@
 {
   "version": "1.0",
   "state": "Telangana",
+  "languages": [
+    "en",
+    "te"
+  ],
+  "local_language": {
+    "code": "te",
+    "name": "Telugu",
+    "field": "name_te"
+  },
+  "local_name_coverage": "564/564",
   "last_updated": "2026-12-20",
   "total_root_castes": 242,
   "total_entries": 564,
@@ -14,7 +24,6 @@
     {
       "id": "ayyangar_oc",
       "name": "Ayyangar",
-      "name_gu": "Ayyangar",
       "category": "General",
       "also_known_as": [
         "Iyer"
@@ -26,7 +35,6 @@
         {
           "id": "ayyangar_oc__iyer",
           "name": "Iyer",
-          "name_gu": "Iyer",
           "name_te": "అయ్యర్"
         }
       ],
@@ -35,7 +43,6 @@
     {
       "id": "brahmin_oc",
       "name": "Brahmin",
-      "name_gu": "Brahmin",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -45,121 +52,101 @@
         {
           "id": "brahmin_oc__vaidiki",
           "name": "Vaidiki",
-          "name_gu": "Vaidiki",
           "name_te": "వైదిక"
         },
         {
           "id": "brahmin_oc__niyogi",
           "name": "Niyogi",
-          "name_gu": "Niyogi",
           "name_te": "నియోగి"
         },
         {
           "id": "brahmin_oc__deshastha",
           "name": "Deshastha",
-          "name_gu": "Deshastha",
           "name_te": "దేశస్థ"
         },
         {
           "id": "brahmin_oc__dravida",
           "name": "Dravida",
-          "name_gu": "Dravida",
           "name_te": "ద్రావిడ"
         },
         {
           "id": "brahmin_oc__golkonda_vyapari",
           "name": "Golkonda Vyapari",
-          "name_gu": "Golkonda Vyapari",
           "name_te": "గోల్కొండ వ్యాపారి"
         },
         {
           "id": "brahmin_oc__velanati",
           "name": "Velanati",
-          "name_gu": "Velanati",
           "name_te": "వెలనాటి"
         },
         {
           "id": "brahmin_oc__veginati",
           "name": "Veginati",
-          "name_gu": "Veginati",
           "name_te": "వేగినాటి"
         },
         {
           "id": "brahmin_oc__telaganya",
           "name": "Telaganya",
-          "name_gu": "Telaganya",
           "name_te": "తెలగాణ్య"
         },
         {
           "id": "brahmin_oc__mulukanadu",
           "name": "Mulukanadu",
-          "name_gu": "Mulukanadu",
           "name_te": "ములకనాడు"
         },
         {
           "id": "brahmin_oc__aruvela",
           "name": "Aruvela",
-          "name_gu": "Aruvela",
           "name_te": "ఆరువేల"
         },
         {
           "id": "brahmin_oc__pakanati",
           "name": "Pakanati",
-          "name_gu": "Pakanati",
           "name_te": "పాకనాటి"
         },
         {
           "id": "brahmin_oc__prathamasaki",
           "name": "Prathamasaki",
-          "name_gu": "Prathamasaki",
           "name_te": "ప్రథమశాఖి"
         },
         {
           "id": "brahmin_oc__kasalanadu",
           "name": "Kasalanadu",
-          "name_gu": "Kasalanadu",
           "name_te": "కాసలనాడు"
         },
         {
           "id": "brahmin_oc__konaseema",
           "name": "Konaseema",
-          "name_gu": "Konaseema",
           "name_te": "కోనసీమ"
         },
         {
           "id": "brahmin_oc__aradhya",
           "name": "Aradhya",
-          "name_gu": "Aradhya",
           "name_te": "ఆరాధ్య"
         },
         {
           "id": "brahmin_oc__nandavarikulu",
           "name": "Nandavarikulu",
-          "name_gu": "Nandavarikulu",
           "name_te": "నందవరీకులు"
         },
         {
           "id": "brahmin_oc__pesalavayalu",
           "name": "Pesalavayalu",
-          "name_gu": "Pesalavayalu",
           "name_te": "పెసలవాయలు"
         },
         {
           "id": "brahmin_oc__pranganadu",
           "name": "Pranganadu",
-          "name_gu": "Pranganadu",
           "name_te": "ప్రాంగనాడు"
         },
         {
           "id": "brahmin_oc__perur_dravida",
           "name": "Perur Dravida",
-          "name_gu": "Perur Dravida",
           "name_te": "పేరూరు ద్రావిడ"
         },
         {
           "id": "brahmin_oc__arama_dravida",
           "name": "Arama Dravida",
-          "name_gu": "Arama Dravida",
           "name_te": "అరామ ద్రావిడ"
         }
       ],
@@ -168,7 +155,6 @@
     {
       "id": "buddhist_oc",
       "name": "Buddhist",
-      "name_gu": "Buddhist",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -180,7 +166,6 @@
     {
       "id": "christian_other_than_bc_c_oc",
       "name": "Christian (other than BC-C)",
-      "name_gu": "Christian (other than BC-C)",
       "category": "General",
       "also_known_as": [
         "Christian"
@@ -194,7 +179,6 @@
     {
       "id": "jain_oc",
       "name": "Jain",
-      "name_gu": "Jain",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -204,42 +188,36 @@
         {
           "id": "jain_oc__digambar",
           "name": "Digambar",
-          "name_gu": "Digambar",
           "name_te": "దిగంబర"
         },
         {
           "id": "jain_oc__shwetambar",
           "name": "Shwetambar",
-          "name_gu": "Shwetambar",
           "name_te": "శ్వేతాంబర"
         },
         {
           "id": "jain_oc__murtipujak",
           "name": "Murtipujak",
-          "name_gu": "Murtipujak",
           "name_te": "మూర్తిపూజక్"
         },
         {
           "id": "jain_oc__sthanakvasi",
           "name": "Sthanakvasi",
-          "name_gu": "Sthanakvasi",
           "name_te": "స్థానకవాసి"
         },
         {
           "id": "jain_oc__terapanthi",
           "name": "Terapanthi",
-          "name_gu": "Terapanthi",
           "name_te": "తేరాపంథి"
         }
       ],
-      "name_te": "జైన్",
       "state_category": "Jain",
-      "community": "Jain"
+      "community": "Jain",
+      "name_te": "జైన్"
     },
     {
       "id": "kamma_oc",
       "name": "Kamma",
-      "name_gu": "Kamma",
       "category": "General",
       "also_known_as": [
         "Chowdary"
@@ -251,79 +229,66 @@
         {
           "id": "kamma_oc__pedda_kamma",
           "name": "Pedda Kamma",
-          "name_gu": "Pedda Kamma",
           "name_te": "పెద్ద కమ్మ"
         },
         {
           "id": "kamma_oc__gampa",
           "name": "Gampa",
-          "name_gu": "Gampa",
           "name_te": "గంప"
         },
         {
           "id": "kamma_oc__godajati",
           "name": "Godajati",
-          "name_gu": "Godajati",
           "name_te": "గోదాజాతి"
         },
         {
           "id": "kamma_oc__bangaru",
           "name": "Bangaru",
-          "name_gu": "Bangaru",
           "name_te": "బంగారు"
         },
         {
           "id": "kamma_oc__illuvellani",
           "name": "Illuvellani",
-          "name_gu": "Illuvellani",
           "name_te": "ఇల్లువెళ్లని"
         },
         {
           "id": "kamma_oc__gandikota",
           "name": "Gandikota",
-          "name_gu": "Gandikota",
           "name_te": "గండికోట"
         },
         {
           "id": "kamma_oc__godavari",
           "name": "Godavari",
-          "name_gu": "Godavari",
           "name_te": "గోదావరి"
         },
         {
           "id": "kamma_oc__kavali",
           "name": "Kavali",
-          "name_gu": "Kavali",
           "name_te": "కావలి"
         },
         {
           "id": "kamma_oc__vaduga",
           "name": "Vaduga",
-          "name_gu": "Vaduga",
           "name_te": "వడుగ"
         },
         {
           "id": "kamma_oc__chinna",
           "name": "Chinna",
-          "name_gu": "Chinna",
           "name_te": "చిన్న"
         },
         {
           "id": "kamma_oc__kavitis",
           "name": "Kavitis",
-          "name_gu": "Kavitis",
           "name_te": "కవితీస్"
         },
         {
           "id": "kamma_oc__eradis",
           "name": "Eradis",
-          "name_gu": "Eradis",
           "name_te": "ఎరడీస్"
         },
         {
           "id": "kamma_oc__rachas",
           "name": "Rachas",
-          "name_gu": "Rachas",
           "name_te": "రాచాస్"
         }
       ],
@@ -332,7 +297,6 @@
     {
       "id": "kapu_oc",
       "name": "Kapu",
-      "name_gu": "Kapu",
       "category": "General",
       "also_known_as": [
         "Naidu"
@@ -344,25 +308,21 @@
         {
           "id": "kapu_oc__telaga",
           "name": "Telaga",
-          "name_gu": "Telaga",
           "name_te": "తెలగ"
         },
         {
           "id": "kapu_oc__ontari",
           "name": "Ontari",
-          "name_gu": "Ontari",
           "name_te": "ఒంటరి"
         },
         {
           "id": "kapu_oc__balija",
           "name": "Balija",
-          "name_gu": "Balija",
           "name_te": "బలిజ"
         },
         {
           "id": "kapu_oc__turpu_kapu",
           "name": "Turpu Kapu",
-          "name_gu": "Turpu Kapu",
           "name_te": "తూర్పు కాపు"
         }
       ],
@@ -371,7 +331,6 @@
     {
       "id": "karanam_oc",
       "name": "Karanam",
-      "name_gu": "Karanam",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -383,7 +342,6 @@
     {
       "id": "komati_oc",
       "name": "Komati",
-      "name_gu": "Komati",
       "category": "General",
       "also_known_as": [
         "Vaishya",
@@ -397,25 +355,21 @@
         {
           "id": "komati_oc__gavara_komati",
           "name": "Gavara Komati",
-          "name_gu": "Gavara Komati",
           "name_te": "గవర కోమటి"
         },
         {
           "id": "komati_oc__kalinga_komati",
           "name": "Kalinga Komati",
-          "name_gu": "Kalinga Komati",
           "name_te": "కళింగ కోమటి"
         },
         {
           "id": "komati_oc__thrivarnika_komati",
           "name": "Thrivarnika Komati",
-          "name_gu": "Thrivarnika Komati",
           "name_te": "త్రివర్ణిక కోమటి"
         },
         {
           "id": "komati_oc__beri_komati",
           "name": "Beri Komati",
-          "name_gu": "Beri Komati",
           "name_te": "బేరి కోమటి"
         }
       ],
@@ -424,7 +378,6 @@
     {
       "id": "kshatriya_oc",
       "name": "Kshatriya",
-      "name_gu": "Kshatriya",
       "category": "General",
       "also_known_as": [
         "Raju"
@@ -436,13 +389,11 @@
         {
           "id": "kshatriya_oc__suryavamsha",
           "name": "Suryavamsha",
-          "name_gu": "Suryavamsha",
           "name_te": "సూర్యవంశ"
         },
         {
           "id": "kshatriya_oc__chandravamsha",
           "name": "Chandravamsha",
-          "name_gu": "Chandravamsha",
           "name_te": "చంద్రవంశ"
         }
       ],
@@ -451,7 +402,6 @@
     {
       "id": "lingayat_oc",
       "name": "Lingayat",
-      "name_gu": "Lingayat",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -461,49 +411,41 @@
         {
           "id": "lingayat_oc__jangama",
           "name": "Jangama",
-          "name_gu": "Jangama",
           "name_te": "జంగమ"
         },
         {
           "id": "lingayat_oc__panchamasali",
           "name": "Panchamasali",
-          "name_gu": "Panchamasali",
           "name_te": "పంచమసాలి"
         },
         {
           "id": "lingayat_oc__banajiga",
           "name": "Banajiga",
-          "name_gu": "Banajiga",
           "name_te": "బణజిగ"
         },
         {
           "id": "lingayat_oc__ganiga",
           "name": "Ganiga",
-          "name_gu": "Ganiga",
           "name_te": "గాణిగ"
         },
         {
           "id": "lingayat_oc__sadar",
           "name": "Sadar",
-          "name_gu": "Sadar",
           "name_te": "సాదర్"
         },
         {
           "id": "lingayat_oc__nonaba",
           "name": "Nonaba",
-          "name_gu": "Nonaba",
           "name_te": "నొణబ"
         },
         {
           "id": "lingayat_oc__reddi_lingayat",
           "name": "Reddi Lingayat",
-          "name_gu": "Reddi Lingayat",
           "name_te": "రెడ్డి లింగాయత్"
         },
         {
           "id": "lingayat_oc__goud_lingayat",
           "name": "Goud Lingayat",
-          "name_gu": "Goud Lingayat",
           "name_te": "గౌడ లింగాయత్"
         }
       ],
@@ -512,7 +454,6 @@
     {
       "id": "marwadi_oc",
       "name": "Marwadi",
-      "name_gu": "Marwadi",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -522,19 +463,16 @@
         {
           "id": "marwadi_oc__agarwal",
           "name": "Agarwal",
-          "name_gu": "Agarwal",
           "name_te": "అగర్వాల్"
         },
         {
           "id": "marwadi_oc__maheshwari",
           "name": "Maheshwari",
-          "name_gu": "Maheshwari",
           "name_te": "మహేశ్వరి"
         },
         {
           "id": "marwadi_oc__oswal",
           "name": "Oswal",
-          "name_gu": "Oswal",
           "name_te": "ఓస్వాల్"
         }
       ],
@@ -543,7 +481,6 @@
     {
       "id": "muslim_other_than_bc_e_oc",
       "name": "Muslim (other than BC-E)",
-      "name_gu": "Muslim (other than BC-E)",
       "category": "General",
       "also_known_as": [
         "Muslim"
@@ -555,72 +492,61 @@
         {
           "id": "muslim_other_than_bc_e_oc__syed",
           "name": "Syed",
-          "name_gu": "Syed",
           "name_te": "సయ్యద్"
         },
         {
           "id": "muslim_other_than_bc_e_oc__mughal",
           "name": "Mughal",
-          "name_gu": "Mughal",
           "name_te": "మొఘల్"
         },
         {
           "id": "muslim_other_than_bc_e_oc__pathan",
           "name": "Pathan",
-          "name_gu": "Pathan",
           "name_te": "పఠాన్"
         },
         {
           "id": "muslim_other_than_bc_e_oc__irani",
           "name": "Irani",
-          "name_gu": "Irani",
           "name_te": "ఇరానీ"
         },
         {
           "id": "muslim_other_than_bc_e_oc__arab",
           "name": "Arab",
-          "name_gu": "Arab",
           "name_te": "అరబ్"
         },
         {
           "id": "muslim_other_than_bc_e_oc__bohra",
           "name": "Bohra",
-          "name_gu": "Bohra",
           "name_te": "బోహ్రా"
         },
         {
           "id": "muslim_other_than_bc_e_oc__khoja_shia_imami_ismaili",
           "name": "Khoja (Shia Imami Ismaili)",
-          "name_gu": "Khoja (Shia Imami Ismaili)",
           "name_te": "ఖోజా"
         },
         {
           "id": "muslim_other_than_bc_e_oc__cutchi_memon",
           "name": "Cutchi Memon",
-          "name_gu": "Cutchi Memon",
           "name_te": "కచ్చి మెమన్"
         },
         {
           "id": "muslim_other_than_bc_e_oc__jamayat",
           "name": "Jamayat",
-          "name_gu": "Jamayat",
           "name_te": "జమాయత్"
         },
         {
           "id": "muslim_other_than_bc_e_oc__navayat",
           "name": "Navayat",
-          "name_gu": "Navayat",
           "name_te": "నవాయత్"
         }
       ],
-      "name_te": "ముస్లిం (BC-E కాకుండా)",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "ముస్లిం (BC-E కాకుండా)"
     },
     {
       "id": "patnayak_oc",
       "name": "Patnayak",
-      "name_gu": "Patnayak",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -632,7 +558,6 @@
     {
       "id": "reddy_oc",
       "name": "Reddy",
-      "name_gu": "Reddy",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -642,25 +567,21 @@
         {
           "id": "reddy_oc__panta",
           "name": "Panta",
-          "name_gu": "Panta",
           "name_te": "పంట"
         },
         {
           "id": "reddy_oc__pakanati",
           "name": "Pakanati",
-          "name_gu": "Pakanati",
           "name_te": "పాకనాటి"
         },
         {
           "id": "reddy_oc__oruganti",
           "name": "Oruganti",
-          "name_gu": "Oruganti",
           "name_te": "ఒరుగంటి"
         },
         {
           "id": "reddy_oc__motati",
           "name": "Motati",
-          "name_gu": "Motati",
           "name_te": "మోటాటి"
         }
       ],
@@ -669,7 +590,6 @@
     {
       "id": "sikh_oc",
       "name": "Sikh",
-      "name_gu": "Sikh",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -681,7 +601,6 @@
     {
       "id": "varma_oc",
       "name": "Varma",
-      "name_gu": "Varma",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -693,7 +612,6 @@
     {
       "id": "velama_oc",
       "name": "Velama",
-      "name_gu": "Velama",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -703,25 +621,21 @@
         {
           "id": "velama_oc__padmanayaka",
           "name": "Padmanayaka",
-          "name_gu": "Padmanayaka",
           "name_te": "పద్మనాయక"
         },
         {
           "id": "velama_oc__adi",
           "name": "Adi",
-          "name_gu": "Adi",
           "name_te": "ఆది"
         },
         {
           "id": "velama_oc__koppula",
           "name": "Koppula",
-          "name_gu": "Koppula",
           "name_te": "కొప్పుల"
         },
         {
           "id": "velama_oc__polinati",
           "name": "Polinati",
-          "name_gu": "Polinati",
           "name_te": "పొలినాటి"
         }
       ],
@@ -730,7 +644,6 @@
     {
       "id": "adi_andhra_sc",
       "name": "Adi Andhra",
-      "name_gu": "Adi Andhra",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -742,7 +655,6 @@
     {
       "id": "adi_dravida_sc",
       "name": "Adi Dravida",
-      "name_gu": "Adi Dravida",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -754,7 +666,6 @@
     {
       "id": "anamuk_sc",
       "name": "Anamuk",
-      "name_gu": "Anamuk",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -766,7 +677,6 @@
     {
       "id": "aray_mala_sc",
       "name": "Aray Mala",
-      "name_gu": "Aray Mala",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -778,7 +688,6 @@
     {
       "id": "arundhatiya_sc",
       "name": "Arundhatiya",
-      "name_gu": "Arundhatiya",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -790,7 +699,6 @@
     {
       "id": "arwa_mala_sc",
       "name": "Arwa Mala",
-      "name_gu": "Arwa Mala",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -802,7 +710,6 @@
     {
       "id": "bariki_sc",
       "name": "Bariki",
-      "name_gu": "Bariki",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -814,7 +721,6 @@
     {
       "id": "bavuri_sc",
       "name": "Bavuri",
-      "name_gu": "Bavuri",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -826,7 +732,6 @@
     {
       "id": "beda_budga_jangam_sc",
       "name": "Beda (Budga) Jangam",
-      "name_gu": "Beda (Budga) Jangam",
       "category": "SC",
       "also_known_as": [
         "Beda Jangam",
@@ -839,13 +744,11 @@
         {
           "id": "beda_budga_jangam_sc__beda_jangam",
           "name": "Beda Jangam",
-          "name_gu": "Beda Jangam",
           "name_te": "బేడ జంగం"
         },
         {
           "id": "beda_budga_jangam_sc__budga_jangam",
           "name": "Budga Jangam",
-          "name_gu": "Budga Jangam",
           "name_te": "బుడ్గ జంగం"
         }
       ],
@@ -854,7 +757,6 @@
     {
       "id": "bindla_sc",
       "name": "Bindla",
-      "name_gu": "Bindla",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -866,7 +768,6 @@
     {
       "id": "byagara_sc",
       "name": "Byagara",
-      "name_gu": "Byagara",
       "category": "SC",
       "also_known_as": [
         "Byagari"
@@ -880,7 +781,6 @@
     {
       "id": "chachati_sc",
       "name": "Chachati",
-      "name_gu": "Chachati",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -892,7 +792,6 @@
     {
       "id": "chalavadi_sc",
       "name": "Chalavadi",
-      "name_gu": "Chalavadi",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -904,7 +803,6 @@
     {
       "id": "chamar_sc",
       "name": "Chamar",
-      "name_gu": "Chamar",
       "category": "SC",
       "also_known_as": [
         "Mochi",
@@ -919,25 +817,21 @@
         {
           "id": "chamar_sc__chamar_ravidas",
           "name": "Chamar-Ravidas",
-          "name_gu": "Chamar-Ravidas",
           "name_te": "చమార్-రవిదాస్"
         },
         {
           "id": "chamar_sc__chamar_rohidas",
           "name": "Chamar-Rohidas",
-          "name_gu": "Chamar-Rohidas",
           "name_te": "చమార్-రోహిదాస్"
         },
         {
           "id": "chamar_sc__mochi",
           "name": "Mochi",
-          "name_gu": "Mochi",
           "name_te": "మోచి"
         },
         {
           "id": "chamar_sc__muchi",
           "name": "Muchi",
-          "name_gu": "Muchi",
           "name_te": "ముచ్చి"
         }
       ],
@@ -946,7 +840,6 @@
     {
       "id": "chambhar_sc",
       "name": "Chambhar",
-      "name_gu": "Chambhar",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -958,7 +851,6 @@
     {
       "id": "chandala_sc",
       "name": "Chandala",
-      "name_gu": "Chandala",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -970,7 +862,6 @@
     {
       "id": "dakkal_sc",
       "name": "Dakkal",
-      "name_gu": "Dakkal",
       "category": "SC",
       "also_known_as": [
         "Dokkalwar"
@@ -984,7 +875,6 @@
     {
       "id": "dandasi_sc",
       "name": "Dandasi",
-      "name_gu": "Dandasi",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -996,7 +886,6 @@
     {
       "id": "dhor_sc",
       "name": "Dhor",
-      "name_gu": "Dhor",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1008,7 +897,6 @@
     {
       "id": "dom_sc",
       "name": "Dom",
-      "name_gu": "Dom",
       "category": "SC",
       "also_known_as": [
         "Dombara",
@@ -1022,19 +910,16 @@
         {
           "id": "dom_sc__dombara",
           "name": "Dombara",
-          "name_gu": "Dombara",
           "name_te": "డొంబర"
         },
         {
           "id": "dom_sc__paidi",
           "name": "Paidi",
-          "name_gu": "Paidi",
           "name_te": "పైడి"
         },
         {
           "id": "dom_sc__pano",
           "name": "Pano",
-          "name_gu": "Pano",
           "name_te": "పానో"
         }
       ],
@@ -1043,7 +928,6 @@
     {
       "id": "ellamalawar_sc",
       "name": "Ellamalawar",
-      "name_gu": "Ellamalawar",
       "category": "SC",
       "also_known_as": [
         "Yellammalawandlu"
@@ -1057,7 +941,6 @@
     {
       "id": "ghasi_sc",
       "name": "Ghasi",
-      "name_gu": "Ghasi",
       "category": "SC",
       "also_known_as": [
         "Haddi",
@@ -1071,19 +954,16 @@
         {
           "id": "ghasi_sc__haddi",
           "name": "Haddi",
-          "name_gu": "Haddi",
           "name_te": "హడ్డి"
         },
         {
           "id": "ghasi_sc__relli",
           "name": "Relli",
-          "name_gu": "Relli",
           "name_te": "రెల్లి"
         },
         {
           "id": "ghasi_sc__chanchandi",
           "name": "Chanchandi",
-          "name_gu": "Chanchandi",
           "name_te": "చంచండి"
         }
       ],
@@ -1092,7 +972,6 @@
     {
       "id": "godari_sc",
       "name": "Godari",
-      "name_gu": "Godari",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1104,7 +983,6 @@
     {
       "id": "gosangi_sc",
       "name": "Gosangi",
-      "name_gu": "Gosangi",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1116,7 +994,6 @@
     {
       "id": "holeya_sc",
       "name": "Holeya",
-      "name_gu": "Holeya",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1128,7 +1005,6 @@
     {
       "id": "holeya_dasari_sc",
       "name": "Holeya Dasari",
-      "name_gu": "Holeya Dasari",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1140,7 +1016,6 @@
     {
       "id": "jaggali_sc",
       "name": "Jaggali",
-      "name_gu": "Jaggali",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1152,7 +1027,6 @@
     {
       "id": "jambuvulu_sc",
       "name": "Jambuvulu",
-      "name_gu": "Jambuvulu",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1164,7 +1038,6 @@
     {
       "id": "kolupulvandlu_sc",
       "name": "Kolupulvandlu",
-      "name_gu": "Kolupulvandlu",
       "category": "SC",
       "also_known_as": [
         "Pambada",
@@ -1178,13 +1051,11 @@
         {
           "id": "kolupulvandlu_sc__pambada",
           "name": "Pambada",
-          "name_gu": "Pambada",
           "name_te": "పంబాడ"
         },
         {
           "id": "kolupulvandlu_sc__pambala",
           "name": "Pambala",
-          "name_gu": "Pambala",
           "name_te": "పంబాల"
         }
       ],
@@ -1193,7 +1064,6 @@
     {
       "id": "madasi_kuruva_sc",
       "name": "Madasi Kuruva",
-      "name_gu": "Madasi Kuruva",
       "category": "SC",
       "also_known_as": [
         "Madari Kuruva"
@@ -1207,7 +1077,6 @@
     {
       "id": "madiga_sc",
       "name": "Madiga",
-      "name_gu": "Madiga",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1219,7 +1088,6 @@
     {
       "id": "madiga_dasu_sc",
       "name": "Madiga Dasu",
-      "name_gu": "Madiga Dasu",
       "category": "SC",
       "also_known_as": [
         "Mashteen"
@@ -1231,7 +1099,6 @@
         {
           "id": "madiga_dasu_sc__mashteen",
           "name": "Mashteen",
-          "name_gu": "Mashteen",
           "name_te": "మాష్టీన్"
         }
       ],
@@ -1240,7 +1107,6 @@
     {
       "id": "mahar_sc",
       "name": "Mahar",
-      "name_gu": "Mahar",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1252,7 +1118,6 @@
     {
       "id": "mala_sc",
       "name": "Mala",
-      "name_gu": "Mala",
       "category": "SC",
       "also_known_as": [
         "Mala Ayawaru"
@@ -1264,7 +1129,6 @@
         {
           "id": "mala_sc__mala_ayawaru",
           "name": "Mala Ayawaru",
-          "name_gu": "Mala Ayawaru",
           "name_te": "మాల అయ్యవారు"
         }
       ],
@@ -1273,7 +1137,6 @@
     {
       "id": "mala_dasari_sc",
       "name": "Mala Dasari",
-      "name_gu": "Mala Dasari",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1285,7 +1148,6 @@
     {
       "id": "mala_dasu_sc",
       "name": "Mala Dasu",
-      "name_gu": "Mala Dasu",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1297,7 +1159,6 @@
     {
       "id": "mala_hannai_sc",
       "name": "Mala Hannai",
-      "name_gu": "Mala Hannai",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1309,7 +1170,6 @@
     {
       "id": "malajangam_sc",
       "name": "Malajangam",
-      "name_gu": "Malajangam",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1321,7 +1181,6 @@
     {
       "id": "mala_masti_sc",
       "name": "Mala Masti",
-      "name_gu": "Mala Masti",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1333,7 +1192,6 @@
     {
       "id": "mala_sale_sc",
       "name": "Mala Sale",
-      "name_gu": "Mala Sale",
       "category": "SC",
       "also_known_as": [
         "Netkani"
@@ -1345,7 +1203,6 @@
         {
           "id": "mala_sale_sc__netkani",
           "name": "Netkani",
-          "name_gu": "Netkani",
           "name_te": "నేతకాని"
         }
       ],
@@ -1354,7 +1211,6 @@
     {
       "id": "mala_sanyasi_sc",
       "name": "Mala Sanyasi",
-      "name_gu": "Mala Sanyasi",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1366,7 +1222,6 @@
     {
       "id": "mang_sc",
       "name": "Mang",
-      "name_gu": "Mang",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1378,7 +1233,6 @@
     {
       "id": "mang_garodi_sc",
       "name": "Mang Garodi",
-      "name_gu": "Mang Garodi",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1390,7 +1244,6 @@
     {
       "id": "manne_sc",
       "name": "Manne",
-      "name_gu": "Manne",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1402,7 +1255,6 @@
     {
       "id": "mashti_sc",
       "name": "Mashti",
-      "name_gu": "Mashti",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1414,7 +1266,6 @@
     {
       "id": "matangi_sc",
       "name": "Matangi",
-      "name_gu": "Matangi",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1426,7 +1277,6 @@
     {
       "id": "mehtar_sc",
       "name": "Mehtar",
-      "name_gu": "Mehtar",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1438,7 +1288,6 @@
     {
       "id": "mitha_ayyalvar_sc",
       "name": "Mitha Ayyalvar",
-      "name_gu": "Mitha Ayyalvar",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1450,7 +1299,6 @@
     {
       "id": "mundala_sc",
       "name": "Mundala",
-      "name_gu": "Mundala",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1462,7 +1310,6 @@
     {
       "id": "paky_sc",
       "name": "Paky",
-      "name_gu": "Paky",
       "category": "SC",
       "also_known_as": [
         "Moti",
@@ -1475,13 +1322,11 @@
         {
           "id": "paky_sc__moti",
           "name": "Moti",
-          "name_gu": "Moti",
           "name_te": "మోటి"
         },
         {
           "id": "paky_sc__thoti",
           "name": "Thoti",
-          "name_gu": "Thoti",
           "name_te": "తోటి"
         }
       ],
@@ -1490,7 +1335,6 @@
     {
       "id": "pamidi_sc",
       "name": "Pamidi",
-      "name_gu": "Pamidi",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1502,7 +1346,6 @@
     {
       "id": "panchama_sc",
       "name": "Panchama",
-      "name_gu": "Panchama",
       "category": "SC",
       "also_known_as": [
         "Pariah"
@@ -1514,7 +1357,6 @@
         {
           "id": "panchama_sc__pariah",
           "name": "Pariah",
-          "name_gu": "Pariah",
           "name_te": "పరయ"
         }
       ],
@@ -1523,7 +1365,6 @@
     {
       "id": "relli_sc",
       "name": "Relli",
-      "name_gu": "Relli",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1535,7 +1376,6 @@
     {
       "id": "samagara_sc",
       "name": "Samagara",
-      "name_gu": "Samagara",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1547,7 +1387,6 @@
     {
       "id": "samban_sc",
       "name": "Samban",
-      "name_gu": "Samban",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1559,7 +1398,6 @@
     {
       "id": "sapru_sc",
       "name": "Sapru",
-      "name_gu": "Sapru",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1571,7 +1409,6 @@
     {
       "id": "sindhollu_sc",
       "name": "Sindhollu",
-      "name_gu": "Sindhollu",
       "category": "SC",
       "also_known_as": [
         "Chindollu"
@@ -1585,7 +1422,6 @@
     {
       "id": "yatala_sc",
       "name": "Yatala",
-      "name_gu": "Yatala",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1597,7 +1433,6 @@
     {
       "id": "valluvan_sc",
       "name": "Valluvan",
-      "name_gu": "Valluvan",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -1609,7 +1444,6 @@
     {
       "id": "andh_st",
       "name": "Andh",
-      "name_gu": "Andh",
       "category": "ST",
       "also_known_as": [
         "Sadhu Andh"
@@ -1621,7 +1455,6 @@
         {
           "id": "andh_st__sadhu_andh",
           "name": "Sadhu Andh",
-          "name_gu": "Sadhu Andh",
           "name_te": "సాధు ఆంధ్"
         }
       ],
@@ -1630,7 +1463,6 @@
     {
       "id": "bagata_st",
       "name": "Bagata",
-      "name_gu": "Bagata",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1642,7 +1474,6 @@
     {
       "id": "bhil_st",
       "name": "Bhil",
-      "name_gu": "Bhil",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1654,7 +1485,6 @@
     {
       "id": "chenchu_st",
       "name": "Chenchu",
-      "name_gu": "Chenchu",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1666,7 +1496,6 @@
     {
       "id": "gadabas_st",
       "name": "Gadabas",
-      "name_gu": "Gadabas",
       "category": "ST",
       "also_known_as": [
         "Bodo Gadaba",
@@ -1683,37 +1512,31 @@
         {
           "id": "gadabas_st__bodo_gadaba",
           "name": "Bodo Gadaba",
-          "name_gu": "Bodo Gadaba",
           "name_te": "బోడో గదబ"
         },
         {
           "id": "gadabas_st__gutob_gadaba",
           "name": "Gutob Gadaba",
-          "name_gu": "Gutob Gadaba",
           "name_te": "గుటోబ్ గదబ"
         },
         {
           "id": "gadabas_st__kallayi_gadaba",
           "name": "Kallayi Gadaba",
-          "name_gu": "Kallayi Gadaba",
           "name_te": "కల్లాయి గదబ"
         },
         {
           "id": "gadabas_st__parangi_gadaba",
           "name": "Parangi Gadaba",
-          "name_gu": "Parangi Gadaba",
           "name_te": "పరంగి గదబ"
         },
         {
           "id": "gadabas_st__kathera_gadaba",
           "name": "Kathera Gadaba",
-          "name_gu": "Kathera Gadaba",
           "name_te": "కత్తెర గదబ"
         },
         {
           "id": "gadabas_st__kapu_gadaba",
           "name": "Kapu Gadaba",
-          "name_gu": "Kapu Gadaba",
           "name_te": "కాపు గదబ"
         }
       ],
@@ -1722,7 +1545,6 @@
     {
       "id": "gond_st",
       "name": "Gond",
-      "name_gu": "Gond",
       "category": "ST",
       "also_known_as": [
         "Naikpod",
@@ -1736,19 +1558,16 @@
         {
           "id": "gond_st__rajgond",
           "name": "Rajgond",
-          "name_gu": "Rajgond",
           "name_te": "రాజ్‌గోండ్"
         },
         {
           "id": "gond_st__naikpod",
           "name": "Naikpod",
-          "name_gu": "Naikpod",
           "name_te": "నాయక్‌పోడ్"
         },
         {
           "id": "gond_st__koitur",
           "name": "Koitur",
-          "name_gu": "Koitur",
           "name_te": "కోయతూర్"
         }
       ],
@@ -1757,7 +1576,6 @@
     {
       "id": "goudu_in_the_agency_tracts_st",
       "name": "Goudu (in the Agency tracts)",
-      "name_gu": "Goudu (in the Agency tracts)",
       "category": "ST",
       "also_known_as": [
         "Goudu"
@@ -1771,7 +1589,6 @@
     {
       "id": "hill_reddis_st",
       "name": "Hill Reddis",
-      "name_gu": "Hill Reddis",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1783,7 +1600,6 @@
     {
       "id": "jatapus_st",
       "name": "Jatapus",
-      "name_gu": "Jatapus",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1795,7 +1611,6 @@
     {
       "id": "kammara_st",
       "name": "Kammara",
-      "name_gu": "Kammara",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1807,7 +1622,6 @@
     {
       "id": "kattunayakan_st",
       "name": "Kattunayakan",
-      "name_gu": "Kattunayakan",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1819,7 +1633,6 @@
     {
       "id": "kolam_st",
       "name": "Kolam",
-      "name_gu": "Kolam",
       "category": "ST",
       "also_known_as": [
         "Kolawar"
@@ -1833,7 +1646,6 @@
     {
       "id": "konda_dhoras_st",
       "name": "Konda Dhoras",
-      "name_gu": "Konda Dhoras",
       "category": "ST",
       "also_known_as": [
         "Kubi"
@@ -1845,7 +1657,6 @@
         {
           "id": "konda_dhoras_st__kubi",
           "name": "Kubi",
-          "name_gu": "Kubi",
           "name_te": "కుబి"
         }
       ],
@@ -1854,7 +1665,6 @@
     {
       "id": "konda_kapus_st",
       "name": "Konda Kapus",
-      "name_gu": "Konda Kapus",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1866,7 +1676,6 @@
     {
       "id": "kondareddis_st",
       "name": "Kondareddis",
-      "name_gu": "Kondareddis",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -1878,7 +1687,6 @@
     {
       "id": "kondhs_st",
       "name": "Kondhs",
-      "name_gu": "Kondhs",
       "category": "ST",
       "also_known_as": [
         "Kodi",
@@ -1897,49 +1705,41 @@
         {
           "id": "kondhs_st__desaya_kondhs",
           "name": "Desaya Kondhs",
-          "name_gu": "Desaya Kondhs",
           "name_te": "దేశయ కోంధ్"
         },
         {
           "id": "kondhs_st__dongria_kondhs",
           "name": "Dongria Kondhs",
-          "name_gu": "Dongria Kondhs",
           "name_te": "డోంగ్రియా కోంధ్"
         },
         {
           "id": "kondhs_st__kuttiya_kondhs",
           "name": "Kuttiya Kondhs",
-          "name_gu": "Kuttiya Kondhs",
           "name_te": "కుట్టియా కోంధ్"
         },
         {
           "id": "kondhs_st__tikiria_kondhs",
           "name": "Tikiria Kondhs",
-          "name_gu": "Tikiria Kondhs",
           "name_te": "తికిరియా కోంధ్"
         },
         {
           "id": "kondhs_st__yenity_kondhs",
           "name": "Yenity Kondhs",
-          "name_gu": "Yenity Kondhs",
           "name_te": "ఏనిటి కోంధ్"
         },
         {
           "id": "kondhs_st__kodi",
           "name": "Kodi",
-          "name_gu": "Kodi",
           "name_te": "కోడి"
         },
         {
           "id": "kondhs_st__kodhu",
           "name": "Kodhu",
-          "name_gu": "Kodhu",
           "name_te": "కోధు"
         },
         {
           "id": "kondhs_st__kuvinga",
           "name": "Kuvinga",
-          "name_gu": "Kuvinga",
           "name_te": "కువింగ"
         }
       ],
@@ -1948,7 +1748,6 @@
     {
       "id": "kotia_st",
       "name": "Kotia",
-      "name_gu": "Kotia",
       "category": "ST",
       "also_known_as": [
         "Bentho Oriya",
@@ -1965,37 +1764,31 @@
         {
           "id": "kotia_st__bentho_oriya",
           "name": "Bentho Oriya",
-          "name_gu": "Bentho Oriya",
           "name_te": "బెంథో ఒరియా"
         },
         {
           "id": "kotia_st__bartika",
           "name": "Bartika",
-          "name_gu": "Bartika",
           "name_te": "బర్తిక"
         },
         {
           "id": "kotia_st__dulia",
           "name": "Dulia",
-          "name_gu": "Dulia",
           "name_te": "దులియా"
         },
         {
           "id": "kotia_st__holya",
           "name": "Holya",
-          "name_gu": "Holya",
           "name_te": "హోల్య"
         },
         {
           "id": "kotia_st__sanrona",
           "name": "Sanrona",
-          "name_gu": "Sanrona",
           "name_te": "సన్రోన"
         },
         {
           "id": "kotia_st__sidhopaiko",
           "name": "Sidhopaiko",
-          "name_gu": "Sidhopaiko",
           "name_te": "సిధోపైకో"
         }
       ],
@@ -2004,7 +1797,6 @@
     {
       "id": "koya_st",
       "name": "Koya",
-      "name_gu": "Koya",
       "category": "ST",
       "also_known_as": [
         "Doli Koya",
@@ -2027,73 +1819,61 @@
         {
           "id": "koya_st__doli_koya",
           "name": "Doli Koya",
-          "name_gu": "Doli Koya",
           "name_te": "డోలి కోయ"
         },
         {
           "id": "koya_st__gutta_koya",
           "name": "Gutta Koya",
-          "name_gu": "Gutta Koya",
           "name_te": "గుత్తి కోయ"
         },
         {
           "id": "koya_st__kammara_koya",
           "name": "Kammara Koya",
-          "name_gu": "Kammara Koya",
           "name_te": "కమ్మర కోయ"
         },
         {
           "id": "koya_st__musara_koya",
           "name": "Musara Koya",
-          "name_gu": "Musara Koya",
           "name_te": "ముసర కోయ"
         },
         {
           "id": "koya_st__oddi_koya",
           "name": "Oddi Koya",
-          "name_gu": "Oddi Koya",
           "name_te": "ఒడ్డి కోయ"
         },
         {
           "id": "koya_st__pattidi_koya",
           "name": "Pattidi Koya",
-          "name_gu": "Pattidi Koya",
           "name_te": "పట్టిడి కోయ"
         },
         {
           "id": "koya_st__rasha_koya",
           "name": "Rasha Koya",
-          "name_gu": "Rasha Koya",
           "name_te": "రాష కోయ"
         },
         {
           "id": "koya_st__lingadhari_koya",
           "name": "Lingadhari Koya",
-          "name_gu": "Lingadhari Koya",
           "name_te": "లింగధారి కోయ"
         },
         {
           "id": "koya_st__kottu_koya",
           "name": "Kottu Koya",
-          "name_gu": "Kottu Koya",
           "name_te": "కొట్టు కోయ"
         },
         {
           "id": "koya_st__bhine_koya",
           "name": "Bhine Koya",
-          "name_gu": "Bhine Koya",
           "name_te": "భినె కోయ"
         },
         {
           "id": "koya_st__rajkoya",
           "name": "Rajkoya",
-          "name_gu": "Rajkoya",
           "name_te": "రాజ్‌కోయ"
         },
         {
           "id": "koya_st__rajah",
           "name": "Rajah",
-          "name_gu": "Rajah",
           "name_te": "రాజా"
         }
       ],
@@ -2102,7 +1882,6 @@
     {
       "id": "kulia_st",
       "name": "Kulia",
-      "name_gu": "Kulia",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -2114,7 +1893,6 @@
     {
       "id": "manna_dhora_st",
       "name": "Manna Dhora",
-      "name_gu": "Manna Dhora",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -2126,7 +1904,6 @@
     {
       "id": "mukha_dhora_st",
       "name": "Mukha Dhora",
-      "name_gu": "Mukha Dhora",
       "category": "ST",
       "also_known_as": [
         "Nooka Dhora"
@@ -2138,7 +1915,6 @@
         {
           "id": "mukha_dhora_st__nooka_dhora",
           "name": "Nooka Dhora",
-          "name_gu": "Nooka Dhora",
           "name_te": "నూక దొర"
         }
       ],
@@ -2147,7 +1923,6 @@
     {
       "id": "nayaks_in_the_agency_tracts_st",
       "name": "Nayaks (in the Agency tracts)",
-      "name_gu": "Nayaks (in the Agency tracts)",
       "category": "ST",
       "also_known_as": [
         "Nayaks"
@@ -2161,7 +1936,6 @@
     {
       "id": "pardhan_st",
       "name": "Pardhan",
-      "name_gu": "Pardhan",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -2173,7 +1947,6 @@
     {
       "id": "porja_st",
       "name": "Porja",
-      "name_gu": "Porja",
       "category": "ST",
       "also_known_as": [
         "Parangiperja"
@@ -2185,7 +1958,6 @@
         {
           "id": "porja_st__parangiperja",
           "name": "Parangiperja",
-          "name_gu": "Parangiperja",
           "name_te": "పరంగిపెర్జ"
         }
       ],
@@ -2194,7 +1966,6 @@
     {
       "id": "reddi_dhoras_st",
       "name": "Reddi Dhoras",
-      "name_gu": "Reddi Dhoras",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -2206,7 +1977,6 @@
     {
       "id": "rona_st",
       "name": "Rona",
-      "name_gu": "Rona",
       "category": "ST",
       "also_known_as": [
         "Rena"
@@ -2220,7 +1990,6 @@
     {
       "id": "savaras_st",
       "name": "Savaras",
-      "name_gu": "Savaras",
       "category": "ST",
       "also_known_as": [
         "Kapu Savaras",
@@ -2234,19 +2003,16 @@
         {
           "id": "savaras_st__kapu_savaras",
           "name": "Kapu Savaras",
-          "name_gu": "Kapu Savaras",
           "name_te": "కాపు సవర"
         },
         {
           "id": "savaras_st__maliya_savaras",
           "name": "Maliya Savaras",
-          "name_gu": "Maliya Savaras",
           "name_te": "మాలియా సవర"
         },
         {
           "id": "savaras_st__khutto_savaras",
           "name": "Khutto Savaras",
-          "name_gu": "Khutto Savaras",
           "name_te": "ఖుట్టో సవర"
         }
       ],
@@ -2255,7 +2021,6 @@
     {
       "id": "sugalis_st",
       "name": "Sugalis",
-      "name_gu": "Sugalis",
       "category": "ST",
       "also_known_as": [
         "Lambadis",
@@ -2268,13 +2033,11 @@
         {
           "id": "sugalis_st__lambadis",
           "name": "Lambadis",
-          "name_gu": "Lambadis",
           "name_te": "లంబాడీ"
         },
         {
           "id": "sugalis_st__banjara",
           "name": "Banjara",
-          "name_gu": "Banjara",
           "name_te": "బంజారా"
         }
       ],
@@ -2283,7 +2046,6 @@
     {
       "id": "thoti_st",
       "name": "Thoti",
-      "name_gu": "Thoti",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -2295,7 +2057,6 @@
     {
       "id": "yenadis_st",
       "name": "Yenadis",
-      "name_gu": "Yenadis",
       "category": "ST",
       "also_known_as": [
         "Chella Yenadi",
@@ -2310,25 +2071,21 @@
         {
           "id": "yenadis_st__chella_yenadi",
           "name": "Chella Yenadi",
-          "name_gu": "Chella Yenadi",
           "name_te": "చెల్ల యానాది"
         },
         {
           "id": "yenadis_st__kappala_yenadi",
           "name": "Kappala Yenadi",
-          "name_gu": "Kappala Yenadi",
           "name_te": "కప్పల యానాది"
         },
         {
           "id": "yenadis_st__manchi_yenadi",
           "name": "Manchi Yenadi",
-          "name_gu": "Manchi Yenadi",
           "name_te": "మంచి యానాది"
         },
         {
           "id": "yenadis_st__reddi_yenadi",
           "name": "Reddi Yenadi",
-          "name_gu": "Reddi Yenadi",
           "name_te": "రెడ్డి యానాది"
         }
       ],
@@ -2337,7 +2094,6 @@
     {
       "id": "yerukulas_st",
       "name": "Yerukulas",
-      "name_gu": "Yerukulas",
       "category": "ST",
       "also_known_as": [
         "Koracha",
@@ -2352,25 +2108,21 @@
         {
           "id": "yerukulas_st__dabba_yerukula",
           "name": "Dabba Yerukula",
-          "name_gu": "Dabba Yerukula",
           "name_te": "దబ్బ ఎరుకల"
         },
         {
           "id": "yerukulas_st__kunchapuri_yerukula",
           "name": "Kunchapuri Yerukula",
-          "name_gu": "Kunchapuri Yerukula",
           "name_te": "కుంచపురి ఎరుకల"
         },
         {
           "id": "yerukulas_st__uppu_yerukula",
           "name": "Uppu Yerukula",
-          "name_gu": "Uppu Yerukula",
           "name_te": "ఉప్పు ఎరుకల"
         },
         {
           "id": "yerukulas_st__koracha",
           "name": "Koracha",
-          "name_gu": "Koracha",
           "name_te": "కొరచ"
         }
       ],
@@ -2379,7 +2131,6 @@
     {
       "id": "nakkala_st",
       "name": "Nakkala",
-      "name_gu": "Nakkala",
       "category": "ST",
       "also_known_as": [
         "Kurvikaran"
@@ -2391,7 +2142,6 @@
         {
           "id": "nakkala_st__kurvikaran",
           "name": "Kurvikaran",
-          "name_gu": "Kurvikaran",
           "name_te": "కురవికారన్"
         }
       ],
@@ -2400,7 +2150,6 @@
     {
       "id": "agnikulakshatriya_bca",
       "name": "Agnikulakshatriya",
-      "name_gu": "Agnikulakshatriya",
       "category": "OBC",
       "also_known_as": [
         "Palli",
@@ -2425,96 +2174,81 @@
         {
           "id": "agnikulakshatriya_bca__palli",
           "name": "Palli",
-          "name_gu": "Palli",
           "name_te": "పల్లి"
         },
         {
           "id": "agnikulakshatriya_bca__vadabalija",
           "name": "Vadabalija",
-          "name_gu": "Vadabalija",
           "name_te": "వాడబలిజ"
         },
         {
           "id": "agnikulakshatriya_bca__bestha",
           "name": "Bestha",
-          "name_gu": "Bestha",
           "name_te": "బెస్త"
         },
         {
           "id": "agnikulakshatriya_bca__jalari",
           "name": "Jalari",
-          "name_gu": "Jalari",
           "name_te": "జాలరి"
         },
         {
           "id": "agnikulakshatriya_bca__gangavar",
           "name": "Gangavar",
-          "name_gu": "Gangavar",
           "name_te": "గంగవర్"
         },
         {
           "id": "agnikulakshatriya_bca__gangaputra",
           "name": "Gangaputra",
-          "name_gu": "Gangaputra",
           "name_te": "గంగపుత్ర"
         },
         {
           "id": "agnikulakshatriya_bca__goondla",
           "name": "Goondla",
-          "name_gu": "Goondla",
           "name_te": "గూండ్ల"
         },
         {
           "id": "agnikulakshatriya_bca__vanyakulakshatriya",
           "name": "Vanyakulakshatriya",
-          "name_gu": "Vanyakulakshatriya",
           "name_te": "వన్యకులక్షత్రియ"
         },
         {
           "id": "agnikulakshatriya_bca__vannekapu",
           "name": "Vannekapu",
-          "name_gu": "Vannekapu",
           "name_te": "వన్నెకాపు"
         },
         {
           "id": "agnikulakshatriya_bca__vannereddi",
           "name": "Vannereddi",
-          "name_gu": "Vannereddi",
           "name_te": "వన్నెరెడ్డి"
         },
         {
           "id": "agnikulakshatriya_bca__pallikapu",
           "name": "Pallikapu",
-          "name_gu": "Pallikapu",
           "name_te": "పల్లికాపు"
         },
         {
           "id": "agnikulakshatriya_bca__pallireddi",
           "name": "Pallireddi",
-          "name_gu": "Pallireddi",
           "name_te": "పల్లిరెడ్డి"
         },
         {
           "id": "agnikulakshatriya_bca__neyyala",
           "name": "Neyyala",
-          "name_gu": "Neyyala",
           "name_te": "నెయ్యల"
         },
         {
           "id": "agnikulakshatriya_bca__pattapu",
           "name": "Pattapu",
-          "name_gu": "Pattapu",
           "name_te": "పట్టపు"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "అగ్నికులక్షత్రియ",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "అగ్నికులక్షత్రియ"
     },
     {
       "id": "balasanthu_bca",
       "name": "Balasanthu",
-      "name_gu": "Balasanthu",
       "category": "OBC",
       "also_known_as": [
         "Bahurupi"
@@ -2526,18 +2260,16 @@
         {
           "id": "balasanthu_bca__bahurupi",
           "name": "Bahurupi",
-          "name_gu": "Bahurupi",
           "name_te": "బహురూపి"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "బాలసంతు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "బాలసంతు"
     },
     {
       "id": "budabukkala_bca",
       "name": "Budabukkala",
-      "name_gu": "Budabukkala",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2545,13 +2277,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "బుడబుక్కల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "బుడబుక్కల"
     },
     {
       "id": "rajaka_bca",
       "name": "Rajaka",
-      "name_gu": "Rajaka",
       "category": "OBC",
       "also_known_as": [
         "Chakali",
@@ -2564,24 +2295,21 @@
         {
           "id": "rajaka_bca__chakali",
           "name": "Chakali",
-          "name_gu": "Chakali",
           "name_te": "చాకలి"
         },
         {
           "id": "rajaka_bca__vannar",
           "name": "Vannar",
-          "name_gu": "Vannar",
           "name_te": "వన్నార్"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "రజక",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "రజక"
     },
     {
       "id": "dasari_formerly_engaged_in_bikshatana_bca",
       "name": "Dasari (formerly engaged in Bikshatana)",
-      "name_gu": "Dasari (formerly engaged in Bikshatana)",
       "category": "OBC",
       "also_known_as": [
         "Dasari"
@@ -2591,13 +2319,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "దాసరి (గతంలో భిక్షాటన చేసేవారు)",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "దాసరి (గతంలో భిక్షాటన చేసేవారు)"
     },
     {
       "id": "dommara_bca",
       "name": "Dommara",
-      "name_gu": "Dommara",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2605,13 +2332,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "దొమ్మర",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "దొమ్మర"
     },
     {
       "id": "gangiredlavaru_bca",
       "name": "Gangiredlavaru",
-      "name_gu": "Gangiredlavaru",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2619,13 +2345,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "గంగిరెద్దులవారు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "గంగిరెద్దులవారు"
     },
     {
       "id": "jangam_whose_traditional_occupation_is_begging_bca",
       "name": "Jangam (whose traditional occupation is begging)",
-      "name_gu": "Jangam (whose traditional occupation is begging)",
       "category": "OBC",
       "also_known_as": [
         "Jangam"
@@ -2635,13 +2360,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "జంగం (సాంప్రదాయ వృత్తి భిక్షాటన)",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "జంగం (సాంప్రదాయ వృత్తి భిక్షాటన)"
     },
     {
       "id": "jogi_bca",
       "name": "Jogi",
-      "name_gu": "Jogi",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2649,13 +2373,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "జోగి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "జోగి"
     },
     {
       "id": "katipapala_bca",
       "name": "Katipapala",
-      "name_gu": "Katipapala",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2663,13 +2386,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "కాటిపాపల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కాటిపాపల"
     },
     {
       "id": "medari_bca",
       "name": "Medari",
-      "name_gu": "Medari",
       "category": "OBC",
       "also_known_as": [
         "Mahendra"
@@ -2681,18 +2403,16 @@
         {
           "id": "medari_bca__mahendra",
           "name": "Mahendra",
-          "name_gu": "Mahendra",
           "name_te": "మహేంద్ర"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "మేదరి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "మేదరి"
     },
     {
       "id": "mondivaru_bca",
       "name": "Mondivaru",
-      "name_gu": "Mondivaru",
       "category": "OBC",
       "also_known_as": [
         "Mondibanda",
@@ -2705,24 +2425,21 @@
         {
           "id": "mondivaru_bca__mondibanda",
           "name": "Mondibanda",
-          "name_gu": "Mondibanda",
           "name_te": "మొండిబండ"
         },
         {
           "id": "mondivaru_bca__banda",
           "name": "Banda",
-          "name_gu": "Banda",
           "name_te": "బండ"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "మొండివారు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "మొండివారు"
     },
     {
       "id": "nayi_brahmin_bca",
       "name": "Nayi-Brahmin",
-      "name_gu": "Nayi-Brahmin",
       "category": "OBC",
       "also_known_as": [
         "Nayee-Brahmin",
@@ -2737,30 +2454,26 @@
         {
           "id": "nayi_brahmin_bca__mangali",
           "name": "Mangali",
-          "name_gu": "Mangali",
           "name_te": "మంగలి"
         },
         {
           "id": "nayi_brahmin_bca__mangala",
           "name": "Mangala",
-          "name_gu": "Mangala",
           "name_te": "మంగళ"
         },
         {
           "id": "nayi_brahmin_bca__bhajantri",
           "name": "Bhajantri",
-          "name_gu": "Bhajantri",
           "name_te": "భజంత్రి"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "నాయీ-బ్రాహ్మణ",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "నాయీ-బ్రాహ్మణ"
     },
     {
       "id": "vamsha_raj_bca",
       "name": "Vamsha Raj",
-      "name_gu": "Vamsha Raj",
       "category": "OBC",
       "also_known_as": [
         "Pitchiguntla"
@@ -2772,18 +2485,16 @@
         {
           "id": "vamsha_raj_bca__pitchiguntla",
           "name": "Pitchiguntla",
-          "name_gu": "Pitchiguntla",
           "name_te": "పిచ్చిగుంట్ల"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "వంశరాజ్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "వంశరాజ్"
     },
     {
       "id": "pamula_bca",
       "name": "Pamula",
-      "name_gu": "Pamula",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2791,13 +2502,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "పాముల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పాముల"
     },
     {
       "id": "pardhi_nirshikari_bca",
       "name": "Pardhi (Nirshikari)",
-      "name_gu": "Pardhi (Nirshikari)",
       "category": "OBC",
       "also_known_as": [
         "Pardhi",
@@ -2810,18 +2520,16 @@
         {
           "id": "pardhi_nirshikari_bca__nirshikari",
           "name": "Nirshikari",
-          "name_gu": "Nirshikari",
           "name_te": "నిర్షికారి"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "పార్థి (నిర్షికారి)",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పార్థి (నిర్షికారి)"
     },
     {
       "id": "pambala_bca",
       "name": "Pambala",
-      "name_gu": "Pambala",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2829,13 +2537,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "పంబాల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పంబాల"
     },
     {
       "id": "peddammavandlu_bca",
       "name": "Peddammavandlu",
-      "name_gu": "Peddammavandlu",
       "category": "OBC",
       "also_known_as": [
         "Devaravandlu",
@@ -2853,36 +2560,31 @@
         {
           "id": "peddammavandlu_bca__devaravandlu",
           "name": "Devaravandlu",
-          "name_gu": "Devaravandlu",
           "name_te": "దేవరవాండ్లు"
         },
         {
           "id": "peddammavandlu_bca__yellammavandlu",
           "name": "Yellammavandlu",
-          "name_gu": "Yellammavandlu",
           "name_te": "ఎల్లమ్మవాండ్లు"
         },
         {
           "id": "peddammavandlu_bca__mutyalammavandlu",
           "name": "Mutyalammavandlu",
-          "name_gu": "Mutyalammavandlu",
           "name_te": "ముత్యాలమ్మవాండ్లు"
         },
         {
           "id": "peddammavandlu_bca__dammali",
           "name": "Dammali",
-          "name_gu": "Dammali",
           "name_te": "దమ్మలి"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "పెద్దమ్మవాండ్లు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పెద్దమ్మవాండ్లు"
     },
     {
       "id": "veeramushti_bca",
       "name": "Veeramushti",
-      "name_gu": "Veeramushti",
       "category": "OBC",
       "also_known_as": [
         "Nettikotala",
@@ -2895,24 +2597,21 @@
         {
           "id": "veeramushti_bca__nettikotala",
           "name": "Nettikotala",
-          "name_gu": "Nettikotala",
           "name_te": "నెట్టికోటల"
         },
         {
           "id": "veeramushti_bca__veerabhadreeya",
           "name": "Veerabhadreeya",
-          "name_gu": "Veerabhadreeya",
           "name_te": "వీరభద్రీయ"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "వీరముష్టి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "వీరముష్టి"
     },
     {
       "id": "valmiki_boya_bca",
       "name": "Valmiki Boya",
-      "name_gu": "Valmiki Boya",
       "category": "OBC",
       "also_known_as": [
         "Boya",
@@ -2932,60 +2631,51 @@
         {
           "id": "valmiki_boya_bca__pedda_boya",
           "name": "Pedda Boya",
-          "name_gu": "Pedda Boya",
           "name_te": "పెద్ద బోయ"
         },
         {
           "id": "valmiki_boya_bca__boya",
           "name": "Boya",
-          "name_gu": "Boya",
           "name_te": "బోయ"
         },
         {
           "id": "valmiki_boya_bca__bedar",
           "name": "Bedar",
-          "name_gu": "Bedar",
           "name_te": "బేదర్"
         },
         {
           "id": "valmiki_boya_bca__kirataka",
           "name": "Kirataka",
-          "name_gu": "Kirataka",
           "name_te": "కిరాతక"
         },
         {
           "id": "valmiki_boya_bca__nishadi",
           "name": "Nishadi",
-          "name_gu": "Nishadi",
           "name_te": "నిషాది"
         },
         {
           "id": "valmiki_boya_bca__yellapi",
           "name": "Yellapi",
-          "name_gu": "Yellapi",
           "name_te": "ఎల్లపి"
         },
         {
           "id": "valmiki_boya_bca__talayari",
           "name": "Talayari",
-          "name_gu": "Talayari",
           "name_te": "తలయారి"
         },
         {
           "id": "valmiki_boya_bca__chunduvallu",
           "name": "Chunduvallu",
-          "name_gu": "Chunduvallu",
           "name_te": "చుండువాళ్ళు"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "వాల్మీకి బోయ",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "వాల్మీకి బోయ"
     },
     {
       "id": "gudala_bca",
       "name": "Gudala",
-      "name_gu": "Gudala",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -2993,13 +2683,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "గూడల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "గూడల"
     },
     {
       "id": "kanjara_bhatta_bca",
       "name": "Kanjara-Bhatta",
-      "name_gu": "Kanjara-Bhatta",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3007,13 +2696,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "కంజర-భట్ట",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కంజర-భట్ట"
     },
     {
       "id": "kepmare_bca",
       "name": "Kepmare",
-      "name_gu": "Kepmare",
       "category": "OBC",
       "also_known_as": [
         "Reddika"
@@ -3025,18 +2713,16 @@
         {
           "id": "kepmare_bca__reddika",
           "name": "Reddika",
-          "name_gu": "Reddika",
           "name_te": "రెడ్డిక"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "కెప్మారె",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కెప్మారె"
     },
     {
       "id": "mondepatta_bca",
       "name": "Mondepatta",
-      "name_gu": "Mondepatta",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3044,13 +2730,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "మొండెపట్ట",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "మొండెపట్ట"
     },
     {
       "id": "nokkar_bca",
       "name": "Nokkar",
-      "name_gu": "Nokkar",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3058,13 +2743,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "నొక్కర్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "నొక్కర్"
     },
     {
       "id": "pariki_muggula_bca",
       "name": "Pariki Muggula",
-      "name_gu": "Pariki Muggula",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3072,13 +2756,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "పరికి ముగ్గుల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పరికి ముగ్గుల"
     },
     {
       "id": "yata_bca",
       "name": "Yata",
-      "name_gu": "Yata",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3086,13 +2769,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "యాట",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "యాట"
     },
     {
       "id": "chopemari_bca",
       "name": "Chopemari",
-      "name_gu": "Chopemari",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3100,13 +2782,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "చోపెమారి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "చోపెమారి"
     },
     {
       "id": "kaikadi_bca",
       "name": "Kaikadi",
-      "name_gu": "Kaikadi",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3114,13 +2795,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "కైకాడి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కైకాడి"
     },
     {
       "id": "joshinandiwalas_bca",
       "name": "Joshinandiwalas",
-      "name_gu": "Joshinandiwalas",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3128,13 +2808,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "జోషినందివాలా",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "జోషినందివాలా"
     },
     {
       "id": "odde_bca",
       "name": "Odde",
-      "name_gu": "Odde",
       "category": "OBC",
       "also_known_as": [
         "Oddilu",
@@ -3152,48 +2831,41 @@
         {
           "id": "odde_bca__oddilu",
           "name": "Oddilu",
-          "name_gu": "Oddilu",
           "name_te": "ఒడ్డీలు"
         },
         {
           "id": "odde_bca__vaddi",
           "name": "Vaddi",
-          "name_gu": "Vaddi",
           "name_te": "వడ్డి"
         },
         {
           "id": "odde_bca__vaddelu",
           "name": "Vaddelu",
-          "name_gu": "Vaddelu",
           "name_te": "వడ్డెలు"
         },
         {
           "id": "odde_bca__vaddera",
           "name": "Vaddera",
-          "name_gu": "Vaddera",
           "name_te": "వడ్డెర"
         },
         {
           "id": "odde_bca__vaddabhovi",
           "name": "Vaddabhovi",
-          "name_gu": "Vaddabhovi",
           "name_te": "వడ్డభోవి"
         },
         {
           "id": "odde_bca__vadiyaraj",
           "name": "Vadiyaraj",
-          "name_gu": "Vadiyaraj",
           "name_te": "వడియరాజ్"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "ఒడ్డె",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "ఒడ్డె"
     },
     {
       "id": "mandula_bca",
       "name": "Mandula",
-      "name_gu": "Mandula",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3201,13 +2873,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "మందుల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "మందుల"
     },
     {
       "id": "mehtar_muslim_bca",
       "name": "Mehtar (Muslim)",
-      "name_gu": "Mehtar (Muslim)",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -3215,14 +2886,13 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "మెహతర్ (ముస్లిం)",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "మెహతర్ (ముస్లిం)"
     },
     {
       "id": "kunapuli_bca",
       "name": "Kunapuli",
-      "name_gu": "Kunapuli",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3230,13 +2900,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "కూనపులి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కూనపులి"
     },
     {
       "id": "patra_bca",
       "name": "Patra",
-      "name_gu": "Patra",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3244,13 +2913,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "పాత్ర",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పాత్ర"
     },
     {
       "id": "pala_ekari_bca",
       "name": "Pala-Ekari",
-      "name_gu": "Pala-Ekari",
       "category": "OBC",
       "also_known_as": [
         "Ekila",
@@ -3268,54 +2936,46 @@
         {
           "id": "pala_ekari_bca__ekila",
           "name": "Ekila",
-          "name_gu": "Ekila",
           "name_te": "ఏకిల"
         },
         {
           "id": "pala_ekari_bca__vyakula",
           "name": "Vyakula",
-          "name_gu": "Vyakula",
           "name_te": "వ్యాకుల"
         },
         {
           "id": "pala_ekari_bca__ekiri",
           "name": "Ekiri",
-          "name_gu": "Ekiri",
           "name_te": "ఏకిరి"
         },
         {
           "id": "pala_ekari_bca__nayanivaru",
           "name": "Nayanivaru",
-          "name_gu": "Nayanivaru",
           "name_te": "నాయనివారు"
         },
         {
           "id": "pala_ekari_bca__palegaru",
           "name": "Palegaru",
-          "name_gu": "Palegaru",
           "name_te": "పాలెగారు"
         },
         {
           "id": "pala_ekari_bca__tolagari",
           "name": "Tolagari",
-          "name_gu": "Tolagari",
           "name_te": "తొలగరి"
         },
         {
           "id": "pala_ekari_bca__kavali",
           "name": "Kavali",
-          "name_gu": "Kavali",
           "name_te": "కావలి"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "పాల-ఏకరి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పాల-ఏకరి"
     },
     {
       "id": "rajannala_bca",
       "name": "Rajannala",
-      "name_gu": "Rajannala",
       "category": "OBC",
       "also_known_as": [
         "Rajannalu"
@@ -3325,13 +2985,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "రాజన్నల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "రాజన్నల"
     },
     {
       "id": "bukka_ayyavars_bca",
       "name": "Bukka Ayyavars",
-      "name_gu": "Bukka Ayyavars",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3339,13 +2998,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "బుక్క అయ్యవార్లు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "బుక్క అయ్యవార్లు"
     },
     {
       "id": "gotrala_bca",
       "name": "Gotrala",
-      "name_gu": "Gotrala",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3353,13 +3011,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "గోత్రాల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "గోత్రాల"
     },
     {
       "id": "kasikapadi_bca",
       "name": "Kasikapadi",
-      "name_gu": "Kasikapadi",
       "category": "OBC",
       "also_known_as": [
         "Kasikapudi"
@@ -3369,13 +3026,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "కాశికాపడి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కాశికాపడి"
     },
     {
       "id": "siddula_bca",
       "name": "Siddula",
-      "name_gu": "Siddula",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3383,13 +3039,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "సిద్ధుల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "సిద్ధుల"
     },
     {
       "id": "sikligar_bca",
       "name": "Sikligar",
-      "name_gu": "Sikligar",
       "category": "OBC",
       "also_known_as": [
         "Saikalgar"
@@ -3399,13 +3054,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "సిక్లిగర్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "సిక్లిగర్"
     },
     {
       "id": "poosala_bca",
       "name": "Poosala",
-      "name_gu": "Poosala",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3413,13 +3067,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "పూసల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పూసల"
     },
     {
       "id": "addapuvaru_bca",
       "name": "Addapuvaru",
-      "name_gu": "Addapuvaru",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3427,13 +3080,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "అద్దపువారు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "అద్దపువారు"
     },
     {
       "id": "bagothula_bca",
       "name": "Bagothula",
-      "name_gu": "Bagothula",
       "category": "OBC",
       "also_known_as": [
         "Bhagavathula"
@@ -3445,18 +3097,16 @@
         {
           "id": "bagothula_bca__bhagavathula",
           "name": "Bhagavathula",
-          "name_gu": "Bhagavathula",
           "name_te": "భాగవతుల"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "బాగోతుల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "బాగోతుల"
     },
     {
       "id": "bail_kammara_bca",
       "name": "Bail Kammara",
-      "name_gu": "Bail Kammara",
       "category": "OBC",
       "also_known_as": [
         "Ghisadi",
@@ -3469,24 +3119,21 @@
         {
           "id": "bail_kammara_bca__ghisadi",
           "name": "Ghisadi",
-          "name_gu": "Ghisadi",
           "name_te": "ఘిసాడి"
         },
         {
           "id": "bail_kammara_bca__gadiya_lohar",
           "name": "Gadiya Lohar",
-          "name_gu": "Gadiya Lohar",
           "name_te": "గాడియా లోహార్"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "బైల్ కమ్మర",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "బైల్ కమ్మర"
     },
     {
       "id": "enooti_bca",
       "name": "Enooti",
-      "name_gu": "Enooti",
       "category": "OBC",
       "also_known_as": [
         "Yenetivallu"
@@ -3496,13 +3143,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "ఏనూటి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "ఏనూటి"
     },
     {
       "id": "ganjikuti_bca",
       "name": "Ganjikuti",
-      "name_gu": "Ganjikuti",
       "category": "OBC",
       "also_known_as": [
         "Ganjikutivaru"
@@ -3512,13 +3158,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "గంజికూటి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "గంజికూటి"
     },
     {
       "id": "gouda_jetti_bca",
       "name": "Gouda Jetti",
-      "name_gu": "Gouda Jetti",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3526,13 +3171,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "గౌడ జెట్టి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "గౌడ జెట్టి"
     },
     {
       "id": "kakipadagala_bca",
       "name": "Kakipadagala",
-      "name_gu": "Kakipadagala",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3540,13 +3184,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "కాకిపడగల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కాకిపడగల"
     },
     {
       "id": "patamvaru_bca",
       "name": "Patamvaru",
-      "name_gu": "Patamvaru",
       "category": "OBC",
       "also_known_as": [
         "Masaiahlu"
@@ -3558,18 +3201,16 @@
         {
           "id": "patamvaru_bca__masaiahlu",
           "name": "Masaiahlu",
-          "name_gu": "Masaiahlu",
           "name_te": "మాసయ్యలు"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "పటంవారు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పటంవారు"
     },
     {
       "id": "odd_bca",
       "name": "Odd",
-      "name_gu": "Odd",
       "category": "OBC",
       "also_known_as": [
         "Od",
@@ -3580,13 +3221,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "ఒడ్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "ఒడ్"
     },
     {
       "id": "sonnayila_bca",
       "name": "Sonnayila",
-      "name_gu": "Sonnayila",
       "category": "OBC",
       "also_known_as": [
         "Sannayila",
@@ -3597,13 +3237,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-A",
-      "name_te": "సొన్నాయిల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "సొన్నాయిల"
     },
     {
       "id": "sri_kshatriya_ramajogi_bca",
       "name": "Sri Kshatriya Ramajogi",
-      "name_gu": "Sri Kshatriya Ramajogi",
       "category": "OBC",
       "also_known_as": [
         "Ramajogi",
@@ -3616,18 +3255,16 @@
         {
           "id": "sri_kshatriya_ramajogi_bca__ramajogi",
           "name": "Ramajogi",
-          "name_gu": "Ramajogi",
           "name_te": "రామజోగి"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "శ్రీ క్షత్రియ రామజోగి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "శ్రీ క్షత్రియ రామజోగి"
     },
     {
       "id": "theracheerala_bca",
       "name": "Theracheerala",
-      "name_gu": "Theracheerala",
       "category": "OBC",
       "also_known_as": [
         "Telsoori",
@@ -3640,24 +3277,21 @@
         {
           "id": "theracheerala_bca__telsoori",
           "name": "Telsoori",
-          "name_gu": "Telsoori",
           "name_te": "తెల్సూరి"
         },
         {
           "id": "theracheerala_bca__baikani",
           "name": "Baikani",
-          "name_gu": "Baikani",
           "name_te": "బైకాని"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "తెరచీరల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "తెరచీరల"
     },
     {
       "id": "tholubommalatavaru_bca",
       "name": "Tholubommalatavaru",
-      "name_gu": "Tholubommalatavaru",
       "category": "OBC",
       "also_known_as": [
         "Boppala"
@@ -3669,18 +3303,16 @@
         {
           "id": "tholubommalatavaru_bca__boppala",
           "name": "Boppala",
-          "name_gu": "Boppala",
           "name_te": "బొప్పల"
         }
       ],
       "bc_group": "BC-A",
-      "name_te": "తోలుబొమ్మలాటవారు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "తోలుబొమ్మలాటవారు"
     },
     {
       "id": "aryakshatriya_bcb",
       "name": "Aryakshatriya",
-      "name_gu": "Aryakshatriya",
       "category": "OBC",
       "also_known_as": [
         "Chittari",
@@ -3695,36 +3327,31 @@
         {
           "id": "aryakshatriya_bcb__chittari",
           "name": "Chittari",
-          "name_gu": "Chittari",
           "name_te": "చిత్తారి"
         },
         {
           "id": "aryakshatriya_bcb__giniyar",
           "name": "Giniyar",
-          "name_gu": "Giniyar",
           "name_te": "గినియార్"
         },
         {
           "id": "aryakshatriya_bcb__chitrakara",
           "name": "Chitrakara",
-          "name_gu": "Chitrakara",
           "name_te": "చిత్రకార"
         },
         {
           "id": "aryakshatriya_bcb__nakhas",
           "name": "Nakhas",
-          "name_gu": "Nakhas",
           "name_te": "నఖాస్"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "ఆర్యక్షత్రియ",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "ఆర్యక్షత్రియ"
     },
     {
       "id": "devanga_bcb",
       "name": "Devanga",
-      "name_gu": "Devanga",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3732,13 +3359,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-B",
-      "name_te": "దేవాంగ",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "దేవాంగ"
     },
     {
       "id": "goud_bcb",
       "name": "Goud",
-      "name_gu": "Goud",
       "category": "OBC",
       "also_known_as": [
         "Ediga",
@@ -3756,54 +3382,46 @@
         {
           "id": "goud_bcb__ediga",
           "name": "Ediga",
-          "name_gu": "Ediga",
           "name_te": "ఈడిగ"
         },
         {
           "id": "goud_bcb__gouda",
           "name": "Gouda",
-          "name_gu": "Gouda",
           "name_te": "గౌడ"
         },
         {
           "id": "goud_bcb__gamalla",
           "name": "Gamalla",
-          "name_gu": "Gamalla",
           "name_te": "గమళ్ళ"
         },
         {
           "id": "goud_bcb__kalalee",
           "name": "Kalalee",
-          "name_gu": "Kalalee",
           "name_te": "కలాలీ"
         },
         {
           "id": "goud_bcb__gounda",
           "name": "Gounda",
-          "name_gu": "Gounda",
           "name_te": "గౌండ"
         },
         {
           "id": "goud_bcb__srisayana",
           "name": "Srisayana",
-          "name_gu": "Srisayana",
           "name_te": "శ్రీశయన"
         },
         {
           "id": "goud_bcb__segidi",
           "name": "Segidi",
-          "name_gu": "Segidi",
           "name_te": "సెగిడి"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "గౌడ్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "గౌడ్"
     },
     {
       "id": "dudekula_bcb",
       "name": "Dudekula",
-      "name_gu": "Dudekula",
       "category": "OBC",
       "also_known_as": [
         "Laddaf",
@@ -3817,30 +3435,26 @@
         {
           "id": "dudekula_bcb__laddaf",
           "name": "Laddaf",
-          "name_gu": "Laddaf",
           "name_te": "లద్దాఫ్"
         },
         {
           "id": "dudekula_bcb__pinjari",
           "name": "Pinjari",
-          "name_gu": "Pinjari",
           "name_te": "పింజారి"
         },
         {
           "id": "dudekula_bcb__noorbash",
           "name": "Noorbash",
-          "name_gu": "Noorbash",
           "name_te": "నూర్‌బాష"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "దూదేకుల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "దూదేకుల"
     },
     {
       "id": "gandla_bcb",
       "name": "Gandla",
-      "name_gu": "Gandla",
       "category": "OBC",
       "also_known_as": [
         "Telikula",
@@ -3853,24 +3467,21 @@
         {
           "id": "gandla_bcb__telikula",
           "name": "Telikula",
-          "name_gu": "Telikula",
           "name_te": "తెలికుల"
         },
         {
           "id": "gandla_bcb__devathilakula",
           "name": "Devathilakula",
-          "name_gu": "Devathilakula",
           "name_te": "దేవతిలకుల"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "గాండ్ల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "గాండ్ల"
     },
     {
       "id": "jandra_bcb",
       "name": "Jandra",
-      "name_gu": "Jandra",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3878,13 +3489,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-B",
-      "name_te": "జాండ్ర",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "జాండ్ర"
     },
     {
       "id": "kummara_bcb",
       "name": "Kummara",
-      "name_gu": "Kummara",
       "category": "OBC",
       "also_known_as": [
         "Kulala",
@@ -3897,24 +3507,21 @@
         {
           "id": "kummara_bcb__kulala",
           "name": "Kulala",
-          "name_gu": "Kulala",
           "name_te": "కులాల"
         },
         {
           "id": "kummara_bcb__salivahana",
           "name": "Salivahana",
-          "name_gu": "Salivahana",
           "name_te": "శాలివాహన"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "కుమ్మర",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కుమ్మర"
     },
     {
       "id": "karikalabhakthulu_bcb",
       "name": "Karikalabhakthulu",
-      "name_gu": "Karikalabhakthulu",
       "category": "OBC",
       "also_known_as": [
         "Kaikolan",
@@ -3929,36 +3536,31 @@
         {
           "id": "karikalabhakthulu_bcb__kaikolan",
           "name": "Kaikolan",
-          "name_gu": "Kaikolan",
           "name_te": "కైకోలన్"
         },
         {
           "id": "karikalabhakthulu_bcb__kaikala",
           "name": "Kaikala",
-          "name_gu": "Kaikala",
           "name_te": "కైకాల"
         },
         {
           "id": "karikalabhakthulu_bcb__sengundam",
           "name": "Sengundam",
-          "name_gu": "Sengundam",
           "name_te": "సెంగుందం"
         },
         {
           "id": "karikalabhakthulu_bcb__sengunther",
           "name": "Sengunther",
-          "name_gu": "Sengunther",
           "name_te": "సెంగుంతర్"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "కరికాలభక్తులు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కరికాలభక్తులు"
     },
     {
       "id": "karnabhakthulu_bcb",
       "name": "Karnabhakthulu",
-      "name_gu": "Karnabhakthulu",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -3966,13 +3568,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-B",
-      "name_te": "కర్ణభక్తులు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కర్ణభక్తులు"
     },
     {
       "id": "kuruba_bcb",
       "name": "Kuruba",
-      "name_gu": "Kuruba",
       "category": "OBC",
       "also_known_as": [
         "Kuruma"
@@ -3984,18 +3585,16 @@
         {
           "id": "kuruba_bcb__kuruma",
           "name": "Kuruma",
-          "name_gu": "Kuruma",
           "name_te": "కురుమ"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "కురుబ",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కురుబ"
     },
     {
       "id": "neelakanthi_bcb",
       "name": "Neelakanthi",
-      "name_gu": "Neelakanthi",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4003,13 +3602,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-B",
-      "name_te": "నీలకంఠి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "నీలకంఠి"
     },
     {
       "id": "patkar_bcb",
       "name": "Patkar",
-      "name_gu": "Patkar",
       "category": "OBC",
       "also_known_as": [
         "Khatri"
@@ -4021,18 +3619,16 @@
         {
           "id": "patkar_bcb__khatri",
           "name": "Khatri",
-          "name_gu": "Khatri",
           "name_te": "ఖత్రి"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "పట్కర్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పట్కర్"
     },
     {
       "id": "perika_bcb",
       "name": "Perika",
-      "name_gu": "Perika",
       "category": "OBC",
       "also_known_as": [
         "Perika Balija",
@@ -4045,24 +3641,21 @@
         {
           "id": "perika_bcb__perika_balija",
           "name": "Perika Balija",
-          "name_gu": "Perika Balija",
           "name_te": "పెరిక బలిజ"
         },
         {
           "id": "perika_bcb__puragiri_kshatriya",
           "name": "Puragiri Kshatriya",
-          "name_gu": "Puragiri Kshatriya",
           "name_te": "పురగిరి క్షత్రియ"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "పెరిక",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పెరిక"
     },
     {
       "id": "nessi_bcb",
       "name": "Nessi",
-      "name_gu": "Nessi",
       "category": "OBC",
       "also_known_as": [
         "Kurni"
@@ -4074,18 +3667,16 @@
         {
           "id": "nessi_bcb__kurni",
           "name": "Kurni",
-          "name_gu": "Kurni",
           "name_te": "కుర్ని"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "నెస్సి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "నెస్సి"
     },
     {
       "id": "padmasali_bcb",
       "name": "Padmasali",
-      "name_gu": "Padmasali",
       "category": "OBC",
       "also_known_as": [
         "Sali",
@@ -4101,42 +3692,36 @@
         {
           "id": "padmasali_bcb__sali",
           "name": "Sali",
-          "name_gu": "Sali",
           "name_te": "సాలి"
         },
         {
           "id": "padmasali_bcb__salivan",
           "name": "Salivan",
-          "name_gu": "Salivan",
           "name_te": "సాలివన్"
         },
         {
           "id": "padmasali_bcb__pattusali",
           "name": "Pattusali",
-          "name_gu": "Pattusali",
           "name_te": "పట్టుసాలి"
         },
         {
           "id": "padmasali_bcb__senapathulu",
           "name": "Senapathulu",
-          "name_gu": "Senapathulu",
           "name_te": "సేనాపతులు"
         },
         {
           "id": "padmasali_bcb__thogata_sali",
           "name": "Thogata Sali",
-          "name_gu": "Thogata Sali",
           "name_te": "తొగట సాలి"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "పద్మశాలి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పద్మశాలి"
     },
     {
       "id": "swakulasali_bcb",
       "name": "Swakulasali",
-      "name_gu": "Swakulasali",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4144,13 +3729,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-B",
-      "name_te": "స్వకులసాలి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "స్వకులసాలి"
     },
     {
       "id": "thogata_bcb",
       "name": "Thogata",
-      "name_gu": "Thogata",
       "category": "OBC",
       "also_known_as": [
         "Thogati",
@@ -4163,18 +3747,16 @@
         {
           "id": "thogata_bcb__thogataveerakshatriya",
           "name": "Thogataveerakshatriya",
-          "name_gu": "Thogataveerakshatriya",
           "name_te": "తొగటవీరక్షత్రియ"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "తొగట",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "తొగట"
     },
     {
       "id": "goldsmith_bcb",
       "name": "Goldsmith",
-      "name_gu": "Goldsmith",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4182,13 +3764,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-B",
-      "name_te": "కంసాలి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కంసాలి"
     },
     {
       "id": "blacksmith_bcb",
       "name": "Blacksmith",
-      "name_gu": "Blacksmith",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4196,13 +3777,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-B",
-      "name_te": "కమ్మరి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కమ్మరి"
     },
     {
       "id": "brassmith_bcb",
       "name": "Brassmith",
-      "name_gu": "Brassmith",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4210,13 +3790,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-B",
-      "name_te": "కంచరి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కంచరి"
     },
     {
       "id": "vadrangi_bcb",
       "name": "Vadrangi",
-      "name_gu": "Vadrangi",
       "category": "OBC",
       "also_known_as": [
         "Vadla"
@@ -4228,18 +3807,16 @@
         {
           "id": "vadrangi_bcb__vadla",
           "name": "Vadla",
-          "name_gu": "Vadla",
           "name_te": "వడ్ల"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "వడ్రంగి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "వడ్రంగి"
     },
     {
       "id": "kasi_bcb",
       "name": "Kasi",
-      "name_gu": "Kasi",
       "category": "OBC",
       "also_known_as": [
         "Silpis"
@@ -4251,18 +3828,16 @@
         {
           "id": "kasi_bcb__silpis",
           "name": "Silpis",
-          "name_gu": "Silpis",
           "name_te": "శిల్పి"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "కాసి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కాసి"
     },
     {
       "id": "lodh_bcb",
       "name": "Lodh",
-      "name_gu": "Lodh",
       "category": "OBC",
       "also_known_as": [
         "Lodhi",
@@ -4273,13 +3848,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-B",
-      "name_te": "లోధ్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "లోధ్"
     },
     {
       "id": "bondili_bcb",
       "name": "Bondili",
-      "name_gu": "Bondili",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4287,13 +3861,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-B",
-      "name_te": "బొందిలి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "బొందిలి"
     },
     {
       "id": "are_marathi_bcb",
       "name": "Are Marathi",
-      "name_gu": "Are Marathi",
       "category": "OBC",
       "also_known_as": [
         "Maratha (Non-Brahmins)",
@@ -4307,30 +3880,26 @@
         {
           "id": "are_marathi_bcb__maratha_non_brahmins",
           "name": "Maratha (Non-Brahmins)",
-          "name_gu": "Maratha (Non-Brahmins)",
           "name_te": "మరాఠా (బ్రాహ్మణేతర)"
         },
         {
           "id": "are_marathi_bcb__arakalies",
           "name": "Arakalies",
-          "name_gu": "Arakalies",
           "name_te": "అరకలీలు"
         },
         {
           "id": "are_marathi_bcb__surabhi_natakalavallu",
           "name": "Surabhi Natakalavallu",
-          "name_gu": "Surabhi Natakalavallu",
           "name_te": "సురభి నాటకాలవాళ్ళు"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "ఆరె మరాఠీ",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "ఆరె మరాఠీ"
     },
     {
       "id": "neeli_bcb",
       "name": "Neeli",
-      "name_gu": "Neeli",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4338,13 +3907,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-B",
-      "name_te": "నీలి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "నీలి"
     },
     {
       "id": "budubunjala_bcb",
       "name": "Budubunjala",
-      "name_gu": "Budubunjala",
       "category": "OBC",
       "also_known_as": [
         "Bhunjwa",
@@ -4357,24 +3925,21 @@
         {
           "id": "budubunjala_bcb__bhunjwa",
           "name": "Bhunjwa",
-          "name_gu": "Bhunjwa",
           "name_te": "భుంజ్వా"
         },
         {
           "id": "budubunjala_bcb__bhadbhunja",
           "name": "Bhadbhunja",
-          "name_gu": "Bhadbhunja",
           "name_te": "భడ్‌భుంజా"
         }
       ],
       "bc_group": "BC-B",
-      "name_te": "బుడుబుంజల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "బుడుబుంజల"
     },
     {
       "id": "scheduled_castes_converts_to_christianity_bcc",
       "name": "Scheduled Castes converts to Christianity",
-      "name_gu": "Scheduled Castes converts to Christianity",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4382,13 +3947,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-C",
-      "name_te": "క్రైస్తవ మతం స్వీకరించిన షెడ్యూల్డ్ కులాలు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "క్రైస్తవ మతం స్వీకరించిన షెడ్యూల్డ్ కులాలు"
     },
     {
       "id": "arekatika_bcd",
       "name": "Arekatika",
-      "name_gu": "Arekatika",
       "category": "OBC",
       "also_known_as": [
         "Katika",
@@ -4401,24 +3965,21 @@
         {
           "id": "arekatika_bcd__katika",
           "name": "Katika",
-          "name_gu": "Katika",
           "name_te": "కటిక"
         },
         {
           "id": "arekatika_bcd__are_suryavamshi",
           "name": "Are-Suryavamshi",
-          "name_gu": "Are-Suryavamshi",
           "name_te": "ఆరె-సూర్యవంశి"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "ఆరెకటిక",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "ఆరెకటిక"
     },
     {
       "id": "bhatraju_bcd",
       "name": "Bhatraju",
-      "name_gu": "Bhatraju",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4426,13 +3987,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "భట్రాజు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "భట్రాజు"
     },
     {
       "id": "chippolu_bcd",
       "name": "Chippolu",
-      "name_gu": "Chippolu",
       "category": "OBC",
       "also_known_as": [
         "Mera"
@@ -4444,18 +4004,16 @@
         {
           "id": "chippolu_bcd__mera",
           "name": "Mera",
-          "name_gu": "Mera",
           "name_te": "మేర"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "చిప్పోలు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "చిప్పోలు"
     },
     {
       "id": "hatkar_bcd",
       "name": "Hatkar",
-      "name_gu": "Hatkar",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4463,13 +4021,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "హట్కర్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "హట్కర్"
     },
     {
       "id": "jingar_bcd",
       "name": "Jingar",
-      "name_gu": "Jingar",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4477,13 +4034,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "జింగర్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "జింగర్"
     },
     {
       "id": "koshti_bcd",
       "name": "Koshti",
-      "name_gu": "Koshti",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4491,13 +4047,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "కోష్టి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కోష్టి"
     },
     {
       "id": "kachi_bcd",
       "name": "Kachi",
-      "name_gu": "Kachi",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4505,13 +4060,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "కాచి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కాచి"
     },
     {
       "id": "surya_balija_bcd",
       "name": "Surya Balija",
-      "name_gu": "Surya Balija",
       "category": "OBC",
       "also_known_as": [
         "Kalavanthula",
@@ -4524,24 +4078,21 @@
         {
           "id": "surya_balija_bcd__kalavanthula",
           "name": "Kalavanthula",
-          "name_gu": "Kalavanthula",
           "name_te": "కళావంతుల"
         },
         {
           "id": "surya_balija_bcd__ganika",
           "name": "Ganika",
-          "name_gu": "Ganika",
           "name_te": "గణిక"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "సూర్య బలిజ",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "సూర్య బలిజ"
     },
     {
       "id": "krishnabalija_bcd",
       "name": "Krishnabalija",
-      "name_gu": "Krishnabalija",
       "category": "OBC",
       "also_known_as": [
         "Dasari",
@@ -4554,24 +4105,21 @@
         {
           "id": "krishnabalija_bcd__dasari",
           "name": "Dasari",
-          "name_gu": "Dasari",
           "name_te": "దాసరి"
         },
         {
           "id": "krishnabalija_bcd__bukka",
           "name": "Bukka",
-          "name_gu": "Bukka",
           "name_te": "బుక్క"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "కృష్ణబలిజ",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కృష్ణబలిజ"
     },
     {
       "id": "mathura_bcd",
       "name": "Mathura",
-      "name_gu": "Mathura",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4579,13 +4127,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "మథుర",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "మథుర"
     },
     {
       "id": "mali_bcd",
       "name": "Mali",
-      "name_gu": "Mali",
       "category": "OBC",
       "also_known_as": [
         "Bare",
@@ -4600,36 +4147,31 @@
         {
           "id": "mali_bcd__bare",
           "name": "Bare",
-          "name_gu": "Bare",
           "name_te": "బరె"
         },
         {
           "id": "mali_bcd__barai",
           "name": "Barai",
-          "name_gu": "Barai",
           "name_te": "బరాయి"
         },
         {
           "id": "mali_bcd__marar",
           "name": "Marar",
-          "name_gu": "Marar",
           "name_te": "మరార్"
         },
         {
           "id": "mali_bcd__tamboli",
           "name": "Tamboli",
-          "name_gu": "Tamboli",
           "name_te": "తంబోలి"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "మాలి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "మాలి"
     },
     {
       "id": "mudiraj_bcd",
       "name": "Mudiraj",
-      "name_gu": "Mudiraj",
       "category": "OBC",
       "also_known_as": [
         "Mutrasi",
@@ -4642,24 +4184,21 @@
         {
           "id": "mudiraj_bcd__mutrasi",
           "name": "Mutrasi",
-          "name_gu": "Mutrasi",
           "name_te": "ముత్రాసి"
         },
         {
           "id": "mudiraj_bcd__tenugollu",
           "name": "Tenugollu",
-          "name_gu": "Tenugollu",
           "name_te": "తెనుగోళ్ళు"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "ముదిరాజ్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "ముదిరాజ్"
     },
     {
       "id": "munnurukapu_bcd",
       "name": "Munnurukapu",
-      "name_gu": "Munnurukapu",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4667,13 +4206,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "మున్నూరుకాపు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "మున్నూరుకాపు"
     },
     {
       "id": "passi_bcd",
       "name": "Passi",
-      "name_gu": "Passi",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4681,13 +4219,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "పాసి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "పాసి"
     },
     {
       "id": "rangarez_bcd",
       "name": "Rangarez",
-      "name_gu": "Rangarez",
       "category": "OBC",
       "also_known_as": [
         "Bhavasara Kshatriya"
@@ -4699,18 +4236,16 @@
         {
           "id": "rangarez_bcd__bhavasara_kshatriya",
           "name": "Bhavasara Kshatriya",
-          "name_gu": "Bhavasara Kshatriya",
           "name_te": "భావసార క్షత్రియ"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "రంగరేజ్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "రంగరేజ్"
     },
     {
       "id": "sadhuchetty_bcd",
       "name": "Sadhuchetty",
-      "name_gu": "Sadhuchetty",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4718,13 +4253,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "సాధుచెట్టి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "సాధుచెట్టి"
     },
     {
       "id": "satani_bcd",
       "name": "Satani",
-      "name_gu": "Satani",
       "category": "OBC",
       "also_known_as": [
         "Chattadasrivaishnava"
@@ -4736,18 +4270,16 @@
         {
           "id": "satani_bcd__chattadasrivaishnava",
           "name": "Chattadasrivaishnava",
-          "name_gu": "Chattadasrivaishnava",
           "name_te": "చాత్తాద శ్రీవైష్ణవ"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "సాతాని",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "సాతాని"
     },
     {
       "id": "tammali_non_brahmins_bcd",
       "name": "Tammali (Non-Brahmins)",
-      "name_gu": "Tammali (Non-Brahmins)",
       "category": "OBC",
       "also_known_as": [
         "Tammali"
@@ -4757,13 +4289,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "తమ్మలి (బ్రాహ్మణేతర)",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "తమ్మలి (బ్రాహ్మణేతర)"
     },
     {
       "id": "uppara_bcd",
       "name": "Uppara",
-      "name_gu": "Uppara",
       "category": "OBC",
       "also_known_as": [
         "Sagara"
@@ -4775,18 +4306,16 @@
         {
           "id": "uppara_bcd__sagara",
           "name": "Sagara",
-          "name_gu": "Sagara",
           "name_te": "సగర"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "ఉప్పర",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "ఉప్పర"
     },
     {
       "id": "vanjara_bcd",
       "name": "Vanjara",
-      "name_gu": "Vanjara",
       "category": "OBC",
       "also_known_as": [
         "Vanjari"
@@ -4796,13 +4325,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "వంజర",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "వంజర"
     },
     {
       "id": "yadava_bcd",
       "name": "Yadava",
-      "name_gu": "Yadava",
       "category": "OBC",
       "also_known_as": [
         "Golla"
@@ -4814,18 +4342,16 @@
         {
           "id": "yadava_bcd__golla",
           "name": "Golla",
-          "name_gu": "Golla",
           "name_te": "గొల్ల"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "యాదవ",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "యాదవ"
     },
     {
       "id": "are_bcd",
       "name": "Are",
-      "name_gu": "Are",
       "category": "OBC",
       "also_known_as": [
         "Arevallu",
@@ -4838,24 +4364,21 @@
         {
           "id": "are_bcd__arevallu",
           "name": "Arevallu",
-          "name_gu": "Arevallu",
           "name_te": "ఆరెవాళ్ళు"
         },
         {
           "id": "are_bcd__arollu",
           "name": "Arollu",
-          "name_gu": "Arollu",
           "name_te": "ఆరోళ్ళు"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "ఆరె",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "ఆరె"
     },
     {
       "id": "ayyaraka_bcd",
       "name": "Ayyaraka",
-      "name_gu": "Ayyaraka",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4863,13 +4386,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "అయ్యరక",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "అయ్యరక"
     },
     {
       "id": "nagaralu_bcd",
       "name": "Nagaralu",
-      "name_gu": "Nagaralu",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4877,13 +4399,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "నాగరాలు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "నాగరాలు"
     },
     {
       "id": "aghamudian_bcd",
       "name": "Aghamudian",
-      "name_gu": "Aghamudian",
       "category": "OBC",
       "also_known_as": [
         "Aghamudiar",
@@ -4898,30 +4419,26 @@
         {
           "id": "aghamudian_bcd__agamudivellalar",
           "name": "Agamudivellalar",
-          "name_gu": "Agamudivellalar",
           "name_te": "అగముడి వెల్లాలర్"
         },
         {
           "id": "aghamudian_bcd__agamudimudaliar",
           "name": "Agamudimudaliar",
-          "name_gu": "Agamudimudaliar",
           "name_te": "అగముడి ముదలియార్"
         },
         {
           "id": "aghamudian_bcd__thuluva_vellalas",
           "name": "Thuluva Vellalas",
-          "name_gu": "Thuluva Vellalas",
           "name_te": "తుళువ వెల్లాల"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "అఘముడియన్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "అఘముడియన్"
     },
     {
       "id": "sondi_bcd",
       "name": "Sondi",
-      "name_gu": "Sondi",
       "category": "OBC",
       "also_known_as": [
         "Sundi"
@@ -4931,13 +4448,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "సొండి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "సొండి"
     },
     {
       "id": "varala_bcd",
       "name": "Varala",
-      "name_gu": "Varala",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4945,13 +4461,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "వరాల",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "వరాల"
     },
     {
       "id": "sistakaranam_bcd",
       "name": "Sistakaranam",
-      "name_gu": "Sistakaranam",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4959,13 +4474,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "శిష్టకరణం",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "శిష్టకరణం"
     },
     {
       "id": "lakkamarikapu_bcd",
       "name": "Lakkamarikapu",
-      "name_gu": "Lakkamarikapu",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -4973,13 +4487,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "లక్కమారికాపు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "లక్కమారికాపు"
     },
     {
       "id": "veerashaiva_lingayat_bcd",
       "name": "Veerashaiva Lingayat",
-      "name_gu": "Veerashaiva Lingayat",
       "category": "OBC",
       "also_known_as": [
         "Lingabalija"
@@ -4991,18 +4504,16 @@
         {
           "id": "veerashaiva_lingayat_bcd__lingabalija",
           "name": "Lingabalija",
-          "name_gu": "Lingabalija",
           "name_te": "లింగబలిజ"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "వీరశైవ లింగాయత్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "వీరశైవ లింగాయత్"
     },
     {
       "id": "kurmi_bcd",
       "name": "Kurmi",
-      "name_gu": "Kurmi",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -5010,13 +4521,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "కుర్మి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కుర్మి"
     },
     {
       "id": "aheer_bcd",
       "name": "Aheer",
-      "name_gu": "Aheer",
       "category": "OBC",
       "also_known_as": [
         "Aheer Yadav"
@@ -5026,13 +4536,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "అహీర్",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "అహీర్"
     },
     {
       "id": "govili_bcd",
       "name": "Govili",
-      "name_gu": "Govili",
       "category": "OBC",
       "also_known_as": [
         "Govlii",
@@ -5044,13 +4553,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "గోవిలి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "గోవిలి"
     },
     {
       "id": "kullakadagi_bcd",
       "name": "KullaKadagi",
-      "name_gu": "KullaKadagi",
       "category": "OBC",
       "also_known_as": [
         "KulleKadigi",
@@ -5061,13 +4569,12 @@
       ],
       "subcastes": [],
       "bc_group": "BC-D",
-      "name_te": "కుల్లకడగి",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "కుల్లకడగి"
     },
     {
       "id": "sarollu_bcd",
       "name": "Sarollu",
-      "name_gu": "Sarollu",
       "category": "OBC",
       "also_known_as": [
         "Soma Vamsha Kshatriya"
@@ -5079,18 +4586,16 @@
         {
           "id": "sarollu_bcd__soma_vamsha_kshatriya",
           "name": "Soma Vamsha Kshatriya",
-          "name_gu": "Soma Vamsha Kshatriya",
           "name_te": "సోమవంశ క్షత్రియ"
         }
       ],
       "bc_group": "BC-D",
-      "name_te": "సరోళ్ళు",
-      "state_category": "SEBC"
+      "state_category": "SEBC",
+      "name_te": "సరోళ్ళు"
     },
     {
       "id": "achchukattalavandlu_bce",
       "name": "Achchukattalavandlu",
-      "name_gu": "Achchukattalavandlu",
       "category": "General",
       "also_known_as": [
         "Singali",
@@ -5106,37 +4611,32 @@
         {
           "id": "achchukattalavandlu_bce__singali",
           "name": "Singali",
-          "name_gu": "Singali",
           "name_te": "సింగలి"
         },
         {
           "id": "achchukattalavandlu_bce__singamvallu",
           "name": "Singamvallu",
-          "name_gu": "Singamvallu",
           "name_te": "సింగంవాళ్ళు"
         },
         {
           "id": "achchukattalavandlu_bce__achchupanivallu",
           "name": "Achchupanivallu",
-          "name_gu": "Achchupanivallu",
           "name_te": "అచ్చుపనివాళ్ళు"
         },
         {
           "id": "achchukattalavandlu_bce__achchukattuvaru",
           "name": "Achchukattuvaru",
-          "name_gu": "Achchukattuvaru",
           "name_te": "అచ్చుకట్టువారు"
         }
       ],
       "bc_group": "BC-E",
-      "name_te": "అచ్చుకట్టలవాండ్లు",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "అచ్చుకట్టలవాండ్లు"
     },
     {
       "id": "attar_saibulu_bce",
       "name": "Attar Saibulu",
-      "name_gu": "Attar Saibulu",
       "category": "General",
       "also_known_as": [
         "Attarollu"
@@ -5148,19 +4648,17 @@
         {
           "id": "attar_saibulu_bce__attarollu",
           "name": "Attarollu",
-          "name_gu": "Attarollu",
           "name_te": "అత్తరోళ్ళు"
         }
       ],
       "bc_group": "BC-E",
-      "name_te": "అత్తర్ సాయిబులు",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "అత్తర్ సాయిబులు"
     },
     {
       "id": "dhobi_muslim_bce",
       "name": "Dhobi Muslim",
-      "name_gu": "Dhobi Muslim",
       "category": "General",
       "also_known_as": [
         "Muslim Dhobi",
@@ -5181,61 +4679,52 @@
         {
           "id": "dhobi_muslim_bce__turka_chakla",
           "name": "Turka Chakla",
-          "name_gu": "Turka Chakla",
           "name_te": "తురక చాక్లా"
         },
         {
           "id": "dhobi_muslim_bce__turka_sakala",
           "name": "Turka Sakala",
-          "name_gu": "Turka Sakala",
           "name_te": "తురక సాకల"
         },
         {
           "id": "dhobi_muslim_bce__turaka_chakali",
           "name": "Turaka Chakali",
-          "name_gu": "Turaka Chakali",
           "name_te": "తురక చాకలి"
         },
         {
           "id": "dhobi_muslim_bce__tulukka_vannan",
           "name": "Tulukka Vannan",
-          "name_gu": "Tulukka Vannan",
           "name_te": "తులుక్క వన్నాన్"
         },
         {
           "id": "dhobi_muslim_bce__muslim_rajakas",
           "name": "Muslim Rajakas",
-          "name_gu": "Muslim Rajakas",
           "name_te": "ముస్లిం రజక"
         },
         {
           "id": "dhobi_muslim_bce__tsakalas",
           "name": "Tsakalas",
-          "name_gu": "Tsakalas",
           "name_te": "త్సకలాస్"
         },
         {
           "id": "dhobi_muslim_bce__sakalas",
           "name": "Sakalas",
-          "name_gu": "Sakalas",
           "name_te": "సాకలాస్"
         },
         {
           "id": "dhobi_muslim_bce__chakalas",
           "name": "Chakalas",
-          "name_gu": "Chakalas",
           "name_te": "చాకలాస్"
         }
       ],
       "bc_group": "BC-E",
-      "name_te": "ధోబీ ముస్లిం",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "ధోబీ ముస్లిం"
     },
     {
       "id": "faqir_bce",
       "name": "Faqir",
-      "name_gu": "Faqir",
       "category": "General",
       "also_known_as": [
         "Fhakir Budbudki",
@@ -5252,43 +4741,37 @@
         {
           "id": "faqir_bce__fhakir_budbudki",
           "name": "Fhakir Budbudki",
-          "name_gu": "Fhakir Budbudki",
           "name_te": "ఫకీర్ బుడ్‌బుడ్కి"
         },
         {
           "id": "faqir_bce__ghanti_fhakir",
           "name": "Ghanti Fhakir",
-          "name_gu": "Ghanti Fhakir",
           "name_te": "ఘంటి ఫకీర్"
         },
         {
           "id": "faqir_bce__ghanta_fhakirlu",
           "name": "Ghanta Fhakirlu",
-          "name_gu": "Ghanta Fhakirlu",
           "name_te": "ఘంటా ఫకీర్లు"
         },
         {
           "id": "faqir_bce__turaka_budbudki",
           "name": "Turaka Budbudki",
-          "name_gu": "Turaka Budbudki",
           "name_te": "తురక బుడ్‌బుడ్కి"
         },
         {
           "id": "faqir_bce__darvesh",
           "name": "Darvesh",
-          "name_gu": "Darvesh",
           "name_te": "దర్వేష్"
         }
       ],
       "bc_group": "BC-E",
-      "name_te": "ఫకీర్",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "ఫకీర్"
     },
     {
       "id": "garadi_muslim_bce",
       "name": "Garadi Muslim",
-      "name_gu": "Garadi Muslim",
       "category": "General",
       "also_known_as": [
         "Garadi Saibulu",
@@ -5304,43 +4787,37 @@
         {
           "id": "garadi_muslim_bce__garadi_saibulu",
           "name": "Garadi Saibulu",
-          "name_gu": "Garadi Saibulu",
           "name_te": "గారడి సాయిబులు"
         },
         {
           "id": "garadi_muslim_bce__pamulavallu",
           "name": "Pamulavallu",
-          "name_gu": "Pamulavallu",
           "name_te": "పాములవాళ్ళు"
         },
         {
           "id": "garadi_muslim_bce__kani_kattuvallu",
           "name": "Kani-Kattuvallu",
-          "name_gu": "Kani-Kattuvallu",
           "name_te": "కనికట్టువాళ్ళు"
         },
         {
           "id": "garadi_muslim_bce__garadollu",
           "name": "Garadollu",
-          "name_gu": "Garadollu",
           "name_te": "గారడోళ్ళు"
         },
         {
           "id": "garadi_muslim_bce__garadiga",
           "name": "Garadiga",
-          "name_gu": "Garadiga",
           "name_te": "గారడిగ"
         }
       ],
       "bc_group": "BC-E",
-      "name_te": "గారడి ముస్లిం",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "గారడి ముస్లిం"
     },
     {
       "id": "gosangi_muslim_bce",
       "name": "Gosangi Muslim",
-      "name_gu": "Gosangi Muslim",
       "category": "General",
       "also_known_as": [
         "Phakeer Sayebulu"
@@ -5352,19 +4829,17 @@
         {
           "id": "gosangi_muslim_bce__phakeer_sayebulu",
           "name": "Phakeer Sayebulu",
-          "name_gu": "Phakeer Sayebulu",
           "name_te": "ఫకీర్ సాయెబులు"
         }
       ],
       "bc_group": "BC-E",
-      "name_te": "గోసంగి ముస్లిం",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "గోసంగి ముస్లిం"
     },
     {
       "id": "guddi_eluguvallu_bce",
       "name": "Guddi Eluguvallu",
-      "name_gu": "Guddi Eluguvallu",
       "category": "General",
       "also_known_as": [
         "Elugu Bantuvallu",
@@ -5377,25 +4852,22 @@
         {
           "id": "guddi_eluguvallu_bce__elugu_bantuvallu",
           "name": "Elugu Bantuvallu",
-          "name_gu": "Elugu Bantuvallu",
           "name_te": "ఎలుగు బంటువాళ్ళు"
         },
         {
           "id": "guddi_eluguvallu_bce__musalman_keelu_gurralavallu",
           "name": "Musalman Keelu Gurralavallu",
-          "name_gu": "Musalman Keelu Gurralavallu",
           "name_te": "ముసల్మాన్ కీలు గుర్రాలవాళ్ళు"
         }
       ],
       "bc_group": "BC-E",
-      "name_te": "గుడ్డి ఎలుగువాళ్ళు",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "గుడ్డి ఎలుగువాళ్ళు"
     },
     {
       "id": "hajam_bce",
       "name": "Hajam",
-      "name_gu": "Hajam",
       "category": "General",
       "also_known_as": [
         "Nai",
@@ -5409,31 +4881,27 @@
         {
           "id": "hajam_bce__nai",
           "name": "Nai",
-          "name_gu": "Nai",
           "name_te": "నాయి"
         },
         {
           "id": "hajam_bce__nai_muslim",
           "name": "Nai Muslim",
-          "name_gu": "Nai Muslim",
           "name_te": "నాయి ముస్లిం"
         },
         {
           "id": "hajam_bce__navid",
           "name": "Navid",
-          "name_gu": "Navid",
           "name_te": "నవీద్"
         }
       ],
       "bc_group": "BC-E",
-      "name_te": "హజామ్",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "హజామ్"
     },
     {
       "id": "labbi_bce",
       "name": "Labbi",
-      "name_gu": "Labbi",
       "category": "General",
       "also_known_as": [
         "Labbai",
@@ -5445,14 +4913,13 @@
       ],
       "subcastes": [],
       "bc_group": "BC-E",
-      "name_te": "లబ్బి",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "లబ్బి"
     },
     {
       "id": "pakeerla_bce",
       "name": "Pakeerla",
-      "name_gu": "Pakeerla",
       "category": "General",
       "also_known_as": [
         "Borewale",
@@ -5466,31 +4933,27 @@
         {
           "id": "pakeerla_bce__borewale",
           "name": "Borewale",
-          "name_gu": "Borewale",
           "name_te": "బోరేవాలె"
         },
         {
           "id": "pakeerla_bce__deera_phakirlu",
           "name": "Deera Phakirlu",
-          "name_gu": "Deera Phakirlu",
           "name_te": "దీర ఫకీర్లు"
         },
         {
           "id": "pakeerla_bce__bonthala",
           "name": "Bonthala",
-          "name_gu": "Bonthala",
           "name_te": "బొంతల"
         }
       ],
       "bc_group": "BC-E",
-      "name_te": "పకీర్ల",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "పకీర్ల"
     },
     {
       "id": "qureshi_bce",
       "name": "Qureshi",
-      "name_gu": "Qureshi",
       "category": "General",
       "also_known_as": [
         "Kureshi",
@@ -5507,37 +4970,32 @@
         {
           "id": "qureshi_bce__khasab",
           "name": "Khasab",
-          "name_gu": "Khasab",
           "name_te": "ఖసాబ్"
         },
         {
           "id": "qureshi_bce__marati_khasab",
           "name": "Marati Khasab",
-          "name_gu": "Marati Khasab",
           "name_te": "మరాఠీ ఖసాబ్"
         },
         {
           "id": "qureshi_bce__muslim_katika",
           "name": "Muslim Katika",
-          "name_gu": "Muslim Katika",
           "name_te": "ముస్లిం కటిక"
         },
         {
           "id": "qureshi_bce__khatik_muslim",
           "name": "Khatik Muslim",
-          "name_gu": "Khatik Muslim",
           "name_te": "ఖటిక్ ముస్లిం"
         }
       ],
       "bc_group": "BC-E",
-      "name_te": "ఖురేషి",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "ఖురేషి"
     },
     {
       "id": "shaik_bce",
       "name": "Shaik",
-      "name_gu": "Shaik",
       "category": "General",
       "also_known_as": [
         "Sheikh"
@@ -5547,14 +5005,13 @@
       ],
       "subcastes": [],
       "bc_group": "BC-E",
-      "name_te": "షేక్",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "షేక్"
     },
     {
       "id": "siddi_bce",
       "name": "Siddi",
-      "name_gu": "Siddi",
       "category": "General",
       "also_known_as": [
         "Yaba",
@@ -5568,31 +5025,27 @@
         {
           "id": "siddi_bce__yaba",
           "name": "Yaba",
-          "name_gu": "Yaba",
           "name_te": "యాబా"
         },
         {
           "id": "siddi_bce__habshi",
           "name": "Habshi",
-          "name_gu": "Habshi",
           "name_te": "హబ్షీ"
         },
         {
           "id": "siddi_bce__jasi",
           "name": "Jasi",
-          "name_gu": "Jasi",
           "name_te": "జాసి"
         }
       ],
       "bc_group": "BC-E",
-      "name_te": "సిద్ది",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "సిద్ది"
     },
     {
       "id": "turaka_kasha_bce",
       "name": "Turaka Kasha",
-      "name_gu": "Turaka Kasha",
       "category": "General",
       "also_known_as": [
         "Kakkukotte Zinka Saibulu",
@@ -5611,50 +5064,43 @@
         {
           "id": "turaka_kasha_bce__kakkukotte_zinka_saibulu",
           "name": "Kakkukotte Zinka Saibulu",
-          "name_gu": "Kakkukotte Zinka Saibulu",
           "name_te": "కక్కుకొట్టే జింకా సాయిబులు"
         },
         {
           "id": "turaka_kasha_bce__chakkitakanevale",
           "name": "Chakkitakanevale",
-          "name_gu": "Chakkitakanevale",
           "name_te": "చక్కీటకనేవాలే"
         },
         {
           "id": "turaka_kasha_bce__terugadu_gontalavaru",
           "name": "Terugadu Gontalavaru",
-          "name_gu": "Terugadu Gontalavaru",
           "name_te": "తెరుగాడు గొంతలవారు"
         },
         {
           "id": "turaka_kasha_bce__thirugatigantla",
           "name": "Thirugatigantla",
-          "name_gu": "Thirugatigantla",
           "name_te": "తిరుగటిగంట్ల"
         },
         {
           "id": "turaka_kasha_bce__rollaku_kakku_kottevaru",
           "name": "Rollaku Kakku Kottevaru",
-          "name_gu": "Rollaku Kakku Kottevaru",
           "name_te": "రోళ్ళకు కక్కు కొట్టేవారు"
         },
         {
           "id": "turaka_kasha_bce__pattar_phodulu",
           "name": "Pattar Phodulu",
-          "name_gu": "Pattar Phodulu",
           "name_te": "పత్తర్ ఫోడులు"
         },
         {
           "id": "turaka_kasha_bce__chakketakare",
           "name": "Chakketakare",
-          "name_gu": "Chakketakare",
           "name_te": "చక్కెటకారె"
         }
       ],
       "bc_group": "BC-E",
-      "name_te": "తురక కాశ",
       "state_category": "Muslim",
-      "community": "Muslim"
+      "community": "Muslim",
+      "name_te": "తురక కాశ"
     }
   ],
   "source_notes": {

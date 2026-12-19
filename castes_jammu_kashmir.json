@@ -1,6 +1,16 @@
 {
   "version": "1.2",
   "state": "Jammu and Kashmir",
+  "languages": [
+    "en",
+    "ur"
+  ],
+  "local_language": {
+    "code": "ur",
+    "name": "Urdu",
+    "field": "name_ur"
+  },
+  "local_name_coverage": "0/483",
   "last_updated": "2026-12-20",
   "total_root_castes": 78,
   "total_entries": 483,
@@ -14,8 +24,6 @@
     {
       "id": "barwala_sc",
       "name": "Barwala",
-      "name_gu": "Barwala",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -26,8 +34,6 @@
     {
       "id": "basith_sc",
       "name": "Basith",
-      "name_gu": "Basith",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -38,8 +44,6 @@
     {
       "id": "batwal_sc",
       "name": "Batwal",
-      "name_gu": "Batwal",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -50,8 +54,6 @@
     {
       "id": "chamar_sc",
       "name": "Chamar",
-      "name_gu": "Chamar",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [
         "Ramdasia",
@@ -66,8 +68,6 @@
     {
       "id": "balmiki_sc",
       "name": "Balmiki",
-      "name_gu": "Balmiki",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [
         "Valmiki",
@@ -83,8 +83,6 @@
     {
       "id": "dhyar_sc",
       "name": "Dhyar",
-      "name_gu": "Dhyar",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -95,8 +93,6 @@
     {
       "id": "doom_sc",
       "name": "Doom",
-      "name_gu": "Doom",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [
         "Mahasha",
@@ -110,8 +106,6 @@
     {
       "id": "gardi_sc",
       "name": "Gardi",
-      "name_gu": "Gardi",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -122,8 +116,6 @@
     {
       "id": "jolaha_sc",
       "name": "Jolaha",
-      "name_gu": "Jolaha",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -134,8 +126,6 @@
     {
       "id": "megh_sc",
       "name": "Megh",
-      "name_gu": "Megh",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [
         "Kabirpanthi"
@@ -148,8 +138,6 @@
     {
       "id": "ratal_sc",
       "name": "Ratal",
-      "name_gu": "Ratal",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -160,8 +148,6 @@
     {
       "id": "saryara_sc",
       "name": "Saryara",
-      "name_gu": "Saryara",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -172,8 +158,6 @@
     {
       "id": "watal_sc",
       "name": "Watal",
-      "name_gu": "Watal",
-      "name_hi": "",
       "category": "SC",
       "also_known_as": [],
       "regions": [
@@ -184,8 +168,6 @@
     {
       "id": "bakarwal_st",
       "name": "Bakarwal",
-      "name_gu": "Bakarwal",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -194,137 +176,93 @@
       "subcastes": [
         {
           "id": "bakarwal_st__chauhan",
-          "name": "Chauhan",
-          "name_gu": "Chauhan",
-          "name_hi": ""
+          "name": "Chauhan"
         },
         {
           "id": "bakarwal_st__khatana",
-          "name": "Khatana",
-          "name_gu": "Khatana",
-          "name_hi": ""
+          "name": "Khatana"
         },
         {
           "id": "bakarwal_st__hakla",
-          "name": "Hakla",
-          "name_gu": "Hakla",
-          "name_hi": ""
+          "name": "Hakla"
         },
         {
           "id": "bakarwal_st__paswal",
-          "name": "Paswal",
-          "name_gu": "Paswal",
-          "name_hi": ""
+          "name": "Paswal"
         },
         {
           "id": "bakarwal_st__bagadi",
-          "name": "Bagadi",
-          "name_gu": "Bagadi",
-          "name_hi": ""
+          "name": "Bagadi"
         },
         {
           "id": "bakarwal_st__jagel",
-          "name": "Jagel",
-          "name_gu": "Jagel",
-          "name_hi": ""
+          "name": "Jagel"
         },
         {
           "id": "bakarwal_st__kalies",
-          "name": "Kalies",
-          "name_gu": "Kalies",
-          "name_hi": ""
+          "name": "Kalies"
         },
         {
           "id": "bakarwal_st__sood",
-          "name": "Sood",
-          "name_gu": "Sood",
-          "name_hi": ""
+          "name": "Sood"
         },
         {
           "id": "bakarwal_st__kohli",
-          "name": "Kohli",
-          "name_gu": "Kohli",
-          "name_hi": ""
+          "name": "Kohli"
         },
         {
           "id": "bakarwal_st__dhakkar",
-          "name": "Dhakkar",
-          "name_gu": "Dhakkar",
-          "name_hi": ""
+          "name": "Dhakkar"
         },
         {
           "id": "bakarwal_st__thikria",
-          "name": "Thikria",
-          "name_gu": "Thikria",
-          "name_hi": ""
+          "name": "Thikria"
         },
         {
           "id": "bakarwal_st__gegi",
-          "name": "Gegi",
-          "name_gu": "Gegi",
-          "name_hi": ""
+          "name": "Gegi"
         },
         {
           "id": "bakarwal_st__mesi",
-          "name": "Mesi",
-          "name_gu": "Mesi",
-          "name_hi": ""
+          "name": "Mesi"
         },
         {
           "id": "bakarwal_st__bajran",
-          "name": "Bajran",
-          "name_gu": "Bajran",
-          "name_hi": ""
+          "name": "Bajran"
         },
         {
           "id": "bakarwal_st__kandal",
-          "name": "Kandal",
-          "name_gu": "Kandal",
-          "name_hi": ""
+          "name": "Kandal"
         },
         {
           "id": "bakarwal_st__keela",
-          "name": "Keela",
-          "name_gu": "Keela",
-          "name_hi": ""
+          "name": "Keela"
         },
         {
           "id": "bakarwal_st__gorsi",
-          "name": "Gorsi",
-          "name_gu": "Gorsi",
-          "name_hi": ""
+          "name": "Gorsi"
         },
         {
           "id": "bakarwal_st__khari",
-          "name": "Khari",
-          "name_gu": "Khari",
-          "name_hi": ""
+          "name": "Khari"
         },
         {
           "id": "bakarwal_st__chechi",
-          "name": "Chechi",
-          "name_gu": "Chechi",
-          "name_hi": ""
+          "name": "Chechi"
         },
         {
           "id": "bakarwal_st__bajar",
-          "name": "Bajar",
-          "name_gu": "Bajar",
-          "name_hi": ""
+          "name": "Bajar"
         },
         {
           "id": "bakarwal_st__kataria",
-          "name": "Kataria",
-          "name_gu": "Kataria",
-          "name_hi": ""
+          "name": "Kataria"
         }
       ]
     },
     {
       "id": "balti_st",
       "name": "Balti",
-      "name_gu": "Balti",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -335,8 +273,6 @@
     {
       "id": "beda_st",
       "name": "Beda",
-      "name_gu": "Beda",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -347,8 +283,6 @@
     {
       "id": "bot_st",
       "name": "Bot",
-      "name_gu": "Bot",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [
         "Boto"
@@ -361,8 +295,6 @@
     {
       "id": "brokpa_st",
       "name": "Brokpa",
-      "name_gu": "Brokpa",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [
         "Drokpa",
@@ -377,8 +309,6 @@
     {
       "id": "changpa_st",
       "name": "Changpa",
-      "name_gu": "Changpa",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -389,8 +319,6 @@
     {
       "id": "gadda_brahmin_st",
       "name": "Gadda Brahmin",
-      "name_gu": "Gadda Brahmin",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -401,8 +329,6 @@
     {
       "id": "gaddi_st",
       "name": "Gaddi",
-      "name_gu": "Gaddi",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -413,8 +339,6 @@
     {
       "id": "garra_st",
       "name": "Garra",
-      "name_gu": "Garra",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -425,8 +349,6 @@
     {
       "id": "gujjar_st",
       "name": "Gujjar",
-      "name_gu": "Gujjar",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -435,311 +357,209 @@
       "subcastes": [
         {
           "id": "gujjar_st__chauhan",
-          "name": "Chauhan",
-          "name_gu": "Chauhan",
-          "name_hi": ""
+          "name": "Chauhan"
         },
         {
           "id": "gujjar_st__khatana",
-          "name": "Khatana",
-          "name_gu": "Khatana",
-          "name_hi": ""
+          "name": "Khatana"
         },
         {
           "id": "gujjar_st__hakla",
-          "name": "Hakla",
-          "name_gu": "Hakla",
-          "name_hi": ""
+          "name": "Hakla"
         },
         {
           "id": "gujjar_st__paswal",
-          "name": "Paswal",
-          "name_gu": "Paswal",
-          "name_hi": ""
+          "name": "Paswal"
         },
         {
           "id": "gujjar_st__bagri",
-          "name": "Bagri",
-          "name_gu": "Bagri",
-          "name_hi": ""
+          "name": "Bagri"
         },
         {
           "id": "gujjar_st__jagal",
-          "name": "Jagal",
-          "name_gu": "Jagal",
-          "name_hi": ""
+          "name": "Jagal"
         },
         {
           "id": "gujjar_st__kalas",
-          "name": "Kalas",
-          "name_gu": "Kalas",
-          "name_hi": ""
+          "name": "Kalas"
         },
         {
           "id": "gujjar_st__sood",
-          "name": "Sood",
-          "name_gu": "Sood",
-          "name_hi": ""
+          "name": "Sood"
         },
         {
           "id": "gujjar_st__kohli",
-          "name": "Kohli",
-          "name_gu": "Kohli",
-          "name_hi": ""
+          "name": "Kohli"
         },
         {
           "id": "gujjar_st__dhakkar",
-          "name": "Dhakkar",
-          "name_gu": "Dhakkar",
-          "name_hi": ""
+          "name": "Dhakkar"
         },
         {
           "id": "gujjar_st__thikria",
-          "name": "Thikria",
-          "name_gu": "Thikria",
-          "name_hi": ""
+          "name": "Thikria"
         },
         {
           "id": "gujjar_st__gegi",
-          "name": "Gegi",
-          "name_gu": "Gegi",
-          "name_hi": ""
+          "name": "Gegi"
         },
         {
           "id": "gujjar_st__mesi",
-          "name": "Mesi",
-          "name_gu": "Mesi",
-          "name_hi": ""
+          "name": "Mesi"
         },
         {
           "id": "gujjar_st__bajran",
-          "name": "Bajran",
-          "name_gu": "Bajran",
-          "name_hi": ""
+          "name": "Bajran"
         },
         {
           "id": "gujjar_st__kandal",
-          "name": "Kandal",
-          "name_gu": "Kandal",
-          "name_hi": ""
+          "name": "Kandal"
         },
         {
           "id": "gujjar_st__kasana",
-          "name": "Kasana",
-          "name_gu": "Kasana",
-          "name_hi": ""
+          "name": "Kasana"
         },
         {
           "id": "gujjar_st__gorsi",
-          "name": "Gorsi",
-          "name_gu": "Gorsi",
-          "name_hi": ""
+          "name": "Gorsi"
         },
         {
           "id": "gujjar_st__khari",
-          "name": "Khari",
-          "name_gu": "Khari",
-          "name_hi": ""
+          "name": "Khari"
         },
         {
           "id": "gujjar_st__chechi",
-          "name": "Chechi",
-          "name_gu": "Chechi",
-          "name_hi": ""
+          "name": "Chechi"
         },
         {
           "id": "gujjar_st__bajjar",
-          "name": "Bajjar",
-          "name_gu": "Bajjar",
-          "name_hi": ""
+          "name": "Bajjar"
         },
         {
           "id": "gujjar_st__kataria",
-          "name": "Kataria",
-          "name_gu": "Kataria",
-          "name_hi": ""
+          "name": "Kataria"
         },
         {
           "id": "gujjar_st__bhatti",
-          "name": "Bhatti",
-          "name_gu": "Bhatti",
-          "name_hi": ""
+          "name": "Bhatti"
         },
         {
           "id": "gujjar_st__rana",
-          "name": "Rana",
-          "name_gu": "Rana",
-          "name_hi": ""
+          "name": "Rana"
         },
         {
           "id": "gujjar_st__noon",
-          "name": "Noon",
-          "name_gu": "Noon",
-          "name_hi": ""
+          "name": "Noon"
         },
         {
           "id": "gujjar_st__bhadana",
-          "name": "Bhadana",
-          "name_gu": "Bhadana",
-          "name_hi": ""
+          "name": "Bhadana"
         },
         {
           "id": "gujjar_st__rathore",
-          "name": "Rathore",
-          "name_gu": "Rathore",
-          "name_hi": ""
+          "name": "Rathore"
         },
         {
           "id": "gujjar_st__awana",
-          "name": "Awana",
-          "name_gu": "Awana",
-          "name_hi": ""
+          "name": "Awana"
         },
         {
           "id": "gujjar_st__kundwana",
-          "name": "Kundwana",
-          "name_gu": "Kundwana",
-          "name_hi": ""
+          "name": "Kundwana"
         },
         {
           "id": "gujjar_st__padhana",
-          "name": "Padhana",
-          "name_gu": "Padhana",
-          "name_hi": ""
+          "name": "Padhana"
         },
         {
           "id": "gujjar_st__dinda",
-          "name": "Dinda",
-          "name_gu": "Dinda",
-          "name_hi": ""
+          "name": "Dinda"
         },
         {
           "id": "gujjar_st__dhetra",
-          "name": "Dhetra",
-          "name_gu": "Dhetra",
-          "name_hi": ""
+          "name": "Dhetra"
         },
         {
           "id": "gujjar_st__pathan",
-          "name": "Pathan",
-          "name_gu": "Pathan",
-          "name_hi": ""
+          "name": "Pathan"
         },
         {
           "id": "gujjar_st__chabra",
-          "name": "Chabra",
-          "name_gu": "Chabra",
-          "name_hi": ""
+          "name": "Chabra"
         },
         {
           "id": "gujjar_st__chandel",
-          "name": "Chandel",
-          "name_gu": "Chandel",
-          "name_hi": ""
+          "name": "Chandel"
         },
         {
           "id": "gujjar_st__banja",
-          "name": "Banja",
-          "name_gu": "Banja",
-          "name_hi": ""
+          "name": "Banja"
         },
         {
           "id": "gujjar_st__lodhe",
-          "name": "Lodhe",
-          "name_gu": "Lodhe",
-          "name_hi": ""
+          "name": "Lodhe"
         },
         {
           "id": "gujjar_st__bhainsi",
-          "name": "Bhainsi",
-          "name_gu": "Bhainsi",
-          "name_hi": ""
+          "name": "Bhainsi"
         },
         {
           "id": "gujjar_st__chopra",
-          "name": "Chopra",
-          "name_gu": "Chopra",
-          "name_hi": ""
+          "name": "Chopra"
         },
         {
           "id": "gujjar_st__charr",
-          "name": "Charr",
-          "name_gu": "Charr",
-          "name_hi": ""
+          "name": "Charr"
         },
         {
           "id": "gujjar_st__ladi",
-          "name": "Ladi",
-          "name_gu": "Ladi",
-          "name_hi": ""
+          "name": "Ladi"
         },
         {
           "id": "gujjar_st__tass",
-          "name": "Tass",
-          "name_gu": "Tass",
-          "name_hi": ""
+          "name": "Tass"
         },
         {
           "id": "gujjar_st__tienda",
-          "name": "Tienda",
-          "name_gu": "Tienda",
-          "name_hi": ""
+          "name": "Tienda"
         },
         {
           "id": "gujjar_st__salaria",
-          "name": "Salaria",
-          "name_gu": "Salaria",
-          "name_hi": ""
+          "name": "Salaria"
         },
         {
           "id": "gujjar_st__sangu",
-          "name": "Sangu",
-          "name_gu": "Sangu",
-          "name_hi": ""
+          "name": "Sangu"
         },
         {
           "id": "gujjar_st__bargat",
-          "name": "Bargat",
-          "name_gu": "Bargat",
-          "name_hi": ""
+          "name": "Bargat"
         },
         {
           "id": "gujjar_st__gaigi",
-          "name": "Gaigi",
-          "name_gu": "Gaigi",
-          "name_hi": ""
+          "name": "Gaigi"
         },
         {
           "id": "gujjar_st__doi",
-          "name": "Doi",
-          "name_gu": "Doi",
-          "name_hi": ""
+          "name": "Doi"
         },
         {
           "id": "gujjar_st__lassana",
-          "name": "Lassana",
-          "name_gu": "Lassana",
-          "name_hi": ""
+          "name": "Lassana"
         },
         {
           "id": "gujjar_st__dodhi_gujjar",
-          "name": "Dodhi Gujjar",
-          "name_gu": "Dodhi Gujjar",
-          "name_hi": ""
+          "name": "Dodhi Gujjar"
         },
         {
           "id": "gujjar_st__banjara_gujjar",
-          "name": "Banjara Gujjar",
-          "name_gu": "Banjara Gujjar",
-          "name_hi": ""
+          "name": "Banjara Gujjar"
         }
       ]
     },
     {
       "id": "koli_st",
       "name": "Koli",
-      "name_gu": "Koli",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -750,8 +570,6 @@
     {
       "id": "mon_st",
       "name": "Mon",
-      "name_gu": "Mon",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -762,8 +580,6 @@
     {
       "id": "paddari_tribe_st",
       "name": "Paddari Tribe",
-      "name_gu": "Paddari Tribe",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -774,8 +590,6 @@
     {
       "id": "pahari_ethnic_group_st",
       "name": "Pahari Ethnic Group",
-      "name_gu": "Pahari Ethnic Group",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -786,8 +600,6 @@
     {
       "id": "purigpa_st",
       "name": "Purigpa",
-      "name_gu": "Purigpa",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -798,8 +610,6 @@
     {
       "id": "sippi_st",
       "name": "Sippi",
-      "name_gu": "Sippi",
-      "name_hi": "",
       "category": "ST",
       "also_known_as": [],
       "regions": [
@@ -810,8 +620,6 @@
     {
       "id": "bahach_hanjie_obc",
       "name": "Bahach Hanjie",
-      "name_gu": "Bahach Hanjie",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Shikara Wallas",
@@ -825,8 +633,6 @@
     {
       "id": "fishermen_obc",
       "name": "Fishermen",
-      "name_gu": "Fishermen",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Gada Hanz",
@@ -840,8 +646,6 @@
     {
       "id": "markaban_obc",
       "name": "Markaban",
-      "name_gu": "Markaban",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Markabans",
@@ -855,8 +659,6 @@
     {
       "id": "kumhar_obc",
       "name": "Kumhar",
-      "name_gu": "Kumhar",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Kumahars"
@@ -869,8 +671,6 @@
     {
       "id": "shaksaz_obc",
       "name": "Shaksaz",
-      "name_gu": "Shaksaz",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -881,8 +681,6 @@
     {
       "id": "mochi_obc",
       "name": "Mochi",
-      "name_gu": "Mochi",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -893,8 +691,6 @@
     {
       "id": "bangi_khakrob_obc",
       "name": "Bangi Khakrob",
-      "name_gu": "Bangi Khakrob",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Bangies Khakrobes"
@@ -907,8 +703,6 @@
     {
       "id": "hajjam_obc",
       "name": "Hajjam",
-      "name_gu": "Hajjam",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Nai"
@@ -921,8 +715,6 @@
     {
       "id": "dhobi_obc",
       "name": "Dhobi",
-      "name_gu": "Dhobi",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -933,8 +725,6 @@
     {
       "id": "bhand_obc",
       "name": "Bhand",
-      "name_gu": "Bhand",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Bhands",
@@ -948,8 +738,6 @@
     {
       "id": "mirasi_obc",
       "name": "Mirasi",
-      "name_gu": "Mirasi",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Mirasis"
@@ -962,8 +750,6 @@
     {
       "id": "madari_obc",
       "name": "Madari",
-      "name_gu": "Madari",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Bazigar"
@@ -976,8 +762,6 @@
     {
       "id": "kulfaqir_obc",
       "name": "Kulfaqir",
-      "name_gu": "Kulfaqir",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -988,8 +772,6 @@
     {
       "id": "dambali_faqir_obc",
       "name": "Dambali Faqir",
-      "name_gu": "Dambali Faqir",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -1000,8 +782,6 @@
     {
       "id": "doom_obc_obc",
       "name": "Doom (OBC)",
-      "name_gu": "Doom (OBC)",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Dooms (excluding Scheduled Castes)"
@@ -1014,8 +794,6 @@
     {
       "id": "shupri_wattal_obc",
       "name": "Shupri Wattal",
-      "name_gu": "Shupri Wattal",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -1026,8 +804,6 @@
     {
       "id": "sansi_obc",
       "name": "Sansi",
-      "name_gu": "Sansi",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Sansis"
@@ -1040,8 +816,6 @@
     {
       "id": "sikligar_obc",
       "name": "Sikligar",
-      "name_gu": "Sikligar",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Sikligars"
@@ -1054,8 +828,6 @@
     {
       "id": "jheewar_obc",
       "name": "Jheewar",
-      "name_gu": "Jheewar",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Jheewars"
@@ -1068,8 +840,6 @@
     {
       "id": "gharati_obc",
       "name": "Gharati",
-      "name_gu": "Gharati",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -1080,8 +850,6 @@
     {
       "id": "teeli_obc",
       "name": "Teeli",
-      "name_gu": "Teeli",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Telwani",
@@ -1097,8 +865,6 @@
     {
       "id": "lohar_obc",
       "name": "Lohar",
-      "name_gu": "Lohar",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Lohars"
@@ -1111,8 +877,6 @@
     {
       "id": "tarkhan_obc",
       "name": "Tarkhan",
-      "name_gu": "Tarkhan",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Najar",
@@ -1127,8 +891,6 @@
     {
       "id": "gilkar_obc",
       "name": "Gilkar",
-      "name_gu": "Gilkar",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Mason"
@@ -1141,8 +903,6 @@
     {
       "id": "labana_obc",
       "name": "Labana",
-      "name_gu": "Labana",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -1153,8 +913,6 @@
     {
       "id": "sheer_gojri_obc",
       "name": "Sheer-Gojri",
-      "name_gu": "Sheer-Gojri",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Gojri",
@@ -1168,8 +926,6 @@
     {
       "id": "yogi_obc",
       "name": "Yogi",
-      "name_gu": "Yogi",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Jogi",
@@ -1183,8 +939,6 @@
     {
       "id": "bouria_obc",
       "name": "Bouria",
-      "name_gu": "Bouria",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Boria",
@@ -1198,8 +952,6 @@
     {
       "id": "waghey_obc",
       "name": "Waghey",
-      "name_gu": "Waghey",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Chopan"
@@ -1212,8 +964,6 @@
     {
       "id": "ghirath_obc",
       "name": "Ghirath",
-      "name_gu": "Ghirath",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Bhati",
@@ -1227,8 +977,6 @@
     {
       "id": "jat_obc",
       "name": "Jat",
-      "name_gu": "Jat",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -1239,8 +987,6 @@
     {
       "id": "saini_obc",
       "name": "Saini",
-      "name_gu": "Saini",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -1251,8 +997,6 @@
     {
       "id": "sochi_obc",
       "name": "Sochi",
-      "name_gu": "Sochi",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [],
       "regions": [
@@ -1263,8 +1007,6 @@
     {
       "id": "christian_biradari_obc",
       "name": "Christian Biradari",
-      "name_gu": "Christian Biradari",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Christian converted from Hindu Valmiki"
@@ -1277,8 +1019,6 @@
     {
       "id": "sunar_obc",
       "name": "Sunar",
-      "name_gu": "Sunar",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Swarankar",
@@ -1292,8 +1032,6 @@
     {
       "id": "perna_obc",
       "name": "Perna",
-      "name_gu": "Perna",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Kouro",
@@ -1307,8 +1045,6 @@
     {
       "id": "bojru_obc",
       "name": "Bojru",
-      "name_gu": "Bojru",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Decount",
@@ -1322,8 +1058,6 @@
     {
       "id": "gorkan_obc",
       "name": "Gorkan",
-      "name_gu": "Gorkan",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Gorkans"
@@ -1336,8 +1070,6 @@
     {
       "id": "gorkha_obc",
       "name": "Gorkha",
-      "name_gu": "Gorkha",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Gorkhas"
@@ -1350,8 +1082,6 @@
     {
       "id": "west_pakistani_refugees_obc",
       "name": "West Pakistani Refugees",
-      "name_gu": "West Pakistani Refugees",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "WP Refugees (excluding Scheduled Castes)"
@@ -1364,8 +1094,6 @@
     {
       "id": "acharya_obc",
       "name": "Acharya",
-      "name_gu": "Acharya",
-      "name_hi": "",
       "category": "OBC",
       "also_known_as": [
         "Acharyas"
@@ -1378,8 +1106,6 @@
     {
       "id": "kashmiri_pandit_general",
       "name": "Kashmiri Pandit",
-      "name_gu": "Kashmiri Pandit",
-      "name_hi": "",
       "category": "General",
       "also_known_as": [
         "Kashmiri Brahmin",
@@ -1392,353 +1118,237 @@
       "subcastes": [
         {
           "id": "kashmiri_pandit_general__koul",
-          "name": "Koul",
-          "name_gu": "Koul",
-          "name_hi": ""
+          "name": "Koul"
         },
         {
           "id": "kashmiri_pandit_general__kaul",
-          "name": "Kaul",
-          "name_gu": "Kaul",
-          "name_hi": ""
+          "name": "Kaul"
         },
         {
           "id": "kashmiri_pandit_general__pandit",
-          "name": "Pandit",
-          "name_gu": "Pandit",
-          "name_hi": ""
+          "name": "Pandit"
         },
         {
           "id": "kashmiri_pandit_general__handoo",
-          "name": "Handoo",
-          "name_gu": "Handoo",
-          "name_hi": ""
+          "name": "Handoo"
         },
         {
           "id": "kashmiri_pandit_general__dhar",
-          "name": "Dhar",
-          "name_gu": "Dhar",
-          "name_hi": ""
+          "name": "Dhar"
         },
         {
           "id": "kashmiri_pandit_general__sapru",
-          "name": "Sapru",
-          "name_gu": "Sapru",
-          "name_hi": ""
+          "name": "Sapru"
         },
         {
           "id": "kashmiri_pandit_general__bhan",
-          "name": "Bhan",
-          "name_gu": "Bhan",
-          "name_hi": ""
+          "name": "Bhan"
         },
         {
           "id": "kashmiri_pandit_general__raina",
-          "name": "Raina",
-          "name_gu": "Raina",
-          "name_hi": ""
+          "name": "Raina"
         },
         {
           "id": "kashmiri_pandit_general__kak",
-          "name": "Kak",
-          "name_gu": "Kak",
-          "name_hi": ""
+          "name": "Kak"
         },
         {
           "id": "kashmiri_pandit_general__kachru",
-          "name": "Kachru",
-          "name_gu": "Kachru",
-          "name_hi": ""
+          "name": "Kachru"
         },
         {
           "id": "kashmiri_pandit_general__kichlu",
-          "name": "Kichlu",
-          "name_gu": "Kichlu",
-          "name_hi": ""
+          "name": "Kichlu"
         },
         {
           "id": "kashmiri_pandit_general__fotedar",
-          "name": "Fotedar",
-          "name_gu": "Fotedar",
-          "name_hi": ""
+          "name": "Fotedar"
         },
         {
           "id": "kashmiri_pandit_general__haksar",
-          "name": "Haksar",
-          "name_gu": "Haksar",
-          "name_hi": ""
+          "name": "Haksar"
         },
         {
           "id": "kashmiri_pandit_general__parimoo",
-          "name": "Parimoo",
-          "name_gu": "Parimoo",
-          "name_hi": ""
+          "name": "Parimoo"
         },
         {
           "id": "kashmiri_pandit_general__mattoo",
-          "name": "Mattoo",
-          "name_gu": "Mattoo",
-          "name_hi": ""
+          "name": "Mattoo"
         },
         {
           "id": "kashmiri_pandit_general__razdan",
-          "name": "Razdan",
-          "name_gu": "Razdan",
-          "name_hi": ""
+          "name": "Razdan"
         },
         {
           "id": "kashmiri_pandit_general__munshi",
-          "name": "Munshi",
-          "name_gu": "Munshi",
-          "name_hi": ""
+          "name": "Munshi"
         },
         {
           "id": "kashmiri_pandit_general__tikoo",
-          "name": "Tikoo",
-          "name_gu": "Tikoo",
-          "name_hi": ""
+          "name": "Tikoo"
         },
         {
           "id": "kashmiri_pandit_general__zutshi",
-          "name": "Zutshi",
-          "name_gu": "Zutshi",
-          "name_hi": ""
+          "name": "Zutshi"
         },
         {
           "id": "kashmiri_pandit_general__bazaz",
-          "name": "Bazaz",
-          "name_gu": "Bazaz",
-          "name_hi": ""
+          "name": "Bazaz"
         },
         {
           "id": "kashmiri_pandit_general__bakshi",
-          "name": "Bakshi",
-          "name_gu": "Bakshi",
-          "name_hi": ""
+          "name": "Bakshi"
         },
         {
           "id": "kashmiri_pandit_general__wali",
-          "name": "Wali",
-          "name_gu": "Wali",
-          "name_hi": ""
+          "name": "Wali"
         },
         {
           "id": "kashmiri_pandit_general__wanchoo",
-          "name": "Wanchoo",
-          "name_gu": "Wanchoo",
-          "name_hi": ""
+          "name": "Wanchoo"
         },
         {
           "id": "kashmiri_pandit_general__wazir",
-          "name": "Wazir",
-          "name_gu": "Wazir",
-          "name_hi": ""
+          "name": "Wazir"
         },
         {
           "id": "kashmiri_pandit_general__madan",
-          "name": "Madan",
-          "name_gu": "Madan",
-          "name_hi": ""
+          "name": "Madan"
         },
         {
           "id": "kashmiri_pandit_general__thussu",
-          "name": "Thussu",
-          "name_gu": "Thussu",
-          "name_hi": ""
+          "name": "Thussu"
         },
         {
           "id": "kashmiri_pandit_general__tikku",
-          "name": "Tikku",
-          "name_gu": "Tikku",
-          "name_hi": ""
+          "name": "Tikku"
         },
         {
           "id": "kashmiri_pandit_general__mathu",
-          "name": "Mathu",
-          "name_gu": "Mathu",
-          "name_hi": ""
+          "name": "Mathu"
         },
         {
           "id": "kashmiri_pandit_general__wangnu",
-          "name": "Wangnu",
-          "name_gu": "Wangnu",
-          "name_hi": ""
+          "name": "Wangnu"
         },
         {
           "id": "kashmiri_pandit_general__muju",
-          "name": "Muju",
-          "name_gu": "Muju",
-          "name_hi": ""
+          "name": "Muju"
         },
         {
           "id": "kashmiri_pandit_general__hokhu",
-          "name": "Hokhu",
-          "name_gu": "Hokhu",
-          "name_hi": ""
+          "name": "Hokhu"
         },
         {
           "id": "kashmiri_pandit_general__dulu",
-          "name": "Dulu",
-          "name_gu": "Dulu",
-          "name_hi": ""
+          "name": "Dulu"
         },
         {
           "id": "kashmiri_pandit_general__bakaya",
-          "name": "Bakaya",
-          "name_gu": "Bakaya",
-          "name_hi": ""
+          "name": "Bakaya"
         },
         {
           "id": "kashmiri_pandit_general__chalkbast",
-          "name": "Chalkbast",
-          "name_gu": "Chalkbast",
-          "name_hi": ""
+          "name": "Chalkbast"
         },
         {
           "id": "kashmiri_pandit_general__langroo",
-          "name": "Langroo",
-          "name_gu": "Langroo",
-          "name_hi": ""
+          "name": "Langroo"
         },
         {
           "id": "kashmiri_pandit_general__wattal",
-          "name": "Wattal",
-          "name_gu": "Wattal",
-          "name_hi": ""
+          "name": "Wattal"
         },
         {
           "id": "kashmiri_pandit_general__taimini",
-          "name": "Taimini",
-          "name_gu": "Taimini",
-          "name_hi": ""
+          "name": "Taimini"
         },
         {
           "id": "kashmiri_pandit_general__chak",
-          "name": "Chak",
-          "name_gu": "Chak",
-          "name_hi": ""
+          "name": "Chak"
         },
         {
           "id": "kashmiri_pandit_general__zalpuri",
-          "name": "Zalpuri",
-          "name_gu": "Zalpuri",
-          "name_hi": ""
+          "name": "Zalpuri"
         },
         {
           "id": "kashmiri_pandit_general__khar",
-          "name": "Khar",
-          "name_gu": "Khar",
-          "name_hi": ""
+          "name": "Khar"
         },
         {
           "id": "kashmiri_pandit_general__hazari",
-          "name": "Hazari",
-          "name_gu": "Hazari",
-          "name_hi": ""
+          "name": "Hazari"
         },
         {
           "id": "kashmiri_pandit_general__kathju",
-          "name": "Kathju",
-          "name_gu": "Kathju",
-          "name_hi": ""
+          "name": "Kathju"
         },
         {
           "id": "kashmiri_pandit_general__sopori",
-          "name": "Sopori",
-          "name_gu": "Sopori",
-          "name_hi": ""
+          "name": "Sopori"
         },
         {
           "id": "kashmiri_pandit_general__ganjoo",
-          "name": "Ganjoo",
-          "name_gu": "Ganjoo",
-          "name_hi": ""
+          "name": "Ganjoo"
         },
         {
           "id": "kashmiri_pandit_general__gurtu",
-          "name": "Gurtu",
-          "name_gu": "Gurtu",
-          "name_hi": ""
+          "name": "Gurtu"
         },
         {
           "id": "kashmiri_pandit_general__mushran",
-          "name": "Mushran",
-          "name_gu": "Mushran",
-          "name_hi": ""
+          "name": "Mushran"
         },
         {
           "id": "kashmiri_pandit_general__sharga",
-          "name": "Sharga",
-          "name_gu": "Sharga",
-          "name_hi": ""
+          "name": "Sharga"
         },
         {
           "id": "kashmiri_pandit_general__gamkhwar",
-          "name": "Gamkhwar",
-          "name_gu": "Gamkhwar",
-          "name_hi": ""
+          "name": "Gamkhwar"
         },
         {
           "id": "kashmiri_pandit_general__teng",
-          "name": "Teng",
-          "name_gu": "Teng",
-          "name_hi": ""
+          "name": "Teng"
         },
         {
           "id": "kashmiri_pandit_general__nehru",
-          "name": "Nehru",
-          "name_gu": "Nehru",
-          "name_hi": ""
+          "name": "Nehru"
         },
         {
           "id": "kashmiri_pandit_general__shangloo",
-          "name": "Shangloo",
-          "name_gu": "Shangloo",
-          "name_hi": ""
+          "name": "Shangloo"
         },
         {
           "id": "kashmiri_pandit_general__saraf",
-          "name": "Saraf",
-          "name_gu": "Saraf",
-          "name_hi": ""
+          "name": "Saraf"
         },
         {
           "id": "kashmiri_pandit_general__malla",
-          "name": "Malla",
-          "name_gu": "Malla",
-          "name_hi": ""
+          "name": "Malla"
         },
         {
           "id": "kashmiri_pandit_general__nath",
-          "name": "Nath",
-          "name_gu": "Nath",
-          "name_hi": ""
+          "name": "Nath"
         },
         {
           "id": "kashmiri_pandit_general__langoo",
-          "name": "Langoo",
-          "name_gu": "Langoo",
-          "name_hi": ""
+          "name": "Langoo"
         },
         {
           "id": "kashmiri_pandit_general__aga",
-          "name": "Aga",
-          "name_gu": "Aga",
-          "name_hi": ""
+          "name": "Aga"
         },
         {
           "id": "kashmiri_pandit_general__jalali",
-          "name": "Jalali",
-          "name_gu": "Jalali",
-          "name_hi": ""
+          "name": "Jalali"
         }
       ]
     },
     {
       "id": "dogra_brahmin_general",
       "name": "Dogra Brahmin",
-      "name_gu": "Dogra Brahmin",
-      "name_hi": "",
       "category": "General",
       "also_known_as": [
         "Brahmin"
@@ -1749,1037 +1359,693 @@
       "subcastes": [
         {
           "id": "dogra_brahmin_general__badyal",
-          "name": "Badyal",
-          "name_gu": "Badyal",
-          "name_hi": ""
+          "name": "Badyal"
         },
         {
           "id": "dogra_brahmin_general__baru",
-          "name": "Baru",
-          "name_gu": "Baru",
-          "name_hi": ""
+          "name": "Baru"
         },
         {
           "id": "dogra_brahmin_general__bamotra",
-          "name": "Bamotra",
-          "name_gu": "Bamotra",
-          "name_hi": ""
+          "name": "Bamotra"
         },
         {
           "id": "dogra_brahmin_general__basgotra",
-          "name": "Basgotra",
-          "name_gu": "Basgotra",
-          "name_hi": ""
+          "name": "Basgotra"
         },
         {
           "id": "dogra_brahmin_general__basotra",
-          "name": "Basotra",
-          "name_gu": "Basotra",
-          "name_hi": ""
+          "name": "Basotra"
         },
         {
           "id": "dogra_brahmin_general__bellan_loach",
-          "name": "Bellan Loach",
-          "name_gu": "Bellan Loach",
-          "name_hi": ""
+          "name": "Bellan Loach"
         },
         {
           "id": "dogra_brahmin_general__beyal",
-          "name": "Beyal",
-          "name_gu": "Beyal",
-          "name_hi": ""
+          "name": "Beyal"
         },
         {
           "id": "dogra_brahmin_general__bhardwaj",
-          "name": "Bhardwaj",
-          "name_gu": "Bhardwaj",
-          "name_hi": ""
+          "name": "Bhardwaj"
         },
         {
           "id": "dogra_brahmin_general__bral",
-          "name": "Bral",
-          "name_gu": "Bral",
-          "name_hi": ""
+          "name": "Bral"
         },
         {
           "id": "dogra_brahmin_general__chelda",
-          "name": "Chelda",
-          "name_gu": "Chelda",
-          "name_hi": ""
+          "name": "Chelda"
         },
         {
           "id": "dogra_brahmin_general__chibber",
-          "name": "Chibber",
-          "name_gu": "Chibber",
-          "name_hi": ""
+          "name": "Chibber"
         },
         {
           "id": "dogra_brahmin_general__dewan",
-          "name": "Dewan",
-          "name_gu": "Dewan",
-          "name_hi": ""
+          "name": "Dewan"
         },
         {
           "id": "dogra_brahmin_general__dubey",
-          "name": "Dubey",
-          "name_gu": "Dubey",
-          "name_hi": ""
+          "name": "Dubey"
         },
         {
           "id": "dogra_brahmin_general__dutt",
-          "name": "Dutt",
-          "name_gu": "Dutt",
-          "name_hi": ""
+          "name": "Dutt"
         },
         {
           "id": "dogra_brahmin_general__goswami",
-          "name": "Goswami",
-          "name_gu": "Goswami",
-          "name_hi": ""
+          "name": "Goswami"
         },
         {
           "id": "dogra_brahmin_general__jamwal",
-          "name": "Jamwal",
-          "name_gu": "Jamwal",
-          "name_hi": ""
+          "name": "Jamwal"
         },
         {
           "id": "dogra_brahmin_general__khajuria",
-          "name": "Khajuria",
-          "name_gu": "Khajuria",
-          "name_hi": ""
+          "name": "Khajuria"
         },
         {
           "id": "dogra_brahmin_general__lateyal",
-          "name": "Lateyal",
-          "name_gu": "Lateyal",
-          "name_hi": ""
+          "name": "Lateyal"
         },
         {
           "id": "dogra_brahmin_general__makheyal",
-          "name": "Makheyal",
-          "name_gu": "Makheyal",
-          "name_hi": ""
+          "name": "Makheyal"
         },
         {
           "id": "dogra_brahmin_general__nadh",
-          "name": "Nadh",
-          "name_gu": "Nadh",
-          "name_hi": ""
+          "name": "Nadh"
         },
         {
           "id": "dogra_brahmin_general__padgotra",
-          "name": "Padgotra",
-          "name_gu": "Padgotra",
-          "name_hi": ""
+          "name": "Padgotra"
         },
         {
           "id": "dogra_brahmin_general__padha",
-          "name": "Padha",
-          "name_gu": "Padha",
-          "name_hi": ""
+          "name": "Padha"
         },
         {
           "id": "dogra_brahmin_general__padyad",
-          "name": "Padyad",
-          "name_gu": "Padyad",
-          "name_hi": ""
+          "name": "Padyad"
         },
         {
           "id": "dogra_brahmin_general__pangotra",
-          "name": "Pangotra",
-          "name_gu": "Pangotra",
-          "name_hi": ""
+          "name": "Pangotra"
         },
         {
           "id": "dogra_brahmin_general__raina",
-          "name": "Raina",
-          "name_gu": "Raina",
-          "name_hi": ""
+          "name": "Raina"
         },
         {
           "id": "dogra_brahmin_general__targotra",
-          "name": "Targotra",
-          "name_gu": "Targotra",
-          "name_hi": ""
+          "name": "Targotra"
         },
         {
           "id": "dogra_brahmin_general__sadotra",
-          "name": "Sadotra",
-          "name_gu": "Sadotra",
-          "name_hi": ""
+          "name": "Sadotra"
         },
         {
           "id": "dogra_brahmin_general__sanyal",
-          "name": "Sanyal",
-          "name_gu": "Sanyal",
-          "name_hi": ""
+          "name": "Sanyal"
         },
         {
           "id": "dogra_brahmin_general__seth",
-          "name": "Seth",
-          "name_gu": "Seth",
-          "name_hi": ""
+          "name": "Seth"
         },
         {
           "id": "dogra_brahmin_general__uppal",
-          "name": "Uppal",
-          "name_gu": "Uppal",
-          "name_hi": ""
+          "name": "Uppal"
         },
         {
           "id": "dogra_brahmin_general__vaid",
-          "name": "Vaid",
-          "name_gu": "Vaid",
-          "name_hi": ""
+          "name": "Vaid"
         },
         {
           "id": "dogra_brahmin_general__amgotre",
-          "name": "Amgotre",
-          "name_gu": "Amgotre",
-          "name_hi": ""
+          "name": "Amgotre"
         },
         {
           "id": "dogra_brahmin_general__thappe",
-          "name": "Thappe",
-          "name_gu": "Thappe",
-          "name_hi": ""
+          "name": "Thappe"
         },
         {
           "id": "dogra_brahmin_general__sapoliye_padhe",
-          "name": "Sapoliye Padhe",
-          "name_gu": "Sapoliye Padhe",
-          "name_hi": ""
+          "name": "Sapoliye Padhe"
         },
         {
           "id": "dogra_brahmin_general__kesar",
-          "name": "Kesar",
-          "name_gu": "Kesar",
-          "name_hi": ""
+          "name": "Kesar"
         },
         {
           "id": "dogra_brahmin_general__lava",
-          "name": "Lava",
-          "name_gu": "Lava",
-          "name_hi": ""
+          "name": "Lava"
         },
         {
           "id": "dogra_brahmin_general__mohan",
-          "name": "Mohan",
-          "name_gu": "Mohan",
-          "name_hi": ""
+          "name": "Mohan"
         },
         {
           "id": "dogra_brahmin_general__bambhaval",
-          "name": "Bambhaval",
-          "name_gu": "Bambhaval",
-          "name_hi": ""
+          "name": "Bambhaval"
         },
         {
           "id": "dogra_brahmin_general__katotre",
-          "name": "Katotre",
-          "name_gu": "Katotre",
-          "name_hi": ""
+          "name": "Katotre"
         },
         {
           "id": "dogra_brahmin_general__lalotre",
-          "name": "Lalotre",
-          "name_gu": "Lalotre",
-          "name_hi": ""
+          "name": "Lalotre"
         },
         {
           "id": "dogra_brahmin_general__bhangotre",
-          "name": "Bhangotre",
-          "name_gu": "Bhangotre",
-          "name_hi": ""
+          "name": "Bhangotre"
         },
         {
           "id": "dogra_brahmin_general__samnotre",
-          "name": "Samnotre",
-          "name_gu": "Samnotre",
-          "name_hi": ""
+          "name": "Samnotre"
         },
         {
           "id": "dogra_brahmin_general__pandhotre",
-          "name": "Pandhotre",
-          "name_gu": "Pandhotre",
-          "name_hi": ""
+          "name": "Pandhotre"
         },
         {
           "id": "dogra_brahmin_general__vilhanoch",
-          "name": "Vilhanoch",
-          "name_gu": "Vilhanoch",
-          "name_hi": ""
+          "name": "Vilhanoch"
         },
         {
           "id": "dogra_brahmin_general__badu",
-          "name": "Badu",
-          "name_gu": "Badu",
-          "name_hi": ""
+          "name": "Badu"
         },
         {
           "id": "dogra_brahmin_general__kernaye_pandit",
-          "name": "Kernaye Pandit",
-          "name_gu": "Kernaye Pandit",
-          "name_hi": ""
+          "name": "Kernaye Pandit"
         },
         {
           "id": "dogra_brahmin_general__danal_padhe",
-          "name": "Danal Padhe",
-          "name_gu": "Danal Padhe",
-          "name_hi": ""
+          "name": "Danal Padhe"
         },
         {
           "id": "dogra_brahmin_general__mahite",
-          "name": "Mahite",
-          "name_gu": "Mahite",
-          "name_hi": ""
+          "name": "Mahite"
         },
         {
           "id": "dogra_brahmin_general__sudhraliye",
-          "name": "Sudhraliye",
-          "name_gu": "Sudhraliye",
-          "name_hi": ""
+          "name": "Sudhraliye"
         },
         {
           "id": "dogra_brahmin_general__bhatiad",
-          "name": "Bhatiad",
-          "name_gu": "Bhatiad",
-          "name_hi": ""
+          "name": "Bhatiad"
         },
         {
           "id": "dogra_brahmin_general__puroch",
-          "name": "Puroch",
-          "name_gu": "Puroch",
-          "name_hi": ""
+          "name": "Puroch"
         },
         {
           "id": "dogra_brahmin_general__adhotre",
-          "name": "Adhotre",
-          "name_gu": "Adhotre",
-          "name_hi": ""
+          "name": "Adhotre"
         },
         {
           "id": "dogra_brahmin_general__mishra",
-          "name": "Mishra",
-          "name_gu": "Mishra",
-          "name_hi": ""
+          "name": "Mishra"
         },
         {
           "id": "dogra_brahmin_general__parashara",
-          "name": "Parashara",
-          "name_gu": "Parashara",
-          "name_hi": ""
+          "name": "Parashara"
         },
         {
           "id": "dogra_brahmin_general__bavagotre",
-          "name": "Bavagotre",
-          "name_gu": "Bavagotre",
-          "name_hi": ""
+          "name": "Bavagotre"
         },
         {
           "id": "dogra_brahmin_general__mansotre",
-          "name": "Mansotre",
-          "name_gu": "Mansotre",
-          "name_hi": ""
+          "name": "Mansotre"
         },
         {
           "id": "dogra_brahmin_general__sudathiye",
-          "name": "Sudathiye",
-          "name_gu": "Sudathiye",
-          "name_hi": ""
+          "name": "Sudathiye"
         },
         {
           "id": "dogra_brahmin_general__sudan",
-          "name": "Sudan",
-          "name_gu": "Sudan",
-          "name_hi": ""
+          "name": "Sudan"
         },
         {
           "id": "dogra_brahmin_general__sukhe",
-          "name": "Sukhe",
-          "name_gu": "Sukhe",
-          "name_hi": ""
+          "name": "Sukhe"
         },
         {
           "id": "dogra_brahmin_general__bhure",
-          "name": "Bhure",
-          "name_gu": "Bhure",
-          "name_hi": ""
+          "name": "Bhure"
         },
         {
           "id": "dogra_brahmin_general__chandan",
-          "name": "Chandan",
-          "name_gu": "Chandan",
-          "name_hi": ""
+          "name": "Chandan"
         },
         {
           "id": "dogra_brahmin_general__jalotre",
-          "name": "Jalotre",
-          "name_gu": "Jalotre",
-          "name_hi": ""
+          "name": "Jalotre"
         },
         {
           "id": "dogra_brahmin_general__nabhotre",
-          "name": "Nabhotre",
-          "name_gu": "Nabhotre",
-          "name_hi": ""
+          "name": "Nabhotre"
         },
         {
           "id": "dogra_brahmin_general__khadotre",
-          "name": "Khadotre",
-          "name_gu": "Khadotre",
-          "name_hi": ""
+          "name": "Khadotre"
         },
         {
           "id": "dogra_brahmin_general__sagdol",
-          "name": "Sagdol",
-          "name_gu": "Sagdol",
-          "name_hi": ""
+          "name": "Sagdol"
         },
         {
           "id": "dogra_brahmin_general__bhuriye",
-          "name": "Bhuriye",
-          "name_gu": "Bhuriye",
-          "name_hi": ""
+          "name": "Bhuriye"
         },
         {
           "id": "dogra_brahmin_general__baganachhal",
-          "name": "Baganachhal",
-          "name_gu": "Baganachhal",
-          "name_hi": ""
+          "name": "Baganachhal"
         },
         {
           "id": "dogra_brahmin_general__rajuliye",
-          "name": "Rajuliye",
-          "name_gu": "Rajuliye",
-          "name_hi": ""
+          "name": "Rajuliye"
         },
         {
           "id": "dogra_brahmin_general__sangde",
-          "name": "Sangde",
-          "name_gu": "Sangde",
-          "name_hi": ""
+          "name": "Sangde"
         },
         {
           "id": "dogra_brahmin_general__munde",
-          "name": "Munde",
-          "name_gu": "Munde",
-          "name_hi": ""
+          "name": "Munde"
         },
         {
           "id": "dogra_brahmin_general__surnachal",
-          "name": "Surnachal",
-          "name_gu": "Surnachal",
-          "name_hi": ""
+          "name": "Surnachal"
         },
         {
           "id": "dogra_brahmin_general__ladhanjan",
-          "name": "Ladhanjan",
-          "name_gu": "Ladhanjan",
-          "name_hi": ""
+          "name": "Ladhanjan"
         },
         {
           "id": "dogra_brahmin_general__jakhotre",
-          "name": "Jakhotre",
-          "name_gu": "Jakhotre",
-          "name_hi": ""
+          "name": "Jakhotre"
         },
         {
           "id": "dogra_brahmin_general__lakhanpal",
-          "name": "Lakhanpal",
-          "name_gu": "Lakhanpal",
-          "name_hi": ""
+          "name": "Lakhanpal"
         },
         {
           "id": "dogra_brahmin_general__gauda_purohita",
-          "name": "Gauda Purohita",
-          "name_gu": "Gauda Purohita",
-          "name_hi": ""
+          "name": "Gauda Purohita"
         },
         {
           "id": "dogra_brahmin_general__shashgotre",
-          "name": "Shashgotre",
-          "name_gu": "Shashgotre",
-          "name_hi": ""
+          "name": "Shashgotre"
         },
         {
           "id": "dogra_brahmin_general__khanotre",
-          "name": "Khanotre",
-          "name_gu": "Khanotre",
-          "name_hi": ""
+          "name": "Khanotre"
         },
         {
           "id": "dogra_brahmin_general__garoch",
-          "name": "Garoch",
-          "name_gu": "Garoch",
-          "name_hi": ""
+          "name": "Garoch"
         },
         {
           "id": "dogra_brahmin_general__marotre",
-          "name": "Marotre",
-          "name_gu": "Marotre",
-          "name_hi": ""
+          "name": "Marotre"
         },
         {
           "id": "dogra_brahmin_general__upadhe",
-          "name": "Upadhe",
-          "name_gu": "Upadhe",
-          "name_hi": ""
+          "name": "Upadhe"
         },
         {
           "id": "dogra_brahmin_general__khindhaiye_padhe",
-          "name": "Khindhaiye Padhe",
-          "name_gu": "Khindhaiye Padhe",
-          "name_hi": ""
+          "name": "Khindhaiye Padhe"
         },
         {
           "id": "dogra_brahmin_general__kalandari",
-          "name": "Kalandari",
-          "name_gu": "Kalandari",
-          "name_hi": ""
+          "name": "Kalandari"
         },
         {
           "id": "dogra_brahmin_general__jarad",
-          "name": "Jarad",
-          "name_gu": "Jarad",
-          "name_hi": ""
+          "name": "Jarad"
         },
         {
           "id": "dogra_brahmin_general__udihal",
-          "name": "Udihal",
-          "name_gu": "Udihal",
-          "name_hi": ""
+          "name": "Udihal"
         },
         {
           "id": "dogra_brahmin_general__ghode",
-          "name": "Ghode",
-          "name_gu": "Ghode",
-          "name_hi": ""
+          "name": "Ghode"
         },
         {
           "id": "dogra_brahmin_general__basnotre",
-          "name": "Basnotre",
-          "name_gu": "Basnotre",
-          "name_hi": ""
+          "name": "Basnotre"
         },
         {
           "id": "dogra_brahmin_general__barat",
-          "name": "Barat",
-          "name_gu": "Barat",
-          "name_hi": ""
+          "name": "Barat"
         },
         {
           "id": "dogra_brahmin_general__chargat",
-          "name": "Chargat",
-          "name_gu": "Chargat",
-          "name_hi": ""
+          "name": "Chargat"
         },
         {
           "id": "dogra_brahmin_general__lavanthe",
-          "name": "Lavanthe",
-          "name_gu": "Lavanthe",
-          "name_hi": ""
+          "name": "Lavanthe"
         },
         {
           "id": "dogra_brahmin_general__bharangol",
-          "name": "Bharangol",
-          "name_gu": "Bharangol",
-          "name_hi": ""
+          "name": "Bharangol"
         },
         {
           "id": "dogra_brahmin_general__jaranghal",
-          "name": "Jaranghal",
-          "name_gu": "Jaranghal",
-          "name_hi": ""
+          "name": "Jaranghal"
         },
         {
           "id": "dogra_brahmin_general__guhaliye",
-          "name": "Guhaliye",
-          "name_gu": "Guhaliye",
-          "name_hi": ""
+          "name": "Guhaliye"
         },
         {
           "id": "dogra_brahmin_general__dhariancha",
-          "name": "Dhariancha",
-          "name_gu": "Dhariancha",
-          "name_hi": ""
+          "name": "Dhariancha"
         },
         {
           "id": "dogra_brahmin_general__pindhad",
-          "name": "Pindhad",
-          "name_gu": "Pindhad",
-          "name_hi": ""
+          "name": "Pindhad"
         },
         {
           "id": "dogra_brahmin_general__rajuniye",
-          "name": "Rajuniye",
-          "name_gu": "Rajuniye",
-          "name_hi": ""
+          "name": "Rajuniye"
         },
         {
           "id": "dogra_brahmin_general__badakulive",
-          "name": "Badakulive",
-          "name_gu": "Badakulive",
-          "name_hi": ""
+          "name": "Badakulive"
         },
         {
           "id": "dogra_brahmin_general__sirkhandiye",
-          "name": "Sirkhandiye",
-          "name_gu": "Sirkhandiye",
-          "name_hi": ""
+          "name": "Sirkhandiye"
         },
         {
           "id": "dogra_brahmin_general__kirpad",
-          "name": "Kirpad",
-          "name_gu": "Kirpad",
-          "name_hi": ""
+          "name": "Kirpad"
         },
         {
           "id": "dogra_brahmin_general__balli",
-          "name": "Balli",
-          "name_gu": "Balli",
-          "name_hi": ""
+          "name": "Balli"
         },
         {
           "id": "dogra_brahmin_general__salurn",
-          "name": "Salurn",
-          "name_gu": "Salurn",
-          "name_hi": ""
+          "name": "Salurn"
         },
         {
           "id": "dogra_brahmin_general__ratanpal",
-          "name": "Ratanpal",
-          "name_gu": "Ratanpal",
-          "name_hi": ""
+          "name": "Ratanpal"
         },
         {
           "id": "dogra_brahmin_general__banotre",
-          "name": "Banotre",
-          "name_gu": "Banotre",
-          "name_hi": ""
+          "name": "Banotre"
         },
         {
           "id": "dogra_brahmin_general__yantradhari",
-          "name": "Yantradhari",
-          "name_gu": "Yantradhari",
-          "name_hi": ""
+          "name": "Yantradhari"
         },
         {
           "id": "dogra_brahmin_general__dadorich",
-          "name": "Dadorich",
-          "name_gu": "Dadorich",
-          "name_hi": ""
+          "name": "Dadorich"
         },
         {
           "id": "dogra_brahmin_general__bhaloch",
-          "name": "Bhaloch",
-          "name_gu": "Bhaloch",
-          "name_hi": ""
+          "name": "Bhaloch"
         },
         {
           "id": "dogra_brahmin_general__chhachhiale",
-          "name": "Chhachhiale",
-          "name_gu": "Chhachhiale",
-          "name_hi": ""
+          "name": "Chhachhiale"
         },
         {
           "id": "dogra_brahmin_general__jhangotre",
-          "name": "Jhangotre",
-          "name_gu": "Jhangotre",
-          "name_hi": ""
+          "name": "Jhangotre"
         },
         {
           "id": "dogra_brahmin_general__magdol",
-          "name": "Magdol",
-          "name_gu": "Magdol",
-          "name_hi": ""
+          "name": "Magdol"
         },
         {
           "id": "dogra_brahmin_general__phaunphan",
-          "name": "Phaunphan",
-          "name_gu": "Phaunphan",
-          "name_hi": ""
+          "name": "Phaunphan"
         },
         {
           "id": "dogra_brahmin_general__saroch",
-          "name": "Saroch",
-          "name_gu": "Saroch",
-          "name_hi": ""
+          "name": "Saroch"
         },
         {
           "id": "dogra_brahmin_general__gudde",
-          "name": "Gudde",
-          "name_gu": "Gudde",
-          "name_hi": ""
+          "name": "Gudde"
         },
         {
           "id": "dogra_brahmin_general__kirle",
-          "name": "Kirle",
-          "name_gu": "Kirle",
-          "name_hi": ""
+          "name": "Kirle"
         },
         {
           "id": "dogra_brahmin_general__thammotre",
-          "name": "Thammotre",
-          "name_gu": "Thammotre",
-          "name_hi": ""
+          "name": "Thammotre"
         },
         {
           "id": "dogra_brahmin_general__thanmath",
-          "name": "Thanmath",
-          "name_gu": "Thanmath",
-          "name_hi": ""
+          "name": "Thanmath"
         },
         {
           "id": "dogra_brahmin_general__bramiye",
-          "name": "Bramiye",
-          "name_gu": "Bramiye",
-          "name_hi": ""
+          "name": "Bramiye"
         },
         {
           "id": "dogra_brahmin_general__kundan",
-          "name": "Kundan",
-          "name_gu": "Kundan",
-          "name_hi": ""
+          "name": "Kundan"
         },
         {
           "id": "dogra_brahmin_general__gokuliye_gosain",
-          "name": "Gokuliye Gosain",
-          "name_gu": "Gokuliye Gosain",
-          "name_hi": ""
+          "name": "Gokuliye Gosain"
         },
         {
           "id": "dogra_brahmin_general__chakotre",
-          "name": "Chakotre",
-          "name_gu": "Chakotre",
-          "name_hi": ""
+          "name": "Chakotre"
         },
         {
           "id": "dogra_brahmin_general__rod",
-          "name": "Rod",
-          "name_gu": "Rod",
-          "name_hi": ""
+          "name": "Rod"
         },
         {
           "id": "dogra_brahmin_general__bargotre",
-          "name": "Bargotre",
-          "name_gu": "Bargotre",
-          "name_hi": ""
+          "name": "Bargotre"
         },
         {
           "id": "dogra_brahmin_general__kavde",
-          "name": "Kavde",
-          "name_gu": "Kavde",
-          "name_hi": ""
+          "name": "Kavde"
         },
         {
           "id": "dogra_brahmin_general__magdiyaliye",
-          "name": "Magdiyaliye",
-          "name_gu": "Magdiyaliye",
-          "name_hi": ""
+          "name": "Magdiyaliye"
         },
         {
           "id": "dogra_brahmin_general__mathar",
-          "name": "Mathar",
-          "name_gu": "Mathar",
-          "name_hi": ""
+          "name": "Mathar"
         },
         {
           "id": "dogra_brahmin_general__mahijiye",
-          "name": "Mahijiye",
-          "name_gu": "Mahijiye",
-          "name_hi": ""
+          "name": "Mahijiye"
         },
         {
           "id": "dogra_brahmin_general__thakure_purohita",
-          "name": "Thakure Purohita",
-          "name_gu": "Thakure Purohita",
-          "name_hi": ""
+          "name": "Thakure Purohita"
         },
         {
           "id": "dogra_brahmin_general__galhal",
-          "name": "Galhal",
-          "name_gu": "Galhal",
-          "name_hi": ""
+          "name": "Galhal"
         },
         {
           "id": "dogra_brahmin_general__cham",
-          "name": "Cham",
-          "name_gu": "Cham",
-          "name_hi": ""
+          "name": "Cham"
         },
         {
           "id": "dogra_brahmin_general__labhotre",
-          "name": "Labhotre",
-          "name_gu": "Labhotre",
-          "name_hi": ""
+          "name": "Labhotre"
         },
         {
           "id": "dogra_brahmin_general__redathiye",
-          "name": "Redathiye",
-          "name_gu": "Redathiye",
-          "name_hi": ""
+          "name": "Redathiye"
         },
         {
           "id": "dogra_brahmin_general__patal",
-          "name": "Patal",
-          "name_gu": "Patal",
-          "name_hi": ""
+          "name": "Patal"
         },
         {
           "id": "dogra_brahmin_general__kamaniye",
-          "name": "Kamaniye",
-          "name_gu": "Kamaniye",
-          "name_hi": ""
+          "name": "Kamaniye"
         },
         {
           "id": "dogra_brahmin_general__gandhargal",
-          "name": "Gandhargal",
-          "name_gu": "Gandhargal",
-          "name_hi": ""
+          "name": "Gandhargal"
         },
         {
           "id": "dogra_brahmin_general__prithvipal",
-          "name": "Prithvipal",
-          "name_gu": "Prithvipal",
-          "name_hi": ""
+          "name": "Prithvipal"
         },
         {
           "id": "dogra_brahmin_general__madhotre",
-          "name": "Madhotre",
-          "name_gu": "Madhotre",
-          "name_hi": ""
+          "name": "Madhotre"
         },
         {
           "id": "dogra_brahmin_general__kambo",
-          "name": "Kambo",
-          "name_gu": "Kambo",
-          "name_hi": ""
+          "name": "Kambo"
         },
         {
           "id": "dogra_brahmin_general__sarmayi",
-          "name": "Sarmayi",
-          "name_gu": "Sarmayi",
-          "name_hi": ""
+          "name": "Sarmayi"
         },
         {
           "id": "dogra_brahmin_general__bachhal",
-          "name": "Bachhal",
-          "name_gu": "Bachhal",
-          "name_hi": ""
+          "name": "Bachhal"
         },
         {
           "id": "dogra_brahmin_general__makhotre",
-          "name": "Makhotre",
-          "name_gu": "Makhotre",
-          "name_hi": ""
+          "name": "Makhotre"
         },
         {
           "id": "dogra_brahmin_general__jad",
-          "name": "Jad",
-          "name_gu": "Jad",
-          "name_hi": ""
+          "name": "Jad"
         },
         {
           "id": "dogra_brahmin_general__batialiye",
-          "name": "Batialiye",
-          "name_gu": "Batialiye",
-          "name_hi": ""
+          "name": "Batialiye"
         },
         {
           "id": "dogra_brahmin_general__kudidab",
-          "name": "Kudidab",
-          "name_gu": "Kudidab",
-          "name_hi": ""
+          "name": "Kudidab"
         },
         {
           "id": "dogra_brahmin_general__jambe",
-          "name": "Jambe",
-          "name_gu": "Jambe",
-          "name_hi": ""
+          "name": "Jambe"
         },
         {
           "id": "dogra_brahmin_general__karanathiye",
-          "name": "Karanathiye",
-          "name_gu": "Karanathiye",
-          "name_hi": ""
+          "name": "Karanathiye"
         },
         {
           "id": "dogra_brahmin_general__suthade",
-          "name": "Suthade",
-          "name_gu": "Suthade",
-          "name_hi": ""
+          "name": "Suthade"
         },
         {
           "id": "dogra_brahmin_general__sigad",
-          "name": "Sigad",
-          "name_gu": "Sigad",
-          "name_hi": ""
+          "name": "Sigad"
         },
         {
           "id": "dogra_brahmin_general__garadiye",
-          "name": "Garadiye",
-          "name_gu": "Garadiye",
-          "name_hi": ""
+          "name": "Garadiye"
         },
         {
           "id": "dogra_brahmin_general__machhar",
-          "name": "Machhar",
-          "name_gu": "Machhar",
-          "name_hi": ""
+          "name": "Machhar"
         },
         {
           "id": "dogra_brahmin_general__baghotre",
-          "name": "Baghotre",
-          "name_gu": "Baghotre",
-          "name_hi": ""
+          "name": "Baghotre"
         },
         {
           "id": "dogra_brahmin_general__sainhasan",
-          "name": "Sainhasan",
-          "name_gu": "Sainhasan",
-          "name_hi": ""
+          "name": "Sainhasan"
         },
         {
           "id": "dogra_brahmin_general__utriyal",
-          "name": "Utriyal",
-          "name_gu": "Utriyal",
-          "name_hi": ""
+          "name": "Utriyal"
         },
         {
           "id": "dogra_brahmin_general__suhandiye",
-          "name": "Suhandiye",
-          "name_gu": "Suhandiye",
-          "name_hi": ""
+          "name": "Suhandiye"
         },
         {
           "id": "dogra_brahmin_general__jhindhad",
-          "name": "Jhindhad",
-          "name_gu": "Jhindhad",
-          "name_hi": ""
+          "name": "Jhindhad"
         },
         {
           "id": "dogra_brahmin_general__battal",
-          "name": "Battal",
-          "name_gu": "Battal",
-          "name_hi": ""
+          "name": "Battal"
         },
         {
           "id": "dogra_brahmin_general__bhainkhare",
-          "name": "Bhainkhare",
-          "name_gu": "Bhainkhare",
-          "name_hi": ""
+          "name": "Bhainkhare"
         },
         {
           "id": "dogra_brahmin_general__bisgotre",
-          "name": "Bisgotre",
-          "name_gu": "Bisgotre",
-          "name_hi": ""
+          "name": "Bisgotre"
         },
         {
           "id": "dogra_brahmin_general__jhalu",
-          "name": "Jhalu",
-          "name_gu": "Jhalu",
-          "name_hi": ""
+          "name": "Jhalu"
         },
         {
           "id": "dogra_brahmin_general__dabb",
-          "name": "Dabb",
-          "name_gu": "Dabb",
-          "name_hi": ""
+          "name": "Dabb"
         },
         {
           "id": "dogra_brahmin_general__bhuta",
-          "name": "Bhuta",
-          "name_gu": "Bhuta",
-          "name_hi": ""
+          "name": "Bhuta"
         },
         {
           "id": "dogra_brahmin_general__kathialu",
-          "name": "Kathialu",
-          "name_gu": "Kathialu",
-          "name_hi": ""
+          "name": "Kathialu"
         },
         {
           "id": "dogra_brahmin_general__paladhu",
-          "name": "Paladhu",
-          "name_gu": "Paladhu",
-          "name_hi": ""
+          "name": "Paladhu"
         },
         {
           "id": "dogra_brahmin_general__pange",
-          "name": "Pange",
-          "name_gu": "Pange",
-          "name_hi": ""
+          "name": "Pange"
         },
         {
           "id": "dogra_brahmin_general__solhe",
-          "name": "Solhe",
-          "name_gu": "Solhe",
-          "name_hi": ""
+          "name": "Solhe"
         },
         {
           "id": "dogra_brahmin_general__suguniye",
-          "name": "Suguniye",
-          "name_gu": "Suguniye",
-          "name_hi": ""
+          "name": "Suguniye"
         },
         {
           "id": "dogra_brahmin_general__sanhoch",
-          "name": "Sanhoch",
-          "name_gu": "Sanhoch",
-          "name_hi": ""
+          "name": "Sanhoch"
         },
         {
           "id": "dogra_brahmin_general__duhal",
-          "name": "Duhal",
-          "name_gu": "Duhal",
-          "name_hi": ""
+          "name": "Duhal"
         },
         {
           "id": "dogra_brahmin_general__bando",
-          "name": "Bando",
-          "name_gu": "Bando",
-          "name_hi": ""
+          "name": "Bando"
         },
         {
           "id": "dogra_brahmin_general__kanungo",
-          "name": "Kanungo",
-          "name_gu": "Kanungo",
-          "name_hi": ""
+          "name": "Kanungo"
         },
         {
           "id": "dogra_brahmin_general__jhavdu",
-          "name": "Jhavdu",
-          "name_gu": "Jhavdu",
-          "name_hi": ""
+          "name": "Jhavdu"
         },
         {
           "id": "dogra_brahmin_general__jhaphacu",
-          "name": "Jhaphacu",
-          "name_gu": "Jhaphacu",
-          "name_hi": ""
+          "name": "Jhaphacu"
         },
         {
           "id": "dogra_brahmin_general__kaliye",
-          "name": "Kaliye",
-          "name_gu": "Kaliye",
-          "name_hi": ""
+          "name": "Kaliye"
         },
         {
           "id": "dogra_brahmin_general__khaphankho",
-          "name": "Khaphankho",
-          "name_gu": "Khaphankho",
-          "name_hi": ""
+          "name": "Khaphankho"
         }
       ]
     },
     {
       "id": "rajput_general",
       "name": "Rajput",
-      "name_gu": "Rajput",
-      "name_hi": "",
       "category": "General",
       "also_known_as": [
         "Dogra Rajput"
@@ -2790,413 +2056,277 @@
       "subcastes": [
         {
           "id": "rajput_general__jamwal",
-          "name": "Jamwal",
-          "name_gu": "Jamwal",
-          "name_hi": ""
+          "name": "Jamwal"
         },
         {
           "id": "rajput_general__manhas",
-          "name": "Manhas",
-          "name_gu": "Manhas",
-          "name_hi": ""
+          "name": "Manhas"
         },
         {
           "id": "rajput_general__jasrotia",
-          "name": "Jasrotia",
-          "name_gu": "Jasrotia",
-          "name_hi": ""
+          "name": "Jasrotia"
         },
         {
           "id": "rajput_general__mankotia",
-          "name": "Mankotia",
-          "name_gu": "Mankotia",
-          "name_hi": ""
+          "name": "Mankotia"
         },
         {
           "id": "rajput_general__sambyal",
-          "name": "Sambyal",
-          "name_gu": "Sambyal",
-          "name_hi": ""
+          "name": "Sambyal"
         },
         {
           "id": "rajput_general__lakhanpuria",
-          "name": "Lakhanpuria",
-          "name_gu": "Lakhanpuria",
-          "name_hi": ""
+          "name": "Lakhanpuria"
         },
         {
           "id": "rajput_general__tirikotia",
-          "name": "Tirikotia",
-          "name_gu": "Tirikotia",
-          "name_hi": ""
+          "name": "Tirikotia"
         },
         {
           "id": "rajput_general__akhnuria",
-          "name": "Akhnuria",
-          "name_gu": "Akhnuria",
-          "name_hi": ""
+          "name": "Akhnuria"
         },
         {
           "id": "rajput_general__riasial",
-          "name": "Riasial",
-          "name_gu": "Riasial",
-          "name_hi": ""
+          "name": "Riasial"
         },
         {
           "id": "rajput_general__dalpatia",
-          "name": "Dalpatia",
-          "name_gu": "Dalpatia",
-          "name_hi": ""
+          "name": "Dalpatia"
         },
         {
           "id": "rajput_general__bhauwal",
-          "name": "Bhauwal",
-          "name_gu": "Bhauwal",
-          "name_hi": ""
+          "name": "Bhauwal"
         },
         {
           "id": "rajput_general__bhatial",
-          "name": "Bhatial",
-          "name_gu": "Bhatial",
-          "name_hi": ""
+          "name": "Bhatial"
         },
         {
           "id": "rajput_general__hantal",
-          "name": "Hantal",
-          "name_gu": "Hantal",
-          "name_hi": ""
+          "name": "Hantal"
         },
         {
           "id": "rajput_general__bandral",
-          "name": "Bandral",
-          "name_gu": "Bandral",
-          "name_hi": ""
+          "name": "Bandral"
         },
         {
           "id": "rajput_general__balauria",
-          "name": "Balauria",
-          "name_gu": "Balauria",
-          "name_hi": ""
+          "name": "Balauria"
         },
         {
           "id": "rajput_general__bhadrawahia",
-          "name": "Bhadrawahia",
-          "name_gu": "Bhadrawahia",
-          "name_hi": ""
+          "name": "Bhadrawahia"
         },
         {
           "id": "rajput_general__chambial",
-          "name": "Chambial",
-          "name_gu": "Chambial",
-          "name_hi": ""
+          "name": "Chambial"
         },
         {
           "id": "rajput_general__andotra",
-          "name": "Andotra",
-          "name_gu": "Andotra",
-          "name_hi": ""
+          "name": "Andotra"
         },
         {
           "id": "rajput_general__charak",
-          "name": "Charak",
-          "name_gu": "Charak",
-          "name_hi": ""
+          "name": "Charak"
         },
         {
           "id": "rajput_general__salaria",
-          "name": "Salaria",
-          "name_gu": "Salaria",
-          "name_hi": ""
+          "name": "Salaria"
         },
         {
           "id": "rajput_general__lalotra",
-          "name": "Lalotra",
-          "name_gu": "Lalotra",
-          "name_hi": ""
+          "name": "Lalotra"
         },
         {
           "id": "rajput_general__rakwal",
-          "name": "Rakwal",
-          "name_gu": "Rakwal",
-          "name_hi": ""
+          "name": "Rakwal"
         },
         {
           "id": "rajput_general__sulehria",
-          "name": "Sulehria",
-          "name_gu": "Sulehria",
-          "name_hi": ""
+          "name": "Sulehria"
         },
         {
           "id": "rajput_general__langeh",
-          "name": "Langeh",
-          "name_gu": "Langeh",
-          "name_hi": ""
+          "name": "Langeh"
         },
         {
           "id": "rajput_general__bhalwal",
-          "name": "Bhalwal",
-          "name_gu": "Bhalwal",
-          "name_hi": ""
+          "name": "Bhalwal"
         },
         {
           "id": "rajput_general__baghal",
-          "name": "Baghal",
-          "name_gu": "Baghal",
-          "name_hi": ""
+          "name": "Baghal"
         },
         {
           "id": "rajput_general__parihar",
-          "name": "Parihar",
-          "name_gu": "Parihar",
-          "name_hi": ""
+          "name": "Parihar"
         },
         {
           "id": "rajput_general__rathore",
-          "name": "Rathore",
-          "name_gu": "Rathore",
-          "name_hi": ""
+          "name": "Rathore"
         },
         {
           "id": "rajput_general__jaj",
-          "name": "Jaj",
-          "name_gu": "Jaj",
-          "name_hi": ""
+          "name": "Jaj"
         },
         {
           "id": "rajput_general__rana",
-          "name": "Rana",
-          "name_gu": "Rana",
-          "name_hi": ""
+          "name": "Rana"
         },
         {
           "id": "rajput__balhotra",
-          "name": "Balhotra",
-          "name_gu": "Balhotra",
-          "name_hi": ""
+          "name": "Balhotra"
         },
         {
           "id": "rajput__padha",
-          "name": "Padha",
-          "name_gu": "Padha",
-          "name_hi": ""
+          "name": "Padha"
         },
         {
           "id": "rajput__bhadwal",
-          "name": "Bhadwal",
-          "name_gu": "Bhadwal",
-          "name_hi": ""
+          "name": "Bhadwal"
         },
         {
           "id": "rajput__bilauria",
-          "name": "Bilauria",
-          "name_gu": "Bilauria",
-          "name_hi": ""
+          "name": "Bilauria"
         },
         {
           "id": "rajput__bhotial",
-          "name": "Bhotial",
-          "name_gu": "Bhotial",
-          "name_hi": ""
+          "name": "Bhotial"
         },
         {
           "id": "rajput__bhadarwah",
-          "name": "Bhadarwah",
-          "name_gu": "Bhadarwah",
-          "name_hi": ""
+          "name": "Bhadarwah"
         },
         {
           "id": "rajput__kishtwaria",
-          "name": "Kishtwaria",
-          "name_gu": "Kishtwaria",
-          "name_hi": ""
+          "name": "Kishtwaria"
         },
         {
           "id": "rajput__katoch",
-          "name": "Katoch",
-          "name_gu": "Katoch",
-          "name_hi": ""
+          "name": "Katoch"
         },
         {
           "id": "rajput__goleria",
-          "name": "Goleria",
-          "name_gu": "Goleria",
-          "name_hi": ""
+          "name": "Goleria"
         },
         {
           "id": "rajput__sabbai",
-          "name": "Sabbai",
-          "name_gu": "Sabbai",
-          "name_hi": ""
+          "name": "Sabbai"
         },
         {
           "id": "rajput__kahlotra",
-          "name": "Kahlotra",
-          "name_gu": "Kahlotra",
-          "name_hi": ""
+          "name": "Kahlotra"
         },
         {
           "id": "rajput__jaswal",
-          "name": "Jaswal",
-          "name_gu": "Jaswal",
-          "name_hi": ""
+          "name": "Jaswal"
         },
         {
           "id": "rajput__suketia",
-          "name": "Suketia",
-          "name_gu": "Suketia",
-          "name_hi": ""
+          "name": "Suketia"
         },
         {
           "id": "rajput__mandial",
-          "name": "Mandial",
-          "name_gu": "Mandial",
-          "name_hi": ""
+          "name": "Mandial"
         },
         {
           "id": "rajput__kalerie",
-          "name": "Kalerie",
-          "name_gu": "Kalerie",
-          "name_hi": ""
+          "name": "Kalerie"
         },
         {
           "id": "rajput__guleria",
-          "name": "Guleria",
-          "name_gu": "Guleria",
-          "name_hi": ""
+          "name": "Guleria"
         },
         {
           "id": "rajput__sarmorie",
-          "name": "Sarmorie",
-          "name_gu": "Sarmorie",
-          "name_hi": ""
+          "name": "Sarmorie"
         },
         {
           "id": "rajput__ambarai",
-          "name": "Ambarai",
-          "name_gu": "Ambarai",
-          "name_hi": ""
+          "name": "Ambarai"
         },
         {
           "id": "rajput__chib",
-          "name": "Chib",
-          "name_gu": "Chib",
-          "name_hi": ""
+          "name": "Chib"
         },
         {
           "id": "rajput__jarral",
-          "name": "Jarral",
-          "name_gu": "Jarral",
-          "name_hi": ""
+          "name": "Jarral"
         },
         {
           "id": "rajput__bhao",
-          "name": "Bhao",
-          "name_gu": "Bhao",
-          "name_hi": ""
+          "name": "Bhao"
         },
         {
           "id": "rajput__chattar",
-          "name": "Chattar",
-          "name_gu": "Chattar",
-          "name_hi": ""
+          "name": "Chattar"
         },
         {
           "id": "rajput__bajial",
-          "name": "Bajial",
-          "name_gu": "Bajial",
-          "name_hi": ""
+          "name": "Bajial"
         },
         {
           "id": "rajput__rachyal",
-          "name": "Rachyal",
-          "name_gu": "Rachyal",
-          "name_hi": ""
+          "name": "Rachyal"
         },
         {
           "id": "rajput__kharakhatr",
-          "name": "Kharakhatr",
-          "name_gu": "Kharakhatr",
-          "name_hi": ""
+          "name": "Kharakhatr"
         },
         {
           "id": "rajput__samsal",
-          "name": "Samsal",
-          "name_gu": "Samsal",
-          "name_hi": ""
+          "name": "Samsal"
         },
         {
           "id": "rajput__jaggi",
-          "name": "Jaggi",
-          "name_gu": "Jaggi",
-          "name_hi": ""
+          "name": "Jaggi"
         },
         {
           "id": "rajput__chargotra",
-          "name": "Chargotra",
-          "name_gu": "Chargotra",
-          "name_hi": ""
+          "name": "Chargotra"
         },
         {
           "id": "rajput__katil",
-          "name": "Katil",
-          "name_gu": "Katil",
-          "name_hi": ""
+          "name": "Katil"
         },
         {
           "id": "rajput__bhulwal",
-          "name": "Bhulwal",
-          "name_gu": "Bhulwal",
-          "name_hi": ""
+          "name": "Bhulwal"
         },
         {
           "id": "rajput__hans",
-          "name": "Hans",
-          "name_gu": "Hans",
-          "name_hi": ""
+          "name": "Hans"
         },
         {
           "id": "rajput__bajju",
-          "name": "Bajju",
-          "name_gu": "Bajju",
-          "name_hi": ""
+          "name": "Bajju"
         },
         {
           "id": "rajput__balwal",
-          "name": "Balwal",
-          "name_gu": "Balwal",
-          "name_hi": ""
+          "name": "Balwal"
         },
         {
           "id": "rajput__sadathia",
-          "name": "Sadathia",
-          "name_gu": "Sadathia",
-          "name_hi": ""
+          "name": "Sadathia"
         },
         {
           "id": "rajput__balotra",
-          "name": "Balotra",
-          "name_gu": "Balotra",
-          "name_hi": ""
+          "name": "Balotra"
         },
         {
           "id": "rajput__rarotra",
-          "name": "Rarotra",
-          "name_gu": "Rarotra",
-          "name_hi": ""
+          "name": "Rarotra"
         },
         {
           "id": "rajput__mian",
-          "name": "Mian",
-          "name_gu": "Mian",
-          "name_hi": ""
+          "name": "Mian"
         }
       ]
     },
     {
       "id": "khatri_general",
       "name": "Khatri",
-      "name_gu": "Khatri",
-      "name_hi": "",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -3207,8 +2337,6 @@
     {
       "id": "mahajan_general",
       "name": "Mahajan",
-      "name_gu": "Mahajan",
-      "name_hi": "",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -3219,8 +2347,6 @@
     {
       "id": "sikh_general",
       "name": "Sikh",
-      "name_gu": "Sikh",
-      "name_hi": "",
       "category": "General",
       "also_known_as": [
         "Sikh Jat"
@@ -3233,8 +2359,6 @@
     {
       "id": "kashmiri_muslim_general",
       "name": "Kashmiri Muslim",
-      "name_gu": "Kashmiri Muslim",
-      "name_hi": "",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -3243,233 +2367,157 @@
       "subcastes": [
         {
           "id": "kashmiri_muslim_general__syed",
-          "name": "Syed",
-          "name_gu": "Syed",
-          "name_hi": ""
+          "name": "Syed"
         },
         {
           "id": "kashmiri_muslim_general__hamdani",
-          "name": "Hamdani",
-          "name_gu": "Hamdani",
-          "name_hi": ""
+          "name": "Hamdani"
         },
         {
           "id": "kashmiri_muslim_general__jeelani",
-          "name": "Jeelani",
-          "name_gu": "Jeelani",
-          "name_hi": ""
+          "name": "Jeelani"
         },
         {
           "id": "kashmiri_muslim_general__geelani",
-          "name": "Geelani",
-          "name_gu": "Geelani",
-          "name_hi": ""
+          "name": "Geelani"
         },
         {
           "id": "kashmiri_muslim_general__andrabi",
-          "name": "Andrabi",
-          "name_gu": "Andrabi",
-          "name_hi": ""
+          "name": "Andrabi"
         },
         {
           "id": "kashmiri_muslim_general__bukhari",
-          "name": "Bukhari",
-          "name_gu": "Bukhari",
-          "name_hi": ""
+          "name": "Bukhari"
         },
         {
           "id": "kashmiri_muslim_general__pirzada",
-          "name": "Pirzada",
-          "name_gu": "Pirzada",
-          "name_hi": ""
+          "name": "Pirzada"
         },
         {
           "id": "kashmiri_muslim_general__sheikh",
-          "name": "Sheikh",
-          "name_gu": "Sheikh",
-          "name_hi": ""
+          "name": "Sheikh"
         },
         {
           "id": "kashmiri_muslim_general__pathan",
-          "name": "Pathan",
-          "name_gu": "Pathan",
-          "name_hi": ""
+          "name": "Pathan"
         },
         {
           "id": "kashmiri_muslim_general__mughal",
-          "name": "Mughal",
-          "name_gu": "Mughal",
-          "name_hi": ""
+          "name": "Mughal"
         },
         {
           "id": "kashmiri_muslim_general__mir",
-          "name": "Mir",
-          "name_gu": "Mir",
-          "name_hi": ""
+          "name": "Mir"
         },
         {
           "id": "kashmiri_muslim_general__malik",
-          "name": "Malik",
-          "name_gu": "Malik",
-          "name_hi": ""
+          "name": "Malik"
         },
         {
           "id": "kashmiri_muslim_general__wani",
-          "name": "Wani",
-          "name_gu": "Wani",
-          "name_hi": ""
+          "name": "Wani"
         },
         {
           "id": "kashmiri_muslim_general__lone",
-          "name": "Lone",
-          "name_gu": "Lone",
-          "name_hi": ""
+          "name": "Lone"
         },
         {
           "id": "kashmiri_muslim_general__dar",
-          "name": "Dar",
-          "name_gu": "Dar",
-          "name_hi": ""
+          "name": "Dar"
         },
         {
           "id": "kashmiri_muslim_general__bhat",
-          "name": "Bhat",
-          "name_gu": "Bhat",
-          "name_hi": ""
+          "name": "Bhat"
         },
         {
           "id": "kashmiri_muslim_general__ganai",
-          "name": "Ganai",
-          "name_gu": "Ganai",
-          "name_hi": ""
+          "name": "Ganai"
         },
         {
           "id": "kashmiri_muslim_general__rather",
-          "name": "Rather",
-          "name_gu": "Rather",
-          "name_hi": ""
+          "name": "Rather"
         },
         {
           "id": "kashmiri_muslim_general__parray",
-          "name": "Parray",
-          "name_gu": "Parray",
-          "name_hi": ""
+          "name": "Parray"
         },
         {
           "id": "kashmiri_muslim_general__tantray",
-          "name": "Tantray",
-          "name_gu": "Tantray",
-          "name_hi": ""
+          "name": "Tantray"
         },
         {
           "id": "kashmiri_muslim_general__magray",
-          "name": "Magray",
-          "name_gu": "Magray",
-          "name_hi": ""
+          "name": "Magray"
         },
         {
           "id": "kashmiri_muslim_general__yatoo",
-          "name": "Yatoo",
-          "name_gu": "Yatoo",
-          "name_hi": ""
+          "name": "Yatoo"
         },
         {
           "id": "kashmiri_muslim_general__mantoo",
-          "name": "Mantoo",
-          "name_gu": "Mantoo",
-          "name_hi": ""
+          "name": "Mantoo"
         },
         {
           "id": "kashmiri_muslim_general__khandey",
-          "name": "Khandey",
-          "name_gu": "Khandey",
-          "name_hi": ""
+          "name": "Khandey"
         },
         {
           "id": "kashmiri_muslim_general__ahangar",
-          "name": "Ahangar",
-          "name_gu": "Ahangar",
-          "name_hi": ""
+          "name": "Ahangar"
         },
         {
           "id": "kashmiri_muslim_general__naqash",
-          "name": "Naqash",
-          "name_gu": "Naqash",
-          "name_hi": ""
+          "name": "Naqash"
         },
         {
           "id": "kashmiri_muslim_general__zargar",
-          "name": "Zargar",
-          "name_gu": "Zargar",
-          "name_hi": ""
+          "name": "Zargar"
         },
         {
           "id": "kashmiri_muslim_general__waza",
-          "name": "Waza",
-          "name_gu": "Waza",
-          "name_hi": ""
+          "name": "Waza"
         },
         {
           "id": "kashmiri_muslim_general__chopan",
-          "name": "Chopan",
-          "name_gu": "Chopan",
-          "name_hi": ""
+          "name": "Chopan"
         },
         {
           "id": "kashmiri_muslim_general__hanji",
-          "name": "Hanji",
-          "name_gu": "Hanji",
-          "name_hi": ""
+          "name": "Hanji"
         },
         {
           "id": "kashmiri_muslim_general__bhand",
-          "name": "Bhand",
-          "name_gu": "Bhand",
-          "name_hi": ""
+          "name": "Bhand"
         },
         {
           "id": "kashmiri_muslim_general__drabu",
-          "name": "Drabu",
-          "name_gu": "Drabu",
-          "name_hi": ""
+          "name": "Drabu"
         },
         {
           "id": "kashmiri_muslim_general__akhoon",
-          "name": "Akhoon",
-          "name_gu": "Akhoon",
-          "name_hi": ""
+          "name": "Akhoon"
         },
         {
           "id": "kashmiri_muslim_general__sofi",
-          "name": "Sofi",
-          "name_gu": "Sofi",
-          "name_hi": ""
+          "name": "Sofi"
         },
         {
           "id": "kashmiri_muslim_general__nengroo",
-          "name": "Nengroo",
-          "name_gu": "Nengroo",
-          "name_hi": ""
+          "name": "Nengroo"
         },
         {
           "id": "kashmiri_muslim_general__dulloo",
-          "name": "Dulloo",
-          "name_gu": "Dulloo",
-          "name_hi": ""
+          "name": "Dulloo"
         },
         {
           "id": "kashmiri_muslim_general__taseer",
-          "name": "Taseer",
-          "name_gu": "Taseer",
-          "name_hi": ""
+          "name": "Taseer"
         }
       ]
     },
     {
       "id": "mohyal_brahmin_general",
       "name": "Mohyal Brahmin",
-      "name_gu": "Mohyal Brahmin",
-      "name_hi": "",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -3478,15 +2526,11 @@
       "subcastes": [
         {
           "id": "mohyal_brahmin__datt",
-          "name": "Datt",
-          "name_gu": "Datt",
-          "name_hi": ""
+          "name": "Datt"
         },
         {
           "id": "mohyal_brahmin__chhibber",
-          "name": "Chhibber",
-          "name_gu": "Chhibber",
-          "name_hi": ""
+          "name": "Chhibber"
         }
       ]
     }
