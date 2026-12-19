@@ -1,0 +1,4902 @@
+{
+  "version": "1.1",
+  "state": "Jharkhand",
+  "last_updated": "2026-12-19",
+  "total_root_castes": 216,
+  "total_entries": 545,
+  "categories": {
+    "SC": "22 Scheduled Castes in Part VIA (Jharkhand) of the Constitution (Scheduled Castes) Order 1950, with the synonyms notified in the 2002 amendment. Bhogta is still listed as SC; a 2022 bill proposed moving it to ST.",
+    "ST": "32 Scheduled Tribes (Part XXII, Jharkhand). Eight are PVTG: Asur, Birhor, Birjia, Korwa, Mal Paharia, Parhaiya, Sauria Paharia, Savar.",
+    "OBC": "Backward classes list used for Jharkhand caste certificates (134 numbered entries, split by the state into BC Annexure-I and Annexure-II) plus a few names that appear only in the state annexures.",
+    "General": "Open category; no official list (supplementary:true)."
+  },
+  "source_notes": {
+    "sc": "Wikipedia list of SC in Jharkhand (22) plus the synonyms from the Order text on legislative.gov.in. No public source lists SC subcastes, so none are added.",
+    "st": "NCST/Census list of 32 STs. Santal 12 clans, Oraon clans, Munda killis and Kharia clans are from published ethnographic and Wikipedia sources; clan lists differ by region and spelling. Ho, Bhumij, Gond, Chero, Kharwar and others have no sourced clan list here.",
+    "obc": "jharnet.com copy of the Jharkhand OBC / BC-I / BC-II lists and the central OBC list for Jharkhand (sanjaykumarnishad.wordpress.com). Composite entries (Bania/Vaishya group, Teli, Kurmi, Koiri) are split into subcastes. Kurmi subgroups are from Indpaedia and biodataji.",
+    "general": "Not official. Brahmin, Kayastha, Rajput, Marwari, Sikh, Jain and Muslim groups are standard regional groupings from general knowledge and were not checked against a Jharkhand list; treat as a starting point.",
+    "needs_native_check": "name_hi is empty everywhere and needs a native Hindi check.",
+    "not_covered": "No source found for subcastes of most SC castes, Ho/Bhumij/Gond/Chero/Kharwar clans, Rajput clans, Brahmin gotras, or the BC-I / BC-II split per entry. Keep a free-text 'Other' field.",
+    "v1_1": "Added: Chero, Mahli, Lohra, Korwa, Bhumij, Kharwar, Asur subgroups and clans (Wikipedia, JPSC tribe notes, 2016 ST bill); Musahar/Dusadh groups; Gour, Kamar/Lohar groups; Bhumihar sections (Crooke via Wikipedia); Bihar Rajput clans; Kanyakubja Brahmin branches. General additions are community groupings, not an official list."
+  },
+  "castes": [
+    {
+      "id": "bantar_sc",
+      "name": "Bantar",
+      "name_gu": "Bantar",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bauri_sc",
+      "name": "Bauri",
+      "name_gu": "Bauri",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhogta_sc",
+      "name": "Bhogta",
+      "name_gu": "Bhogta",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhuiya_sc",
+      "name": "Bhuiya",
+      "name_gu": "Bhuiya",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chamar_sc",
+      "name": "Chamar",
+      "name_gu": "Chamar",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [
+        "Mochi",
+        "Chamar-Rabidas",
+        "Chamar-Ravidas",
+        "Chamar-Rohidas",
+        "Charmarkar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chaupal_sc",
+      "name": "Chaupal",
+      "name_gu": "Chaupal",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dabgar_sc",
+      "name": "Dabgar",
+      "name_gu": "Dabgar",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhobi_sc",
+      "name": "Dhobi",
+      "name_gu": "Dhobi",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [
+        "Rajak"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dom_sc",
+      "name": "Dom",
+      "name_gu": "Dom",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [
+        "Dhangad",
+        "Bansphor",
+        "Dharikar",
+        "Dharkar",
+        "Domra"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dusadh_sc",
+      "name": "Dusadh",
+      "name_gu": "Dusadh",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [
+        "Dhari",
+        "Dharhi",
+        "Paswan"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "dusadh_sc__bahelia",
+          "name": "Bahelia",
+          "name_gu": "Bahelia",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "ghasi_sc",
+      "name": "Ghasi",
+      "name_gu": "Ghasi",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "halalkhor_sc",
+      "name": "Halalkhor",
+      "name_gu": "Halalkhor",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "hari_sc",
+      "name": "Hari",
+      "name_gu": "Hari",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [
+        "Mehtar",
+        "Bhangi"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kanjar_sc",
+      "name": "Kanjar",
+      "name_gu": "Kanjar",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kurariar_sc",
+      "name": "Kurariar",
+      "name_gu": "Kurariar",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "lalbegi_sc",
+      "name": "Lalbegi",
+      "name_gu": "Lalbegi",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "musahar_sc",
+      "name": "Musahar",
+      "name_gu": "Musahar",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "musahar_sc__magahiya",
+          "name": "Magahiya",
+          "name_gu": "Magahiya",
+          "name_hi": ""
+        },
+        {
+          "id": "musahar_sc__tirhutiya",
+          "name": "Tirhutiya",
+          "name_gu": "Tirhutiya",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "nat_sc",
+      "name": "Nat",
+      "name_gu": "Nat",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pan_sc",
+      "name": "Pan",
+      "name_gu": "Pan",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [
+        "Sawasi",
+        "Panr",
+        "Pano"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pasi_sc",
+      "name": "Pasi",
+      "name_gu": "Pasi",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rajwar_sc",
+      "name": "Rajwar",
+      "name_gu": "Rajwar",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "turi_sc",
+      "name": "Turi",
+      "name_gu": "Turi",
+      "name_hi": "",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "asur_st",
+      "name": "Asur",
+      "name_gu": "Asur",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [
+        "Agaria"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "asur_st__bir_asur",
+          "name": "Bir Asur",
+          "name_gu": "Bir Asur",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "baiga_st",
+      "name": "Baiga",
+      "name_gu": "Baiga",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "banjara_st",
+      "name": "Banjara",
+      "name_gu": "Banjara",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bathudi_st",
+      "name": "Bathudi",
+      "name_gu": "Bathudi",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bedia_st",
+      "name": "Bedia",
+      "name_gu": "Bedia",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "binjhia_st",
+      "name": "Binjhia",
+      "name_gu": "Binjhia",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "birhor_st",
+      "name": "Birhor",
+      "name_gu": "Birhor",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "birhor_st__uthlu",
+          "name": "Uthlu",
+          "name_gu": "Uthlu",
+          "name_hi": ""
+        },
+        {
+          "id": "birhor_st__jaghi",
+          "name": "Jaghi",
+          "name_gu": "Jaghi",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "birjia_st",
+      "name": "Birjia",
+      "name_gu": "Birjia",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chero_st",
+      "name": "Chero",
+      "name_gu": "Chero",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "chero_st__barahazari",
+          "name": "Barahazari",
+          "name_gu": "Barahazari",
+          "name_hi": ""
+        },
+        {
+          "id": "chero_st__terahazari",
+          "name": "Terahazari",
+          "name_gu": "Terahazari",
+          "name_hi": ""
+        },
+        {
+          "id": "chero_st__pachchasi",
+          "name": "Pachchasi",
+          "name_gu": "Pachchasi",
+          "name_hi": ""
+        },
+        {
+          "id": "chero_st__mawar",
+          "name": "Mawar",
+          "name_gu": "Mawar",
+          "name_hi": ""
+        },
+        {
+          "id": "chero_st__chotamawar",
+          "name": "Chotamawar",
+          "name_gu": "Chotamawar",
+          "name_hi": ""
+        },
+        {
+          "id": "chero_st__kuanr",
+          "name": "Kuanr",
+          "name_gu": "Kuanr",
+          "name_hi": ""
+        },
+        {
+          "id": "chero_st__mahato",
+          "name": "Mahato",
+          "name_gu": "Mahato",
+          "name_hi": ""
+        },
+        {
+          "id": "chero_st__rajkumar",
+          "name": "Rajkumar",
+          "name_gu": "Rajkumar",
+          "name_hi": ""
+        },
+        {
+          "id": "chero_st__manjhia",
+          "name": "Manjhia",
+          "name_gu": "Manjhia",
+          "name_hi": ""
+        },
+        {
+          "id": "chero_st__samwat",
+          "name": "Samwat",
+          "name_gu": "Samwat",
+          "name_hi": ""
+        },
+        {
+          "id": "chero_st__wamwat",
+          "name": "Wamwat",
+          "name_gu": "Wamwat",
+          "name_hi": ""
+        },
+        {
+          "id": "chero_st__hantiyas",
+          "name": "Hantiyas",
+          "name_gu": "Hantiyas",
+          "name_hi": ""
+        },
+        {
+          "id": "chero_st__rautia",
+          "name": "Rautia",
+          "name_gu": "Rautia",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "chik_baraik_st",
+      "name": "Chik Baraik",
+      "name_gu": "Chik Baraik",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gond_st",
+      "name": "Gond",
+      "name_gu": "Gond",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gorait_st",
+      "name": "Gorait",
+      "name_gu": "Gorait",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "ho_st",
+      "name": "Ho",
+      "name_gu": "Ho",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "ho_st__purty",
+          "name": "Purty",
+          "name_gu": "Purty",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "karmali_st",
+      "name": "Karmali",
+      "name_gu": "Karmali",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kharia_st",
+      "name": "Kharia",
+      "name_gu": "Kharia",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [
+        "Dhelki Kharia",
+        "Dudh Kharia",
+        "Hill Kharia"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "kharia_st__hill_kharia",
+          "name": "Hill Kharia",
+          "name_gu": "Hill Kharia",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__dhelki_kharia",
+          "name": "Dhelki Kharia",
+          "name_gu": "Dhelki Kharia",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__dudh_kharia",
+          "name": "Dudh Kharia",
+          "name_gu": "Dudh Kharia",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__dungdung",
+          "name": "Dungdung",
+          "name_gu": "Dungdung",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__kullu",
+          "name": "Kullu",
+          "name_gu": "Kullu",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__kerketta",
+          "name": "Kerketta",
+          "name_gu": "Kerketta",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__bilung",
+          "name": "Bilung",
+          "name_gu": "Bilung",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__soreng",
+          "name": "Soreng",
+          "name_gu": "Soreng",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__tete",
+          "name": "Tete",
+          "name_gu": "Tete",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__kiro",
+          "name": "Kiro",
+          "name_gu": "Kiro",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__ba",
+          "name": "Ba",
+          "name_gu": "Ba",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__topo",
+          "name": "Topo",
+          "name_gu": "Topo",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__muru",
+          "name": "Muru",
+          "name_gu": "Muru",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__samad",
+          "name": "Samad",
+          "name_gu": "Samad",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__barliha",
+          "name": "Barliha",
+          "name_gu": "Barliha",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__charhad",
+          "name": "Charhad",
+          "name_gu": "Charhad",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__hansda",
+          "name": "Hansda",
+          "name_gu": "Hansda",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__baleya",
+          "name": "Baleya",
+          "name_gu": "Baleya",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__nag",
+          "name": "Nag",
+          "name_gu": "Nag",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__saluk",
+          "name": "Saluk",
+          "name_gu": "Saluk",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__naik",
+          "name": "Naik",
+          "name_gu": "Naik",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__sal",
+          "name": "Sal",
+          "name_gu": "Sal",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__golgo",
+          "name": "Golgo",
+          "name_gu": "Golgo",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__bhunia",
+          "name": "Bhunia",
+          "name_gu": "Bhunia",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__sandi",
+          "name": "Sandi",
+          "name_gu": "Sandi",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__gidi",
+          "name": "Gidi",
+          "name_gu": "Gidi",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__dehuri",
+          "name": "Dehuri",
+          "name_gu": "Dehuri",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__pichria",
+          "name": "Pichria",
+          "name_gu": "Pichria",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__nago",
+          "name": "Nago",
+          "name_gu": "Nago",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__tolong",
+          "name": "Tolong",
+          "name_gu": "Tolong",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__suya",
+          "name": "Suya",
+          "name_gu": "Suya",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__dhar",
+          "name": "Dhar",
+          "name_gu": "Dhar",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__tesa",
+          "name": "Tesa",
+          "name_gu": "Tesa",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__kotal",
+          "name": "Kotal",
+          "name_gu": "Kotal",
+          "name_hi": ""
+        },
+        {
+          "id": "kharia_st__kharmoi",
+          "name": "Kharmoi",
+          "name_gu": "Kharmoi",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "kharwar_st",
+      "name": "Kharwar",
+      "name_gu": "Kharwar",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "kharwar_st__bhogta",
+          "name": "Bhogta",
+          "name_gu": "Bhogta",
+          "name_hi": ""
+        },
+        {
+          "id": "kharwar_st__deshwari",
+          "name": "Deshwari",
+          "name_gu": "Deshwari",
+          "name_hi": ""
+        },
+        {
+          "id": "kharwar_st__ganjhu",
+          "name": "Ganjhu",
+          "name_gu": "Ganjhu",
+          "name_hi": ""
+        },
+        {
+          "id": "kharwar_st__dautalbandi",
+          "name": "Dautalbandi",
+          "name_gu": "Dautalbandi",
+          "name_hi": ""
+        },
+        {
+          "id": "kharwar_st__dwalbandi",
+          "name": "Dwalbandi",
+          "name_gu": "Dwalbandi",
+          "name_hi": ""
+        },
+        {
+          "id": "kharwar_st__patbandi",
+          "name": "Patbandi",
+          "name_gu": "Patbandi",
+          "name_hi": ""
+        },
+        {
+          "id": "kharwar_st__raut",
+          "name": "Raut",
+          "name_gu": "Raut",
+          "name_hi": ""
+        },
+        {
+          "id": "kharwar_st__maajhia",
+          "name": "Maajhia",
+          "name_gu": "Maajhia",
+          "name_hi": ""
+        },
+        {
+          "id": "kharwar_st__khairi",
+          "name": "Khairi",
+          "name_gu": "Khairi",
+          "name_hi": ""
+        },
+        {
+          "id": "kharwar_st__kheri",
+          "name": "Kheri",
+          "name_gu": "Kheri",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "khond_st",
+      "name": "Khond",
+      "name_gu": "Khond",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kisan_st",
+      "name": "Kisan",
+      "name_gu": "Kisan",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [
+        "Nagesia"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kora_st",
+      "name": "Kora",
+      "name_gu": "Kora",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [
+        "Mudi-Kora"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "korwa_st",
+      "name": "Korwa",
+      "name_gu": "Korwa",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "korwa_st__agaria",
+          "name": "Agaria",
+          "name_gu": "Agaria",
+          "name_hi": ""
+        },
+        {
+          "id": "korwa_st__dandh",
+          "name": "Dandh",
+          "name_gu": "Dandh",
+          "name_hi": ""
+        },
+        {
+          "id": "korwa_st__dil",
+          "name": "Dil",
+          "name_gu": "Dil",
+          "name_hi": ""
+        },
+        {
+          "id": "korwa_st__pahadi_korwa",
+          "name": "Pahadi Korwa",
+          "name_gu": "Pahadi Korwa",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "lohra_st",
+      "name": "Lohra",
+      "name_gu": "Lohra",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [
+        "Lohara"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "lohra_st__kanujia_lohra",
+          "name": "Kanujia Lohra",
+          "name_gu": "Kanujia Lohra",
+          "name_hi": ""
+        },
+        {
+          "id": "lohra_st__kol_lohra",
+          "name": "Kol Lohra",
+          "name_gu": "Kol Lohra",
+          "name_hi": ""
+        },
+        {
+          "id": "lohra_st__nagpuria_lohra",
+          "name": "Nagpuria Lohra",
+          "name_gu": "Nagpuria Lohra",
+          "name_hi": ""
+        },
+        {
+          "id": "lohra_st__sad_kamar",
+          "name": "Sad Kamar",
+          "name_gu": "Sad Kamar",
+          "name_hi": ""
+        },
+        {
+          "id": "lohra_st__sath",
+          "name": "Sath",
+          "name_gu": "Sath",
+          "name_hi": ""
+        },
+        {
+          "id": "lohra_st__nag",
+          "name": "Nag",
+          "name_gu": "Nag",
+          "name_hi": ""
+        },
+        {
+          "id": "lohra_st__kachhap",
+          "name": "Kachhap",
+          "name_gu": "Kachhap",
+          "name_hi": ""
+        },
+        {
+          "id": "lohra_st__son",
+          "name": "Son",
+          "name_gu": "Son",
+          "name_hi": ""
+        },
+        {
+          "id": "lohra_st__magahia",
+          "name": "Magahia",
+          "name_gu": "Magahia",
+          "name_hi": ""
+        },
+        {
+          "id": "lohra_st__tutli",
+          "name": "Tutli",
+          "name_gu": "Tutli",
+          "name_hi": ""
+        },
+        {
+          "id": "lohra_st__kachhua",
+          "name": "Kachhua",
+          "name_gu": "Kachhua",
+          "name_hi": ""
+        },
+        {
+          "id": "lohra_st__dhan",
+          "name": "Dhan",
+          "name_gu": "Dhan",
+          "name_hi": ""
+        },
+        {
+          "id": "lohra_st__tirkey",
+          "name": "Tirkey",
+          "name_gu": "Tirkey",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "mahli_st",
+      "name": "Mahli",
+      "name_gu": "Mahli",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "mahli_st__bansphor_mahli",
+          "name": "Bansphor Mahli",
+          "name_gu": "Bansphor Mahli",
+          "name_hi": ""
+        },
+        {
+          "id": "mahli_st__pahar_mahli",
+          "name": "Pahar Mahli",
+          "name_gu": "Pahar Mahli",
+          "name_hi": ""
+        },
+        {
+          "id": "mahli_st__sulunkhi_mahli",
+          "name": "Sulunkhi Mahli",
+          "name_gu": "Sulunkhi Mahli",
+          "name_hi": ""
+        },
+        {
+          "id": "mahli_st__tanti_mahli",
+          "name": "Tanti Mahli",
+          "name_gu": "Tanti Mahli",
+          "name_hi": ""
+        },
+        {
+          "id": "mahli_st__mahli_munda",
+          "name": "Mahli Munda",
+          "name_gu": "Mahli Munda",
+          "name_hi": ""
+        },
+        {
+          "id": "mahli_st__nagpuriya",
+          "name": "Nagpuriya",
+          "name_gu": "Nagpuriya",
+          "name_hi": ""
+        },
+        {
+          "id": "mahli_st__sikroya",
+          "name": "Sikroya",
+          "name_gu": "Sikroya",
+          "name_hi": ""
+        },
+        {
+          "id": "mahli_st__rajmahle",
+          "name": "Rajmahle",
+          "name_gu": "Rajmahle",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "mal_paharia_st",
+      "name": "Mal Paharia",
+      "name_gu": "Mal Paharia",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [
+        "Kumarbhag Paharia"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "munda_st",
+      "name": "Munda",
+      "name_gu": "Munda",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [
+        "Patar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "munda_st__purty",
+          "name": "Purty",
+          "name_gu": "Purty",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__sandi",
+          "name": "Sandi",
+          "name_gu": "Sandi",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__hemrom",
+          "name": "Hemrom",
+          "name_gu": "Hemrom",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__barla",
+          "name": "Barla",
+          "name_gu": "Barla",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__soy",
+          "name": "Soy",
+          "name_gu": "Soy",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__topno",
+          "name": "Topno",
+          "name_gu": "Topno",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__kandir",
+          "name": "Kandir",
+          "name_gu": "Kandir",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__kerketta",
+          "name": "Kerketta",
+          "name_gu": "Kerketta",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__tuti",
+          "name": "Tuti",
+          "name_gu": "Tuti",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__kujur",
+          "name": "Kujur",
+          "name_gu": "Kujur",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__bodra",
+          "name": "Bodra",
+          "name_gu": "Bodra",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__bhengra",
+          "name": "Bhengra",
+          "name_gu": "Bhengra",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__kachua",
+          "name": "Kachua",
+          "name_gu": "Kachua",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__sandigura",
+          "name": "Sandigura",
+          "name_gu": "Sandigura",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__dungdung",
+          "name": "Dungdung",
+          "name_gu": "Dungdung",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__lipi",
+          "name": "Lipi",
+          "name_gu": "Lipi",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__honre",
+          "name": "Honre",
+          "name_gu": "Honre",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__hau",
+          "name": "Hau",
+          "name_gu": "Hau",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__kongari",
+          "name": "Kongari",
+          "name_gu": "Kongari",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__sanga",
+          "name": "Sanga",
+          "name_gu": "Sanga",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__horo",
+          "name": "Horo",
+          "name_gu": "Horo",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__nagesia",
+          "name": "Nagesia",
+          "name_gu": "Nagesia",
+          "name_hi": ""
+        },
+        {
+          "id": "munda_st__baxla",
+          "name": "Baxla",
+          "name_gu": "Baxla",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "oraon_st",
+      "name": "Oraon",
+      "name_gu": "Oraon",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [
+        "Dhangar (Oraon)",
+        "Kurukh"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "oraon_st__kujur",
+          "name": "Kujur",
+          "name_gu": "Kujur",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__tirkey",
+          "name": "Tirkey",
+          "name_gu": "Tirkey",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__ekka",
+          "name": "Ekka",
+          "name_gu": "Ekka",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__minj",
+          "name": "Minj",
+          "name_gu": "Minj",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__lakra",
+          "name": "Lakra",
+          "name_gu": "Lakra",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__toppo",
+          "name": "Toppo",
+          "name_gu": "Toppo",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__kerketta",
+          "name": "Kerketta",
+          "name_gu": "Kerketta",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__kispotta",
+          "name": "Kispotta",
+          "name_gu": "Kispotta",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__khalkho",
+          "name": "Khalkho",
+          "name_gu": "Khalkho",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__xalxo",
+          "name": "Xalxo",
+          "name_gu": "Xalxo",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__xaxa",
+          "name": "Xaxa",
+          "name_gu": "Xaxa",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__xess",
+          "name": "Xess",
+          "name_gu": "Xess",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__tigga",
+          "name": "Tigga",
+          "name_gu": "Tigga",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__barla",
+          "name": "Barla",
+          "name_gu": "Barla",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__bara",
+          "name": "Bara",
+          "name_gu": "Bara",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__beck",
+          "name": "Beck",
+          "name_gu": "Beck",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__linda",
+          "name": "Linda",
+          "name_gu": "Linda",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__bandi",
+          "name": "Bandi",
+          "name_gu": "Bandi",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__runda",
+          "name": "Runda",
+          "name_gu": "Runda",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__gari",
+          "name": "Gari",
+          "name_gu": "Gari",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__aind",
+          "name": "Aind",
+          "name_gu": "Aind",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__bakula",
+          "name": "Bakula",
+          "name_gu": "Bakula",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__barwa",
+          "name": "Barwa",
+          "name_gu": "Barwa",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__chidra",
+          "name": "Chidra",
+          "name_gu": "Chidra",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__dhan",
+          "name": "Dhan",
+          "name_gu": "Dhan",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__edgo",
+          "name": "Edgo",
+          "name_gu": "Edgo",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__gede",
+          "name": "Gede",
+          "name_gu": "Gede",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__halman",
+          "name": "Halman",
+          "name_gu": "Halman",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__khoya",
+          "name": "Khoya",
+          "name_gu": "Khoya",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__kiro",
+          "name": "Kiro",
+          "name_gu": "Kiro",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__kachhap",
+          "name": "Kachhap",
+          "name_gu": "Kachhap",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__kindo",
+          "name": "Kindo",
+          "name_gu": "Kindo",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__nag",
+          "name": "Nag",
+          "name_gu": "Nag",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__panna",
+          "name": "Panna",
+          "name_gu": "Panna",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__tido",
+          "name": "Tido",
+          "name_gu": "Tido",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__kanda",
+          "name": "Kanda",
+          "name_gu": "Kanda",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__kokro",
+          "name": "Kokro",
+          "name_gu": "Kokro",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__bhagat",
+          "name": "Bhagat",
+          "name_gu": "Bhagat",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__dhanwar",
+          "name": "Dhanwar",
+          "name_gu": "Dhanwar",
+          "name_hi": ""
+        },
+        {
+          "id": "oraon_st__baghwar",
+          "name": "Baghwar",
+          "name_gu": "Baghwar",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "parhaiya_st",
+      "name": "Parhaiya",
+      "name_gu": "Parhaiya",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "santal_st",
+      "name": "Santal",
+      "name_gu": "Santal",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [
+        "Santhal"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "santal_st__hansdak",
+          "name": "Hansdak",
+          "name_gu": "Hansdak",
+          "name_hi": ""
+        },
+        {
+          "id": "santal_st__murmu",
+          "name": "Murmu",
+          "name_gu": "Murmu",
+          "name_hi": ""
+        },
+        {
+          "id": "santal_st__kisku",
+          "name": "Kisku",
+          "name_gu": "Kisku",
+          "name_hi": ""
+        },
+        {
+          "id": "santal_st__hembrom",
+          "name": "Hembrom",
+          "name_gu": "Hembrom",
+          "name_hi": ""
+        },
+        {
+          "id": "santal_st__marndi",
+          "name": "Marndi",
+          "name_gu": "Marndi",
+          "name_hi": ""
+        },
+        {
+          "id": "santal_st__soren",
+          "name": "Soren",
+          "name_gu": "Soren",
+          "name_hi": ""
+        },
+        {
+          "id": "santal_st__tudu",
+          "name": "Tudu",
+          "name_gu": "Tudu",
+          "name_hi": ""
+        },
+        {
+          "id": "santal_st__baske",
+          "name": "Baske",
+          "name_gu": "Baske",
+          "name_hi": ""
+        },
+        {
+          "id": "santal_st__besra",
+          "name": "Besra",
+          "name_gu": "Besra",
+          "name_hi": ""
+        },
+        {
+          "id": "santal_st__pauria",
+          "name": "Pauria",
+          "name_gu": "Pauria",
+          "name_hi": ""
+        },
+        {
+          "id": "santal_st__chonre",
+          "name": "Chonre",
+          "name_gu": "Chonre",
+          "name_hi": ""
+        },
+        {
+          "id": "santal_st__bedea",
+          "name": "Bedea",
+          "name_gu": "Bedea",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "sauria_paharia_st",
+      "name": "Sauria Paharia",
+      "name_gu": "Sauria Paharia",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "savar_st",
+      "name": "Savar",
+      "name_gu": "Savar",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhumij_st",
+      "name": "Bhumij",
+      "name_gu": "Bhumij",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "bhumij_st__tamaliya",
+          "name": "Tamaliya",
+          "name_gu": "Tamaliya",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__nagadi",
+          "name": "Nagadi",
+          "name_gu": "Nagadi",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__astha",
+          "name": "Astha",
+          "name_gu": "Astha",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__choto_astha",
+          "name": "Choto Astha",
+          "name_gu": "Choto Astha",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__tamaria",
+          "name": "Tamaria",
+          "name_gu": "Tamaria",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__sikharbhumi",
+          "name": "Sikharbhumi",
+          "name_gu": "Sikharbhumi",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__kaitra",
+          "name": "Kaitra",
+          "name_gu": "Kaitra",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__garur",
+          "name": "Garur",
+          "name_gu": "Garur",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__kasim",
+          "name": "Kasim",
+          "name_gu": "Kasim",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__bhugal",
+          "name": "Bhugal",
+          "name_gu": "Bhugal",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__baundra",
+          "name": "Baundra",
+          "name_gu": "Baundra",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__ban",
+          "name": "Ban",
+          "name_gu": "Ban",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__nag",
+          "name": "Nag",
+          "name_gu": "Nag",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__shona",
+          "name": "Shona",
+          "name_gu": "Shona",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__shar",
+          "name": "Shar",
+          "name_gu": "Shar",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumij_st__tresha",
+          "name": "Tresha",
+          "name_gu": "Tresha",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "kawar_st",
+      "name": "Kawar",
+      "name_gu": "Kawar",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kol_st",
+      "name": "Kol",
+      "name_gu": "Kol",
+      "name_hi": "",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "abdal_obc",
+      "name": "Abdal",
+      "name_gu": "Abdal",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "aghori_obc",
+      "name": "Aghori",
+      "name_gu": "Aghori",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "amaat_obc",
+      "name": "Amaat",
+      "name_gu": "Amaat",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bagdi_obc",
+      "name": "Bagdi",
+      "name_gu": "Bagdi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Bagti",
+        "Bagchi"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bakho_muslim_obc",
+      "name": "Bakho (Muslim)",
+      "name_gu": "Bakho (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "banpar_obc",
+      "name": "Banpar",
+      "name_gu": "Banpar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "barai_obc",
+      "name": "Barai",
+      "name_gu": "Barai",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "barhai_obc",
+      "name": "Barhai",
+      "name_gu": "Barhai",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Vishwakarma"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bari_obc",
+      "name": "Bari",
+      "name_gu": "Bari",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Wari"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "beldar_obc",
+      "name": "Beldar",
+      "name_gu": "Beldar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhar_obc",
+      "name": "Bhar",
+      "name_gu": "Bhar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhaskar_obc",
+      "name": "Bhaskar",
+      "name_gu": "Bhaskar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhat_obc",
+      "name": "Bhat",
+      "name_gu": "Bhat",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Bhatt",
+        "Bhat (Muslim)",
+        "Rajbhat",
+        "Brahmbhat"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhathiara_muslim_obc",
+      "name": "Bhathiara (Muslim)",
+      "name_gu": "Bhathiara (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bind_obc",
+      "name": "Bind",
+      "name_gu": "Bind",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhuihar_obc",
+      "name": "Bhuihar",
+      "name_gu": "Bhuihar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Bhuiyar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chain_obc",
+      "name": "Chain",
+      "name_gu": "Chain",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Chayeen"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chapota_obc",
+      "name": "Chapota",
+      "name_gu": "Chapota",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chandrabanshi_kahar_obc",
+      "name": "Chandrabanshi (Kahar)",
+      "name_gu": "Chandrabanshi (Kahar)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Kahar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chanou_obc",
+      "name": "Chanou",
+      "name_gu": "Chanou",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Chanau"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "christian_converts_from_obc_obc",
+      "name": "Christian converts from OBC",
+      "name_gu": "Christian converts from OBC",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "christian_converts_from_sc_obc",
+      "name": "Christian converts from SC",
+      "name_gu": "Christian converts from SC",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "churihar_muslim_obc",
+      "name": "Churihar (Muslim)",
+      "name_gu": "Churihar (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dafali_muslim_obc",
+      "name": "Dafali (Muslim)",
+      "name_gu": "Dafali (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dangi_obc",
+      "name": "Dangi",
+      "name_gu": "Dangi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "devhar_obc",
+      "name": "Devhar",
+      "name_gu": "Devhar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Dewhar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhamin_obc",
+      "name": "Dhamin",
+      "name_gu": "Dhamin",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhanuk_obc",
+      "name": "Dhanuk",
+      "name_gu": "Dhanuk",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhanwar_obc",
+      "name": "Dhanwar",
+      "name_gu": "Dhanwar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhekaru_obc",
+      "name": "Dhekaru",
+      "name_gu": "Dhekaru",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhimar_obc",
+      "name": "Dhimar",
+      "name_gu": "Dhimar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhobi_muslim_obc",
+      "name": "Dhobi (Muslim)",
+      "name_gu": "Dhobi (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhunia_muslim_obc",
+      "name": "Dhunia (Muslim)",
+      "name_gu": "Dhunia (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Dhuniya"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gaddi_obc",
+      "name": "Gaddi",
+      "name_gu": "Gaddi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gandharb_obc",
+      "name": "Gandharb",
+      "name_gu": "Gandharb",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Gandarbh"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gangai_obc",
+      "name": "Gangai",
+      "name_gu": "Gangai",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Nagesh"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gangota_obc",
+      "name": "Gangota",
+      "name_gu": "Gangota",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Gangoth"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "ghatwar_obc",
+      "name": "Ghatwar",
+      "name_gu": "Ghatwar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "godi_obc",
+      "name": "Godi",
+      "name_gu": "Godi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Chhava"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "goud_obc",
+      "name": "Goud",
+      "name_gu": "Goud",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Gaur",
+        "Magda",
+        "Mahakur",
+        "Gape",
+        "Guwala"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "goud_obc__krishna_goud",
+          "name": "Krishna Goud",
+          "name_gu": "Krishna Goud",
+          "name_hi": ""
+        },
+        {
+          "id": "goud_obc__nanda_goud",
+          "name": "Nanda Goud",
+          "name_gu": "Nanda Goud",
+          "name_hi": ""
+        },
+        {
+          "id": "goud_obc__jharia_goud",
+          "name": "Jharia Goud",
+          "name_gu": "Jharia Goud",
+          "name_hi": ""
+        },
+        {
+          "id": "goud_obc__magadha_goud",
+          "name": "Magadha Goud",
+          "name_gu": "Magadha Goud",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "gulgaliya_obc",
+      "name": "Gulgaliya",
+      "name_gu": "Gulgaliya",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Gulguliya"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "idrisi_obc",
+      "name": "Idrisi",
+      "name_gu": "Idrisi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Darzi (Muslim)"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "jogi_obc",
+      "name": "Jogi",
+      "name_gu": "Jogi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Jugi",
+        "Gosai"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kadar_obc",
+      "name": "Kadar",
+      "name_gu": "Kadar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kaivartta_obc",
+      "name": "Kaivartta",
+      "name_gu": "Kaivartta",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Kaibartta"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kagzi_obc",
+      "name": "Kagzi",
+      "name_gu": "Kagzi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Kagji"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kalandar_obc",
+      "name": "Kalandar",
+      "name_gu": "Kalandar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kamar_obc",
+      "name": "Kamar",
+      "name_gu": "Kamar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Lohar",
+        "Karmakar",
+        "Maraiya",
+        "Visvakarma"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "kamar_obc__kanaujiya",
+          "name": "Kanaujiya",
+          "name_gu": "Kanaujiya",
+          "name_hi": ""
+        },
+        {
+          "id": "kamar_obc__purbia",
+          "name": "Purbia",
+          "name_gu": "Purbia",
+          "name_hi": ""
+        },
+        {
+          "id": "kamar_obc__bahai",
+          "name": "Bahai",
+          "name_gu": "Bahai",
+          "name_hi": ""
+        },
+        {
+          "id": "kamar_obc__moulia",
+          "name": "Moulia",
+          "name_gu": "Moulia",
+          "name_hi": ""
+        },
+        {
+          "id": "kamar_obc__magajia",
+          "name": "Magajia",
+          "name_gu": "Magajia",
+          "name_hi": ""
+        },
+        {
+          "id": "kamar_obc__multani_lohar",
+          "name": "Multani Lohar",
+          "name_gu": "Multani Lohar",
+          "name_hi": ""
+        },
+        {
+          "id": "kamar_obc__deshwal_lohar",
+          "name": "Deshwal Lohar",
+          "name_gu": "Deshwal Lohar",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "kanu_obc",
+      "name": "Kanu",
+      "name_gu": "Kanu",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kapadia_obc",
+      "name": "Kapadia",
+      "name_gu": "Kapadia",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Kapadiya"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kasab_muslim_obc",
+      "name": "Kasab (Muslim)",
+      "name_gu": "Kasab (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Kasai"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kewat_obc",
+      "name": "Kewat",
+      "name_gu": "Kewat",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Keot",
+        "Kewart"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khangar_obc",
+      "name": "Khangar",
+      "name_gu": "Khangar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khatik_obc",
+      "name": "Khatik",
+      "name_gu": "Khatik",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khatwa_obc",
+      "name": "Khatwa",
+      "name_gu": "Khatwa",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khatwe_obc",
+      "name": "Khatwe",
+      "name_gu": "Khatwe",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khelta_obc",
+      "name": "Khelta",
+      "name_gu": "Khelta",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khetauri_obc",
+      "name": "Khetauri",
+      "name_gu": "Khetauri",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Khatauri"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kochh_obc",
+      "name": "Kochh",
+      "name_gu": "Kochh",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "korku_obc",
+      "name": "Korku",
+      "name_gu": "Korku",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Kokar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kosta_obc",
+      "name": "Kosta",
+      "name_gu": "Kosta",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Koshta"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kulahia_obc",
+      "name": "Kulahia",
+      "name_gu": "Kulahia",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kurmi_obc",
+      "name": "Kurmi",
+      "name_gu": "Kurmi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Kurmi (Mahto)",
+        "Kudmi",
+        "Mahto"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "kurmi_obc__kudmi_mahto",
+          "name": "Kudmi Mahto",
+          "name_gu": "Kudmi Mahto",
+          "name_hi": ""
+        },
+        {
+          "id": "kurmi_obc__jaswar",
+          "name": "Jaswar",
+          "name_gu": "Jaswar",
+          "name_hi": ""
+        },
+        {
+          "id": "kurmi_obc__chandel",
+          "name": "Chandel",
+          "name_gu": "Chandel",
+          "name_hi": ""
+        },
+        {
+          "id": "kurmi_obc__chandou",
+          "name": "Chandou",
+          "name_gu": "Chandou",
+          "name_hi": ""
+        },
+        {
+          "id": "kurmi_obc__awadhiya",
+          "name": "Awadhiya",
+          "name_gu": "Awadhiya",
+          "name_hi": ""
+        },
+        {
+          "id": "kurmi_obc__ghamaila",
+          "name": "Ghamaila",
+          "name_gu": "Ghamaila",
+          "name_hi": ""
+        },
+        {
+          "id": "kurmi_obc__patanwar",
+          "name": "Patanwar",
+          "name_gu": "Patanwar",
+          "name_hi": ""
+        },
+        {
+          "id": "kurmi_obc__kochaisa",
+          "name": "Kochaisa",
+          "name_gu": "Kochaisa",
+          "name_hi": ""
+        },
+        {
+          "id": "kurmi_obc__samswar",
+          "name": "Samswar",
+          "name_gu": "Samswar",
+          "name_hi": ""
+        },
+        {
+          "id": "kurmi_obc__gulwar",
+          "name": "Gulwar",
+          "name_gu": "Gulwar",
+          "name_hi": ""
+        },
+        {
+          "id": "kurmi_obc__banwar",
+          "name": "Banwar",
+          "name_gu": "Banwar",
+          "name_hi": ""
+        },
+        {
+          "id": "kurmi_obc__patel",
+          "name": "Patel",
+          "name_gu": "Patel",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "kushwaha_obc",
+      "name": "Kushwaha",
+      "name_gu": "Kushwaha",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Koeri",
+        "Koiri"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "kushwaha_obc__banaphor",
+          "name": "Banaphor",
+          "name_gu": "Banaphor",
+          "name_hi": ""
+        },
+        {
+          "id": "kushwaha_obc__bara_dangin",
+          "name": "Bara Dangin",
+          "name_gu": "Bara Dangin",
+          "name_hi": ""
+        },
+        {
+          "id": "kushwaha_obc__choto_dangin",
+          "name": "Choto Dangin",
+          "name_gu": "Choto Dangin",
+          "name_hi": ""
+        },
+        {
+          "id": "kushwaha_obc__jalowar",
+          "name": "Jalowar",
+          "name_gu": "Jalowar",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "laheri_obc",
+      "name": "Laheri",
+      "name_gu": "Laheri",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Lahari"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "madar_obc",
+      "name": "Madar",
+      "name_gu": "Madar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "madari_muslim_obc",
+      "name": "Madari (Muslim)",
+      "name_gu": "Madari (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mehtar_muslim_obc",
+      "name": "Mehtar (Muslim)",
+      "name_gu": "Mehtar (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Halalkhor",
+        "Lalbegi",
+        "Bhangi"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "majhwar_obc",
+      "name": "Majhwar",
+      "name_gu": "Majhwar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "malar_obc",
+      "name": "Malar",
+      "name_gu": "Malar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Malhor"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mali_obc",
+      "name": "Mali",
+      "name_gu": "Mali",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Malakar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mallah_obc",
+      "name": "Mallah",
+      "name_gu": "Mallah",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Surhiya",
+        "Kewat Murawari"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mangar_obc",
+      "name": "Mangar",
+      "name_gu": "Mangar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Magar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "markande_obc",
+      "name": "Markande",
+      "name_gu": "Markande",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Markandey"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "maulik_obc",
+      "name": "Maulik",
+      "name_gu": "Maulik",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Moulik",
+        "Molik"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mauriari_obc",
+      "name": "Mauriari",
+      "name_gu": "Mauriari",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Mauriaro",
+        "Mauriara",
+        "Moriyari"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "miriasin_muslim_obc",
+      "name": "Miriasin (Muslim)",
+      "name_gu": "Miriasin (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mirshikar_muslim_obc",
+      "name": "Mirshikar (Muslim)",
+      "name_gu": "Mirshikar (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Morshikar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "momin_muslim_obc",
+      "name": "Momin (Muslim)",
+      "name_gu": "Momin (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Julaha",
+        "Ansari",
+        "Shekh"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mukri_muslim_obc",
+      "name": "Mukri (Muslim)",
+      "name_gu": "Mukri (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Mukeri"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nagar_obc",
+      "name": "Nagar",
+      "name_gu": "Nagar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nai_obc",
+      "name": "Nai",
+      "name_gu": "Nai",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Hajam"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "naiya_obc",
+      "name": "Naiya",
+      "name_gu": "Naiya",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nalband_muslim_obc",
+      "name": "Nalband (Muslim)",
+      "name_gu": "Nalband (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "namshudra_obc",
+      "name": "Namshudra",
+      "name_gu": "Namshudra",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nat_muslim_obc",
+      "name": "Nat (Muslim)",
+      "name_gu": "Nat (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Nut"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nonia_obc",
+      "name": "Nonia",
+      "name_gu": "Nonia",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Nunia"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pahira_obc",
+      "name": "Pahira",
+      "name_gu": "Pahira",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pal_obc",
+      "name": "Pal",
+      "name_gu": "Pal",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Bherihar",
+        "Gaderi",
+        "Gaderia",
+        "Gareri"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pamaria_muslim_obc",
+      "name": "Pamaria (Muslim)",
+      "name_gu": "Pamaria (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pandi_obc",
+      "name": "Pandi",
+      "name_gu": "Pandi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pinganiya_obc",
+      "name": "Pinganiya",
+      "name_gu": "Pinganiya",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Pingania"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pradhan_obc",
+      "name": "Pradhan",
+      "name_gu": "Pradhan",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "prajapati_obc",
+      "name": "Prajapati",
+      "name_gu": "Prajapati",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Kumbhar",
+        "Kumhar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rajbanshi_obc",
+      "name": "Rajbanshi",
+      "name_gu": "Rajbanshi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Risiya",
+        "Poliya",
+        "Rajbansi"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rajbhar_obc",
+      "name": "Rajbhar",
+      "name_gu": "Rajbhar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rajdhobi_obc",
+      "name": "Rajdhobi",
+      "name_gu": "Rajdhobi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rangwa_obc",
+      "name": "Rangwa",
+      "name_gu": "Rangwa",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rangrez_muslim_obc",
+      "name": "Rangrez (Muslim)",
+      "name_gu": "Rangrez (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Rangrej"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rauttiya_obc",
+      "name": "Rauttiya",
+      "name_gu": "Rauttiya",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Rautiya"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rayeen_muslim_obc",
+      "name": "Rayeen (Muslim)",
+      "name_gu": "Rayeen (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Kunjra",
+        "Kunjara",
+        "Raeen"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sauta_obc",
+      "name": "Sauta",
+      "name_gu": "Sauta",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Sota",
+        "Souta"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sayee_muslim_obc",
+      "name": "Sayee (Muslim)",
+      "name_gu": "Sayee (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Saien",
+        "Shah",
+        "Fakir",
+        "Madar",
+        "Dewan"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "shekhra_obc",
+      "name": "Shekhra",
+      "name_gu": "Shekhra",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Shekhara"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "shershahbadi_obc",
+      "name": "Shershahbadi",
+      "name_gu": "Shershahbadi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Shershahwadi"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "shivhari_obc",
+      "name": "Shivhari",
+      "name_gu": "Shivhari",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sonar_obc",
+      "name": "Sonar",
+      "name_gu": "Sonar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Sunar",
+        "Suwarnabanik"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sukiyar_obc",
+      "name": "Sukiyar",
+      "name_gu": "Sukiyar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "tamariya_obc",
+      "name": "Tamariya",
+      "name_gu": "Tamariya",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Tamaria"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "tamoli_obc",
+      "name": "Tamoli",
+      "name_gu": "Tamoli",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Tamboli"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "tanti_obc",
+      "name": "Tanti",
+      "name_gu": "Tanti",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Tatwa",
+        "Tati",
+        "Tatin"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "teli_obc",
+      "name": "Teli",
+      "name_gu": "Teli",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "teli_obc__teli_kulu",
+          "name": "Teli Kulu",
+          "name_gu": "Teli Kulu",
+          "name_hi": ""
+        },
+        {
+          "id": "teli_obc__teli_gorai",
+          "name": "Teli Gorai",
+          "name_gu": "Teli Gorai",
+          "name_hi": ""
+        },
+        {
+          "id": "teli_obc__teli_lalu",
+          "name": "Teli Lalu",
+          "name_gu": "Teli Lalu",
+          "name_hi": ""
+        },
+        {
+          "id": "teli_obc__ekadash_teli",
+          "name": "Ekadash Teli",
+          "name_gu": "Ekadash Teli",
+          "name_hi": ""
+        },
+        {
+          "id": "teli_obc__dwadash_teli",
+          "name": "Dwadash Teli",
+          "name_gu": "Dwadash Teli",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "tharu_obc",
+      "name": "Tharu",
+      "name_gu": "Tharu",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "thakurai_muslim_obc",
+      "name": "Thakurai (Muslim)",
+      "name_gu": "Thakurai (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "tikulhar_obc",
+      "name": "Tikulhar",
+      "name_gu": "Tikulhar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "tiyar_obc",
+      "name": "Tiyar",
+      "name_gu": "Tiyar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Tiar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "turha_obc",
+      "name": "Turha",
+      "name_gu": "Turha",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "yadav_obc",
+      "name": "Yadav",
+      "name_gu": "Yadav",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Gwala",
+        "Ahir",
+        "Gope",
+        "Ghasi",
+        "Mehar",
+        "Sadgop",
+        "Mahakul",
+        "Mahkur"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "saikalgar_muslim_obc",
+      "name": "Saikalgar (Muslim)",
+      "name_gu": "Saikalgar (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Sikligar",
+        "Sikalgar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chik_muslim_obc",
+      "name": "Chik (Muslim)",
+      "name_gu": "Chik (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bairagi_obc",
+      "name": "Bairagi",
+      "name_gu": "Bairagi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Baishnav",
+        "Bishtam",
+        "Baishtam"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bania_vaishya_group_obc",
+      "name": "Bania (Vaishya group)",
+      "name_gu": "Bania (Vaishya group)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Sudi",
+        "Halwai",
+        "Roniyar",
+        "Pansari",
+        "Modi",
+        "Kasera",
+        "Kesarwani",
+        "Thathera",
+        "Patwa",
+        "Sinduriya Bania",
+        "Mahuri Vaishya",
+        "Awadh Bania",
+        "Adrakhi",
+        "Agrahari Vaishya"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "bania_vaishya_group_obc__sudi",
+          "name": "Sudi",
+          "name_gu": "Sudi",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__halwai",
+          "name": "Halwai",
+          "name_gu": "Halwai",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__roniyar",
+          "name": "Roniyar",
+          "name_gu": "Roniyar",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__pansari",
+          "name": "Pansari",
+          "name_gu": "Pansari",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__modi",
+          "name": "Modi",
+          "name_gu": "Modi",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__kasera",
+          "name": "Kasera",
+          "name_gu": "Kasera",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__kesarwani",
+          "name": "Kesarwani",
+          "name_gu": "Kesarwani",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__thathera",
+          "name": "Thathera",
+          "name_gu": "Thathera",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__patwa",
+          "name": "Patwa",
+          "name_gu": "Patwa",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__sinduriya_bania",
+          "name": "Sinduriya Bania",
+          "name_gu": "Sinduriya Bania",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__mahuri_vaishya",
+          "name": "Mahuri Vaishya",
+          "name_gu": "Mahuri Vaishya",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__awadh_bania",
+          "name": "Awadh Bania",
+          "name_gu": "Awadh Bania",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__adrakhi",
+          "name": "Adrakhi",
+          "name_gu": "Adrakhi",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__agrahari_vaishya",
+          "name": "Agrahari Vaishya",
+          "name_gu": "Agrahari Vaishya",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__poddar",
+          "name": "Poddar",
+          "name_gu": "Poddar",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__kasodhan",
+          "name": "Kasodhan",
+          "name_gu": "Kasodhan",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__jaiswal",
+          "name": "Jaiswal",
+          "name_gu": "Jaiswal",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__jaishwar",
+          "name": "Jaishwar",
+          "name_gu": "Jaishwar",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__kamlapuri_vaishya",
+          "name": "Kamlapuri Vaishya",
+          "name_gu": "Kamlapuri Vaishya",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__bangi_vaishya",
+          "name": "Bangi Vaishya",
+          "name_gu": "Bangi Vaishya",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__barnwal",
+          "name": "Barnwal",
+          "name_gu": "Barnwal",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__gandhbanik",
+          "name": "Gandhbanik",
+          "name_gu": "Gandhbanik",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__gandhbania",
+          "name": "Gandhbania",
+          "name_gu": "Gandhbania",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__omar_vaishya",
+          "name": "Omar Vaishya",
+          "name_gu": "Omar Vaishya",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__umar_vaishya",
+          "name": "Umar Vaishya",
+          "name_gu": "Umar Vaishya",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__vaish_bania",
+          "name": "Vaish Bania",
+          "name_gu": "Vaish Bania",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__ekadash_bania",
+          "name": "Ekadash Bania",
+          "name_gu": "Ekadash Bania",
+          "name_hi": ""
+        },
+        {
+          "id": "bania_vaishya_group_obc__banwar",
+          "name": "Banwar",
+          "name_gu": "Banwar",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "dhankar_obc",
+      "name": "Dhankar",
+      "name_gu": "Dhankar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kalal_obc",
+      "name": "Kalal",
+      "name_gu": "Kalal",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Eraqui",
+        "Araqu",
+        "Raki"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kalwar_obc",
+      "name": "Kalwar",
+      "name_gu": "Kalwar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "parya_obc",
+      "name": "Parya",
+      "name_gu": "Parya",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kaura_obc",
+      "name": "Kaura",
+      "name_gu": "Kaura",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chhipi_obc",
+      "name": "Chhipi",
+      "name_gu": "Chhipi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Chhipy"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mayra_modak_obc",
+      "name": "Mayra Modak",
+      "name_gu": "Mayra Modak",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Maira Modak"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "late_obc",
+      "name": "Late",
+      "name_gu": "Late",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Lait"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kunai_obc",
+      "name": "Kunai",
+      "name_gu": "Kunai",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pushpanamit_obc",
+      "name": "Pushpanamit",
+      "name_gu": "Pushpanamit",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "jhora_obc",
+      "name": "Jhora",
+      "name_gu": "Jhora",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "laxmi_narayan_gola_obc",
+      "name": "Laxmi Narayan Gola",
+      "name_gu": "Laxmi Narayan Gola",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pargha_obc",
+      "name": "Pargha",
+      "name_gu": "Pargha",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Parigha",
+        "Pairgha",
+        "Pargaaha",
+        "Paliar",
+        "Paliyar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "soy_obc",
+      "name": "Soy",
+      "name_gu": "Soy",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khaira_obc",
+      "name": "Khaira",
+      "name_gu": "Khaira",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sinduria_obc",
+      "name": "Sinduria",
+      "name_gu": "Sinduria",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bagal_obc",
+      "name": "Bagal",
+      "name_gu": "Bagal",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Khandawal",
+        "Khadait"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sundi_obc",
+      "name": "Sundi",
+      "name_gu": "Sundi",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Sudi"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sutradhar_obc",
+      "name": "Sutradhar",
+      "name_gu": "Sutradhar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "jadupatia_obc",
+      "name": "Jadupatia",
+      "name_gu": "Jadupatia",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "partha_obc",
+      "name": "Partha",
+      "name_gu": "Partha",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kulhaiya_obc",
+      "name": "Kulhaiya",
+      "name_gu": "Kulhaiya",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "paik_obc",
+      "name": "Paik",
+      "name_gu": "Paik",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chasa_obc",
+      "name": "Chasa",
+      "name_gu": "Chasa",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [
+        "Chasiyar"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kayali_obc",
+      "name": "Kayali",
+      "name_gu": "Kayali",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "malik_muslim_obc",
+      "name": "Malik (Muslim)",
+      "name_gu": "Malik (Muslim)",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kokar_obc",
+      "name": "Kokar",
+      "name_gu": "Kokar",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kewart_obc",
+      "name": "Kewart",
+      "name_gu": "Kewart",
+      "name_hi": "",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "brahmin_general",
+      "name": "Brahmin",
+      "name_gu": "Brahmin",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [
+        "Brahman"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_general__maithil_brahmin",
+          "name": "Maithil Brahmin",
+          "name_gu": "Maithil Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__kanyakubja_brahmin",
+          "name": "Kanyakubja Brahmin",
+          "name_gu": "Kanyakubja Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__sakaldwipi_brahmin",
+          "name": "Sakaldwipi Brahmin",
+          "name_gu": "Sakaldwipi Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__sarjupareen_brahmin",
+          "name": "Sarjupareen Brahmin",
+          "name_gu": "Sarjupareen Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__magadh_brahmin",
+          "name": "Magadh Brahmin",
+          "name_gu": "Magadh Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__gaur_brahmin",
+          "name": "Gaur Brahmin",
+          "name_gu": "Gaur Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__bhumihar_brahmin",
+          "name": "Bhumihar Brahmin",
+          "name_gu": "Bhumihar Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__utkal_brahmin",
+          "name": "Utkal Brahmin",
+          "name_gu": "Utkal Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__saryupareen_brahmin",
+          "name": "Saryupareen Brahmin",
+          "name_gu": "Saryupareen Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__sanadhya_brahmin",
+          "name": "Sanadhya Brahmin",
+          "name_gu": "Sanadhya Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__jujhautiya_brahmin",
+          "name": "Jujhautiya Brahmin",
+          "name_gu": "Jujhautiya Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__prakrit_kanaujia_brahmin",
+          "name": "Prakrit Kanaujia Brahmin",
+          "name_gu": "Prakrit Kanaujia Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__sarwaria_brahmin",
+          "name": "Sarwaria Brahmin",
+          "name_gu": "Sarwaria Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__ahivasi_brahmin",
+          "name": "Ahivasi Brahmin",
+          "name_gu": "Ahivasi Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "brahmin_general__nagar_brahmin",
+          "name": "Nagar Brahmin",
+          "name_gu": "Nagar Brahmin",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "bhumihar_general",
+      "name": "Bhumihar",
+      "name_gu": "Bhumihar",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [
+        "Bhumihar Brahmin"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "bhumihar_general__gautam",
+          "name": "Gautam",
+          "name_gu": "Gautam",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__kolaha",
+          "name": "Kolaha",
+          "name_gu": "Kolaha",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__chaudhari",
+          "name": "Chaudhari",
+          "name_gu": "Chaudhari",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__bharadwaj",
+          "name": "Bharadwaj",
+          "name_gu": "Bharadwaj",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__bhriguvanshi",
+          "name": "Bhriguvanshi",
+          "name_gu": "Bhriguvanshi",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__dikshit",
+          "name": "Dikshit",
+          "name_gu": "Dikshit",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__donwar",
+          "name": "Donwar",
+          "name_gu": "Donwar",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__kaushik",
+          "name": "Kaushik",
+          "name_gu": "Kaushik",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__kinwar",
+          "name": "Kinwar",
+          "name_gu": "Kinwar",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__kistwar",
+          "name": "Kistwar",
+          "name_gu": "Kistwar",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__sakarwar",
+          "name": "Sakarwar",
+          "name_gu": "Sakarwar",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__sonwar",
+          "name": "Sonwar",
+          "name_gu": "Sonwar",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__bhagata",
+          "name": "Bhagata",
+          "name_gu": "Bhagata",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__benwar",
+          "name": "Benwar",
+          "name_gu": "Benwar",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__baghochhiya",
+          "name": "Baghochhiya",
+          "name_gu": "Baghochhiya",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__baksaria",
+          "name": "Baksaria",
+          "name_gu": "Baksaria",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__barasi",
+          "name": "Barasi",
+          "name_gu": "Barasi",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__birhariya",
+          "name": "Birhariya",
+          "name_gu": "Birhariya",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__gargbansi",
+          "name": "Gargbansi",
+          "name_gu": "Gargbansi",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__barwar",
+          "name": "Barwar",
+          "name_gu": "Barwar",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__purvar",
+          "name": "Purvar",
+          "name_gu": "Purvar",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__shandilya",
+          "name": "Shandilya",
+          "name_gu": "Shandilya",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__denwar",
+          "name": "Denwar",
+          "name_gu": "Denwar",
+          "name_hi": ""
+        },
+        {
+          "id": "bhumihar_general__drona_ticar",
+          "name": "Drona Ticar",
+          "name_gu": "Drona Ticar",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "rajput_general",
+      "name": "Rajput",
+      "name_gu": "Rajput",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [
+        "Thakur"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "rajput_general__ujjainiya_parmar",
+          "name": "Ujjainiya (Parmar)",
+          "name_gu": "Ujjainiya (Parmar)",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__gandhavaria",
+          "name": "Gandhavaria",
+          "name_gu": "Gandhavaria",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__gaharwal",
+          "name": "Gaharwal",
+          "name_gu": "Gaharwal",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__lohtamia",
+          "name": "Lohtamia",
+          "name_gu": "Lohtamia",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__chandela",
+          "name": "Chandela",
+          "name_gu": "Chandela",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__sengar",
+          "name": "Sengar",
+          "name_gu": "Sengar",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__chauhan",
+          "name": "Chauhan",
+          "name_gu": "Chauhan",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__solanki",
+          "name": "Solanki",
+          "name_gu": "Solanki",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__kachwaha",
+          "name": "Kachwaha",
+          "name_gu": "Kachwaha",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__tomar",
+          "name": "Tomar",
+          "name_gu": "Tomar",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__surwar",
+          "name": "Surwar",
+          "name_gu": "Surwar",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__rathore",
+          "name": "Rathore",
+          "name_gu": "Rathore",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__bisen",
+          "name": "Bisen",
+          "name_gu": "Bisen",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__banaut_bundela",
+          "name": "Banaut (Bundela)",
+          "name_gu": "Banaut (Bundela)",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__ganwaria",
+          "name": "Ganwaria",
+          "name_gu": "Ganwaria",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__bais",
+          "name": "Bais",
+          "name_gu": "Bais",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__baruwar",
+          "name": "Baruwar",
+          "name_gu": "Baruwar",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__gautam",
+          "name": "Gautam",
+          "name_gu": "Gautam",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__sisodia",
+          "name": "Sisodia",
+          "name_gu": "Sisodia",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__bundela",
+          "name": "Bundela",
+          "name_gu": "Bundela",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__parihar",
+          "name": "Parihar",
+          "name_gu": "Parihar",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__parmar",
+          "name": "Parmar",
+          "name_gu": "Parmar",
+          "name_hi": ""
+        },
+        {
+          "id": "rajput_general__kinwar",
+          "name": "Kinwar",
+          "name_gu": "Kinwar",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "kayastha_general",
+      "name": "Kayastha",
+      "name_gu": "Kayastha",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [
+        "Chitraguptavanshi"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "kayastha_general__srivastava",
+          "name": "Srivastava",
+          "name_gu": "Srivastava",
+          "name_hi": ""
+        },
+        {
+          "id": "kayastha_general__mathur",
+          "name": "Mathur",
+          "name_gu": "Mathur",
+          "name_hi": ""
+        },
+        {
+          "id": "kayastha_general__saxena",
+          "name": "Saxena",
+          "name_gu": "Saxena",
+          "name_hi": ""
+        },
+        {
+          "id": "kayastha_general__karan",
+          "name": "Karan",
+          "name_gu": "Karan",
+          "name_hi": ""
+        },
+        {
+          "id": "kayastha_general__ambastha",
+          "name": "Ambastha",
+          "name_gu": "Ambastha",
+          "name_hi": ""
+        },
+        {
+          "id": "kayastha_general__nigam",
+          "name": "Nigam",
+          "name_gu": "Nigam",
+          "name_hi": ""
+        },
+        {
+          "id": "kayastha_general__bhatnagar",
+          "name": "Bhatnagar",
+          "name_gu": "Bhatnagar",
+          "name_hi": ""
+        },
+        {
+          "id": "kayastha_general__gaur",
+          "name": "Gaur",
+          "name_gu": "Gaur",
+          "name_hi": ""
+        },
+        {
+          "id": "kayastha_general__kulshreshtha",
+          "name": "Kulshreshtha",
+          "name_gu": "Kulshreshtha",
+          "name_hi": ""
+        },
+        {
+          "id": "kayastha_general__suryadhwaj",
+          "name": "Suryadhwaj",
+          "name_gu": "Suryadhwaj",
+          "name_hi": ""
+        },
+        {
+          "id": "kayastha_general__asthana",
+          "name": "Asthana",
+          "name_gu": "Asthana",
+          "name_hi": ""
+        },
+        {
+          "id": "kayastha_general__valmik",
+          "name": "Valmik",
+          "name_gu": "Valmik",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "marwari_general",
+      "name": "Marwari",
+      "name_gu": "Marwari",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [
+        "Agarwal",
+        "Baniya (Marwari)"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "marwari_general__maheshwari",
+          "name": "Maheshwari",
+          "name_gu": "Maheshwari",
+          "name_hi": ""
+        },
+        {
+          "id": "marwari_general__oswal",
+          "name": "Oswal",
+          "name_gu": "Oswal",
+          "name_hi": ""
+        },
+        {
+          "id": "marwari_general__khandelwal",
+          "name": "Khandelwal",
+          "name_gu": "Khandelwal",
+          "name_hi": ""
+        },
+        {
+          "id": "marwari_general__jain_marwari",
+          "name": "Jain Marwari",
+          "name_gu": "Jain Marwari",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "sikh_general",
+      "name": "Sikh",
+      "name_gu": "Sikh",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [
+        "Punjabi"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "jain_general",
+      "name": "Jain",
+      "name_gu": "Jain",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "muslim_ashraf_general",
+      "name": "Muslim (Ashraf)",
+      "name_gu": "Muslim (Ashraf)",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_ashraf_general__sheikh",
+          "name": "Sheikh",
+          "name_gu": "Sheikh",
+          "name_hi": ""
+        },
+        {
+          "id": "muslim_ashraf_general__syed",
+          "name": "Syed",
+          "name_gu": "Syed",
+          "name_hi": ""
+        },
+        {
+          "id": "muslim_ashraf_general__pathan",
+          "name": "Pathan",
+          "name_gu": "Pathan",
+          "name_hi": ""
+        },
+        {
+          "id": "muslim_ashraf_general__mughal",
+          "name": "Mughal",
+          "name_gu": "Mughal",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "bengali_general",
+      "name": "Bengali",
+      "name_gu": "Bengali",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [
+        "Bangali"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_general__bengali_brahmin",
+          "name": "Bengali Brahmin",
+          "name_gu": "Bengali Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "bengali_general__bengali_kayastha",
+          "name": "Bengali Kayastha",
+          "name_gu": "Bengali Kayastha",
+          "name_hi": ""
+        },
+        {
+          "id": "bengali_general__baidya",
+          "name": "Baidya",
+          "name_gu": "Baidya",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "odia_general",
+      "name": "Odia",
+      "name_gu": "Odia",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [
+        "Oriya"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": [
+        {
+          "id": "odia_general__odia_brahmin",
+          "name": "Odia Brahmin",
+          "name_gu": "Odia Brahmin",
+          "name_hi": ""
+        },
+        {
+          "id": "odia_general__karan",
+          "name": "Karan",
+          "name_gu": "Karan",
+          "name_hi": ""
+        },
+        {
+          "id": "odia_general__khandayat",
+          "name": "Khandayat",
+          "name_gu": "Khandayat",
+          "name_hi": ""
+        }
+      ]
+    },
+    {
+      "id": "punjabi_khatri_general",
+      "name": "Punjabi Khatri",
+      "name_gu": "Punjabi Khatri",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [
+        "Punjabi",
+        "Arora",
+        "Sindhi"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "christian_general_general",
+      "name": "Christian (General)",
+      "name_gu": "Christian (General)",
+      "name_hi": "",
+      "category": "General",
+      "also_known_as": [
+        "Christian"
+      ],
+      "regions": [
+        "Jharkhand"
+      ],
+      "subcastes": []
+    }
+  ]
+}
