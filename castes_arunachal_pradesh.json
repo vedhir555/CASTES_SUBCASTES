@@ -1,0 +1,6068 @@
+{
+ "state": "Arunachal Pradesh",
+ "state_hi": "अरुणाचल प्रदेश",
+ "categories": [
+  "General",
+  "SC",
+  "ST",
+  "OBC",
+  "DNT",
+  "Nomadic"
+ ],
+ "entries": [
+  {
+   "id": "ar_0001",
+   "name": "Adi (Abor)",
+   "name_hi": "आदि (अबोर)",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Census of India ST sub-tribe list (Arunachal)",
+   "note": "Entry 1"
+  },
+  {
+   "id": "ar_0002",
+   "name": "Bori",
+   "name_hi": "बोरी",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0003",
+   "name": "Gallong (Galong)",
+   "name_hi": "गल्लोंग",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0004",
+   "name": "Minyong",
+   "name_hi": "मिन्योंग",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0005",
+   "name": "Padam",
+   "name_hi": "पादम",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0006",
+   "name": "Pasi",
+   "name_hi": "पासी",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0007",
+   "name": "Pailibo",
+   "name_hi": "पाइलीबो",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0008",
+   "name": "Ashing",
+   "name_hi": "आशिंग",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0009",
+   "name": "Bokar",
+   "name_hi": "बोकर",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0010",
+   "name": "Bomdo",
+   "name_hi": "बोमदो",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0011",
+   "name": "Komkar",
+   "name_hi": "कोमकर",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0012",
+   "name": "Karko",
+   "name_hi": "कार्को",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0013",
+   "name": "Millang",
+   "name_hi": "मिल्लांग",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0014",
+   "name": "Tangam",
+   "name_hi": "तंगम",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0015",
+   "name": "Shimong",
+   "name_hi": "शिमोंग",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0016",
+   "name": "Ramo",
+   "name_hi": "रामो",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0017",
+   "name": "Pangi",
+   "name_hi": "पांगी",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0018",
+   "name": "Pasi-Padam-Minyong (PPM)",
+   "name_hi": "पासी-पादम-मिन्योंग",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0019",
+   "name": "Hill Miri",
+   "name_hi": "हिल मिरी",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0020",
+   "name": "Mising (Arunachal)",
+   "name_hi": "मिशिंग",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0021",
+   "name": "Tagin Adi",
+   "name_hi": "तागिन आदि",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0022",
+   "name": "Bagi",
+   "name_hi": "बागी",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0023",
+   "name": "Bangru",
+   "name_hi": "बांगरू",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0024",
+   "name": "Lhoba",
+   "name_hi": "ल्होबा",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0025",
+   "name": "Mebo",
+   "name_hi": "मेबो",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0026",
+   "name": "Moying",
+   "name_hi": "मोयिंग",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0027",
+   "name": "Ngopok",
+   "name_hi": "नगोपोक",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0028",
+   "name": "Dukpa",
+   "name_hi": "दुकपा",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0029",
+   "name": "Aka (Hrusso)",
+   "name_hi": "आका (ह्रूसो)",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 2"
+  },
+  {
+   "id": "ar_0030",
+   "name": "Hrusso",
+   "name_hi": "ह्रूसो",
+   "category": "ST",
+   "parent_id": "ar_0029",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0031",
+   "name": "Kutsun",
+   "name_hi": "कुत्सुन",
+   "category": "ST",
+   "parent_id": "ar_0029",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0032",
+   "name": "Kovatsun",
+   "name_hi": "कोवत्सुन",
+   "category": "ST",
+   "parent_id": "ar_0029",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0033",
+   "name": "Hruso Aka",
+   "name_hi": "ह्रूसो आका",
+   "category": "ST",
+   "parent_id": "ar_0029",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0034",
+   "name": "Apatani",
+   "name_hi": "अपातानी",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 3"
+  },
+  {
+   "id": "ar_0035",
+   "name": "Tanii",
+   "name_hi": "तानी",
+   "category": "ST",
+   "parent_id": "ar_0034",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0036",
+   "name": "Hari",
+   "name_hi": "हरी",
+   "category": "ST",
+   "parent_id": "ar_0034",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0037",
+   "name": "Hija",
+   "name_hi": "हिजा",
+   "category": "ST",
+   "parent_id": "ar_0034",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0038",
+   "name": "Bulla",
+   "name_hi": "बुल्ला",
+   "category": "ST",
+   "parent_id": "ar_0034",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0039",
+   "name": "Duta",
+   "name_hi": "दुता",
+   "category": "ST",
+   "parent_id": "ar_0034",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0040",
+   "name": "Michi-Bamin",
+   "name_hi": "मिची-बामिन",
+   "category": "ST",
+   "parent_id": "ar_0034",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0041",
+   "name": "Nyishi (Nishi)",
+   "name_hi": "न्यीशी (निशी)",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 4"
+  },
+  {
+   "id": "ar_0042",
+   "name": "Bangni",
+   "name_hi": "बांगनी",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0043",
+   "name": "Bangru",
+   "name_hi": "बांगरू",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0044",
+   "name": "Dafla",
+   "name_hi": "दफला",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0045",
+   "name": "Tagin Nyishi",
+   "name_hi": "तागिन न्यीशी",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0046",
+   "name": "Hill Miri Nyishi",
+   "name_hi": "हिल मिरी",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0047",
+   "name": "Puroik",
+   "name_hi": "पुरोइक",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0048",
+   "name": "Sulung",
+   "name_hi": "सुलुंग",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0049",
+   "name": "Tangin",
+   "name_hi": "तांगिन",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0050",
+   "name": "Leil",
+   "name_hi": "लील",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0051",
+   "name": "Panior",
+   "name_hi": "पनियोर",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0052",
+   "name": "Nimiti",
+   "name_hi": "निमिति",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0053",
+   "name": "Bengia",
+   "name_hi": "बेंगिया",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0054",
+   "name": "Galo (Galong)",
+   "name_hi": "गालो (गलोंग)",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 5"
+  },
+  {
+   "id": "ar_0055",
+   "name": "Pugo",
+   "name_hi": "पुगो",
+   "category": "ST",
+   "parent_id": "ar_0054",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0056",
+   "name": "Lare",
+   "name_hi": "लारे",
+   "category": "ST",
+   "parent_id": "ar_0054",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0057",
+   "name": "Karka",
+   "name_hi": "कारका",
+   "category": "ST",
+   "parent_id": "ar_0054",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0058",
+   "name": "Ramo Galo",
+   "name_hi": "रामो",
+   "category": "ST",
+   "parent_id": "ar_0054",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0059",
+   "name": "Pai",
+   "name_hi": "पाई",
+   "category": "ST",
+   "parent_id": "ar_0054",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0060",
+   "name": "Bomdo Galo",
+   "name_hi": "बोमदो",
+   "category": "ST",
+   "parent_id": "ar_0054",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0061",
+   "name": "Pugo Galo",
+   "name_hi": "पुगो",
+   "category": "ST",
+   "parent_id": "ar_0054",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0062",
+   "name": "Ado",
+   "name_hi": "आदो",
+   "category": "ST",
+   "parent_id": "ar_0054",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0063",
+   "name": "Dai",
+   "name_hi": "दाई",
+   "category": "ST",
+   "parent_id": "ar_0054",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0064",
+   "name": "Lodu",
+   "name_hi": "लोदु",
+   "category": "ST",
+   "parent_id": "ar_0054",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0065",
+   "name": "Tai Khamti (Khampti)",
+   "name_hi": "ताई खामती (खम्पटी)",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 6"
+  },
+  {
+   "id": "ar_0066",
+   "name": "Khamti",
+   "name_hi": "खामती",
+   "category": "ST",
+   "parent_id": "ar_0065",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0067",
+   "name": "Kamti",
+   "name_hi": "कामती",
+   "category": "ST",
+   "parent_id": "ar_0065",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0068",
+   "name": "Khampti",
+   "name_hi": "खम्पटी",
+   "category": "ST",
+   "parent_id": "ar_0065",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0069",
+   "name": "Khowa (Bugun)",
+   "name_hi": "खोवा (बुगुन)",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 7"
+  },
+  {
+   "id": "ar_0070",
+   "name": "Bugun",
+   "name_hi": "बुगुन",
+   "category": "ST",
+   "parent_id": "ar_0069",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0071",
+   "name": "Khowa",
+   "name_hi": "खोवा",
+   "category": "ST",
+   "parent_id": "ar_0069",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0072",
+   "name": "Lisha",
+   "name_hi": "लिशा",
+   "category": "ST",
+   "parent_id": "ar_0069",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0073",
+   "name": "Khoa",
+   "name_hi": "खोआ",
+   "category": "ST",
+   "parent_id": "ar_0069",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0074",
+   "name": "Mishmi-Kaman (Miju Mishmi), Idu (Mishmi), Taraon (Digaru Mishmi)",
+   "name_hi": "मिश्मी-कामन (मीजू मिश्मी), इदु (मिश्मी), तारों (दिगारू मिश्मी)",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 8"
+  },
+  {
+   "id": "ar_0075",
+   "name": "Idu Mishmi",
+   "name_hi": "इदु मिश्मी",
+   "category": "ST",
+   "parent_id": "ar_0074",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0076",
+   "name": "Taraon (Digaru) Mishmi",
+   "name_hi": "तारों (दिगारू) मिश्मी",
+   "category": "ST",
+   "parent_id": "ar_0074",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0077",
+   "name": "Kaman (Miju) Mishmi",
+   "name_hi": "कामन (मीजू) मिश्मी",
+   "category": "ST",
+   "parent_id": "ar_0074",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0078",
+   "name": "Mishmi",
+   "name_hi": "मिश्मी",
+   "category": "ST",
+   "parent_id": "ar_0074",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0079",
+   "name": "Digaru",
+   "name_hi": "दिगारू",
+   "category": "ST",
+   "parent_id": "ar_0074",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0080",
+   "name": "Miju",
+   "name_hi": "मीजू",
+   "category": "ST",
+   "parent_id": "ar_0074",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0081",
+   "name": "Idu",
+   "name_hi": "इदु",
+   "category": "ST",
+   "parent_id": "ar_0074",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0082",
+   "name": "Taroan",
+   "name_hi": "तारोअन",
+   "category": "ST",
+   "parent_id": "ar_0074",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0083",
+   "name": "Kaman",
+   "name_hi": "कामन",
+   "category": "ST",
+   "parent_id": "ar_0074",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0084",
+   "name": "Chulikata",
+   "name_hi": "चुलीकाटा",
+   "category": "ST",
+   "parent_id": "ar_0074",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0085",
+   "name": "Monpa, Memba, Sartang, Sajolang (Miji)",
+   "name_hi": "मोनपा, मेम्बा, सार्टांग, सजोलांग (मीजी)",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 9"
+  },
+  {
+   "id": "ar_0086",
+   "name": "Tawang Monpa",
+   "name_hi": "तवांग मोनपा",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0087",
+   "name": "Dirang Monpa",
+   "name_hi": "दिरांग मोनपा",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0088",
+   "name": "But Monpa",
+   "name_hi": "बूट मोनपा",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0089",
+   "name": "Kalaktang Monpa",
+   "name_hi": "कलकतांग मोनपा",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0090",
+   "name": "Lish Monpa",
+   "name_hi": "लिश मोनपा",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0091",
+   "name": "Chug",
+   "name_hi": "चुग",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0092",
+   "name": "Zemithang Monpa",
+   "name_hi": "ज़ेमिथांग मोनपा",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0093",
+   "name": "Panchen Monpa",
+   "name_hi": "पंचेन मोनपा",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0094",
+   "name": "Memba",
+   "name_hi": "मेम्बा",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0095",
+   "name": "Sartang",
+   "name_hi": "सार्टांग",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0096",
+   "name": "Sajolang (Miji)",
+   "name_hi": "सजोलांग (मीजी)",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0097",
+   "name": "Miji",
+   "name_hi": "मीजी",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0098",
+   "name": "Dhammai",
+   "name_hi": "धम्माई",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0099",
+   "name": "Bangru Miji",
+   "name_hi": "बांगरू मीजी",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0100",
+   "name": "Dukpa Monpa",
+   "name_hi": "दुकपा मोनपा",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0101",
+   "name": "Tshangla",
+   "name_hi": "त्शांगला",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0102",
+   "name": "Memba Monpa",
+   "name_hi": "मेम्बा मोनपा",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0103",
+   "name": "Mon",
+   "name_hi": "मोन",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0104",
+   "name": "Dungsam",
+   "name_hi": "डुंगसम",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0105",
+   "name": "Kuri",
+   "name_hi": "कुरी",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0106",
+   "name": "Dak",
+   "name_hi": "डाक",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0107",
+   "name": "Nocte, Tangsa, Tutsa, Wancho",
+   "name_hi": "नोक्टे, तांगसा, टुटसा, वांचो",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 10"
+  },
+  {
+   "id": "ar_0108",
+   "name": "Nocte",
+   "name_hi": "नोक्टे",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0109",
+   "name": "Tangsa",
+   "name_hi": "तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0110",
+   "name": "Tutsa",
+   "name_hi": "टुटसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0111",
+   "name": "Wancho",
+   "name_hi": "वांचो",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0112",
+   "name": "Tutcha Nocte",
+   "name_hi": "टुटचा नोक्टे",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0113",
+   "name": "Namsang Nocte",
+   "name_hi": "नामसांग नोक्टे",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0114",
+   "name": "Borduria Nocte",
+   "name_hi": "बोरदुरिया नोक्टे",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0115",
+   "name": "Ponthai Nocte",
+   "name_hi": "पोंथाई नोक्टे",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0116",
+   "name": "Haisa Tangsa",
+   "name_hi": "हैसा तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0117",
+   "name": "Havi Tangsa",
+   "name_hi": "हावी तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0118",
+   "name": "Hotang Tangsa",
+   "name_hi": "होतांग तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0119",
+   "name": "Kemsing Tangsa",
+   "name_hi": "केमसिंग तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0120",
+   "name": "Yongkuk Tangsa",
+   "name_hi": "योंगकुक तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0121",
+   "name": "Yougli Tangsa",
+   "name_hi": "योगली तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0122",
+   "name": "Tikhak Tangsa",
+   "name_hi": "तिखक तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0123",
+   "name": "Taisen Tangsa",
+   "name_hi": "तायसेन तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0124",
+   "name": "Darok Tangsa",
+   "name_hi": "दारोक तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0125",
+   "name": "Jugli Tangsa",
+   "name_hi": "जुगली तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0126",
+   "name": "Longchang Tangsa",
+   "name_hi": "लोंगचांग तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0127",
+   "name": "Mossang Tangsa",
+   "name_hi": "मोस्सांग तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0128",
+   "name": "Mungray Tangsa",
+   "name_hi": "मुंगराय तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0129",
+   "name": "Muklom Tangsa",
+   "name_hi": "मुक्लोम तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0130",
+   "name": "Ngaimong Tangsa",
+   "name_hi": "नगाइमोंग तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0131",
+   "name": "Rera Tangsa",
+   "name_hi": "रेरा तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0132",
+   "name": "Sangwal Tangsa",
+   "name_hi": "सांगवाल तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0133",
+   "name": "Shecha Tangsa",
+   "name_hi": "शेचा तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0134",
+   "name": "Joglei Tangsa",
+   "name_hi": "जोगलेई तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0135",
+   "name": "Lungri Tangsa",
+   "name_hi": "लुंगरी तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0136",
+   "name": "Lungphi Tangsa",
+   "name_hi": "लुंगफी तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0137",
+   "name": "Morang Tangsa",
+   "name_hi": "मोरंग तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0138",
+   "name": "Ngemu Tangsa",
+   "name_hi": "नगेमू तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0139",
+   "name": "Moklum Tangsa",
+   "name_hi": "मोक्लुम तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0140",
+   "name": "Lochhang Tangsa",
+   "name_hi": "लोछांग तांगसा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0141",
+   "name": "Yobin",
+   "name_hi": "योबिन",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0142",
+   "name": "Taram",
+   "name_hi": "ताराम",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0143",
+   "name": "Tutcha",
+   "name_hi": "टुटचा",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0144",
+   "name": "Wancho Konyak",
+   "name_hi": "वांचो कोन्याक",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0145",
+   "name": "Bori Wancho",
+   "name_hi": "बोरी वांचो",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0146",
+   "name": "Sherdukpen",
+   "name_hi": "शेरदुकपेन",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 11"
+  },
+  {
+   "id": "ar_0147",
+   "name": "Chhillo",
+   "name_hi": "छिल्लो",
+   "category": "ST",
+   "parent_id": "ar_0146",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0148",
+   "name": "Thongon",
+   "name_hi": "थोंगोन",
+   "category": "ST",
+   "parent_id": "ar_0146",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0149",
+   "name": "Lishpa (Mey)",
+   "name_hi": "लिश्पा (मे)",
+   "category": "ST",
+   "parent_id": "ar_0146",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0150",
+   "name": "Mey",
+   "name_hi": "मे",
+   "category": "ST",
+   "parent_id": "ar_0146",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0151",
+   "name": "Chilliopa",
+   "name_hi": "चिल्लियोपा",
+   "category": "ST",
+   "parent_id": "ar_0146",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0152",
+   "name": "Thongon Sherdukpen",
+   "name_hi": "थोंगोन शेरदुकपेन",
+   "category": "ST",
+   "parent_id": "ar_0146",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0153",
+   "name": "Rupa Sherdukpen",
+   "name_hi": "रूपा शेरदुकपेन",
+   "category": "ST",
+   "parent_id": "ar_0146",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0154",
+   "name": "Singpho",
+   "name_hi": "सिंगफो",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 12"
+  },
+  {
+   "id": "ar_0155",
+   "name": "Duleng",
+   "name_hi": "दुलेंग",
+   "category": "ST",
+   "parent_id": "ar_0154",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0156",
+   "name": "Bisa",
+   "name_hi": "बीसा",
+   "category": "ST",
+   "parent_id": "ar_0154",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0157",
+   "name": "Gamgam",
+   "name_hi": "गमगम",
+   "category": "ST",
+   "parent_id": "ar_0154",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0158",
+   "name": "Latao",
+   "name_hi": "लताओ",
+   "category": "ST",
+   "parent_id": "ar_0154",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0159",
+   "name": "Lungchang",
+   "name_hi": "लुंगचांग",
+   "category": "ST",
+   "parent_id": "ar_0154",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0160",
+   "name": "Mirip",
+   "name_hi": "मिरिप",
+   "category": "ST",
+   "parent_id": "ar_0154",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0161",
+   "name": "Myang",
+   "name_hi": "म्यांग",
+   "category": "ST",
+   "parent_id": "ar_0154",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0162",
+   "name": "Tikhak Singpho",
+   "name_hi": "तिखक सिंगफो",
+   "category": "ST",
+   "parent_id": "ar_0154",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0163",
+   "name": "Kachin",
+   "name_hi": "काचिन",
+   "category": "ST",
+   "parent_id": "ar_0154",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0164",
+   "name": "Jinghpaw",
+   "name_hi": "जिंगपॉ",
+   "category": "ST",
+   "parent_id": "ar_0154",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0165",
+   "name": "Hrusso",
+   "name_hi": "ह्रूसो",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 13 (same community as Aka)"
+  },
+  {
+   "id": "ar_0166",
+   "name": "Tagin",
+   "name_hi": "तागिन",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 14"
+  },
+  {
+   "id": "ar_0167",
+   "name": "Tagin Nyishi",
+   "name_hi": "तागिन",
+   "category": "ST",
+   "parent_id": "ar_0166",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0168",
+   "name": "Sarak",
+   "name_hi": "सारक",
+   "category": "ST",
+   "parent_id": "ar_0166",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0169",
+   "name": "Nyigam",
+   "name_hi": "न्यिगम",
+   "category": "ST",
+   "parent_id": "ar_0166",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0170",
+   "name": "Hawa",
+   "name_hi": "हावा",
+   "category": "ST",
+   "parent_id": "ar_0166",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0171",
+   "name": "Lare Tagin",
+   "name_hi": "लारे तागिन",
+   "category": "ST",
+   "parent_id": "ar_0166",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0172",
+   "name": "Tagin Lhoba",
+   "name_hi": "तागिन ल्होबा",
+   "category": "ST",
+   "parent_id": "ar_0166",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0173",
+   "name": "Khamba",
+   "name_hi": "खम्बा",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 15"
+  },
+  {
+   "id": "ar_0174",
+   "name": "Khamba (Khamba Tibetan)",
+   "name_hi": "खम्बा",
+   "category": "ST",
+   "parent_id": "ar_0173",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0175",
+   "name": "Adi",
+   "name_hi": "आदि",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Official: Constitution (Scheduled Tribes) Order 1950 Part XVIII, as amended by Act 2021",
+   "note": "Entry 16 (Abor entry merged)"
+  },
+  {
+   "id": "ar_0176",
+   "name": "Puroik (Sulung)",
+   "name_hi": "पुरोइक (सुलुंग)",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Compiled — verify",
+   "note": "Primitive tribal group, often treated under Nyishi/Hill Miri in lists"
+  },
+  {
+   "id": "ar_0177",
+   "name": "Sulung",
+   "name_hi": "सुलुंग",
+   "category": "ST",
+   "parent_id": "ar_0176",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0178",
+   "name": "Puroik",
+   "name_hi": "पुरोइक",
+   "category": "ST",
+   "parent_id": "ar_0176",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0179",
+   "name": "Hill Miri",
+   "name_hi": "हिल मिरी",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Census of India ST sub-tribe list (Arunachal)",
+   "note": "Listed as a sub-tribe in census"
+  },
+  {
+   "id": "ar_0180",
+   "name": "Hill Miri (Tagin)",
+   "name_hi": "हिल मिरी",
+   "category": "ST",
+   "parent_id": "ar_0179",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0181",
+   "name": "Deori (Arunachal)",
+   "name_hi": "देवरी (अरुणाचल)",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Census of India ST sub-tribe list (Arunachal)",
+   "note": "Listed in census sub-tribe table"
+  },
+  {
+   "id": "ar_0182",
+   "name": "Deori",
+   "name_hi": "देवरी",
+   "category": "ST",
+   "parent_id": "ar_0181",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0183",
+   "name": "Dibongiya Deori",
+   "name_hi": "दिबोंगिया देवरी",
+   "category": "ST",
+   "parent_id": "ar_0181",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0184",
+   "name": "Karka",
+   "name_hi": "कारका",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Census of India ST sub-tribe list (Arunachal)",
+   "note": "Census sub-tribe"
+  },
+  {
+   "id": "ar_0185",
+   "name": "Karka Galo",
+   "name_hi": "कारका गालो",
+   "category": "ST",
+   "parent_id": "ar_0184",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0186",
+   "name": "Kaman / Miju Mishmi",
+   "name_hi": "कामन / मीजू मिश्मी",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Census of India ST sub-tribe list (Arunachal)",
+   "note": "Census sub-tribe"
+  },
+  {
+   "id": "ar_0187",
+   "name": "Bansphor",
+   "name_hi": "बांसफोर",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0188",
+   "name": "Bhuinmali, Mali",
+   "name_hi": "भुइनमाली, माली",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0189",
+   "name": "Brittial Bania, Bania",
+   "name_hi": "ब्रिटियाल बनिया, बनिया",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0190",
+   "name": "Dhupi, Dhobi",
+   "name_hi": "धुपी, धोबी",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0191",
+   "name": "Dugla, Dholi",
+   "name_hi": "दुगला, ढोली",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0192",
+   "name": "Hira",
+   "name_hi": "हीरा",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0193",
+   "name": "Jalkeot",
+   "name_hi": "जलकेओट",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0194",
+   "name": "Jhalo, Malo, Jhalo-Malo",
+   "name_hi": "झालो, मालो",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0195",
+   "name": "Kaibartta, Jaliya",
+   "name_hi": "कैवर्त, जालिया",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0196",
+   "name": "Lalbegi",
+   "name_hi": "लालबेगी",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0197",
+   "name": "Mahara",
+   "name_hi": "महारा",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0198",
+   "name": "Mehtar, Bhangi",
+   "name_hi": "मेहतर, भंगी",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0199",
+   "name": "Muchi, Rishi",
+   "name_hi": "मुचि, ऋषि",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0200",
+   "name": "Namasudra",
+   "name_hi": "नमःशूद्र",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0201",
+   "name": "Patni",
+   "name_hi": "पाटनी",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0202",
+   "name": "Sutradhar",
+   "name_hi": "सूत्रधार",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Official: SC list of Assam applies to Arunachal Pradesh (Census of India)"
+  },
+  {
+   "id": "ar_0203",
+   "name": "Chandal",
+   "name_hi": "चांडाल",
+   "category": "SC",
+   "parent_id": "ar_0200",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0204",
+   "name": "Pod",
+   "name_hi": "पोद",
+   "category": "SC",
+   "parent_id": "ar_0200",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0205",
+   "name": "Kaibartta",
+   "name_hi": "कैवर्त",
+   "category": "SC",
+   "parent_id": "ar_0195",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0206",
+   "name": "Jaliya",
+   "name_hi": "जालिया",
+   "category": "SC",
+   "parent_id": "ar_0195",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0207",
+   "name": "Dhupi",
+   "name_hi": "धुपी",
+   "category": "SC",
+   "parent_id": "ar_0190",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0208",
+   "name": "Dhobi",
+   "name_hi": "धोबी",
+   "category": "SC",
+   "parent_id": "ar_0190",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0209",
+   "name": "Muchi",
+   "name_hi": "मुचि",
+   "category": "SC",
+   "parent_id": "ar_0199",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0210",
+   "name": "Rishi",
+   "name_hi": "ऋषि",
+   "category": "SC",
+   "parent_id": "ar_0199",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0211",
+   "name": "Mehtar",
+   "name_hi": "मेहतर",
+   "category": "SC",
+   "parent_id": "ar_0198",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0212",
+   "name": "Bhangi",
+   "name_hi": "भंगी",
+   "category": "SC",
+   "parent_id": "ar_0198",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0213",
+   "name": "Brittial Bania",
+   "name_hi": "ब्रिटियाल बनिया",
+   "category": "SC",
+   "parent_id": "ar_0189",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0214",
+   "name": "Bania",
+   "name_hi": "बनिया",
+   "category": "SC",
+   "parent_id": "ar_0189",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0215",
+   "name": "Sutar",
+   "name_hi": "सुतार",
+   "category": "SC",
+   "parent_id": "ar_0202",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0216",
+   "name": "Assamese Hindu (non-tribal)",
+   "name_hi": "असमिया हिंदू (गैर-जनजातीय)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0217",
+   "name": "Assamese Brahmin",
+   "name_hi": "असमिया ब्राह्मण",
+   "category": "General",
+   "parent_id": "ar_0216",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0218",
+   "name": "Kayastha",
+   "name_hi": "कायस्थ",
+   "category": "General",
+   "parent_id": "ar_0216",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0219",
+   "name": "Kalita",
+   "name_hi": "कलिता",
+   "category": "General",
+   "parent_id": "ar_0216",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0220",
+   "name": "Ahom",
+   "name_hi": "अहोम",
+   "category": "General",
+   "parent_id": "ar_0216",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0221",
+   "name": "Chutia",
+   "name_hi": "चुटिया",
+   "category": "General",
+   "parent_id": "ar_0216",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0222",
+   "name": "Moran",
+   "name_hi": "मोरान",
+   "category": "General",
+   "parent_id": "ar_0216",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0223",
+   "name": "Koch-Rajbongshi",
+   "name_hi": "कोच-राजबंशी",
+   "category": "General",
+   "parent_id": "ar_0216",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0224",
+   "name": "Keot",
+   "name_hi": "केओट",
+   "category": "General",
+   "parent_id": "ar_0216",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0225",
+   "name": "Bengali",
+   "name_hi": "बंगाली",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0226",
+   "name": "Bengali Hindu",
+   "name_hi": "बंगाली हिंदू",
+   "category": "General",
+   "parent_id": "ar_0225",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0227",
+   "name": "Bengali Brahmin",
+   "name_hi": "बंगाली ब्राह्मण",
+   "category": "General",
+   "parent_id": "ar_0225",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0228",
+   "name": "Bengali Kayastha",
+   "name_hi": "बंगाली कायस्थ",
+   "category": "General",
+   "parent_id": "ar_0225",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0229",
+   "name": "Namasudra Bengali",
+   "name_hi": "नमःशूद्र बंगाली",
+   "category": "General",
+   "parent_id": "ar_0225",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0230",
+   "name": "Bengali Muslim",
+   "name_hi": "बंगाली मुस्लिम",
+   "category": "General",
+   "parent_id": "ar_0225",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0231",
+   "name": "Baidya",
+   "name_hi": "वैद्य",
+   "category": "General",
+   "parent_id": "ar_0225",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0232",
+   "name": "Sylheti",
+   "name_hi": "सिलहटी",
+   "category": "General",
+   "parent_id": "ar_0225",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0233",
+   "name": "Nepali (Gorkha)",
+   "name_hi": "नेपाली (गोरखा)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0234",
+   "name": "Chhetri",
+   "name_hi": "क्षेत्री",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0235",
+   "name": "Bahun (Nepali Brahmin)",
+   "name_hi": "बाहुन",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0236",
+   "name": "Gurung",
+   "name_hi": "गुरुंग",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0237",
+   "name": "Rai",
+   "name_hi": "राई",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0238",
+   "name": "Limbu",
+   "name_hi": "लिम्बू",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0239",
+   "name": "Tamang",
+   "name_hi": "तमांग",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0240",
+   "name": "Magar",
+   "name_hi": "मगर",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0241",
+   "name": "Newar",
+   "name_hi": "नेवार",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0242",
+   "name": "Sherpa",
+   "name_hi": "शेरपा",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0243",
+   "name": "Kami",
+   "name_hi": "कामी",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0244",
+   "name": "Damai",
+   "name_hi": "दमाई",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0245",
+   "name": "Sarki",
+   "name_hi": "सरकी",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0246",
+   "name": "Thapa",
+   "name_hi": "थापा",
+   "category": "General",
+   "parent_id": "ar_0233",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0247",
+   "name": "Tibetan Buddhist refugees",
+   "name_hi": "तिब्बती बौद्ध शरणार्थी",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0248",
+   "name": "Tibetan (Miao, Tezu settlement)",
+   "name_hi": "तिब्बती",
+   "category": "General",
+   "parent_id": "ar_0247",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0249",
+   "name": "Tibetan (Tenzingang)",
+   "name_hi": "तिब्बती",
+   "category": "General",
+   "parent_id": "ar_0247",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0250",
+   "name": "Khampa Tibetan",
+   "name_hi": "खम्पा तिब्बती",
+   "category": "General",
+   "parent_id": "ar_0247",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0251",
+   "name": "Dokpa",
+   "name_hi": "दोकपा",
+   "category": "General",
+   "parent_id": "ar_0247",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0252",
+   "name": "Drukpa",
+   "name_hi": "द्रुकपा",
+   "category": "General",
+   "parent_id": "ar_0247",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0253",
+   "name": "Sherpa Tibetan",
+   "name_hi": "शेरपा",
+   "category": "General",
+   "parent_id": "ar_0247",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0254",
+   "name": "Chakma / Hajong (refugee settlers)",
+   "name_hi": "चकमा / हाजोंग (शरणार्थी)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0255",
+   "name": "Chakma",
+   "name_hi": "चकमा",
+   "category": "General",
+   "parent_id": "ar_0254",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0256",
+   "name": "Hajong",
+   "name_hi": "हाजोंग",
+   "category": "General",
+   "parent_id": "ar_0254",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0257",
+   "name": "Chakma Buddhist",
+   "name_hi": "चकमा बौद्ध",
+   "category": "General",
+   "parent_id": "ar_0254",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0258",
+   "name": "Hajong Hindu",
+   "name_hi": "हाजोंग हिंदू",
+   "category": "General",
+   "parent_id": "ar_0254",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0259",
+   "name": "Marwari",
+   "name_hi": "मारवाड़ी",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0260",
+   "name": "Agrawal",
+   "name_hi": "अग्रवाल",
+   "category": "General",
+   "parent_id": "ar_0259",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0261",
+   "name": "Maheshwari",
+   "name_hi": "माहेश्वरी",
+   "category": "General",
+   "parent_id": "ar_0259",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0262",
+   "name": "Oswal",
+   "name_hi": "ओसवाल",
+   "category": "General",
+   "parent_id": "ar_0259",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0263",
+   "name": "Jain Marwari",
+   "name_hi": "जैन मारवाड़ी",
+   "category": "General",
+   "parent_id": "ar_0259",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0264",
+   "name": "Bihari / Hindi-belt settlers",
+   "name_hi": "बिहारी / हिंदी-भाषी",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0265",
+   "name": "Rajput",
+   "name_hi": "राजपूत",
+   "category": "General",
+   "parent_id": "ar_0264",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0266",
+   "name": "Yadav",
+   "name_hi": "यादव",
+   "category": "General",
+   "parent_id": "ar_0264",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0267",
+   "name": "Brahmin Bihari",
+   "name_hi": "ब्राह्मण",
+   "category": "General",
+   "parent_id": "ar_0264",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0268",
+   "name": "Kurmi",
+   "name_hi": "कुर्मी",
+   "category": "General",
+   "parent_id": "ar_0264",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0269",
+   "name": "Bania",
+   "name_hi": "बनिया",
+   "category": "General",
+   "parent_id": "ar_0264",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0270",
+   "name": "Sikh / Punjabi",
+   "name_hi": "सिख / पंजाबी",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0271",
+   "name": "Jat Sikh",
+   "name_hi": "जट सिख",
+   "category": "General",
+   "parent_id": "ar_0270",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0272",
+   "name": "Khatri",
+   "name_hi": "खत्री",
+   "category": "General",
+   "parent_id": "ar_0270",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0273",
+   "name": "Arora",
+   "name_hi": "अरोड़ा",
+   "category": "General",
+   "parent_id": "ar_0270",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0274",
+   "name": "Tea-garden / Adivasi settlers",
+   "name_hi": "चाय बागान / आदिवासी बसने वाले",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0275",
+   "name": "Santhal",
+   "name_hi": "संथाल",
+   "category": "General",
+   "parent_id": "ar_0274",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0276",
+   "name": "Munda",
+   "name_hi": "मुंडा",
+   "category": "General",
+   "parent_id": "ar_0274",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0277",
+   "name": "Oraon",
+   "name_hi": "उरांव",
+   "category": "General",
+   "parent_id": "ar_0274",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0278",
+   "name": "Gond",
+   "name_hi": "गोंड",
+   "category": "General",
+   "parent_id": "ar_0274",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0279",
+   "name": "Kharia",
+   "name_hi": "खड़िया",
+   "category": "General",
+   "parent_id": "ar_0274",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0280",
+   "name": "Muslim",
+   "name_hi": "मुस्लिम",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0281",
+   "name": "Sheikh",
+   "name_hi": "शेख",
+   "category": "General",
+   "parent_id": "ar_0280",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0282",
+   "name": "Syed",
+   "name_hi": "सैयद",
+   "category": "General",
+   "parent_id": "ar_0280",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0283",
+   "name": "Pathan",
+   "name_hi": "पठान",
+   "category": "General",
+   "parent_id": "ar_0280",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0284",
+   "name": "Assamese Muslim",
+   "name_hi": "असमिया मुस्लिम",
+   "category": "General",
+   "parent_id": "ar_0280",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0285",
+   "name": "Christian",
+   "name_hi": "ईसाई",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0286",
+   "name": "Baptist",
+   "name_hi": "बैप्टिस्ट",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0287",
+   "name": "Roman Catholic",
+   "name_hi": "रोमन कैथोलिक",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0288",
+   "name": "Anglican",
+   "name_hi": "एंग्लिकन",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0289",
+   "name": "Nocte Christian",
+   "name_hi": "नोक्टे ईसाई",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0290",
+   "name": "Tangsa Christian",
+   "name_hi": "तांगसा ईसाई",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0291",
+   "name": "Wancho Christian",
+   "name_hi": "वांचो ईसाई",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0292",
+   "name": "Adi Christian",
+   "name_hi": "आदि ईसाई",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0293",
+   "name": "Apatani Christian",
+   "name_hi": "अपातानी ईसाई",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0294",
+   "name": "Nyishi Christian",
+   "name_hi": "न्यीशी ईसाई",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0295",
+   "name": "Buddhist",
+   "name_hi": "बौद्ध",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0296",
+   "name": "Monpa Buddhist",
+   "name_hi": "मोनपा बौद्ध",
+   "category": "General",
+   "parent_id": "ar_0295",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0297",
+   "name": "Sherdukpen Buddhist",
+   "name_hi": "शेरदुकपेन बौद्ध",
+   "category": "General",
+   "parent_id": "ar_0295",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0298",
+   "name": "Khamti Buddhist",
+   "name_hi": "खामती बौद्ध",
+   "category": "General",
+   "parent_id": "ar_0295",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0299",
+   "name": "Singpho Buddhist",
+   "name_hi": "सिंगफो बौद्ध",
+   "category": "General",
+   "parent_id": "ar_0295",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0300",
+   "name": "Memba Buddhist",
+   "name_hi": "मेम्बा बौद्ध",
+   "category": "General",
+   "parent_id": "ar_0295",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0301",
+   "name": "Tibetan Buddhist",
+   "name_hi": "तिब्बती बौद्ध",
+   "category": "General",
+   "parent_id": "ar_0295",
+   "source": "Compiled — verify"
+  },
+  {
+   "id": "ar_0302",
+   "name": "Census 2011 sub-tribes — Adi (Abor)",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0001",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0303",
+   "name": "Adi Bori",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0304",
+   "name": "Adi Gallong",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0305",
+   "name": "Adi Minyong",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0306",
+   "name": "Adi Padam",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0307",
+   "name": "Adi Pasi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0308",
+   "name": "Ashing",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0309",
+   "name": "Bokar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0310",
+   "name": "Bomdo",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0311",
+   "name": "Bori",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0312",
+   "name": "Komkar",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0313",
+   "name": "Millang",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0314",
+   "name": "Miniyong",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0315",
+   "name": "Padam",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0316",
+   "name": "Dalbing",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0317",
+   "name": "Pailibo",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0318",
+   "name": "Pangi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0319",
+   "name": "Pasi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0320",
+   "name": "Ramo",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0321",
+   "name": "Adiramo",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0322",
+   "name": "Simong",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0323",
+   "name": "Tangam",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0324",
+   "name": "Libo",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0302",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0325",
+   "name": "Census 2011 sub-tribes — Nyishi (Nishi)",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0326",
+   "name": "Bangni",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0325",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0327",
+   "name": "Nissi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0325",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0328",
+   "name": "Sulung Bangni",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0325",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0329",
+   "name": "Tagin Bangni",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0325",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0330",
+   "name": "Nishang",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0325",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0331",
+   "name": "Nonong",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0325",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0332",
+   "name": "Census 2011 sub-tribes — Khowa (Bugun)",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0069",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0333",
+   "name": "Bogum",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0332",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0334",
+   "name": "Census 2011 sub-tribes — Galo (Galong)",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0054",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0335",
+   "name": "Karka",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0334",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0336",
+   "name": "Census 2011 sub-tribes — Monpa, Memba, Sartang, Sajolang (Miji)",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0085",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0337",
+   "name": "Monpa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0336",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0338",
+   "name": "But Monpa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0336",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0339",
+   "name": "Dirang Monpa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0336",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0340",
+   "name": "Lish Monpa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0336",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0341",
+   "name": "Panchen Monpa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0336",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0342",
+   "name": "Tawang Monpa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0336",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0343",
+   "name": "Miji",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0336",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0344",
+   "name": "Meyor",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0336",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0345",
+   "name": "Census 2011 sub-tribes — Mishmi-Kaman",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0074",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0346",
+   "name": "Mishmi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0345",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0347",
+   "name": "Degaru/Taraon Mishmi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0345",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0348",
+   "name": "Kaman / Miju Mishmi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0345",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0349",
+   "name": "Census 2011 sub-tribes — Nocte, Tangsa, Tutsa, Wancho",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0107",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0350",
+   "name": "Nocte",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0351",
+   "name": "Liju Nocte",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0352",
+   "name": "Laju",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0353",
+   "name": "Namsang Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0354",
+   "name": "Ponthai Nocte",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0355",
+   "name": "Tutcha Nocte",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0356",
+   "name": "Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0357",
+   "name": "Darok Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0358",
+   "name": "Haisa Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0359",
+   "name": "Havi Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0360",
+   "name": "Hotang Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0361",
+   "name": "Kemsing Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0362",
+   "name": "Korang Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0363",
+   "name": "Langkai Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0364",
+   "name": "Lichi Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0365",
+   "name": "Longchang Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0366",
+   "name": "Longin Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0367",
+   "name": "Longphi Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0368",
+   "name": "Longri Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0369",
+   "name": "Longsang Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0370",
+   "name": "Lowang Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0371",
+   "name": "Moglum Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0372",
+   "name": "Morang Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0373",
+   "name": "Mossang Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0374",
+   "name": "Muktum",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0375",
+   "name": "Ngimong Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0376",
+   "name": "Phong Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0377",
+   "name": "Rangai Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0378",
+   "name": "Rongrang Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0379",
+   "name": "Sanke Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0380",
+   "name": "Taisen Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0381",
+   "name": "Jugli",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0382",
+   "name": "Tikhak Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0383",
+   "name": "Yongkuk Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0384",
+   "name": "Yougli Tangsa",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0385",
+   "name": "Wancho",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0386",
+   "name": "Yobin",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0387",
+   "name": "Taram",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0349",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0388",
+   "name": "Census 2011 sub-tribes — Tai Khamti",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0065",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0389",
+   "name": "Khampti, Kamti",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0388",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0390",
+   "name": "Thai Khampi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0388",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0391",
+   "name": "Khamiyang",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0388",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0392",
+   "name": "Other census-listed tribes/sub-tribes (parent not stated) — Nyishi (Nishi)",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0041",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0393",
+   "name": "Hill Miri",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0392",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0394",
+   "name": "Mishing / Miri",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0392",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0395",
+   "name": "Mikir",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0392",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0396",
+   "name": "Deori",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0392",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0397",
+   "name": "Sulung",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0392",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0398",
+   "name": "Siram",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0392",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_0399",
+   "name": "Bagi",
+   "name_hi": "",
+   "category": "ST",
+   "parent_id": "ar_0392",
+   "source": "Official: Census of India 2011, ST-14 Arunachal Pradesh — sub-tribe list"
+  },
+  {
+   "id": "ar_g1400",
+   "name": "Brahmin",
+   "name_hi": "ब्राह्मण",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1401",
+   "name": "Rajput",
+   "name_hi": "राजपूत",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1402",
+   "name": "Kayastha",
+   "name_hi": "कायस्थ",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1403",
+   "name": "Baniya (Vaishya)",
+   "name_hi": "बनिया (वैश्य)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1404",
+   "name": "Jain",
+   "name_hi": "जैन",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1405",
+   "name": "Maratha",
+   "name_hi": "मराठा",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1406",
+   "name": "Sindhi",
+   "name_hi": "सिंधी",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1407",
+   "name": "Punjabi / Sikh",
+   "name_hi": "पंजाबी / सिख",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1408",
+   "name": "Muslim (General)",
+   "name_hi": "मुस्लिम (सामान्य)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1409",
+   "name": "Parsi",
+   "name_hi": "पारसी",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1410",
+   "name": "Buddhist (Neo-Buddhist)",
+   "name_hi": "बौद्ध (नवबौद्ध)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1411",
+   "name": "Gujarati",
+   "name_hi": "गुजराती",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1412",
+   "name": "South Indian",
+   "name_hi": "दक्षिण भारतीय",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1413",
+   "name": "Gaur",
+   "name_hi": "गौड़",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1414",
+   "name": "Sanadhya",
+   "name_hi": "सनाढ्य",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1415",
+   "name": "Saryupareen",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1416",
+   "name": "Kanyakubja",
+   "name_hi": "कान्यकुब्ज",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1417",
+   "name": "Kanaujia",
+   "name_hi": "कान्यकुब्ज",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1418",
+   "name": "Maithil",
+   "name_hi": "मैथिल",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1419",
+   "name": "Audichya",
+   "name_hi": "औदीच्य",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1420",
+   "name": "Nagar",
+   "name_hi": "नागर",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1421",
+   "name": "Shrimali",
+   "name_hi": "श्रीमाली",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1422",
+   "name": "Malviya",
+   "name_hi": "मालवीय",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1423",
+   "name": "Bhargava",
+   "name_hi": "भार्गव",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1424",
+   "name": "Dadhich",
+   "name_hi": "दाधीच",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1425",
+   "name": "Paliwal",
+   "name_hi": "पालीवाल",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1426",
+   "name": "Saraswat",
+   "name_hi": "सारस्वत",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1427",
+   "name": "Pushkarna",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1428",
+   "name": "Deshastha",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1429",
+   "name": "Karhade",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1430",
+   "name": "Chitpavan",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1431",
+   "name": "Dakshinatya",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1432",
+   "name": "Gujarati Brahmin",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1433",
+   "name": "Kashmiri Pandit",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1434",
+   "name": "Utkal Brahmin",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1435",
+   "name": "Bengali Brahmin",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1436",
+   "name": "Tomar",
+   "name_hi": "तोमर",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1437",
+   "name": "Parmar",
+   "name_hi": "परमार",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1438",
+   "name": "Panwar",
+   "name_hi": "पंवार",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1439",
+   "name": "Chauhan",
+   "name_hi": "चौहान",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1440",
+   "name": "Sisodia",
+   "name_hi": "सिसोदिया",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1441",
+   "name": "Rathore",
+   "name_hi": "राठौर",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1442",
+   "name": "Kachhwaha",
+   "name_hi": "कछवाहा",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1443",
+   "name": "Bundela",
+   "name_hi": "बुंदेला",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1444",
+   "name": "Baghel",
+   "name_hi": "बघेल",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1445",
+   "name": "Bhadauria",
+   "name_hi": "भदौरिया",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1446",
+   "name": "Sikarwar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1447",
+   "name": "Solanki",
+   "name_hi": "सोलंकी",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1448",
+   "name": "Chandel",
+   "name_hi": "चंदेल",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1449",
+   "name": "Jadon",
+   "name_hi": "जादौन",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1450",
+   "name": "Jhala",
+   "name_hi": "झाला",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1451",
+   "name": "Hada",
+   "name_hi": "हाड़ा",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1452",
+   "name": "Rajawat",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1453",
+   "name": "Shekhawat",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1454",
+   "name": "Raghuvanshi",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1455",
+   "name": "Sengar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1456",
+   "name": "Bais",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1457",
+   "name": "Kalchuri",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1458",
+   "name": "Gahlot",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1459",
+   "name": "Tanwar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1460",
+   "name": "Gaur Rajput",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1461",
+   "name": "Kaurav",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1462",
+   "name": "Bhal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1463",
+   "name": "Gaharwar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1464",
+   "name": "Parihar",
+   "name_hi": "परिहार",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1465",
+   "name": "Shrivastava",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1466",
+   "name": "Mathur",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1467",
+   "name": "Saxena",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1468",
+   "name": "Gaur Kayastha",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1469",
+   "name": "Nigam",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1470",
+   "name": "Ambastha",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1471",
+   "name": "Suryadhwaj",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1472",
+   "name": "Bhatnagar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1473",
+   "name": "Karan",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1474",
+   "name": "Kulshreshtha",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1475",
+   "name": "Asthana",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1476",
+   "name": "Agrawal",
+   "name_hi": "अग्रवाल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1477",
+   "name": "Maheshwari",
+   "name_hi": "माहेश्वरी",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1478",
+   "name": "Oswal",
+   "name_hi": "ओसवाल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1479",
+   "name": "Porwal",
+   "name_hi": "पोरवाल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1480",
+   "name": "Khandelwal",
+   "name_hi": "खंडेलवाल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1481",
+   "name": "Golapurab",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1482",
+   "name": "Gahoi",
+   "name_hi": "गहोई",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1483",
+   "name": "Parwar",
+   "name_hi": "परवार",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1484",
+   "name": "Jaiswal",
+   "name_hi": "जायसवाल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1485",
+   "name": "Umre",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1486",
+   "name": "Barnwal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1487",
+   "name": "Kasarwani",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1488",
+   "name": "Rastogi",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1489",
+   "name": "Ayodhyavasi",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1490",
+   "name": "Dhusar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1491",
+   "name": "Lad Vaishya",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1492",
+   "name": "Digambar",
+   "name_hi": "दिगंबर",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1493",
+   "name": "Shwetambar",
+   "name_hi": "श्वेतांबर",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1494",
+   "name": "Sthanakvasi",
+   "name_hi": "स्थानकवासी",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1495",
+   "name": "Terapanthi",
+   "name_hi": "तेरापंथी",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1496",
+   "name": "Porwal Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1497",
+   "name": "Parwar Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1498",
+   "name": "Golapurab Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1499",
+   "name": "Golalare",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1500",
+   "name": "Bagherwal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1501",
+   "name": "Humad",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1502",
+   "name": "Khandelwal Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1503",
+   "name": "Oswal Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1504",
+   "name": "Saitwal",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1505",
+   "name": "Charnagare",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1506",
+   "name": "Samaiya",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1507",
+   "name": "Asati",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1508",
+   "name": "Agrawal Jain",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1509",
+   "name": "Jadhav",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1510",
+   "name": "Pawar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1511",
+   "name": "Bhosale",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1512",
+   "name": "Shinde",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1513",
+   "name": "Holkar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1514",
+   "name": "Gaikwad",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1515",
+   "name": "More",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1516",
+   "name": "Chavan",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1517",
+   "name": "Deshmukh",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1518",
+   "name": "Patil",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1519",
+   "name": "Ghorpade",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1520",
+   "name": "Nimbalkar",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1521",
+   "name": "Lohana",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1406",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1522",
+   "name": "Bhatia",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1406",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1523",
+   "name": "Amil",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1406",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1524",
+   "name": "Sahiti",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1406",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1525",
+   "name": "Khatri",
+   "name_hi": "खत्री",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1526",
+   "name": "Arora",
+   "name_hi": "अरोड़ा",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1527",
+   "name": "Sikh Jat",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1528",
+   "name": "Ramgarhia",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1529",
+   "name": "Sahni",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1530",
+   "name": "Chopra",
+   "name_hi": "",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1531",
+   "name": "Sheikh",
+   "name_hi": "शेख",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1532",
+   "name": "Syed",
+   "name_hi": "सैयद",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1533",
+   "name": "Pathan",
+   "name_hi": "पठान",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1534",
+   "name": "Mughal",
+   "name_hi": "मुगल",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1535",
+   "name": "Bohra",
+   "name_hi": "बोहरा",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1536",
+   "name": "Khoja",
+   "name_hi": "खोजा",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1537",
+   "name": "Memon",
+   "name_hi": "मेमन",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1538",
+   "name": "Catholic",
+   "name_hi": "कैथोलिक",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1539",
+   "name": "Protestant",
+   "name_hi": "प्रोटेस्टेंट",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1540",
+   "name": "Dubey",
+   "name_hi": "दुबे",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1541",
+   "name": "Tiwari / Tripathi",
+   "name_hi": "तिवारी / त्रिपाठी",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1542",
+   "name": "Mishra",
+   "name_hi": "मिश्रा",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1543",
+   "name": "Shukla",
+   "name_hi": "शुक्ला",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1544",
+   "name": "Pandey",
+   "name_hi": "पांडे",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1545",
+   "name": "Upadhyay",
+   "name_hi": "उपाध्याय",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1546",
+   "name": "Chaturvedi",
+   "name_hi": "चतुर्वेदी",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1547",
+   "name": "Dwivedi",
+   "name_hi": "द्विवेदी",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1548",
+   "name": "Trivedi",
+   "name_hi": "त्रिवेदी",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1549",
+   "name": "Joshi",
+   "name_hi": "जोशी",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1550",
+   "name": "Vyas",
+   "name_hi": "व्यास",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1551",
+   "name": "Sharma",
+   "name_hi": "शर्मा",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1552",
+   "name": "Pathak",
+   "name_hi": "पाठक",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1553",
+   "name": "Awasthi",
+   "name_hi": "अवस्थी",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1554",
+   "name": "Bajpai",
+   "name_hi": "बाजपेयी",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1555",
+   "name": "Dixit",
+   "name_hi": "दीक्षित",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1556",
+   "name": "Ojha",
+   "name_hi": "ओझा",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1557",
+   "name": "Parashar",
+   "name_hi": "पाराशर",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1558",
+   "name": "Bhatt",
+   "name_hi": "भट्ट",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1559",
+   "name": "Gautam",
+   "name_hi": "गौतम",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1560",
+   "name": "Shandilya",
+   "name_hi": "शांडिल्य",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1561",
+   "name": "Kaushik",
+   "name_hi": "कौशिक",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1562",
+   "name": "Bharadwaj",
+   "name_hi": "भारद्वाज",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1563",
+   "name": "Vashishtha",
+   "name_hi": "वशिष्ठ",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1564",
+   "name": "Gujar Gaur",
+   "name_hi": "गुजर गौड़",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1565",
+   "name": "Khedawal",
+   "name_hi": "खेड़ावाल",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1566",
+   "name": "Nandwana",
+   "name_hi": "नांदवाना",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1567",
+   "name": "Mevada",
+   "name_hi": "मेवाड़ा",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1568",
+   "name": "Rajgor",
+   "name_hi": "राजगौर",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1569",
+   "name": "Modh",
+   "name_hi": "मोढ़",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1570",
+   "name": "Tapodhan",
+   "name_hi": "तपोधन",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1571",
+   "name": "Bhumihar",
+   "name_hi": "भूमिहार",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1572",
+   "name": "Tyagi",
+   "name_hi": "त्यागी",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1573",
+   "name": "Mohyal",
+   "name_hi": "मोहयाल",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1574",
+   "name": "Gaud Saraswat",
+   "name_hi": "गौड़ सारस्वत",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1575",
+   "name": "Kokanastha",
+   "name_hi": "कोकणस्थ",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1576",
+   "name": "Iyer",
+   "name_hi": "अय्यर",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1577",
+   "name": "Iyengar",
+   "name_hi": "अय्यंगार",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1578",
+   "name": "Nambudiri",
+   "name_hi": "नंबूदिरी",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1579",
+   "name": "Telugu Brahmin",
+   "name_hi": "तेलुगु ब्राह्मण",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1580",
+   "name": "Vaishnav Brahmin",
+   "name_hi": "वैष्णव ब्राह्मण",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1581",
+   "name": "Ramanuj",
+   "name_hi": "रामानुज",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1582",
+   "name": "Sarwaria",
+   "name_hi": "सरवरिया",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1583",
+   "name": "Gujarati Audichya",
+   "name_hi": "गुजराती औदीच्य",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1584",
+   "name": "Maharashtrian Brahmin",
+   "name_hi": "महाराष्ट्रीयन ब्राह्मण",
+   "category": "General",
+   "parent_id": "ar_g1400",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1585",
+   "name": "Bhati",
+   "name_hi": "भाटी",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1586",
+   "name": "Deora",
+   "name_hi": "देवड़ा",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1587",
+   "name": "Songara",
+   "name_hi": "सोनगरा",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1588",
+   "name": "Chandrawat",
+   "name_hi": "चंद्रावत",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1589",
+   "name": "Bisen",
+   "name_hi": "बिसेन",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1590",
+   "name": "Raikwar",
+   "name_hi": "रायकवार",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1591",
+   "name": "Kalhans",
+   "name_hi": "कलहंस",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1592",
+   "name": "Nikumbh",
+   "name_hi": "निकुंभ",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1593",
+   "name": "Dhakar",
+   "name_hi": "धाकड़",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1594",
+   "name": "Narwar",
+   "name_hi": "नरवर",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1595",
+   "name": "Janwar",
+   "name_hi": "जनवार",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1596",
+   "name": "Gautam Rajput",
+   "name_hi": "गौतम राजपूत",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1597",
+   "name": "Sodha",
+   "name_hi": "सोढ़ा",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1598",
+   "name": "Rao Rajput",
+   "name_hi": "राव राजपूत",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1599",
+   "name": "Mandloi",
+   "name_hi": "मंडलोई",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1600",
+   "name": "Chandravanshi",
+   "name_hi": "चंद्रवंशी",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1601",
+   "name": "Suryavanshi",
+   "name_hi": "सूर्यवंशी",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1602",
+   "name": "Agnivanshi",
+   "name_hi": "अग्निवंशी",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1603",
+   "name": "Thakur",
+   "name_hi": "ठाकुर",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1604",
+   "name": "Bhonsle Rajput",
+   "name_hi": "भोंसले राजपूत",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1605",
+   "name": "Dogra",
+   "name_hi": "डोगरा",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1606",
+   "name": "Jaiswal Rajput",
+   "name_hi": "जैसवाल राजपूत",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1607",
+   "name": "Kushwaha Rajput",
+   "name_hi": "कुशवाहा राजपूत",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1608",
+   "name": "Gaur Thakur",
+   "name_hi": "गौड़ ठाकुर",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1609",
+   "name": "Dikshit Rajput",
+   "name_hi": "दीक्षित राजपूत",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1610",
+   "name": "Panwar Rajput",
+   "name_hi": "पंवार राजपूत",
+   "category": "General",
+   "parent_id": "ar_g1401",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1611",
+   "name": "Srivastava",
+   "name_hi": "श्रीवास्तव",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1612",
+   "name": "Chitragupta Kayastha",
+   "name_hi": "चित्रगुप्त कायस्थ",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1613",
+   "name": "Saksena",
+   "name_hi": "सक्सेना",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1614",
+   "name": "Kayastha Prabhu (CKP)",
+   "name_hi": "कायस्थ प्रभु (सीकेपी)",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1615",
+   "name": "Bengali Kayastha",
+   "name_hi": "बंगाली कायस्थ",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1616",
+   "name": "Ghosh",
+   "name_hi": "घोष",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1617",
+   "name": "Bose",
+   "name_hi": "बोस",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1618",
+   "name": "Mitra",
+   "name_hi": "मित्रा",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1619",
+   "name": "Dutta",
+   "name_hi": "दत्ता",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1620",
+   "name": "Verma Kayastha",
+   "name_hi": "वर्मा कायस्थ",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1621",
+   "name": "Lal Kayastha",
+   "name_hi": "लाल कायस्थ",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1622",
+   "name": "Sinha",
+   "name_hi": "सिन्हा",
+   "category": "General",
+   "parent_id": "ar_g1402",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1623",
+   "name": "Garg",
+   "name_hi": "गर्ग",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1624",
+   "name": "Goyal",
+   "name_hi": "गोयल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1625",
+   "name": "Bansal",
+   "name_hi": "बंसल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1626",
+   "name": "Mittal",
+   "name_hi": "मित्तल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1627",
+   "name": "Singhal",
+   "name_hi": "सिंघल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1628",
+   "name": "Jindal",
+   "name_hi": "जिंदल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1629",
+   "name": "Kansal",
+   "name_hi": "कंसल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1630",
+   "name": "Tayal",
+   "name_hi": "तायल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1631",
+   "name": "Mangal",
+   "name_hi": "मंगल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1632",
+   "name": "Airan",
+   "name_hi": "ऐरन",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1633",
+   "name": "Bindal",
+   "name_hi": "बिंदल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1634",
+   "name": "Dharan",
+   "name_hi": "धारण",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1635",
+   "name": "Kuchhal",
+   "name_hi": "कुच्छल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1636",
+   "name": "Nangal",
+   "name_hi": "नांगल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1637",
+   "name": "Bhandal",
+   "name_hi": "भंडल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1638",
+   "name": "Nema",
+   "name_hi": "नेमा",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1639",
+   "name": "Dasa Oswal",
+   "name_hi": "दसा ओसवाल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1640",
+   "name": "Bisa Oswal",
+   "name_hi": "बीसा ओसवाल",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1641",
+   "name": "Marwari",
+   "name_hi": "मारवाड़ी",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1642",
+   "name": "Mahajan",
+   "name_hi": "महाजन",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1643",
+   "name": "Lohiya",
+   "name_hi": "लोहिया",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1644",
+   "name": "Ajmera",
+   "name_hi": "अजमेरा",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1645",
+   "name": "Sarawagi",
+   "name_hi": "सरावगी",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1646",
+   "name": "Vaishnav Baniya",
+   "name_hi": "वैष्णव बनिया",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1647",
+   "name": "Modh Vania",
+   "name_hi": "मोढ़ वणिक",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1648",
+   "name": "Visa Porwad",
+   "name_hi": "वीसा पोरवाड़",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1649",
+   "name": "Dasa Porwad",
+   "name_hi": "दसा पोरवाड़",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1650",
+   "name": "Kasaundhan",
+   "name_hi": "कसौंधन",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1651",
+   "name": "Gulalare",
+   "name_hi": "गुलालारे",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1652",
+   "name": "Agrahari",
+   "name_hi": "अग्रहरि",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1653",
+   "name": "Rauniyar",
+   "name_hi": "रौनियार",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1654",
+   "name": "Vaish",
+   "name_hi": "वैश्य",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1655",
+   "name": "Maheshwari Marwari",
+   "name_hi": "माहेश्वरी मारवाड़ी",
+   "category": "General",
+   "parent_id": "ar_g1403",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1656",
+   "name": "Kharatar Gachchha",
+   "name_hi": "खरतरगच्छ",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1657",
+   "name": "Tapagachchha",
+   "name_hi": "तपागच्छ",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1658",
+   "name": "Murtipujak",
+   "name_hi": "मूर्तिपूजक",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1659",
+   "name": "Bisapanthi",
+   "name_hi": "बीसपंथी",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1660",
+   "name": "Taranpanthi",
+   "name_hi": "तारणपंथी",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1661",
+   "name": "Terapanthi Digambar",
+   "name_hi": "तेरापंथी दिगंबर",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1662",
+   "name": "Padmavati Porwal",
+   "name_hi": "पद्मावती पोरवाल",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1663",
+   "name": "Golapurva",
+   "name_hi": "गोलापूर्व",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1664",
+   "name": "Chaturth",
+   "name_hi": "चतुर्थ",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1665",
+   "name": "Panchama",
+   "name_hi": "पंचम",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1666",
+   "name": "Narsingpura",
+   "name_hi": "नरसिंहपुरा",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1667",
+   "name": "Nema Jain",
+   "name_hi": "नेमा जैन",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1668",
+   "name": "Jaiswal Jain",
+   "name_hi": "जैसवाल जैन",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1669",
+   "name": "Lamechu",
+   "name_hi": "लमेचू",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1670",
+   "name": "Mewada Jain",
+   "name_hi": "मेवाड़ा जैन",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1671",
+   "name": "Sarawgi Jain",
+   "name_hi": "सरावगी जैन",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1672",
+   "name": "Paliwal Jain",
+   "name_hi": "पालीवाल जैन",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1673",
+   "name": "Shrimal Jain",
+   "name_hi": "श्रीमाल जैन",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1674",
+   "name": "Kasar Jain",
+   "name_hi": "कासार जैन",
+   "category": "General",
+   "parent_id": "ar_g1404",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1675",
+   "name": "Salunkhe",
+   "name_hi": "साळुंखे",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1676",
+   "name": "Mohite",
+   "name_hi": "मोहिते",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1677",
+   "name": "Sawant",
+   "name_hi": "सावंत",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1678",
+   "name": "Jagtap",
+   "name_hi": "जगताप",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1679",
+   "name": "Thorat",
+   "name_hi": "थोरात",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1680",
+   "name": "Kadam",
+   "name_hi": "कदम",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1681",
+   "name": "Mane",
+   "name_hi": "माने",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1682",
+   "name": "Kale",
+   "name_hi": "काळे",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1683",
+   "name": "Sarnaik",
+   "name_hi": "सरनाईक",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1684",
+   "name": "Dhanawade",
+   "name_hi": "धनवडे",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1685",
+   "name": "Bhonsle",
+   "name_hi": "भोंसले",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1686",
+   "name": "Shirke",
+   "name_hi": "शिर्के",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1687",
+   "name": "Surve",
+   "name_hi": "सुर्वे",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1688",
+   "name": "Maratha Kunbi",
+   "name_hi": "मराठा कुनबी",
+   "category": "General",
+   "parent_id": "ar_g1405",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1689",
+   "name": "Bhaiband",
+   "name_hi": "भाईबंद",
+   "category": "General",
+   "parent_id": "ar_g1406",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1690",
+   "name": "Sindhi Hindu",
+   "name_hi": "सिंधी हिंदू",
+   "category": "General",
+   "parent_id": "ar_g1406",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1691",
+   "name": "Sewapanthi",
+   "name_hi": "सेवापंथी",
+   "category": "General",
+   "parent_id": "ar_g1406",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1692",
+   "name": "Mirchandani",
+   "name_hi": "मीरचंदानी",
+   "category": "General",
+   "parent_id": "ar_g1406",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1693",
+   "name": "Sindhi Sikh",
+   "name_hi": "सिंधी सिख",
+   "category": "General",
+   "parent_id": "ar_g1406",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1694",
+   "name": "Ahluwalia",
+   "name_hi": "अहलूवालिया",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1695",
+   "name": "Kamboj",
+   "name_hi": "कंबोज",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1696",
+   "name": "Saini",
+   "name_hi": "सैनी",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1697",
+   "name": "Gill",
+   "name_hi": "गिल",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1698",
+   "name": "Jat Sikh",
+   "name_hi": "जट सिख",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1699",
+   "name": "Bhapa",
+   "name_hi": "भापा",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1700",
+   "name": "Rai Sikh",
+   "name_hi": "राय सिख",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1701",
+   "name": "Lubana",
+   "name_hi": "लुबाना",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1702",
+   "name": "Ramgarhia Sikh",
+   "name_hi": "रामगढ़िया सिख",
+   "category": "General",
+   "parent_id": "ar_g1407",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1703",
+   "name": "Siddiqui",
+   "name_hi": "सिद्दीकी",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1704",
+   "name": "Qureshi",
+   "name_hi": "कुरैशी",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1705",
+   "name": "Mirza",
+   "name_hi": "मिर्जा",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1706",
+   "name": "Baig",
+   "name_hi": "बेग",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1707",
+   "name": "Khan",
+   "name_hi": "खान",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1708",
+   "name": "Farooqui",
+   "name_hi": "फारूकी",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1709",
+   "name": "Usmani",
+   "name_hi": "उस्मानी",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1710",
+   "name": "Alvi",
+   "name_hi": "अलवी",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1711",
+   "name": "Naqvi",
+   "name_hi": "नकवी",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1712",
+   "name": "Rizvi",
+   "name_hi": "रिज़वी",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1713",
+   "name": "Zaidi",
+   "name_hi": "ज़ैदी",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1714",
+   "name": "Jafri",
+   "name_hi": "जाफरी",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1715",
+   "name": "Dawoodi Bohra",
+   "name_hi": "दाऊदी बोहरा",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1716",
+   "name": "Sulaimani Bohra",
+   "name_hi": "सुलेमानी बोहरा",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1717",
+   "name": "Alavi Bohra",
+   "name_hi": "अलवी बोहरा",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1718",
+   "name": "Ismaili Khoja",
+   "name_hi": "इस्माइली खोजा",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1719",
+   "name": "Ithna-Asheri Khoja",
+   "name_hi": "इथना अशरी खोजा",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1720",
+   "name": "Shia",
+   "name_hi": "शिया",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1721",
+   "name": "Sunni",
+   "name_hi": "सुन्नी",
+   "category": "General",
+   "parent_id": "ar_g1408",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1722",
+   "name": "Methodist",
+   "name_hi": "मेथोडिस्ट",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1723",
+   "name": "Lutheran",
+   "name_hi": "लूथरन",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1724",
+   "name": "Presbyterian",
+   "name_hi": "प्रेस्बिटेरियन",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1725",
+   "name": "Pentecostal",
+   "name_hi": "पेंटेकोस्टल",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1726",
+   "name": "Orthodox Syrian",
+   "name_hi": "ऑर्थोडॉक्स सीरियन",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1727",
+   "name": "Anglo-Indian",
+   "name_hi": "एंग्लो-इंडियन",
+   "category": "General",
+   "parent_id": "ar_0285",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1728",
+   "name": "Shahenshahi",
+   "name_hi": "शहंशाही",
+   "category": "General",
+   "parent_id": "ar_g1409",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1729",
+   "name": "Kadmi",
+   "name_hi": "कदमी",
+   "category": "General",
+   "parent_id": "ar_g1409",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1730",
+   "name": "Irani",
+   "name_hi": "ईरानी",
+   "category": "General",
+   "parent_id": "ar_g1409",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1731",
+   "name": "Mahar Buddhist",
+   "name_hi": "महार बौद्ध",
+   "category": "General",
+   "parent_id": "ar_g1410",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1732",
+   "name": "Chamar Buddhist",
+   "name_hi": "चमार बौद्ध",
+   "category": "General",
+   "parent_id": "ar_g1410",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1733",
+   "name": "Theravada",
+   "name_hi": "थेरवाद",
+   "category": "General",
+   "parent_id": "ar_g1410",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1734",
+   "name": "Mahayana",
+   "name_hi": "महायान",
+   "category": "General",
+   "parent_id": "ar_g1410",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1735",
+   "name": "Bengali Baidya",
+   "name_hi": "बंगाली वैद्य",
+   "category": "General",
+   "parent_id": "ar_0225",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1736",
+   "name": "Patel / Patidar",
+   "name_hi": "पटेल / पाटीदार",
+   "category": "General",
+   "parent_id": "ar_g1411",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1737",
+   "name": "Leuva Patidar",
+   "name_hi": "लेउवा पाटीदार",
+   "category": "General",
+   "parent_id": "ar_g1411",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1738",
+   "name": "Kadva Patidar",
+   "name_hi": "कड़वा पाटीदार",
+   "category": "General",
+   "parent_id": "ar_g1411",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1739",
+   "name": "Gujarati Baniya",
+   "name_hi": "गुजराती बनिया",
+   "category": "General",
+   "parent_id": "ar_g1411",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1740",
+   "name": "Lohana Gujarati",
+   "name_hi": "लोहाना गुजराती",
+   "category": "General",
+   "parent_id": "ar_g1411",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1741",
+   "name": "Kutchi",
+   "name_hi": "कच्छी",
+   "category": "General",
+   "parent_id": "ar_g1411",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1742",
+   "name": "Bhatia Gujarati",
+   "name_hi": "भाटिया गुजराती",
+   "category": "General",
+   "parent_id": "ar_g1411",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1743",
+   "name": "Tamil",
+   "name_hi": "तमिल",
+   "category": "General",
+   "parent_id": "ar_g1412",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1744",
+   "name": "Telugu",
+   "name_hi": "तेलुगु",
+   "category": "General",
+   "parent_id": "ar_g1412",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1745",
+   "name": "Kannada",
+   "name_hi": "कन्नड़",
+   "category": "General",
+   "parent_id": "ar_g1412",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1746",
+   "name": "Malayali",
+   "name_hi": "मलयाली",
+   "category": "General",
+   "parent_id": "ar_g1412",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1747",
+   "name": "Reddy",
+   "name_hi": "रेड्डी",
+   "category": "General",
+   "parent_id": "ar_g1412",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1748",
+   "name": "Naidu",
+   "name_hi": "नायडू",
+   "category": "General",
+   "parent_id": "ar_g1412",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1749",
+   "name": "Nair",
+   "name_hi": "नायर",
+   "category": "General",
+   "parent_id": "ar_g1412",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1750",
+   "name": "Chettiar",
+   "name_hi": "चेट्टियार",
+   "category": "General",
+   "parent_id": "ar_g1412",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1751",
+   "name": "Marwari Baniya",
+   "name_hi": "मारवाड़ी बनिया",
+   "category": "General",
+   "parent_id": "ar_g1641",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1752",
+   "name": "Marwari Brahmin",
+   "name_hi": "मारवाड़ी ब्राह्मण",
+   "category": "General",
+   "parent_id": "ar_g1641",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1753",
+   "name": "Marwari Jain",
+   "name_hi": "मारवाड़ी जैन",
+   "category": "General",
+   "parent_id": "ar_g1641",
+   "source": "Compiled national General-category list — verify"
+  },
+  {
+   "id": "ar_g1754",
+   "name": "Marwari Rajput",
+   "name_hi": "मारवाड़ी राजपूत",
+   "category": "General",
+   "parent_id": "ar_g1641",
+   "source": "Compiled national General-category list — verify"
+  }
+ ],
+ "note": "ST = official Part XVIII list (all tribes in the State, 15 entries after 2021 amendment) with census/compiled sub-tribes. SC = Assam list applies (16 castes, ~6,000 people). Arunachal has NO state/central OBC list, and no DNT/Nomadic list, so those categories are empty. 26 major tribes / 100+ sub-tribes exist; the ST list is open-ended."
+}
