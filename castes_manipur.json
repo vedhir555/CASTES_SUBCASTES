@@ -1,0 +1,3127 @@
+{
+ "state": "Manipur",
+ "state_hi": "मणिपुर",
+ "categories": [
+  "General",
+  "SC",
+  "ST",
+  "OBC",
+  "DNT",
+  "Nomadic"
+ ],
+ "entries": [
+  {
+   "id": "mn_0001",
+   "name": "Dhupi",
+   "name_hi": "धूपी",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Castes) Order 1950, Part XI Manipur (7 entries)"
+  },
+  {
+   "id": "mn_0002",
+   "name": "Dhobi",
+   "name_hi": "धोबी",
+   "category": "SC",
+   "parent_id": "mn_0001",
+   "source": "Constitution (Scheduled Castes) Order 1950, Part XI Manipur (7 entries)"
+  },
+  {
+   "id": "mn_0003",
+   "name": "Lois",
+   "name_hi": "लोई",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Castes) Order 1950, Part XI Manipur (7 entries)"
+  },
+  {
+   "id": "mn_0004",
+   "name": "Muchi",
+   "name_hi": "मुची",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Castes) Order 1950, Part XI Manipur (7 entries)"
+  },
+  {
+   "id": "mn_0005",
+   "name": "Ravidas",
+   "name_hi": "रविदास",
+   "category": "SC",
+   "parent_id": "mn_0004",
+   "source": "Constitution (Scheduled Castes) Order 1950, Part XI Manipur (7 entries)"
+  },
+  {
+   "id": "mn_0006",
+   "name": "Namasudra",
+   "name_hi": "नमशूद्र",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Castes) Order 1950, Part XI Manipur (7 entries)"
+  },
+  {
+   "id": "mn_0007",
+   "name": "Patni",
+   "name_hi": "पाटनी",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Castes) Order 1950, Part XI Manipur (7 entries)"
+  },
+  {
+   "id": "mn_0008",
+   "name": "Sutradhar",
+   "name_hi": "सूत्रधार",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Castes) Order 1950, Part XI Manipur (7 entries)"
+  },
+  {
+   "id": "mn_0009",
+   "name": "Yaithibi",
+   "name_hi": "यैथिबी",
+   "category": "SC",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Castes) Order 1950, Part XI Manipur (7 entries)"
+  },
+  {
+   "id": "mn_0010",
+   "name": "Aimol",
+   "name_hi": "ऐमोल",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0011",
+   "name": "Anal",
+   "name_hi": "अनल",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0012",
+   "name": "Angami",
+   "name_hi": "अंगामी",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0013",
+   "name": "Chiru",
+   "name_hi": "चिरु",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0014",
+   "name": "Chothe",
+   "name_hi": "चोथे",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0015",
+   "name": "Gangte",
+   "name_hi": "गंगते",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0016",
+   "name": "Hmar",
+   "name_hi": "ह्मार",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0017",
+   "name": "Kabui",
+   "name_hi": "काबुई",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0018",
+   "name": "Inpui",
+   "name_hi": "इनपुई",
+   "category": "ST",
+   "parent_id": "mn_0017",
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended) (included group)"
+  },
+  {
+   "id": "mn_0019",
+   "name": "Rongmei",
+   "name_hi": "रोंगमेई",
+   "category": "ST",
+   "parent_id": "mn_0017",
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended) (included group)"
+  },
+  {
+   "id": "mn_0020",
+   "name": "Kacha Naga",
+   "name_hi": "काचा नागा",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0021",
+   "name": "Liangmai",
+   "name_hi": "लियांगमई",
+   "category": "ST",
+   "parent_id": "mn_0020",
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended) (included group)"
+  },
+  {
+   "id": "mn_0022",
+   "name": "Zeme",
+   "name_hi": "ज़ेमे",
+   "category": "ST",
+   "parent_id": "mn_0020",
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended) (included group)"
+  },
+  {
+   "id": "mn_0023",
+   "name": "Koirao",
+   "name_hi": "कोईराओ",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0024",
+   "name": "Thangal",
+   "name_hi": "थांगल",
+   "category": "ST",
+   "parent_id": "mn_0023",
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended) (included group)"
+  },
+  {
+   "id": "mn_0025",
+   "name": "Koireng",
+   "name_hi": "कोइरेंग",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0026",
+   "name": "Kom",
+   "name_hi": "कोम",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0027",
+   "name": "Lamgang",
+   "name_hi": "लामगांग",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0028",
+   "name": "Mao",
+   "name_hi": "माओ",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0029",
+   "name": "Maram",
+   "name_hi": "मारम",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0030",
+   "name": "Maring",
+   "name_hi": "मारिंग",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0031",
+   "name": "Any Mizo (Lushai) Tribes",
+   "name_hi": "कोई मिज़ो (लुशाई) जनजातियाँ",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0032",
+   "name": "Monsang",
+   "name_hi": "मोनसांग",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0033",
+   "name": "Moyon",
+   "name_hi": "मोयोन",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0034",
+   "name": "Paite",
+   "name_hi": "पाइते",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0035",
+   "name": "Purum",
+   "name_hi": "पुरुम",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0036",
+   "name": "Ralte",
+   "name_hi": "राल्ते",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0037",
+   "name": "Sema",
+   "name_hi": "सेमा",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0038",
+   "name": "Simte",
+   "name_hi": "सिमते",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0039",
+   "name": "Suhte",
+   "name_hi": "सुहते",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0040",
+   "name": "Tangkhul",
+   "name_hi": "तांगखुल",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0041",
+   "name": "Thadou",
+   "name_hi": "थाडौ",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0042",
+   "name": "Vaiphei",
+   "name_hi": "वैफेई",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0043",
+   "name": "Zou",
+   "name_hi": "ज़ोउ",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0044",
+   "name": "Poumai Naga",
+   "name_hi": "पौमई नागा",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0045",
+   "name": "Tarao",
+   "name_hi": "तराओ",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0046",
+   "name": "Kharam",
+   "name_hi": "खराम",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0047",
+   "name": "Any Kuki Tribes",
+   "name_hi": "कोई कुकी जनजातियाँ",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0048",
+   "name": "Haokip",
+   "name_hi": "हाओकिप",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0049",
+   "name": "Chongloi",
+   "name_hi": "चोंगलोई",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0050",
+   "name": "Doungel",
+   "name_hi": "डोंगेल",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0051",
+   "name": "Guite",
+   "name_hi": "गुइते",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0052",
+   "name": "Hangshing",
+   "name_hi": "हांगशिंग",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0053",
+   "name": "Khongsai",
+   "name_hi": "खोंगसाई",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0054",
+   "name": "Kipgen",
+   "name_hi": "किपगेन",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0055",
+   "name": "Mancheng",
+   "name_hi": "मांचेंग",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0056",
+   "name": "Milhem",
+   "name_hi": "मिलहेम",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0057",
+   "name": "Biate",
+   "name_hi": "बियाते",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0058",
+   "name": "Singson",
+   "name_hi": "सिंगसन",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0059",
+   "name": "Thangngeu",
+   "name_hi": "थांग्न्यू",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0060",
+   "name": "Touthang",
+   "name_hi": "तौथांग",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0061",
+   "name": "Lhouvum",
+   "name_hi": "लौवुम",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0062",
+   "name": "Baite",
+   "name_hi": "बाइते",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Academic/community sub-tribe of Kuki group - not gazetted in Manipur order; verify"
+  },
+  {
+   "id": "mn_0063",
+   "name": "Mate",
+   "name_hi": "माते",
+   "category": "ST",
+   "parent_id": null,
+   "source": "Constitution (Scheduled Tribes) Order 1950, Part X Manipur (34 entries, as amended)"
+  },
+  {
+   "id": "mn_0064",
+   "name": "Meitei",
+   "name_hi": "मैतेई",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "Mandal Commission list / Manipur state OBC list (Meitei, Meitei Brahmin, Meitei Pangal)"
+  },
+  {
+   "id": "mn_0065",
+   "name": "Mangang",
+   "name_hi": "मांगांग",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Academic - seven Meitei salai (clans); not gazetted"
+  },
+  {
+   "id": "mn_0066",
+   "name": "Luwang",
+   "name_hi": "लुवांग",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Academic - seven Meitei salai (clans); not gazetted"
+  },
+  {
+   "id": "mn_0067",
+   "name": "Khuman",
+   "name_hi": "खुमान",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Academic - seven Meitei salai (clans); not gazetted"
+  },
+  {
+   "id": "mn_0068",
+   "name": "Angom",
+   "name_hi": "आंगोम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Academic - seven Meitei salai (clans); not gazetted"
+  },
+  {
+   "id": "mn_0069",
+   "name": "Moirang",
+   "name_hi": "मोइरांग",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Academic - seven Meitei salai (clans); not gazetted"
+  },
+  {
+   "id": "mn_0070",
+   "name": "Kha Nganba",
+   "name_hi": "खा न्गांबा",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Academic - seven Meitei salai (clans); not gazetted"
+  },
+  {
+   "id": "mn_0071",
+   "name": "Sarang Leishangthem",
+   "name_hi": "सरांग लीशांगथेम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Academic - seven Meitei salai (clans); not gazetted"
+  },
+  {
+   "id": "mn_0072",
+   "name": "Meitei Brahmin (Bamon)",
+   "name_hi": "मैतेई ब्राह्मण (बामोन)",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "Mandal Commission list / Manipur state OBC list (Meitei, Meitei Brahmin, Meitei Pangal)"
+  },
+  {
+   "id": "mn_0073",
+   "name": "Meitei Pangal (Muslim)",
+   "name_hi": "मैतेई पांगल (मुस्लिम)",
+   "category": "OBC",
+   "parent_id": null,
+   "source": "Mandal Commission list / Manipur state OBC list (Meitei, Meitei Brahmin, Meitei Pangal)"
+  },
+  {
+   "id": "mn_0074",
+   "name": "Bengali (Hindu)",
+   "name_hi": "बंगाली (हिंदू)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0075",
+   "name": "Rarhi Brahmin",
+   "name_hi": "राढ़ी ब्राह्मण",
+   "category": "General",
+   "parent_id": "mn_0074",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0076",
+   "name": "Barendra Brahmin",
+   "name_hi": "बारेंद्र ब्राह्मण",
+   "category": "General",
+   "parent_id": "mn_0074",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0077",
+   "name": "Vaidik Brahmin",
+   "name_hi": "वैदिक ब्राह्मण",
+   "category": "General",
+   "parent_id": "mn_0074",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0078",
+   "name": "Bangaja Kayastha",
+   "name_hi": "बंगज कायस्थ",
+   "category": "General",
+   "parent_id": "mn_0074",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0079",
+   "name": "Dakshin Rarhi Kayastha",
+   "name_hi": "दक्षिण राढ़ी कायस्थ",
+   "category": "General",
+   "parent_id": "mn_0074",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0080",
+   "name": "Uttar Rarhi Kayastha",
+   "name_hi": "उत्तर राढ़ी कायस्थ",
+   "category": "General",
+   "parent_id": "mn_0074",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0081",
+   "name": "Baidya",
+   "name_hi": "बैद्य",
+   "category": "General",
+   "parent_id": "mn_0074",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0082",
+   "name": "Marwari (Baniya)",
+   "name_hi": "मारवाड़ी (बनिया)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0083",
+   "name": "Agarwal",
+   "name_hi": "अग्रवाल",
+   "category": "General",
+   "parent_id": "mn_0082",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0084",
+   "name": "Maheshwari",
+   "name_hi": "माहेश्वरी",
+   "category": "General",
+   "parent_id": "mn_0082",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0085",
+   "name": "Oswal (Jain)",
+   "name_hi": "ओसवाल (जैन)",
+   "category": "General",
+   "parent_id": "mn_0082",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0086",
+   "name": "Khandelwal",
+   "name_hi": "खंडेलवाल",
+   "category": "General",
+   "parent_id": "mn_0082",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0087",
+   "name": "Porwal",
+   "name_hi": "पोरवाल",
+   "category": "General",
+   "parent_id": "mn_0082",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0088",
+   "name": "Shrimali",
+   "name_hi": "श्रीमाली",
+   "category": "General",
+   "parent_id": "mn_0082",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0089",
+   "name": "Rajasthani Rajput",
+   "name_hi": "राजस्थानी राजपूत",
+   "category": "General",
+   "parent_id": "mn_0082",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0090",
+   "name": "Nepali (Gorkha)",
+   "name_hi": "नेपाली (गोरखा)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0091",
+   "name": "Bahun (Brahmin)",
+   "name_hi": "बाहुन (ब्राह्मण)",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0092",
+   "name": "Chhetri",
+   "name_hi": "क्षेत्री",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0093",
+   "name": "Thakuri",
+   "name_hi": "ठकुरी",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0094",
+   "name": "Newar",
+   "name_hi": "नेवार",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0095",
+   "name": "Gurung",
+   "name_hi": "गुरुंग",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0096",
+   "name": "Magar",
+   "name_hi": "मगर",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0097",
+   "name": "Rai",
+   "name_hi": "राई",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0098",
+   "name": "Limbu",
+   "name_hi": "लिम्बू",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0099",
+   "name": "Tamang",
+   "name_hi": "तमांग",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0100",
+   "name": "Sherpa",
+   "name_hi": "शेरपा",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0101",
+   "name": "Kami",
+   "name_hi": "कामी",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0102",
+   "name": "Damai",
+   "name_hi": "दमाई",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0103",
+   "name": "Sarki",
+   "name_hi": "सार्की",
+   "category": "General",
+   "parent_id": "mn_0090",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0104",
+   "name": "Punjabi / Sikh",
+   "name_hi": "पंजाबी / सिख",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0105",
+   "name": "Khatri",
+   "name_hi": "खत्री",
+   "category": "General",
+   "parent_id": "mn_0104",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0106",
+   "name": "Arora",
+   "name_hi": "अरोड़ा",
+   "category": "General",
+   "parent_id": "mn_0104",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0107",
+   "name": "Jat Sikh",
+   "name_hi": "जाट सिख",
+   "category": "General",
+   "parent_id": "mn_0104",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0108",
+   "name": "Ramgarhia",
+   "name_hi": "रामगढ़िया",
+   "category": "General",
+   "parent_id": "mn_0104",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0109",
+   "name": "Saini",
+   "name_hi": "सैनी",
+   "category": "General",
+   "parent_id": "mn_0104",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0110",
+   "name": "Punjabi Brahmin",
+   "name_hi": "पंजाबी ब्राह्मण",
+   "category": "General",
+   "parent_id": "mn_0104",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0111",
+   "name": "Bihari / Hindi-belt Hindu",
+   "name_hi": "बिहारी / हिंदी-भाषी हिंदू",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0112",
+   "name": "Brahmin",
+   "name_hi": "ब्राह्मण",
+   "category": "General",
+   "parent_id": "mn_0111",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0113",
+   "name": "Rajput",
+   "name_hi": "राजपूत",
+   "category": "General",
+   "parent_id": "mn_0111",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0114",
+   "name": "Bhumihar",
+   "name_hi": "भूमिहार",
+   "category": "General",
+   "parent_id": "mn_0111",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0115",
+   "name": "Kayastha",
+   "name_hi": "कायस्थ",
+   "category": "General",
+   "parent_id": "mn_0111",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0116",
+   "name": "Baniya",
+   "name_hi": "बनिया",
+   "category": "General",
+   "parent_id": "mn_0111",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0117",
+   "name": "Tamil",
+   "name_hi": "तमिल",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0118",
+   "name": "Iyer",
+   "name_hi": "अय्यर",
+   "category": "General",
+   "parent_id": "mn_0117",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0119",
+   "name": "Iyengar",
+   "name_hi": "अय्यंगार",
+   "category": "General",
+   "parent_id": "mn_0117",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0120",
+   "name": "Muslim (Bengali / Deshi / Other)",
+   "name_hi": "मुस्लिम (बंगाली / देशी / अन्य)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0121",
+   "name": "Sheikh",
+   "name_hi": "शेख",
+   "category": "General",
+   "parent_id": "mn_0120",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0122",
+   "name": "Syed",
+   "name_hi": "सैयद",
+   "category": "General",
+   "parent_id": "mn_0120",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0123",
+   "name": "Pathan",
+   "name_hi": "पठान",
+   "category": "General",
+   "parent_id": "mn_0120",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0124",
+   "name": "Mughal",
+   "name_hi": "मुग़ल",
+   "category": "General",
+   "parent_id": "mn_0120",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0125",
+   "name": "Mondal",
+   "name_hi": "मंडल",
+   "category": "General",
+   "parent_id": "mn_0120",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0126",
+   "name": "Christian (non-tribal)",
+   "name_hi": "ईसाई (गैर-जनजातीय)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0127",
+   "name": "Catholic",
+   "name_hi": "कैथोलिक",
+   "category": "General",
+   "parent_id": "mn_0126",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0128",
+   "name": "Presbyterian",
+   "name_hi": "प्रेस्बिटेरियन",
+   "category": "General",
+   "parent_id": "mn_0126",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0129",
+   "name": "Baptist",
+   "name_hi": "बैपटिस्ट",
+   "category": "General",
+   "parent_id": "mn_0126",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0130",
+   "name": "Gujarati",
+   "name_hi": "गुजराती",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0131",
+   "name": "Gujarati Brahmin",
+   "name_hi": "गुजराती ब्राह्मण",
+   "category": "General",
+   "parent_id": "mn_0130",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0132",
+   "name": "Gujarati Baniya",
+   "name_hi": "गुजराती बनिया",
+   "category": "General",
+   "parent_id": "mn_0130",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0133",
+   "name": "Malayali",
+   "name_hi": "मलयाली",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0134",
+   "name": "Nair",
+   "name_hi": "नायर",
+   "category": "General",
+   "parent_id": "mn_0133",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0135",
+   "name": "Namboodiri",
+   "name_hi": "नम्बूदिरी",
+   "category": "General",
+   "parent_id": "mn_0133",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0136",
+   "name": "Telugu",
+   "name_hi": "तेलुगु",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0137",
+   "name": "Jain",
+   "name_hi": "जैन",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0138",
+   "name": "Digambar",
+   "name_hi": "दिगंबर",
+   "category": "General",
+   "parent_id": "mn_0137",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0139",
+   "name": "Shwetambar",
+   "name_hi": "श्वेतांबर",
+   "category": "General",
+   "parent_id": "mn_0137",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0140",
+   "name": "Buddhist (non-tribal)",
+   "name_hi": "बौद्ध (गैर-जनजातीय)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0141",
+   "name": "Assamese (Hindu)",
+   "name_hi": "असमिया (हिंदू)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0142",
+   "name": "Assamese Brahmin",
+   "name_hi": "असमिया ब्राह्मण",
+   "category": "General",
+   "parent_id": "mn_0141",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0143",
+   "name": "Kalita",
+   "name_hi": "कलिता",
+   "category": "General",
+   "parent_id": "mn_0141",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0144",
+   "name": "Assamese Kayastha",
+   "name_hi": "असमिया कायस्थ",
+   "category": "General",
+   "parent_id": "mn_0141",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0145",
+   "name": "Ahom",
+   "name_hi": "अहोम",
+   "category": "General",
+   "parent_id": "mn_0141",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0146",
+   "name": "Brahmin (pan-Indian, settled)",
+   "name_hi": "ब्राह्मण (प्रवासी)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0147",
+   "name": "Kanyakubja",
+   "name_hi": "कान्यकुब्ज",
+   "category": "General",
+   "parent_id": "mn_0146",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0148",
+   "name": "Saryupareen",
+   "name_hi": "सरयूपारीण",
+   "category": "General",
+   "parent_id": "mn_0146",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0149",
+   "name": "Maithil",
+   "name_hi": "मैथिल",
+   "category": "General",
+   "parent_id": "mn_0146",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0150",
+   "name": "Gaur",
+   "name_hi": "गौड़",
+   "category": "General",
+   "parent_id": "mn_0146",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0151",
+   "name": "Saraswat",
+   "name_hi": "सारस्वत",
+   "category": "General",
+   "parent_id": "mn_0146",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0152",
+   "name": "Kashmiri Pandit",
+   "name_hi": "कश्मीरी पंडित",
+   "category": "General",
+   "parent_id": "mn_0146",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0153",
+   "name": "Utkal Brahmin",
+   "name_hi": "उत्कल ब्राह्मण",
+   "category": "General",
+   "parent_id": "mn_0146",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0154",
+   "name": "Deshastha",
+   "name_hi": "देशस्थ",
+   "category": "General",
+   "parent_id": "mn_0146",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0155",
+   "name": "Chitpavan",
+   "name_hi": "चितपावन",
+   "category": "General",
+   "parent_id": "mn_0146",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0156",
+   "name": "Namboodiri",
+   "name_hi": "नम्बूदिरी",
+   "category": "General",
+   "parent_id": "mn_0146",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0157",
+   "name": "Rajput (settled)",
+   "name_hi": "राजपूत (प्रवासी)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0158",
+   "name": "Chauhan",
+   "name_hi": "चौहान",
+   "category": "General",
+   "parent_id": "mn_0157",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0159",
+   "name": "Rathore",
+   "name_hi": "राठौड़",
+   "category": "General",
+   "parent_id": "mn_0157",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0160",
+   "name": "Sisodia",
+   "name_hi": "सिसोदिया",
+   "category": "General",
+   "parent_id": "mn_0157",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0161",
+   "name": "Parmar",
+   "name_hi": "परमार",
+   "category": "General",
+   "parent_id": "mn_0157",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0162",
+   "name": "Kachhwaha",
+   "name_hi": "कछवाहा",
+   "category": "General",
+   "parent_id": "mn_0157",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0163",
+   "name": "Tomar",
+   "name_hi": "तोमर",
+   "category": "General",
+   "parent_id": "mn_0157",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0164",
+   "name": "Bais",
+   "name_hi": "बैस",
+   "category": "General",
+   "parent_id": "mn_0157",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0165",
+   "name": "Solanki",
+   "name_hi": "सोलंकी",
+   "category": "General",
+   "parent_id": "mn_0157",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0166",
+   "name": "Kayastha (pan-Indian)",
+   "name_hi": "कायस्थ (प्रवासी)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0167",
+   "name": "Srivastava",
+   "name_hi": "श्रीवास्तव",
+   "category": "General",
+   "parent_id": "mn_0166",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0168",
+   "name": "Mathur",
+   "name_hi": "माथुर",
+   "category": "General",
+   "parent_id": "mn_0166",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0169",
+   "name": "Saxena",
+   "name_hi": "सक्सेना",
+   "category": "General",
+   "parent_id": "mn_0166",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0170",
+   "name": "Gaur Kayastha",
+   "name_hi": "गौड़ कायस्थ",
+   "category": "General",
+   "parent_id": "mn_0166",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0171",
+   "name": "Nigam",
+   "name_hi": "निगम",
+   "category": "General",
+   "parent_id": "mn_0166",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0172",
+   "name": "Ambastha",
+   "name_hi": "अम्बष्ठ",
+   "category": "General",
+   "parent_id": "mn_0166",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0173",
+   "name": "Suryadhwaj",
+   "name_hi": "सूर्यध्वज",
+   "category": "General",
+   "parent_id": "mn_0166",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0174",
+   "name": "Bhatnagar",
+   "name_hi": "भटनागर",
+   "category": "General",
+   "parent_id": "mn_0166",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0175",
+   "name": "Karan",
+   "name_hi": "करण",
+   "category": "General",
+   "parent_id": "mn_0166",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0176",
+   "name": "Kulshreshtha",
+   "name_hi": "कुलश्रेष्ठ",
+   "category": "General",
+   "parent_id": "mn_0166",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0177",
+   "name": "Asthana",
+   "name_hi": "अस्थाना",
+   "category": "General",
+   "parent_id": "mn_0166",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0178",
+   "name": "Baniya / Vaishya (pan-Indian)",
+   "name_hi": "बनिया / वैश्य",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0179",
+   "name": "Gupta",
+   "name_hi": "गुप्ता",
+   "category": "General",
+   "parent_id": "mn_0178",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0180",
+   "name": "Jaiswal",
+   "name_hi": "जायसवाल",
+   "category": "General",
+   "parent_id": "mn_0178",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0181",
+   "name": "Rastogi",
+   "name_hi": "रस्तोगी",
+   "category": "General",
+   "parent_id": "mn_0178",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0182",
+   "name": "Barnwal",
+   "name_hi": "बर्नवाल",
+   "category": "General",
+   "parent_id": "mn_0178",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0183",
+   "name": "Kasarwani",
+   "name_hi": "कसरवानी",
+   "category": "General",
+   "parent_id": "mn_0178",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0184",
+   "name": "Gahoi",
+   "name_hi": "गहोई",
+   "category": "General",
+   "parent_id": "mn_0178",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0185",
+   "name": "Umre",
+   "name_hi": "उमरे",
+   "category": "General",
+   "parent_id": "mn_0178",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0186",
+   "name": "Maratha",
+   "name_hi": "मराठा",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0187",
+   "name": "Jadhav",
+   "name_hi": "जाधव",
+   "category": "General",
+   "parent_id": "mn_0186",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0188",
+   "name": "Pawar",
+   "name_hi": "पवार",
+   "category": "General",
+   "parent_id": "mn_0186",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0189",
+   "name": "Bhosale",
+   "name_hi": "भोसले",
+   "category": "General",
+   "parent_id": "mn_0186",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0190",
+   "name": "Shinde",
+   "name_hi": "शिंदे",
+   "category": "General",
+   "parent_id": "mn_0186",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0191",
+   "name": "Chavan",
+   "name_hi": "चव्हाण",
+   "category": "General",
+   "parent_id": "mn_0186",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0192",
+   "name": "More",
+   "name_hi": "मोरे",
+   "category": "General",
+   "parent_id": "mn_0186",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0193",
+   "name": "Sindhi",
+   "name_hi": "सिंधी",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0194",
+   "name": "Lohana",
+   "name_hi": "लोहाना",
+   "category": "General",
+   "parent_id": "mn_0193",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0195",
+   "name": "Bhatia",
+   "name_hi": "भाटिया",
+   "category": "General",
+   "parent_id": "mn_0193",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0196",
+   "name": "Amil",
+   "name_hi": "अमील",
+   "category": "General",
+   "parent_id": "mn_0193",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0197",
+   "name": "Sahiti",
+   "name_hi": "साहिती",
+   "category": "General",
+   "parent_id": "mn_0193",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0198",
+   "name": "Odia (non-tribal)",
+   "name_hi": "ओड़िया (गैर-जनजातीय)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0199",
+   "name": "Odia Brahmin",
+   "name_hi": "ओड़िया ब्राह्मण",
+   "category": "General",
+   "parent_id": "mn_0198",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0200",
+   "name": "Karan",
+   "name_hi": "करण",
+   "category": "General",
+   "parent_id": "mn_0198",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0201",
+   "name": "Khandayat",
+   "name_hi": "खंडायत",
+   "category": "General",
+   "parent_id": "mn_0198",
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0202",
+   "name": "Parsi",
+   "name_hi": "पारसी",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0203",
+   "name": "Anglo-Indian",
+   "name_hi": "एंग्लो-इंडियन",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0204",
+   "name": "Tibetan (settled)",
+   "name_hi": "तिब्बती (बसे हुए)",
+   "category": "General",
+   "parent_id": null,
+   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+  },
+  {
+   "id": "mn_0205",
+   "name": "Khundrakpam",
+   "name_hi": "खुंद्राकपम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0206",
+   "name": "Thokchom",
+   "name_hi": "थोकचोम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0207",
+   "name": "Heisnam",
+   "name_hi": "हैस्नाम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0208",
+   "name": "Ningthoujam",
+   "name_hi": "निंगथौजम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0209",
+   "name": "Maibam",
+   "name_hi": "मैबाम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0210",
+   "name": "Laishram",
+   "name_hi": "लैश्राम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0211",
+   "name": "Elangbam",
+   "name_hi": "एलांगबम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0212",
+   "name": "Chingakham",
+   "name_hi": "चिंगाखम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0213",
+   "name": "Wahengbam",
+   "name_hi": "वाहेंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0214",
+   "name": "Yumnam",
+   "name_hi": "युमनाम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0215",
+   "name": "Sagolsem",
+   "name_hi": "सगोलसेम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0216",
+   "name": "Oinam",
+   "name_hi": "ओइनम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0217",
+   "name": "Thangjam",
+   "name_hi": "थांगजम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0218",
+   "name": "Pukhrambam",
+   "name_hi": "पुखरामबम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0219",
+   "name": "Haobam",
+   "name_hi": "हाओबम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0220",
+   "name": "Khwairakpam",
+   "name_hi": "ख्वैराकपम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0221",
+   "name": "Nongmaithem",
+   "name_hi": "नोंगमैथेम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0222",
+   "name": "Salam",
+   "name_hi": "सलाम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0223",
+   "name": "Sorokhaibam",
+   "name_hi": "सोरोखैबम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0224",
+   "name": "Konthoujam",
+   "name_hi": "कोंथौजम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0225",
+   "name": "Irengbam",
+   "name_hi": "इरेंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0226",
+   "name": "Mayanglambam",
+   "name_hi": "मयांगलाम्बम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0227",
+   "name": "Potsangbam",
+   "name_hi": "पोत्सांगबम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0228",
+   "name": "Leishangthem",
+   "name_hi": "लैशांगथेम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0229",
+   "name": "Moirangthem",
+   "name_hi": "मोइरांगथेम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0230",
+   "name": "Chongtham",
+   "name_hi": "चोंगथम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0231",
+   "name": "Takhellambam",
+   "name_hi": "ताखेल्लाम्बम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0232",
+   "name": "Naorem",
+   "name_hi": "नाओरेम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0233",
+   "name": "Soibam",
+   "name_hi": "सोइबाम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0234",
+   "name": "Phurailatpam",
+   "name_hi": "फुरैलातपम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0235",
+   "name": "Ngangbam",
+   "name_hi": "न्गांगबम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0236",
+   "name": "Akoijam",
+   "name_hi": "अकोइजम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0237",
+   "name": "Keisham",
+   "name_hi": "केइशम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0238",
+   "name": "Yengkhom",
+   "name_hi": "येंगखोम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0239",
+   "name": "Thiyam",
+   "name_hi": "थियाम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0240",
+   "name": "Lourembam",
+   "name_hi": "लौरेम्बम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0241",
+   "name": "Sanasam",
+   "name_hi": "सनासम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0242",
+   "name": "Hijam",
+   "name_hi": "हिजाम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0243",
+   "name": "Yendrembam",
+   "name_hi": "येंद्रेम्बम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0244",
+   "name": "Thounaojam",
+   "name_hi": "थौनाओजम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0245",
+   "name": "Haorongbam",
+   "name_hi": "हाओरोंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0246",
+   "name": "Nameirakpam",
+   "name_hi": "नामेइराकपम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0247",
+   "name": "Heigrujam",
+   "name_hi": "हेइग्रुजम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0248",
+   "name": "Waikhom",
+   "name_hi": "वाइखोम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0249",
+   "name": "Mangsatabam",
+   "name_hi": "मांगसाताबम",
+   "category": "OBC",
+   "parent_id": "mn_0064",
+   "source": "Meitei yumnak (surname group) - community sources, not gazetted; hundreds exist, this is the commonly used set"
+  },
+  {
+   "id": "mn_0250",
+   "name": "Kashyapa",
+   "name_hi": "कश्यप",
+   "category": "OBC",
+   "parent_id": "mn_0072",
+   "source": "Brahmin gotra - community sources, not gazetted"
+  },
+  {
+   "id": "mn_0251",
+   "name": "Bharadwaja",
+   "name_hi": "भारद्वाज",
+   "category": "OBC",
+   "parent_id": "mn_0072",
+   "source": "Brahmin gotra - community sources, not gazetted"
+  },
+  {
+   "id": "mn_0252",
+   "name": "Gautama",
+   "name_hi": "गौतम",
+   "category": "OBC",
+   "parent_id": "mn_0072",
+   "source": "Brahmin gotra - community sources, not gazetted"
+  },
+  {
+   "id": "mn_0253",
+   "name": "Atreya",
+   "name_hi": "आत्रेय",
+   "category": "OBC",
+   "parent_id": "mn_0072",
+   "source": "Brahmin gotra - community sources, not gazetted"
+  },
+  {
+   "id": "mn_0254",
+   "name": "Vasishtha",
+   "name_hi": "वसिष्ठ",
+   "category": "OBC",
+   "parent_id": "mn_0072",
+   "source": "Brahmin gotra - community sources, not gazetted"
+  },
+  {
+   "id": "mn_0255",
+   "name": "Shandilya",
+   "name_hi": "शांडिल्य",
+   "category": "OBC",
+   "parent_id": "mn_0072",
+   "source": "Brahmin gotra - community sources, not gazetted"
+  },
+  {
+   "id": "mn_0256",
+   "name": "Parashara",
+   "name_hi": "पराशर",
+   "category": "OBC",
+   "parent_id": "mn_0072",
+   "source": "Brahmin gotra - community sources, not gazetted"
+  },
+  {
+   "id": "mn_0257",
+   "name": "Sheikh",
+   "name_hi": "शेख",
+   "category": "OBC",
+   "parent_id": "mn_0073",
+   "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+  },
+  {
+   "id": "mn_0258",
+   "name": "Sayyid",
+   "name_hi": "सैयद",
+   "category": "OBC",
+   "parent_id": "mn_0073",
+   "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+  },
+  {
+   "id": "mn_0259",
+   "name": "Pathan",
+   "name_hi": "पठान",
+   "category": "OBC",
+   "parent_id": "mn_0073",
+   "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+  },
+  {
+   "id": "mn_0260",
+   "name": "Moghul",
+   "name_hi": "मुग़ल",
+   "category": "OBC",
+   "parent_id": "mn_0073",
+   "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+  },
+  {
+   "id": "mn_0261",
+   "name": "Mangvung",
+   "name_hi": "मांगवुंग",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0262",
+   "name": "Lupho",
+   "name_hi": "लुफो",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0263",
+   "name": "Hanneng",
+   "name_hi": "हन्नेंग",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0264",
+   "name": "Changsan",
+   "name_hi": "चांगसन",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0265",
+   "name": "Misao",
+   "name_hi": "मिसाओ",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0266",
+   "name": "Lengthang",
+   "name_hi": "लेंगथांग",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0267",
+   "name": "Sitlhou",
+   "name_hi": "सित्ल्हौ",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0268",
+   "name": "Sukte",
+   "name_hi": "सुक्ते",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0269",
+   "name": "Thado",
+   "name_hi": "थाडो",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0270",
+   "name": "Kholhou",
+   "name_hi": "खोल्हौ",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0271",
+   "name": "Jongbe",
+   "name_hi": "जोंगबे",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0272",
+   "name": "Hrangkhol",
+   "name_hi": "ह्रांगखोल",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0273",
+   "name": "Lhangum",
+   "name_hi": "ल्हांगुम",
+   "category": "ST",
+   "parent_id": "mn_0047",
+   "source": "Kuki sub-tribe/clan - community sources, not gazetted; verify"
+  },
+  {
+   "id": "mn_0274",
+   "name": "Abujam",
+   "name_hi": "अबुजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0275",
+   "name": "Achoibam",
+   "name_hi": "अचोइबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0276",
+   "name": "Angambam",
+   "name_hi": "अंगंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0277",
+   "name": "Arambam",
+   "name_hi": "अरंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0278",
+   "name": "Arekpam",
+   "name_hi": "अरेकपम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0279",
+   "name": "Arubam",
+   "name_hi": "अरुबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0280",
+   "name": "Asangbam",
+   "name_hi": "असंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0281",
+   "name": "Asangwangbam",
+   "name_hi": "असंगवंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0282",
+   "name": "Athokcham",
+   "name_hi": "अथोकचम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0283",
+   "name": "Ayekpam",
+   "name_hi": "अयेकपम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0284",
+   "name": "Chingjabam",
+   "name_hi": "चिंगजबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0285",
+   "name": "Chinggaibam",
+   "name_hi": "चिंगगैबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0286",
+   "name": "Chongtham",
+   "name_hi": "चोंगथम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0287",
+   "name": "Haorongbam",
+   "name_hi": "हाओरोंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0288",
+   "name": "Haikham",
+   "name_hi": "हैखम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0289",
+   "name": "Heikham",
+   "name_hi": "हेइखम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0290",
+   "name": "Heikam",
+   "name_hi": "हेइकम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0291",
+   "name": "Hijam",
+   "name_hi": "हिजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0292",
+   "name": "Hinaosabam",
+   "name_hi": "हिनाओसबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0293",
+   "name": "Hingkhangbam",
+   "name_hi": "हिंगखंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0294",
+   "name": "Huirongbam Salam",
+   "name_hi": "हुइरोंगबम सलम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0295",
+   "name": "Ichom",
+   "name_hi": "इचोम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0296",
+   "name": "Kambongmayum",
+   "name_hi": "कंबोंगमयुम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0297",
+   "name": "Khoibam",
+   "name_hi": "खोइबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0298",
+   "name": "Khoknam",
+   "name_hi": "खोकनम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0299",
+   "name": "Khugam",
+   "name_hi": "खुगम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0300",
+   "name": "Khujammayum",
+   "name_hi": "खुजंमयुम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0301",
+   "name": "Khumukcham",
+   "name_hi": "खुमुकचम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0302",
+   "name": "Koijam",
+   "name_hi": "कोइजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0303",
+   "name": "Kongpacham",
+   "name_hi": "कोंगपचम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0304",
+   "name": "Laikangbam",
+   "name_hi": "लैकंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0305",
+   "name": "Laaikhonglembam",
+   "name_hi": "लऐखोंगलेंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0306",
+   "name": "Lairenjam",
+   "name_hi": "लैरेंजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0307",
+   "name": "Lairongjam",
+   "name_hi": "लैरोंगजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0308",
+   "name": "Laisom",
+   "name_hi": "लैसोम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0309",
+   "name": "Lakpamsabam",
+   "name_hi": "लकपंसबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0310",
+   "name": "Lierongjam",
+   "name_hi": "लिएरोंगजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0311",
+   "name": "Lorengbam",
+   "name_hi": "लोरेंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0312",
+   "name": "Loukhambam",
+   "name_hi": "लौखंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0313",
+   "name": "Loupam",
+   "name_hi": "लौपम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0314",
+   "name": "Lusangbam",
+   "name_hi": "लुसंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0315",
+   "name": "Luwangsangbam",
+   "name_hi": "लुवंगसंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0316",
+   "name": "Mayengbam",
+   "name_hi": "मयेंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0317",
+   "name": "Maisnam",
+   "name_hi": "मैसनम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0318",
+   "name": "Meisnam",
+   "name_hi": "मेइसनम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0319",
+   "name": "Meitram",
+   "name_hi": "मेइत्रम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0320",
+   "name": "Ngoubam",
+   "name_hi": "न्गौबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0321",
+   "name": "Nahakpam",
+   "name_hi": "नहकपम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0322",
+   "name": "Nambam",
+   "name_hi": "नंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0323",
+   "name": "Naoroibam",
+   "name_hi": "नाओरोइबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0324",
+   "name": "Naoroijam",
+   "name_hi": "नाओरोइजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0325",
+   "name": "Ningchitpam",
+   "name_hi": "निंगचितपम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0326",
+   "name": "Ningachikpam",
+   "name_hi": "निंगचिकपम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0327",
+   "name": "Ngangbam",
+   "name_hi": "न्गांगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0328",
+   "name": "Nganglom",
+   "name_hi": "न्गांगलोम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0329",
+   "name": "Ngangom",
+   "name_hi": "न्गांगोम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0330",
+   "name": "Nongpokpam",
+   "name_hi": "नोंगपोकपम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0331",
+   "name": "Nongthombam",
+   "name_hi": "नोंगथोंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0332",
+   "name": "Phamihanbam",
+   "name_hi": "फमिहंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0333",
+   "name": "Phampibam",
+   "name_hi": "फंपिबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0334",
+   "name": "Pheiroijam",
+   "name_hi": "फेइरोइजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0335",
+   "name": "Pungkraijam",
+   "name_hi": "पुंगक्रैजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0336",
+   "name": "Sakokpam",
+   "name_hi": "सकोकपम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0337",
+   "name": "Salam",
+   "name_hi": "सलम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0338",
+   "name": "Sambakram",
+   "name_hi": "संबक्रम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0339",
+   "name": "Sambangsam",
+   "name_hi": "संबंगसम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0340",
+   "name": "Selam",
+   "name_hi": "सेलम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0341",
+   "name": "Senjam",
+   "name_hi": "सेंजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0342",
+   "name": "Shithangkham",
+   "name_hi": "शिथंगखम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0343",
+   "name": "Soram",
+   "name_hi": "सोरम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0344",
+   "name": "Soubam",
+   "name_hi": "सौबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0345",
+   "name": "Takhelmayum",
+   "name_hi": "तखेलमयुम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0346",
+   "name": "Thamangcham",
+   "name_hi": "थमंगचम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0347",
+   "name": "Thamangbam",
+   "name_hi": "थमंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0348",
+   "name": "Thanangcham",
+   "name_hi": "थनंगचम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0349",
+   "name": "Thangjam",
+   "name_hi": "थंगजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0350",
+   "name": "Thangjamsoram",
+   "name_hi": "थंगजंसोरम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0351",
+   "name": "Thangjamhumukcham",
+   "name_hi": "थंगजंहुमुकचम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0352",
+   "name": "Thaoroijam",
+   "name_hi": "थाओरोइजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0353",
+   "name": "Thaoteibam",
+   "name_hi": "थाओतेइबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0354",
+   "name": "Thiyam",
+   "name_hi": "थियम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0355",
+   "name": "Thounaojam",
+   "name_hi": "थौनाओजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0356",
+   "name": "Tinbijam",
+   "name_hi": "तिंबिजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0357",
+   "name": "Toibijam",
+   "name_hi": "तोइबिजम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0358",
+   "name": "Toijham",
+   "name_hi": "तोइझम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0359",
+   "name": "Toumom",
+   "name_hi": "तौमोम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0360",
+   "name": "Tourem",
+   "name_hi": "तौरेम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0361",
+   "name": "Urikkhinbam",
+   "name_hi": "उरिकखिंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0362",
+   "name": "Urepkhinbam",
+   "name_hi": "उरेपखिंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0363",
+   "name": "Usham",
+   "name_hi": "उशम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0364",
+   "name": "Wahengbam",
+   "name_hi": "वहेंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0365",
+   "name": "Waikhom",
+   "name_hi": "वैखोम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0366",
+   "name": "Wakonthem",
+   "name_hi": "वकोंथेम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0367",
+   "name": "Wanglenbam",
+   "name_hi": "वंगलेंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0368",
+   "name": "Wanglelbam",
+   "name_hi": "वंगलेलबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0369",
+   "name": "Wanglempam",
+   "name_hi": "वंगलेंपम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0370",
+   "name": "Yangambam",
+   "name_hi": "यंगंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0371",
+   "name": "Yangkampam",
+   "name_hi": "यंगकंपम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0372",
+   "name": "Yangkopam",
+   "name_hi": "यंगकोपम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0373",
+   "name": "Yelangbam",
+   "name_hi": "येलंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0374",
+   "name": "Yendrembam",
+   "name_hi": "येंद्रेंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0375",
+   "name": "Yoirelkbam",
+   "name_hi": "योइरेलकबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0376",
+   "name": "Yumlembam",
+   "name_hi": "युंलेंबम",
+   "category": "OBC",
+   "parent_id": "mn_0066",
+   "source": "Luwang yumnak list (Wikipedia 'Luwang', citing Monihar, Iboyaima, Manipur Mirror) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0377",
+   "name": "Aheibam",
+   "name_hi": "अहेइबम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0378",
+   "name": "Akhom",
+   "name_hi": "अखोम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0379",
+   "name": "Chanambam",
+   "name_hi": "चनंबम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0380",
+   "name": "Chirom",
+   "name_hi": "चिरोम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0381",
+   "name": "Hodam",
+   "name_hi": "होदम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0382",
+   "name": "Irengbam",
+   "name_hi": "इरेंगबम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0383",
+   "name": "Irom",
+   "name_hi": "इरोम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0384",
+   "name": "Keithellakpam",
+   "name_hi": "केइथेललकपम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0385",
+   "name": "Khamnam",
+   "name_hi": "खंनम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0386",
+   "name": "Konsam",
+   "name_hi": "कोंसम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0387",
+   "name": "Loitam",
+   "name_hi": "लोइतम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0388",
+   "name": "Lukram",
+   "name_hi": "लुक्रम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  },
+  {
+   "id": "mn_0389",
+   "name": "Mutum",
+   "name_hi": "मुतुम",
+   "category": "OBC",
+   "parent_id": "mn_0065",
+   "source": "PARTIAL Mangang yumnak list (Wikipedia 'Mangang'; full list is 115-256 names) - community source, not gazetted; name_hi is machine-transliterated, have a Meitei/Hindi speaker check"
+  }
+ ],
+ "note": "Gazetted (official) part: ST - Constitution (Scheduled Tribes) Order 1950 Part X Manipur, 34 entries (list as tabled in Lok Sabha, 3 Apr 2025), with the aliases the Order itself includes (Kabui = Inpui, Rongmei; Kacha Naga = Liangmai, Zeme; Koirao = Thangal). SC - Constitution (Scheduled Castes) Order 1950 Part XI Manipur, 7 entries. OBC - Meitei, Meitei Brahmin and Meitei Pangal are the recognised Manipuri OBC groups (Mandal Commission / Manipur state list); the NCBC central-list PDF for Manipur was not retrievable, so which of the three are in the central list is not confirmed. Meitei yumnak: the Luwang salai list is complete (~100 names); Mangang is partial; Angom, Khuman, Moirang, Kha Nganba and Sarang Leishangthem yumnak lists could not be retrieved (sources are blocked or have no list), so ~350+ Meitei surnames are still missing. NOT gazetted: the 15 Kuki sub-tribes under 'Any Kuki Tribes' (community/academic), the 7 Meitei salai clans, and General (compiled from community sources; no official list exists, so completeness cannot be guaranteed). Manipur has no official DNT or Nomadic list. Verify against the latest gazette before use."
+}
