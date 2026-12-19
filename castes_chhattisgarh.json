@@ -1,0 +1,6240 @@
+{
+  "version": "1.0",
+  "state": "Chhattisgarh",
+  "last_updated": "2026-12-19",
+  "total_root_castes": 210,
+  "total_entries": 909,
+  "categories": {
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true; names from CG caste certificate lists and Russell (1916)",
+    "OBC": "Other Backward Classes (central list for Chhattisgarh plus state-list additions)",
+    "SC": "Scheduled Castes (44 entries, Constitution (SC) Order, Part XXIII)",
+    "ST": "Scheduled Tribes (43 entries incl. Binjhia added 2023; Constitution (ST) Order, Part XX)"
+  },
+  "castes": [
+    {
+      "id": "brahmin_gen",
+      "name": "Brahmin",
+      "name_gu": "Brahmin",
+      "name_hi": "ब्राह्मण",
+      "category": "General",
+      "also_known_as": [
+        "Brahman",
+        "Chhattisgarhi Brahmin"
+      ],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_gen__ahivasi",
+          "name": "Ahivasi",
+          "name_gu": "Ahivasi"
+        },
+        {
+          "id": "brahmin_gen__jijhotia",
+          "name": "Jijhotia",
+          "name_gu": "Jijhotia"
+        },
+        {
+          "id": "brahmin_gen__kanaujia",
+          "name": "Kanaujia",
+          "name_gu": "Kanaujia"
+        },
+        {
+          "id": "brahmin_gen__kanyakubja",
+          "name": "Kanyakubja",
+          "name_gu": "Kanyakubja"
+        },
+        {
+          "id": "brahmin_gen__khedawal",
+          "name": "Khedawal",
+          "name_gu": "Khedawal"
+        },
+        {
+          "id": "brahmin_gen__maharashtra",
+          "name": "Maharashtra",
+          "name_gu": "Maharashtra"
+        },
+        {
+          "id": "brahmin_gen__maithil",
+          "name": "Maithil",
+          "name_gu": "Maithil"
+        },
+        {
+          "id": "brahmin_gen__malwi",
+          "name": "Malwi",
+          "name_gu": "Malwi"
+        },
+        {
+          "id": "brahmin_gen__nagar",
+          "name": "Nagar",
+          "name_gu": "Nagar"
+        },
+        {
+          "id": "brahmin_gen__naramdeo",
+          "name": "Naramdeo",
+          "name_gu": "Naramdeo"
+        },
+        {
+          "id": "brahmin_gen__sanadhya",
+          "name": "Sanadhya",
+          "name_gu": "Sanadhya"
+        },
+        {
+          "id": "brahmin_gen__sarwaria",
+          "name": "Sarwaria",
+          "name_gu": "Sarwaria"
+        },
+        {
+          "id": "brahmin_gen__saryupareen",
+          "name": "Saryupareen",
+          "name_gu": "Saryupareen"
+        },
+        {
+          "id": "brahmin_gen__utkal",
+          "name": "Utkal",
+          "name_gu": "Utkal"
+        },
+        {
+          "id": "brahmin_gen__sindhupushkar",
+          "name": "Sindhupushkar",
+          "name_gu": "Sindhupushkar"
+        },
+        {
+          "id": "brahmin_gen__srimali",
+          "name": "Srimali",
+          "name_gu": "Srimali"
+        },
+        {
+          "id": "brahmin_gen__mathur_brahman",
+          "name": "Mathur Brahman",
+          "name_gu": "Mathur Brahman"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "rajput_gen",
+      "name": "Rajput",
+      "name_gu": "Rajput",
+      "name_hi": "राजपूत",
+      "category": "General",
+      "also_known_as": [
+        "Thakur"
+      ],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "rajput_gen__baghel",
+          "name": "Baghel",
+          "name_gu": "Baghel"
+        },
+        {
+          "id": "rajput_gen__bagri",
+          "name": "Bagri",
+          "name_gu": "Bagri"
+        },
+        {
+          "id": "rajput_gen__bais",
+          "name": "Bais",
+          "name_gu": "Bais"
+        },
+        {
+          "id": "rajput_gen__baksaria",
+          "name": "Baksaria",
+          "name_gu": "Baksaria"
+        },
+        {
+          "id": "rajput_gen__banaphar",
+          "name": "Banaphar",
+          "name_gu": "Banaphar"
+        },
+        {
+          "id": "rajput_gen__bhadauria",
+          "name": "Bhadauria",
+          "name_gu": "Bhadauria"
+        },
+        {
+          "id": "rajput_gen__bisen",
+          "name": "Bisen",
+          "name_gu": "Bisen"
+        },
+        {
+          "id": "rajput_gen__bundela",
+          "name": "Bundela",
+          "name_gu": "Bundela"
+        },
+        {
+          "id": "rajput_gen__chandel",
+          "name": "Chandel",
+          "name_gu": "Chandel"
+        },
+        {
+          "id": "rajput_gen__chauhan",
+          "name": "Chauhan",
+          "name_gu": "Chauhan"
+        },
+        {
+          "id": "rajput_gen__dhakar",
+          "name": "Dhakar",
+          "name_gu": "Dhakar"
+        },
+        {
+          "id": "rajput_gen__gaharwar",
+          "name": "Gaharwar",
+          "name_gu": "Gaharwar"
+        },
+        {
+          "id": "rajput_gen__gaur",
+          "name": "Gaur",
+          "name_gu": "Gaur"
+        },
+        {
+          "id": "rajput_gen__haihaya",
+          "name": "Haihaya",
+          "name_gu": "Haihaya"
+        },
+        {
+          "id": "rajput_gen__huna",
+          "name": "Huna",
+          "name_gu": "Huna"
+        },
+        {
+          "id": "rajput_gen__kachhwaha",
+          "name": "Kachhwaha",
+          "name_gu": "Kachhwaha"
+        },
+        {
+          "id": "rajput_gen__nagvansi",
+          "name": "Nagvansi",
+          "name_gu": "Nagvansi"
+        },
+        {
+          "id": "rajput_gen__nikumbh",
+          "name": "Nikumbh",
+          "name_gu": "Nikumbh"
+        },
+        {
+          "id": "rajput_gen__paik",
+          "name": "Paik",
+          "name_gu": "Paik"
+        },
+        {
+          "id": "rajput_gen__parihar",
+          "name": "Parihar",
+          "name_gu": "Parihar"
+        },
+        {
+          "id": "rajput_gen__rathor",
+          "name": "Rathor",
+          "name_gu": "Rathor"
+        },
+        {
+          "id": "rajput_gen__sesodia",
+          "name": "Sesodia",
+          "name_gu": "Sesodia"
+        },
+        {
+          "id": "rajput_gen__solankhi",
+          "name": "Solankhi",
+          "name_gu": "Solankhi"
+        },
+        {
+          "id": "rajput_gen__somvansi",
+          "name": "Somvansi",
+          "name_gu": "Somvansi"
+        },
+        {
+          "id": "rajput_gen__surajvansi",
+          "name": "Surajvansi",
+          "name_gu": "Surajvansi"
+        },
+        {
+          "id": "rajput_gen__tomara",
+          "name": "Tomara",
+          "name_gu": "Tomara"
+        },
+        {
+          "id": "rajput_gen__yadu",
+          "name": "Yadu",
+          "name_gu": "Yadu"
+        },
+        {
+          "id": "rajput_gen__panwar",
+          "name": "Panwar",
+          "name_gu": "Panwar"
+        },
+        {
+          "id": "rajput_gen__jadon",
+          "name": "Jadon",
+          "name_gu": "Jadon"
+        },
+        {
+          "id": "rajput_gen__sonivansi",
+          "name": "Sonivansi",
+          "name_gu": "Sonivansi"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "kayastha_gen",
+      "name": "Kayastha",
+      "name_gu": "Kayastha",
+      "name_hi": "कायस्थ",
+      "category": "General",
+      "also_known_as": [
+        "Kayasth"
+      ],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kayastha_gen__srivastab",
+          "name": "Srivastab",
+          "name_gu": "Srivastab"
+        },
+        {
+          "id": "kayastha_gen__saksena",
+          "name": "Saksena",
+          "name_gu": "Saksena"
+        },
+        {
+          "id": "kayastha_gen__mathur",
+          "name": "Mathur",
+          "name_gu": "Mathur"
+        },
+        {
+          "id": "kayastha_gen__ambashta",
+          "name": "Ambashta",
+          "name_gu": "Ambashta"
+        },
+        {
+          "id": "kayastha_gen__amisht",
+          "name": "Amisht",
+          "name_gu": "Amisht"
+        },
+        {
+          "id": "kayastha_gen__balnik",
+          "name": "Balnik",
+          "name_gu": "Balnik"
+        },
+        {
+          "id": "kayastha_gen__prabhu",
+          "name": "Prabhu",
+          "name_gu": "Prabhu"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "baniya_gen",
+      "name": "Baniya",
+      "name_gu": "Baniya",
+      "name_hi": "बनिया",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "baniya_gen__agrawal",
+          "name": "Agrawal",
+          "name_gu": "Agrawal"
+        },
+        {
+          "id": "baniya_gen__maheshwari",
+          "name": "Maheshwari",
+          "name_gu": "Maheshwari"
+        },
+        {
+          "id": "baniya_gen__oswal",
+          "name": "Oswal",
+          "name_gu": "Oswal"
+        },
+        {
+          "id": "baniya_gen__khandelwal",
+          "name": "Khandelwal",
+          "name_gu": "Khandelwal"
+        },
+        {
+          "id": "baniya_gen__agarwala",
+          "name": "Agarwala",
+          "name_gu": "Agarwala"
+        },
+        {
+          "id": "baniya_gen__agrahari",
+          "name": "Agrahari",
+          "name_gu": "Agrahari"
+        },
+        {
+          "id": "baniya_gen__ajudhiabasi",
+          "name": "Ajudhiabasi",
+          "name_gu": "Ajudhiabasi"
+        },
+        {
+          "id": "baniya_gen__asathi",
+          "name": "Asathi",
+          "name_gu": "Asathi"
+        },
+        {
+          "id": "baniya_gen__charnagri",
+          "name": "Charnagri",
+          "name_gu": "Charnagri"
+        },
+        {
+          "id": "baniya_gen__dhusar",
+          "name": "Dhusar",
+          "name_gu": "Dhusar"
+        },
+        {
+          "id": "baniya_gen__dosar",
+          "name": "Dosar",
+          "name_gu": "Dosar"
+        },
+        {
+          "id": "baniya_gen__gahoi",
+          "name": "Gahoi",
+          "name_gu": "Gahoi"
+        },
+        {
+          "id": "baniya_gen__golapurab",
+          "name": "Golapurab",
+          "name_gu": "Golapurab"
+        },
+        {
+          "id": "baniya_gen__kasarwani",
+          "name": "Kasarwani",
+          "name_gu": "Kasarwani"
+        },
+        {
+          "id": "baniya_gen__kasaundhan",
+          "name": "Kasaundhan",
+          "name_gu": "Kasaundhan"
+        },
+        {
+          "id": "baniya_gen__lad",
+          "name": "Lad",
+          "name_gu": "Lad"
+        },
+        {
+          "id": "baniya_gen__lingayat",
+          "name": "Lingayat",
+          "name_gu": "Lingayat"
+        },
+        {
+          "id": "baniya_gen__maheshri",
+          "name": "Maheshri",
+          "name_gu": "Maheshri"
+        },
+        {
+          "id": "baniya_gen__nema",
+          "name": "Nema",
+          "name_gu": "Nema"
+        },
+        {
+          "id": "baniya_gen__parwar",
+          "name": "Parwar",
+          "name_gu": "Parwar"
+        },
+        {
+          "id": "baniya_gen__srimali",
+          "name": "Srimali",
+          "name_gu": "Srimali"
+        },
+        {
+          "id": "baniya_gen__saraogi",
+          "name": "Saraogi",
+          "name_gu": "Saraogi"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "maratha_gen",
+      "name": "Maratha",
+      "name_gu": "Maratha",
+      "name_hi": "मराठा",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "maratha_gen__bhonsla",
+          "name": "Bhonsla",
+          "name_gu": "Bhonsla"
+        },
+        {
+          "id": "maratha_gen__chauhan",
+          "name": "Chauhan",
+          "name_gu": "Chauhan"
+        },
+        {
+          "id": "maratha_gen__panwar",
+          "name": "Panwar",
+          "name_gu": "Panwar"
+        },
+        {
+          "id": "maratha_gen__solanki",
+          "name": "Solanki",
+          "name_gu": "Solanki"
+        },
+        {
+          "id": "maratha_gen__suryavansi",
+          "name": "Suryavansi",
+          "name_gu": "Suryavansi"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "sindhi_gen",
+      "name": "Sindhi",
+      "name_gu": "Sindhi",
+      "name_hi": "सिंधी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "punjabi_gen",
+      "name": "Punjabi",
+      "name_gu": "Punjabi",
+      "name_hi": "पंजाबी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "marwari_gen",
+      "name": "Marwari",
+      "name_gu": "Marwari",
+      "name_hi": "मारवाड़ी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "jain_gen",
+      "name": "Jain",
+      "name_gu": "Jain",
+      "name_hi": "जैन",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "jain_gen__digambar",
+          "name": "Digambar",
+          "name_gu": "Digambar"
+        },
+        {
+          "id": "jain_gen__shwetambar",
+          "name": "Shwetambar",
+          "name_gu": "Shwetambar"
+        },
+        {
+          "id": "jain_gen__parwar",
+          "name": "Parwar",
+          "name_gu": "Parwar"
+        },
+        {
+          "id": "jain_gen__golapurab",
+          "name": "Golapurab",
+          "name_gu": "Golapurab"
+        },
+        {
+          "id": "jain_gen__charnagri",
+          "name": "Charnagri",
+          "name_gu": "Charnagri"
+        },
+        {
+          "id": "jain_gen__oswal",
+          "name": "Oswal",
+          "name_gu": "Oswal"
+        },
+        {
+          "id": "jain_gen__khandelwal",
+          "name": "Khandelwal",
+          "name_gu": "Khandelwal"
+        },
+        {
+          "id": "jain_gen__murtipujak",
+          "name": "Murtipujak",
+          "name_gu": "Murtipujak"
+        },
+        {
+          "id": "jain_gen__sthanakvasi",
+          "name": "Sthanakvasi",
+          "name_gu": "Sthanakvasi"
+        },
+        {
+          "id": "jain_gen__terapanthi",
+          "name": "Terapanthi",
+          "name_gu": "Terapanthi"
+        },
+        {
+          "id": "jain_gen__saraogi",
+          "name": "Saraogi",
+          "name_gu": "Saraogi"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "sikh_gen",
+      "name": "Sikh",
+      "name_gu": "Sikh",
+      "name_hi": "सिख",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "christian_gen",
+      "name": "Christian",
+      "name_gu": "Christian",
+      "name_hi": "ईसाई",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "buddhist_gen",
+      "name": "Buddhist",
+      "name_gu": "Buddhist",
+      "name_hi": "बौद्ध",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "sheikh_muslim_gen",
+      "name": "Sheikh (Muslim)",
+      "name_gu": "Sheikh (Muslim)",
+      "name_hi": "शेख (मुस्लिम)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "syed_muslim_gen",
+      "name": "Syed (Muslim)",
+      "name_gu": "Syed (Muslim)",
+      "name_hi": "सैयद (मुस्लिम)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "pathan_muslim_gen",
+      "name": "Pathan (Muslim)",
+      "name_gu": "Pathan (Muslim)",
+      "name_hi": "पठान (मुस्लिम)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "mughal_muslim_gen",
+      "name": "Mughal (Muslim)",
+      "name_gu": "Mughal (Muslim)",
+      "name_hi": "मुगल (मुस्लिम)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "ahir_yadav_obc",
+      "name": "Ahir / Yadav",
+      "name_gu": "Ahir / Yadav",
+      "name_hi": "अहीर / यादव",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "ahir_yadav_obc__brajwasi",
+          "name": "Brajwasi",
+          "name_gu": "Brajwasi"
+        },
+        {
+          "id": "ahir_yadav_obc__gawli",
+          "name": "Gawli",
+          "name_gu": "Gawli"
+        },
+        {
+          "id": "ahir_yadav_obc__gawali",
+          "name": "Gawali",
+          "name_gu": "Gawali"
+        },
+        {
+          "id": "ahir_yadav_obc__goli",
+          "name": "Goli",
+          "name_gu": "Goli"
+        },
+        {
+          "id": "ahir_yadav_obc__lingayat_gaoli",
+          "name": "Lingayat-Gaoli",
+          "name_gu": "Lingayat-Gaoli"
+        },
+        {
+          "id": "ahir_yadav_obc__gowari",
+          "name": "Gowari",
+          "name_gu": "Gowari"
+        },
+        {
+          "id": "ahir_yadav_obc__gowra",
+          "name": "Gowra",
+          "name_gu": "Gowra"
+        },
+        {
+          "id": "ahir_yadav_obc__gawari",
+          "name": "Gawari",
+          "name_gu": "Gawari"
+        },
+        {
+          "id": "ahir_yadav_obc__gwara",
+          "name": "Gwara",
+          "name_gu": "Gwara"
+        },
+        {
+          "id": "ahir_yadav_obc__jadav",
+          "name": "Jadav",
+          "name_gu": "Jadav"
+        },
+        {
+          "id": "ahir_yadav_obc__yadav",
+          "name": "Yadav",
+          "name_gu": "Yadav"
+        },
+        {
+          "id": "ahir_yadav_obc__raut",
+          "name": "Raut",
+          "name_gu": "Raut"
+        },
+        {
+          "id": "ahir_yadav_obc__thethwar",
+          "name": "Thethwar",
+          "name_gu": "Thethwar"
+        },
+        {
+          "id": "ahir_yadav_obc__gop",
+          "name": "Gop",
+          "name_gu": "Gop"
+        },
+        {
+          "id": "ahir_yadav_obc__gopal",
+          "name": "Gopal",
+          "name_gu": "Gopal"
+        },
+        {
+          "id": "ahir_yadav_obc__rawat",
+          "name": "Rawat",
+          "name_gu": "Rawat"
+        },
+        {
+          "id": "ahir_yadav_obc__ahair",
+          "name": "Ahair",
+          "name_gu": "Ahair"
+        },
+        {
+          "id": "ahir_yadav_obc__gwala",
+          "name": "Gwala",
+          "name_gu": "Gwala"
+        },
+        {
+          "id": "ahir_yadav_obc__golan",
+          "name": "Golan",
+          "name_gu": "Golan"
+        },
+        {
+          "id": "ahir_yadav_obc__gawalan",
+          "name": "Gawalan",
+          "name_gu": "Gawalan"
+        },
+        {
+          "id": "ahir_yadav_obc__gaulam",
+          "name": "Gaulam",
+          "name_gu": "Gaulam"
+        },
+        {
+          "id": "ahir_yadav_obc__gauli",
+          "name": "Gauli",
+          "name_gu": "Gauli"
+        },
+        {
+          "id": "ahir_yadav_obc__gawara",
+          "name": "Gawara",
+          "name_gu": "Gawara"
+        },
+        {
+          "id": "ahir_yadav_obc__gwali",
+          "name": "Gwali",
+          "name_gu": "Gwali"
+        },
+        {
+          "id": "ahir_yadav_obc__rao",
+          "name": "Rao",
+          "name_gu": "Rao"
+        },
+        {
+          "id": "ahir_yadav_obc__ruhela",
+          "name": "Ruhela",
+          "name_gu": "Ruhela"
+        },
+        {
+          "id": "ahir_yadav_obc__jadam",
+          "name": "Jadam",
+          "name_gu": "Jadam"
+        }
+      ]
+    },
+    {
+      "id": "asara_obc",
+      "name": "Asara",
+      "name_gu": "Asara",
+      "name_hi": "असारा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "badhbhuja_bhurji_obc",
+      "name": "Badhbhuja / Bhurji",
+      "name_gu": "Badhbhuja / Bhurji",
+      "name_hi": "बढ़भुजा / भुर्जी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "badhbhuja_bhurji_obc__bhunjwa",
+          "name": "Bhunjwa",
+          "name_gu": "Bhunjwa"
+        },
+        {
+          "id": "badhbhuja_bhurji_obc__bhurji",
+          "name": "Bhurji",
+          "name_gu": "Bhurji"
+        },
+        {
+          "id": "badhbhuja_bhurji_obc__dhuri",
+          "name": "Dhuri",
+          "name_gu": "Dhuri"
+        },
+        {
+          "id": "badhbhuja_bhurji_obc__dhoori",
+          "name": "Dhoori",
+          "name_gu": "Dhoori"
+        }
+      ]
+    },
+    {
+      "id": "bairagi_obc",
+      "name": "Bairagi",
+      "name_gu": "Bairagi",
+      "name_hi": "बैरागी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "banjara_obc",
+      "name": "Banjara",
+      "name_gu": "Banjara",
+      "name_hi": "बंजारा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "banjara_obc__kachiriwala_banjara",
+          "name": "Kachiriwala Banjara",
+          "name_gu": "Kachiriwala Banjara"
+        },
+        {
+          "id": "banjara_obc__laman_banjara",
+          "name": "Laman Banjara",
+          "name_gu": "Laman Banjara"
+        },
+        {
+          "id": "banjara_obc__bamania_banjara",
+          "name": "Bamania Banjara",
+          "name_gu": "Bamania Banjara"
+        },
+        {
+          "id": "banjara_obc__lambani",
+          "name": "Lambani",
+          "name_gu": "Lambani"
+        },
+        {
+          "id": "banjara_obc__mathura",
+          "name": "Mathura",
+          "name_gu": "Mathura"
+        },
+        {
+          "id": "banjara_obc__mathura_labhan",
+          "name": "Mathura Labhan",
+          "name_gu": "Mathura Labhan"
+        },
+        {
+          "id": "banjara_obc__navi_banjara",
+          "name": "Navi Banjara",
+          "name_gu": "Navi Banjara"
+        },
+        {
+          "id": "banjara_obc__jogi_banjara",
+          "name": "Jogi Banjara",
+          "name_gu": "Jogi Banjara"
+        },
+        {
+          "id": "banjara_obc__nayak",
+          "name": "Nayak",
+          "name_gu": "Nayak"
+        },
+        {
+          "id": "banjara_obc__naykada",
+          "name": "Naykada",
+          "name_gu": "Naykada"
+        },
+        {
+          "id": "banjara_obc__lambara",
+          "name": "Lambara",
+          "name_gu": "Lambara"
+        },
+        {
+          "id": "banjara_obc__dhuriya",
+          "name": "Dhuriya",
+          "name_gu": "Dhuriya"
+        }
+      ]
+    },
+    {
+      "id": "barai_tamoli_obc",
+      "name": "Barai / Tamoli",
+      "name_gu": "Barai / Tamoli",
+      "name_hi": "बरई / तमोली",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "barai_tamoli_obc__waarai",
+          "name": "Waarai",
+          "name_gu": "Waarai"
+        },
+        {
+          "id": "barai_tamoli_obc__wari_chaurasia",
+          "name": "Wari (Chaurasia)",
+          "name_gu": "Wari (Chaurasia)"
+        },
+        {
+          "id": "barai_tamoli_obc__tamboli",
+          "name": "Tamboli",
+          "name_gu": "Tamboli"
+        },
+        {
+          "id": "barai_tamoli_obc__kumavat",
+          "name": "Kumavat",
+          "name_gu": "Kumavat"
+        },
+        {
+          "id": "barai_tamoli_obc__bareth",
+          "name": "Bareth",
+          "name_gu": "Bareth"
+        },
+        {
+          "id": "barai_tamoli_obc__baretha",
+          "name": "Baretha",
+          "name_gu": "Baretha"
+        },
+        {
+          "id": "barai_tamoli_obc__chourasiya",
+          "name": "Chourasiya",
+          "name_gu": "Chourasiya"
+        }
+      ]
+    },
+    {
+      "id": "barhai_sutar_obc",
+      "name": "Barhai / Sutar",
+      "name_gu": "Barhai / Sutar",
+      "name_hi": "बढ़ई / सुतार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "barhai_sutar_obc__suthar",
+          "name": "Suthar",
+          "name_gu": "Suthar"
+        },
+        {
+          "id": "barhai_sutar_obc__kunder",
+          "name": "Kunder",
+          "name_gu": "Kunder"
+        },
+        {
+          "id": "barhai_sutar_obc__vishwakarma",
+          "name": "Vishwakarma",
+          "name_gu": "Vishwakarma"
+        }
+      ]
+    },
+    {
+      "id": "bharood_obc",
+      "name": "Bharood",
+      "name_gu": "Bharood",
+      "name_hi": "भरूद",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhat_obc",
+      "name": "Bhat",
+      "name_gu": "Bhat",
+      "name_hi": "भाट",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bhat_obc__charan",
+          "name": "Charan",
+          "name_gu": "Charan"
+        },
+        {
+          "id": "bhat_obc__sawli",
+          "name": "Sawli",
+          "name_gu": "Sawli"
+        },
+        {
+          "id": "bhat_obc__sutiya",
+          "name": "Sutiya",
+          "name_gu": "Sutiya"
+        },
+        {
+          "id": "bhat_obc__rav",
+          "name": "Rav",
+          "name_gu": "Rav"
+        },
+        {
+          "id": "bhat_obc__jasondhi",
+          "name": "Jasondhi",
+          "name_gu": "Jasondhi"
+        },
+        {
+          "id": "bhat_obc__maru_sonia",
+          "name": "Maru-Sonia",
+          "name_gu": "Maru-Sonia"
+        }
+      ]
+    },
+    {
+      "id": "bhatiyara_obc",
+      "name": "Bhatiyara",
+      "name_gu": "Bhatiyara",
+      "name_hi": "भटियारा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhurtiya_obc",
+      "name": "Bhurtiya",
+      "name_gu": "Bhurtiya",
+      "name_hi": "भूर्तिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bhurtiya_obc__bhutiya",
+          "name": "Bhutiya",
+          "name_gu": "Bhutiya"
+        }
+      ]
+    },
+    {
+      "id": "chippa_obc",
+      "name": "Chippa",
+      "name_gu": "Chippa",
+      "name_hi": "छीपा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "chippa_obc__chhipa",
+          "name": "Chhipa",
+          "name_gu": "Chhipa"
+        },
+        {
+          "id": "chippa_obc__bhavsar",
+          "name": "Bhavsar",
+          "name_gu": "Bhavsar"
+        },
+        {
+          "id": "chippa_obc__nilgar",
+          "name": "Nilgar",
+          "name_gu": "Nilgar"
+        },
+        {
+          "id": "chippa_obc__jingar",
+          "name": "Jingar",
+          "name_gu": "Jingar"
+        },
+        {
+          "id": "chippa_obc__nirali",
+          "name": "Nirali",
+          "name_gu": "Nirali"
+        },
+        {
+          "id": "chippa_obc__ramgari",
+          "name": "Ramgari",
+          "name_gu": "Ramgari"
+        },
+        {
+          "id": "chippa_obc__rangari",
+          "name": "Rangari",
+          "name_gu": "Rangari"
+        },
+        {
+          "id": "chippa_obc__rangrez",
+          "name": "Rangrez",
+          "name_gu": "Rangrez"
+        },
+        {
+          "id": "chippa_obc__chippa_sindhi_khatri",
+          "name": "Chippa-Sindhi-Khatri",
+          "name_gu": "Chippa-Sindhi-Khatri"
+        }
+      ]
+    },
+    {
+      "id": "chitari_obc",
+      "name": "Chitari",
+      "name_gu": "Chitari",
+      "name_hi": "चितारी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chunkar_obc",
+      "name": "Chunkar",
+      "name_gu": "Chunkar",
+      "name_hi": "चुनकर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "chunkar_obc__chungar",
+          "name": "Chungar",
+          "name_gu": "Chungar"
+        },
+        {
+          "id": "chunkar_obc__choongar",
+          "name": "Choongar",
+          "name_gu": "Choongar"
+        },
+        {
+          "id": "chunkar_obc__kulbandhiya",
+          "name": "Kulbandhiya",
+          "name_gu": "Kulbandhiya"
+        },
+        {
+          "id": "chunkar_obc__rajgir",
+          "name": "Rajgir",
+          "name_gu": "Rajgir"
+        }
+      ]
+    },
+    {
+      "id": "dangi_obc",
+      "name": "Dangi",
+      "name_gu": "Dangi",
+      "name_hi": "दांगी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "darji_obc",
+      "name": "Darji",
+      "name_gu": "Darji",
+      "name_hi": "दर्जी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "darji_obc__cheepi",
+          "name": "Cheepi",
+          "name_gu": "Cheepi"
+        },
+        {
+          "id": "darji_obc__chhipi",
+          "name": "Chhipi",
+          "name_gu": "Chhipi"
+        },
+        {
+          "id": "darji_obc__shipi",
+          "name": "Shipi",
+          "name_gu": "Shipi"
+        },
+        {
+          "id": "darji_obc__mavi_namdev",
+          "name": "Mavi (Namdev)",
+          "name_gu": "Mavi (Namdev)"
+        }
+      ]
+    },
+    {
+      "id": "deshwali_obc",
+      "name": "Deshwali",
+      "name_gu": "Deshwali",
+      "name_hi": "देशवाली",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "deshwali_obc__mewati",
+          "name": "Mewati",
+          "name_gu": "Mewati"
+        }
+      ]
+    },
+    {
+      "id": "dhimar_obc",
+      "name": "Dhimar",
+      "name_gu": "Dhimar",
+      "name_hi": "ढीमर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "dhimar_obc__dhimer",
+          "name": "Dhimer",
+          "name_gu": "Dhimer"
+        },
+        {
+          "id": "dhimar_obc__bhoi",
+          "name": "Bhoi",
+          "name_gu": "Bhoi"
+        },
+        {
+          "id": "dhimar_obc__kahar",
+          "name": "Kahar",
+          "name_gu": "Kahar"
+        },
+        {
+          "id": "dhimar_obc__kahra",
+          "name": "Kahra",
+          "name_gu": "Kahra"
+        },
+        {
+          "id": "dhimar_obc__dhiwar",
+          "name": "Dhiwar",
+          "name_gu": "Dhiwar"
+        },
+        {
+          "id": "dhimar_obc__mallah",
+          "name": "Mallah",
+          "name_gu": "Mallah"
+        },
+        {
+          "id": "dhimar_obc__nawda",
+          "name": "Nawda",
+          "name_gu": "Nawda"
+        },
+        {
+          "id": "dhimar_obc__navda",
+          "name": "Navda",
+          "name_gu": "Navda"
+        },
+        {
+          "id": "dhimar_obc__turaha",
+          "name": "Turaha",
+          "name_gu": "Turaha"
+        },
+        {
+          "id": "dhimar_obc__kewat",
+          "name": "Kewat",
+          "name_gu": "Kewat"
+        },
+        {
+          "id": "dhimar_obc__kir",
+          "name": "Kir",
+          "name_gu": "Kir"
+        },
+        {
+          "id": "dhimar_obc__britiya",
+          "name": "Britiya",
+          "name_gu": "Britiya"
+        },
+        {
+          "id": "dhimar_obc__vritiya",
+          "name": "Vritiya",
+          "name_gu": "Vritiya"
+        },
+        {
+          "id": "dhimar_obc__sondhiya",
+          "name": "Sondhiya",
+          "name_gu": "Sondhiya"
+        },
+        {
+          "id": "dhimar_obc__kashyap",
+          "name": "Kashyap",
+          "name_gu": "Kashyap"
+        },
+        {
+          "id": "dhimar_obc__nishad",
+          "name": "Nishad",
+          "name_gu": "Nishad"
+        },
+        {
+          "id": "dhimar_obc__kenvat",
+          "name": "Kenvat",
+          "name_gu": "Kenvat"
+        },
+        {
+          "id": "dhimar_obc__dhaimar",
+          "name": "Dhaimar",
+          "name_gu": "Dhaimar"
+        }
+      ]
+    },
+    {
+      "id": "dhobi_outside_sc_listed_areas_obc",
+      "name": "Dhobi (outside SC-listed areas)",
+      "name_gu": "Dhobi (outside SC-listed areas)",
+      "name_hi": "धोबी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dholi_obc",
+      "name": "Dholi",
+      "name_gu": "Dholi",
+      "name_hi": "ढोली",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "dholi_obc__dafaali",
+          "name": "Dafaali",
+          "name_gu": "Dafaali"
+        },
+        {
+          "id": "dholi_obc__dufali",
+          "name": "Dufali",
+          "name_gu": "Dufali"
+        },
+        {
+          "id": "dholi_obc__gurav",
+          "name": "Gurav",
+          "name_gu": "Gurav"
+        },
+        {
+          "id": "dholi_obc__guraw",
+          "name": "Guraw",
+          "name_gu": "Guraw"
+        }
+      ]
+    },
+    {
+      "id": "gadariya_obc",
+      "name": "Gadariya",
+      "name_gu": "Gadariya",
+      "name_hi": "गड़रिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "gadariya_obc__kurmar",
+          "name": "Kurmar",
+          "name_gu": "Kurmar"
+        },
+        {
+          "id": "gadariya_obc__hatgar",
+          "name": "Hatgar",
+          "name_gu": "Hatgar"
+        },
+        {
+          "id": "gadariya_obc__hatkar",
+          "name": "Hatkar",
+          "name_gu": "Hatkar"
+        },
+        {
+          "id": "gadariya_obc__haatkaar",
+          "name": "Haatkaar",
+          "name_gu": "Haatkaar"
+        },
+        {
+          "id": "gadariya_obc__gaadri",
+          "name": "Gaadri",
+          "name_gu": "Gaadri"
+        },
+        {
+          "id": "gadariya_obc__gadaria",
+          "name": "Gadaria",
+          "name_gu": "Gadaria"
+        },
+        {
+          "id": "gadariya_obc__gari",
+          "name": "Gari",
+          "name_gu": "Gari"
+        },
+        {
+          "id": "gadariya_obc__gayari",
+          "name": "Gayari",
+          "name_gu": "Gayari"
+        },
+        {
+          "id": "gadariya_obc__gadari",
+          "name": "Gadari",
+          "name_gu": "Gadari"
+        },
+        {
+          "id": "gadariya_obc__gaderi",
+          "name": "Gaderi",
+          "name_gu": "Gaderi"
+        },
+        {
+          "id": "gadariya_obc__gadola",
+          "name": "Gadola",
+          "name_gu": "Gadola"
+        },
+        {
+          "id": "gadariya_obc__gadhole",
+          "name": "Gadhole",
+          "name_gu": "Gadhole"
+        },
+        {
+          "id": "gadariya_obc__gadhawal",
+          "name": "Gadhawal",
+          "name_gu": "Gadhawal"
+        },
+        {
+          "id": "gadariya_obc__gayar_pardhaniya",
+          "name": "Gayar Pardhaniya",
+          "name_gu": "Gayar Pardhaniya"
+        },
+        {
+          "id": "gadariya_obc__garwar",
+          "name": "Garwar",
+          "name_gu": "Garwar"
+        },
+        {
+          "id": "gadariya_obc__garewar",
+          "name": "Garewar",
+          "name_gu": "Garewar"
+        },
+        {
+          "id": "gadariya_obc__baghele",
+          "name": "Baghele",
+          "name_gu": "Baghele"
+        },
+        {
+          "id": "gadariya_obc__dhanagar",
+          "name": "Dhanagar",
+          "name_gu": "Dhanagar"
+        },
+        {
+          "id": "gadariya_obc__pal",
+          "name": "Pal",
+          "name_gu": "Pal"
+        }
+      ]
+    },
+    {
+      "id": "garpagari_obc",
+      "name": "Garpagari",
+      "name_gu": "Garpagari",
+      "name_hi": "गरपगारी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "garpagari_obc__joginath",
+          "name": "Joginath",
+          "name_gu": "Joginath"
+        },
+        {
+          "id": "garpagari_obc__nathjogi",
+          "name": "Nathjogi",
+          "name_gu": "Nathjogi"
+        }
+      ]
+    },
+    {
+      "id": "ghoshi_obc",
+      "name": "Ghoshi",
+      "name_gu": "Ghoshi",
+      "name_hi": "घोसी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "goojar_gurjar_obc",
+      "name": "Goojar / Gurjar",
+      "name_gu": "Goojar / Gurjar",
+      "name_hi": "गुर्जर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "gusai_obc",
+      "name": "Gusai",
+      "name_gu": "Gusai",
+      "name_hi": "गुसाईं",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "gusai_obc__gosai",
+          "name": "Gosai",
+          "name_gu": "Gosai"
+        },
+        {
+          "id": "gusai_obc__gosain",
+          "name": "Gosain",
+          "name_gu": "Gosain"
+        },
+        {
+          "id": "gusai_obc__gosaib",
+          "name": "Gosaib",
+          "name_gu": "Gosaib"
+        },
+        {
+          "id": "gusai_obc__goswami",
+          "name": "Goswami",
+          "name_gu": "Goswami"
+        }
+      ]
+    },
+    {
+      "id": "kachhi_obc",
+      "name": "Kachhi",
+      "name_gu": "Kachhi",
+      "name_hi": "कछी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kachhi_obc__kushwaha",
+          "name": "Kushwaha",
+          "name_gu": "Kushwaha"
+        },
+        {
+          "id": "kachhi_obc__koshwaha_maurya",
+          "name": "Koshwaha Maurya",
+          "name_gu": "Koshwaha Maurya"
+        },
+        {
+          "id": "kachhi_obc__koyari",
+          "name": "Koyari",
+          "name_gu": "Koyari"
+        },
+        {
+          "id": "kachhi_obc__koiri",
+          "name": "Koiri",
+          "name_gu": "Koiri"
+        },
+        {
+          "id": "kachhi_obc__shakya",
+          "name": "Shakya",
+          "name_gu": "Shakya"
+        },
+        {
+          "id": "kachhi_obc__murai",
+          "name": "Murai",
+          "name_gu": "Murai"
+        },
+        {
+          "id": "kachhi_obc__panara",
+          "name": "Panara",
+          "name_gu": "Panara"
+        },
+        {
+          "id": "kachhi_obc__panahara",
+          "name": "Panahara",
+          "name_gu": "Panahara"
+        },
+        {
+          "id": "kachhi_obc__sonkar",
+          "name": "Sonkar",
+          "name_gu": "Sonkar"
+        },
+        {
+          "id": "kachhi_obc__morya",
+          "name": "Morya",
+          "name_gu": "Morya"
+        },
+        {
+          "id": "kachhi_obc__kushawaha",
+          "name": "Kushawaha",
+          "name_gu": "Kushawaha"
+        }
+      ]
+    },
+    {
+      "id": "kadere_obc",
+      "name": "Kadere",
+      "name_gu": "Kadere",
+      "name_hi": "कदेरे",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kadere_obc__kadore",
+          "name": "Kadore",
+          "name_gu": "Kadore"
+        },
+        {
+          "id": "kadere_obc__dhunkar",
+          "name": "Dhunkar",
+          "name_gu": "Dhunkar"
+        },
+        {
+          "id": "kadere_obc__dhuniya",
+          "name": "Dhuniya",
+          "name_gu": "Dhuniya"
+        }
+      ]
+    },
+    {
+      "id": "kalar_kalal_obc",
+      "name": "Kalar / Kalal",
+      "name_gu": "Kalar / Kalal",
+      "name_hi": "कलार / कलाल",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kalar_kalal_obc__jaiswal",
+          "name": "Jaiswal",
+          "name_gu": "Jaiswal"
+        }
+      ]
+    },
+    {
+      "id": "kalota_kolta_obc",
+      "name": "Kalota / Kolta",
+      "name_gu": "Kalota / Kolta",
+      "name_hi": "कलोटा / कोल्ता",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kalota_kolta_obc__koltta",
+          "name": "Koltta",
+          "name_gu": "Koltta"
+        }
+      ]
+    },
+    {
+      "id": "karmariya_obc",
+      "name": "Karmariya",
+      "name_gu": "Karmariya",
+      "name_hi": "कर्मारिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kasabi_obc",
+      "name": "Kasabi",
+      "name_gu": "Kasabi",
+      "name_hi": "कसबी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kasabi_obc__kisbi",
+          "name": "Kisbi",
+          "name_gu": "Kisbi"
+        }
+      ]
+    },
+    {
+      "id": "kharol_obc",
+      "name": "Kharol",
+      "name_gu": "Kharol",
+      "name_hi": "खरोल",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "khatiya_obc",
+      "name": "Khatiya",
+      "name_gu": "Khatiya",
+      "name_hi": "खटिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "khatiya_obc__khati",
+          "name": "Khati",
+          "name_gu": "Khati"
+        }
+      ]
+    },
+    {
+      "id": "kirar_obc",
+      "name": "Kirar",
+      "name_gu": "Kirar",
+      "name_hi": "किरार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kirar_obc__kirad",
+          "name": "Kirad",
+          "name_gu": "Kirad"
+        },
+        {
+          "id": "kirar_obc__dhakar",
+          "name": "Dhakar",
+          "name_gu": "Dhakar"
+        },
+        {
+          "id": "kirar_obc__dhakad",
+          "name": "Dhakad",
+          "name_gu": "Dhakad"
+        }
+      ]
+    },
+    {
+      "id": "koshta_obc",
+      "name": "Koshta",
+      "name_gu": "Koshta",
+      "name_hi": "कोष्टा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "koshta_obc__kosta",
+          "name": "Kosta",
+          "name_gu": "Kosta"
+        },
+        {
+          "id": "koshta_obc__kosti",
+          "name": "Kosti",
+          "name_gu": "Kosti"
+        },
+        {
+          "id": "koshta_obc__koshti",
+          "name": "Koshti",
+          "name_gu": "Koshti"
+        },
+        {
+          "id": "koshta_obc__devangan",
+          "name": "Devangan",
+          "name_gu": "Devangan"
+        },
+        {
+          "id": "koshta_obc__dewang",
+          "name": "Dewang",
+          "name_gu": "Dewang"
+        },
+        {
+          "id": "koshta_obc__salwidewang",
+          "name": "Salwidewang",
+          "name_gu": "Salwidewang"
+        },
+        {
+          "id": "koshta_obc__mala",
+          "name": "Mala",
+          "name_gu": "Mala"
+        },
+        {
+          "id": "koshta_obc__padamhali",
+          "name": "Padamhali",
+          "name_gu": "Padamhali"
+        },
+        {
+          "id": "koshta_obc__pademsali",
+          "name": "Pademsali",
+          "name_gu": "Pademsali"
+        },
+        {
+          "id": "koshta_obc__sali",
+          "name": "Sali",
+          "name_gu": "Sali"
+        },
+        {
+          "id": "koshta_obc__sutsali",
+          "name": "Sutsali",
+          "name_gu": "Sutsali"
+        },
+        {
+          "id": "koshta_obc__salwar",
+          "name": "Salwar",
+          "name_gu": "Salwar"
+        },
+        {
+          "id": "koshta_obc__salewar",
+          "name": "Salewar",
+          "name_gu": "Salewar"
+        },
+        {
+          "id": "koshta_obc__jendra",
+          "name": "Jendra",
+          "name_gu": "Jendra"
+        },
+        {
+          "id": "koshta_obc__jandra",
+          "name": "Jandra",
+          "name_gu": "Jandra"
+        },
+        {
+          "id": "koshta_obc__koskati",
+          "name": "Koskati",
+          "name_gu": "Koskati"
+        },
+        {
+          "id": "koshta_obc__garhwal",
+          "name": "Garhwal",
+          "name_gu": "Garhwal"
+        },
+        {
+          "id": "koshta_obc__garhewal",
+          "name": "Garhewal",
+          "name_gu": "Garhewal"
+        },
+        {
+          "id": "koshta_obc__garewar",
+          "name": "Garewar",
+          "name_gu": "Garewar"
+        },
+        {
+          "id": "koshta_obc__dewangan",
+          "name": "Dewangan",
+          "name_gu": "Dewangan"
+        },
+        {
+          "id": "koshta_obc__koshkati",
+          "name": "Koshkati",
+          "name_gu": "Koshkati"
+        },
+        {
+          "id": "koshta_obc__padmashali",
+          "name": "Padmashali",
+          "name_gu": "Padmashali"
+        }
+      ]
+    },
+    {
+      "id": "kotwar_obc",
+      "name": "Kotwar",
+      "name_gu": "Kotwar",
+      "name_hi": "कोटवार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kotwar_obc__kutwar",
+          "name": "Kutwar",
+          "name_gu": "Kutwar"
+        },
+        {
+          "id": "kotwar_obc__kotwal",
+          "name": "Kotwal",
+          "name_gu": "Kotwal"
+        }
+      ]
+    },
+    {
+      "id": "kumhar_obc",
+      "name": "Kumhar",
+      "name_gu": "Kumhar",
+      "name_hi": "कुम्हार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kumhar_obc__prajapati",
+          "name": "Prajapati",
+          "name_gu": "Prajapati"
+        },
+        {
+          "id": "kumhar_obc__kumbhar",
+          "name": "Kumbhar",
+          "name_gu": "Kumbhar"
+        },
+        {
+          "id": "kumhar_obc__kunbhar",
+          "name": "Kunbhar",
+          "name_gu": "Kunbhar"
+        },
+        {
+          "id": "kumhar_obc__kumawat",
+          "name": "Kumawat",
+          "name_gu": "Kumawat"
+        }
+      ]
+    },
+    {
+      "id": "kurmi_obc",
+      "name": "Kurmi",
+      "name_gu": "Kurmi",
+      "name_hi": "कुर्मी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kurmi_obc__kurmar",
+          "name": "Kurmar",
+          "name_gu": "Kurmar"
+        },
+        {
+          "id": "kurmi_obc__kurami",
+          "name": "Kurami",
+          "name_gu": "Kurami"
+        },
+        {
+          "id": "kurmi_obc__kunbi",
+          "name": "Kunbi",
+          "name_gu": "Kunbi"
+        },
+        {
+          "id": "kurmi_obc__kurmi_patidar",
+          "name": "Kurmi Patidar",
+          "name_gu": "Kurmi Patidar"
+        },
+        {
+          "id": "kurmi_obc__kulami",
+          "name": "Kulami",
+          "name_gu": "Kulami"
+        },
+        {
+          "id": "kurmi_obc__kulmi",
+          "name": "Kulmi",
+          "name_gu": "Kulmi"
+        },
+        {
+          "id": "kurmi_obc__kulambi",
+          "name": "Kulambi",
+          "name_gu": "Kulambi"
+        },
+        {
+          "id": "kurmi_obc__gavel",
+          "name": "Gavel",
+          "name_gu": "Gavel"
+        },
+        {
+          "id": "kurmi_obc__gabhel",
+          "name": "Gabhel",
+          "name_gu": "Gabhel"
+        },
+        {
+          "id": "kurmi_obc__chandnahu",
+          "name": "Chandnahu",
+          "name_gu": "Chandnahu"
+        },
+        {
+          "id": "kurmi_obc__chandranahu",
+          "name": "Chandranahu",
+          "name_gu": "Chandranahu"
+        },
+        {
+          "id": "kurmi_obc__chandrakar",
+          "name": "Chandrakar",
+          "name_gu": "Chandrakar"
+        },
+        {
+          "id": "kurmi_obc__kurmvanshi",
+          "name": "Kurmvanshi",
+          "name_gu": "Kurmvanshi"
+        },
+        {
+          "id": "kurmi_obc__kudami",
+          "name": "Kudami",
+          "name_gu": "Kudami"
+        },
+        {
+          "id": "kurmi_obc__kunabi",
+          "name": "Kunabi",
+          "name_gu": "Kunabi"
+        },
+        {
+          "id": "kurmi_obc__kunavi",
+          "name": "Kunavi",
+          "name_gu": "Kunavi"
+        },
+        {
+          "id": "kurmi_obc__kunvi",
+          "name": "Kunvi",
+          "name_gu": "Kunvi"
+        },
+        {
+          "id": "kurmi_obc__kumbhi",
+          "name": "Kumbhi",
+          "name_gu": "Kumbhi"
+        },
+        {
+          "id": "kurmi_obc__gamail",
+          "name": "Gamail",
+          "name_gu": "Gamail"
+        },
+        {
+          "id": "kurmi_obc__sirvi",
+          "name": "Sirvi",
+          "name_gu": "Sirvi"
+        },
+        {
+          "id": "kurmi_obc__patidar",
+          "name": "Patidar",
+          "name_gu": "Patidar"
+        },
+        {
+          "id": "kurmi_obc__anjana",
+          "name": "Anjana",
+          "name_gu": "Anjana"
+        }
+      ]
+    },
+    {
+      "id": "lakhera_obc",
+      "name": "Lakhera",
+      "name_gu": "Lakhera",
+      "name_hi": "लखेरा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "lakhera_obc__lakher",
+          "name": "Lakher",
+          "name_gu": "Lakher"
+        },
+        {
+          "id": "lakhera_obc__kachera",
+          "name": "Kachera",
+          "name_gu": "Kachera"
+        },
+        {
+          "id": "lakhera_obc__kacher",
+          "name": "Kacher",
+          "name_gu": "Kacher"
+        }
+      ]
+    },
+    {
+      "id": "lodhi_obc",
+      "name": "Lodhi",
+      "name_gu": "Lodhi",
+      "name_hi": "लोधी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "lodhi_obc__lodha",
+          "name": "Lodha",
+          "name_gu": "Lodha"
+        },
+        {
+          "id": "lodhi_obc__lodh",
+          "name": "Lodh",
+          "name_gu": "Lodh"
+        }
+      ]
+    },
+    {
+      "id": "lohar_obc",
+      "name": "Lohar",
+      "name_gu": "Lohar",
+      "name_hi": "लोहार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "lohar_obc__luhar",
+          "name": "Luhar",
+          "name_gu": "Luhar"
+        },
+        {
+          "id": "lohar_obc__lohpita",
+          "name": "Lohpita",
+          "name_gu": "Lohpita"
+        },
+        {
+          "id": "lohar_obc__gadoley",
+          "name": "Gadoley",
+          "name_gu": "Gadoley"
+        },
+        {
+          "id": "lohar_obc__gadela",
+          "name": "Gadela",
+          "name_gu": "Gadela"
+        },
+        {
+          "id": "lohar_obc__lohpata",
+          "name": "Lohpata",
+          "name_gu": "Lohpata"
+        },
+        {
+          "id": "lohar_obc__lohpeta",
+          "name": "Lohpeta",
+          "name_gu": "Lohpeta"
+        },
+        {
+          "id": "lohar_obc__vishwakarma",
+          "name": "Vishwakarma",
+          "name_gu": "Vishwakarma"
+        },
+        {
+          "id": "lohar_obc__hunga",
+          "name": "Hunga",
+          "name_gu": "Hunga"
+        }
+      ]
+    },
+    {
+      "id": "loniya_obc",
+      "name": "Loniya",
+      "name_gu": "Loniya",
+      "name_hi": "लुनिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "loniya_obc__luniya",
+          "name": "Luniya",
+          "name_gu": "Luniya"
+        },
+        {
+          "id": "loniya_obc__lonia",
+          "name": "Lonia",
+          "name_gu": "Lonia"
+        },
+        {
+          "id": "loniya_obc__lunia",
+          "name": "Lunia",
+          "name_gu": "Lunia"
+        }
+      ]
+    },
+    {
+      "id": "odh_obc",
+      "name": "Odh",
+      "name_gu": "Odh",
+      "name_hi": "ओड",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "odh_obc__odhe",
+          "name": "Odhe",
+          "name_gu": "Odhe"
+        },
+        {
+          "id": "odh_obc__odhiya",
+          "name": "Odhiya",
+          "name_gu": "Odhiya"
+        },
+        {
+          "id": "odh_obc__ode",
+          "name": "Ode",
+          "name_gu": "Ode"
+        },
+        {
+          "id": "odh_obc__odiya",
+          "name": "Odiya",
+          "name_gu": "Odiya"
+        },
+        {
+          "id": "odh_obc__naaniya",
+          "name": "Naaniya",
+          "name_gu": "Naaniya"
+        },
+        {
+          "id": "odh_obc__muraha",
+          "name": "Muraha",
+          "name_gu": "Muraha"
+        },
+        {
+          "id": "odh_obc__mudaha",
+          "name": "Mudaha",
+          "name_gu": "Mudaha"
+        },
+        {
+          "id": "odh_obc__nunia",
+          "name": "Nunia",
+          "name_gu": "Nunia"
+        },
+        {
+          "id": "odh_obc__nonia",
+          "name": "Nonia",
+          "name_gu": "Nonia"
+        }
+      ]
+    },
+    {
+      "id": "mali_obc",
+      "name": "Mali",
+      "name_gu": "Mali",
+      "name_hi": "माली",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "mali_obc__saini",
+          "name": "Saini",
+          "name_gu": "Saini"
+        },
+        {
+          "id": "mali_obc__marar",
+          "name": "Marar",
+          "name_gu": "Marar"
+        },
+        {
+          "id": "mali_obc__patel_marar_patel",
+          "name": "Patel (Marar-Patel)",
+          "name_gu": "Patel (Marar-Patel)"
+        },
+        {
+          "id": "mali_obc__maali",
+          "name": "Maali",
+          "name_gu": "Maali"
+        }
+      ]
+    },
+    {
+      "id": "mankar_obc",
+      "name": "Mankar",
+      "name_gu": "Mankar",
+      "name_hi": "मनकर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "meru_obc",
+      "name": "Meru",
+      "name_gu": "Meru",
+      "name_hi": "मेरु",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "meru_obc__mer",
+          "name": "Mer",
+          "name_gu": "Mer"
+        }
+      ]
+    },
+    {
+      "id": "nai_obc",
+      "name": "Nai",
+      "name_gu": "Nai",
+      "name_hi": "नाई",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "nai_obc__sein",
+          "name": "Sein",
+          "name_gu": "Sein"
+        },
+        {
+          "id": "nai_obc__savita",
+          "name": "Savita",
+          "name_gu": "Savita"
+        },
+        {
+          "id": "nai_obc__shrivas",
+          "name": "Shrivas",
+          "name_gu": "Shrivas"
+        },
+        {
+          "id": "nai_obc__mhali",
+          "name": "Mhali",
+          "name_gu": "Mhali"
+        },
+        {
+          "id": "nai_obc__navhi",
+          "name": "Navhi",
+          "name_gu": "Navhi"
+        },
+        {
+          "id": "nai_obc__navi",
+          "name": "Navi",
+          "name_gu": "Navi"
+        },
+        {
+          "id": "nai_obc__hajjam",
+          "name": "Hajjam",
+          "name_gu": "Hajjam"
+        },
+        {
+          "id": "nai_obc__sen",
+          "name": "Sen",
+          "name_gu": "Sen"
+        },
+        {
+          "id": "nai_obc__nayee",
+          "name": "Nayee",
+          "name_gu": "Nayee"
+        }
+      ]
+    },
+    {
+      "id": "nayata_obc",
+      "name": "Nayata",
+      "name_gu": "Nayata",
+      "name_hi": "नायता",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "nayata_obc__nayada",
+          "name": "Nayada",
+          "name_gu": "Nayada"
+        }
+      ]
+    },
+    {
+      "id": "panika_obc",
+      "name": "Panika",
+      "name_gu": "Panika",
+      "name_hi": "पनिका",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "panika_obc__panka",
+          "name": "Panka",
+          "name_gu": "Panka"
+        },
+        {
+          "id": "panika_obc__panaka",
+          "name": "Panaka",
+          "name_gu": "Panaka"
+        },
+        {
+          "id": "panika_obc__paniak",
+          "name": "Paniak",
+          "name_gu": "Paniak"
+        }
+      ]
+    },
+    {
+      "id": "patka_obc",
+      "name": "Patka",
+      "name_gu": "Patka",
+      "name_hi": "पटका",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "patka_obc__patki",
+          "name": "Patki",
+          "name_gu": "Patki"
+        },
+        {
+          "id": "patka_obc__patwa",
+          "name": "Patwa",
+          "name_gu": "Patwa"
+        }
+      ]
+    },
+    {
+      "id": "pinjara_hindu_obc",
+      "name": "Pinjara (Hindu)",
+      "name_gu": "Pinjara (Hindu)",
+      "name_hi": "पिंजारा (हिन्दू)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "powar_obc",
+      "name": "Powar",
+      "name_gu": "Powar",
+      "name_hi": "पवार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhoyar_obc",
+      "name": "Bhoyar",
+      "name_gu": "Bhoyar",
+      "name_hi": "भोयर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "raghwi_obc",
+      "name": "Raghwi",
+      "name_gu": "Raghwi",
+      "name_hi": "राघवी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "raghwi_obc__raghavi",
+          "name": "Raghavi",
+          "name_gu": "Raghavi"
+        }
+      ]
+    },
+    {
+      "id": "rajwar_obc",
+      "name": "Rajwar",
+      "name_gu": "Rajwar",
+      "name_hi": "राजवार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rautiya_obc",
+      "name": "Rautiya",
+      "name_gu": "Rautiya",
+      "name_hi": "रौतिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "rautiya_obc__rotiya",
+          "name": "Rotiya",
+          "name_gu": "Rotiya"
+        }
+      ]
+    },
+    {
+      "id": "saiees_obc",
+      "name": "Saiees",
+      "name_gu": "Saiees",
+      "name_hi": "सईस",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "saiees_obc__sahees",
+          "name": "Sahees",
+          "name_gu": "Sahees"
+        },
+        {
+          "id": "saiees_obc__sayees",
+          "name": "Sayees",
+          "name_gu": "Sayees"
+        }
+      ]
+    },
+    {
+      "id": "scheduled_castes_converted_to_christianity_obc",
+      "name": "Scheduled Castes converted to Christianity",
+      "name_gu": "Scheduled Castes converted to Christianity",
+      "name_hi": "अनुसूचित जाति से ईसाई बने",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sikligar_obc",
+      "name": "Sikligar",
+      "name_gu": "Sikligar",
+      "name_hi": "सिकलीगर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sodhi_obc",
+      "name": "Sodhi",
+      "name_gu": "Sodhi",
+      "name_hi": "सोधी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "sodhi_obc__sodi",
+          "name": "Sodi",
+          "name_gu": "Sodi"
+        },
+        {
+          "id": "sodhi_obc__sundi",
+          "name": "Sundi",
+          "name_gu": "Sundi"
+        }
+      ]
+    },
+    {
+      "id": "sunar_obc",
+      "name": "Sunar",
+      "name_gu": "Sunar",
+      "name_hi": "सुनार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "sunar_obc__swarnakar",
+          "name": "Swarnakar",
+          "name_gu": "Swarnakar"
+        },
+        {
+          "id": "sunar_obc__jhhari",
+          "name": "Jhhari",
+          "name_gu": "Jhhari"
+        },
+        {
+          "id": "sunar_obc__jhhadi",
+          "name": "Jhhadi",
+          "name_gu": "Jhhadi"
+        },
+        {
+          "id": "sunar_obc__soni",
+          "name": "Soni",
+          "name_gu": "Soni"
+        }
+      ]
+    },
+    {
+      "id": "awedhiya_obc",
+      "name": "Awedhiya",
+      "name_gu": "Awedhiya",
+      "name_hi": "अवधिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "awedhiya_obc__audhiya",
+          "name": "Audhiya",
+          "name_gu": "Audhiya"
+        }
+      ]
+    },
+    {
+      "id": "tarha_obc",
+      "name": "Tarha",
+      "name_gu": "Tarha",
+      "name_hi": "तरहा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "tarha_obc__tirwali",
+          "name": "Tirwali",
+          "name_gu": "Tirwali"
+        },
+        {
+          "id": "tarha_obc__waddar",
+          "name": "Waddar",
+          "name_gu": "Waddar"
+        }
+      ]
+    },
+    {
+      "id": "teli_obc",
+      "name": "Teli",
+      "name_gu": "Teli",
+      "name_hi": "तेली",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "teli_obc__rathore",
+          "name": "Rathore",
+          "name_gu": "Rathore"
+        },
+        {
+          "id": "teli_obc__sahu",
+          "name": "Sahu",
+          "name_gu": "Sahu"
+        },
+        {
+          "id": "teli_obc__thathara",
+          "name": "Thathara",
+          "name_gu": "Thathara"
+        },
+        {
+          "id": "teli_obc__thatera",
+          "name": "Thatera",
+          "name_gu": "Thatera"
+        },
+        {
+          "id": "teli_obc__kasar",
+          "name": "Kasar",
+          "name_gu": "Kasar"
+        },
+        {
+          "id": "teli_obc__kasera",
+          "name": "Kasera",
+          "name_gu": "Kasera"
+        },
+        {
+          "id": "teli_obc__tamera",
+          "name": "Tamera",
+          "name_gu": "Tamera"
+        },
+        {
+          "id": "teli_obc__tambatkar",
+          "name": "Tambatkar",
+          "name_gu": "Tambatkar"
+        },
+        {
+          "id": "teli_obc__tamrakar",
+          "name": "Tamrakar",
+          "name_gu": "Tamrakar"
+        },
+        {
+          "id": "teli_obc__tamer",
+          "name": "Tamer",
+          "name_gu": "Tamer"
+        },
+        {
+          "id": "teli_obc__thath",
+          "name": "Thath",
+          "name_gu": "Thath"
+        },
+        {
+          "id": "teli_obc__rathor",
+          "name": "Rathor",
+          "name_gu": "Rathor"
+        }
+      ]
+    },
+    {
+      "id": "vasudev_obc",
+      "name": "Vasudev",
+      "name_gu": "Vasudev",
+      "name_hi": "वासुदेव",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "vasudev_obc__basudeva",
+          "name": "Basudeva",
+          "name_gu": "Basudeva"
+        },
+        {
+          "id": "vasudev_obc__basudev",
+          "name": "Basudev",
+          "name_gu": "Basudev"
+        },
+        {
+          "id": "vasudev_obc__vasudeva",
+          "name": "Vasudeva",
+          "name_gu": "Vasudeva"
+        },
+        {
+          "id": "vasudev_obc__harvola",
+          "name": "Harvola",
+          "name_gu": "Harvola"
+        },
+        {
+          "id": "vasudev_obc__kapdia",
+          "name": "Kapdia",
+          "name_gu": "Kapdia"
+        },
+        {
+          "id": "vasudev_obc__kapdi",
+          "name": "Kapdi",
+          "name_gu": "Kapdi"
+        }
+      ]
+    },
+    {
+      "id": "gondhli_obc",
+      "name": "Gondhli",
+      "name_gu": "Gondhli",
+      "name_hi": "गोंधली",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "muslim_obc_groups_obc",
+      "name": "Muslim OBC Groups",
+      "name_gu": "Muslim OBC Groups",
+      "name_hi": "मुस्लिम समूह (OBC)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_obc_groups_obc__rangrej",
+          "name": "Rangrej",
+          "name_gu": "Rangrej"
+        },
+        {
+          "id": "muslim_obc_groups_obc__bhishti_bhishti_abbasi",
+          "name": "Bhishti / Bhishti-Abbasi",
+          "name_gu": "Bhishti / Bhishti-Abbasi"
+        },
+        {
+          "id": "muslim_obc_groups_obc__chippa_chhipa_muslim",
+          "name": "Chippa / Chhipa (Muslim)",
+          "name_gu": "Chippa / Chhipa (Muslim)"
+        },
+        {
+          "id": "muslim_obc_groups_obc__hela",
+          "name": "Hela",
+          "name_gu": "Hela"
+        },
+        {
+          "id": "muslim_obc_groups_obc__bhatiyara_muslim",
+          "name": "Bhatiyara (Muslim)",
+          "name_gu": "Bhatiyara (Muslim)"
+        },
+        {
+          "id": "muslim_obc_groups_obc__dhobi_muslim",
+          "name": "Dhobi (Muslim)",
+          "name_gu": "Dhobi (Muslim)"
+        },
+        {
+          "id": "muslim_obc_groups_obc__mewati_meo",
+          "name": "Mewati / Meo",
+          "name_gu": "Mewati / Meo"
+        },
+        {
+          "id": "muslim_obc_groups_obc__pinjara_naddaf_fakir_behna_dhunia_dhunkar_mansoori",
+          "name": "Pinjara / Naddaf / Fakir / Behna / Dhunia / Dhunkar / Mansoori",
+          "name_gu": "Pinjara / Naddaf / Fakir / Behna / Dhunia / Dhunkar / Mansoori"
+        },
+        {
+          "id": "muslim_obc_groups_obc__kunjara_raine",
+          "name": "Kunjara / Raine",
+          "name_gu": "Kunjara / Raine"
+        },
+        {
+          "id": "muslim_obc_groups_obc__manihar",
+          "name": "Manihar",
+          "name_gu": "Manihar"
+        },
+        {
+          "id": "muslim_obc_groups_obc__kasai_kasab_qassab_qureshi",
+          "name": "Kasai / Kasab / Qassab-Qureshi",
+          "name_gu": "Kasai / Kasab / Qassab-Qureshi"
+        },
+        {
+          "id": "muslim_obc_groups_obc__mirasi",
+          "name": "Mirasi",
+          "name_gu": "Mirasi"
+        },
+        {
+          "id": "muslim_obc_groups_obc__barhai_muslim",
+          "name": "Barhai (Muslim)",
+          "name_gu": "Barhai (Muslim)"
+        },
+        {
+          "id": "muslim_obc_groups_obc__hajjam_nai_salmani",
+          "name": "Hajjam / Nai / Salmani",
+          "name_gu": "Hajjam / Nai / Salmani"
+        },
+        {
+          "id": "muslim_obc_groups_obc__julaha_momin_julaha_ansari_momin_ansari",
+          "name": "Julaha-Momin / Julaha-Ansari / Momin-Ansari",
+          "name_gu": "Julaha-Momin / Julaha-Ansari / Momin-Ansari"
+        },
+        {
+          "id": "muslim_obc_groups_obc__luhar_nagauri_luhar_saifi",
+          "name": "Luhar / Nagauri Luhar / Saifi",
+          "name_gu": "Luhar / Nagauri Luhar / Saifi"
+        },
+        {
+          "id": "muslim_obc_groups_obc__tadavi",
+          "name": "Tadavi",
+          "name_gu": "Tadavi"
+        },
+        {
+          "id": "muslim_obc_groups_obc__banjara_mukeri_makrani",
+          "name": "Banjara / Mukeri / Makrani",
+          "name_gu": "Banjara / Mukeri / Makrani"
+        },
+        {
+          "id": "muslim_obc_groups_obc__mochi_muslim",
+          "name": "Mochi (Muslim)",
+          "name_gu": "Mochi (Muslim)"
+        },
+        {
+          "id": "muslim_obc_groups_obc__teli_nayata_pindari",
+          "name": "Teli Nayata / Pindari",
+          "name_gu": "Teli Nayata / Pindari"
+        },
+        {
+          "id": "muslim_obc_groups_obc__kalaigar",
+          "name": "Kalaigar",
+          "name_gu": "Kalaigar"
+        },
+        {
+          "id": "muslim_obc_groups_obc__pemdi",
+          "name": "Pemdi",
+          "name_gu": "Pemdi"
+        },
+        {
+          "id": "muslim_obc_groups_obc__nalband",
+          "name": "Nalband",
+          "name_gu": "Nalband"
+        },
+        {
+          "id": "muslim_obc_groups_obc__mirdha_excluding_jat_muslims",
+          "name": "Mirdha (excluding Jat Muslims)",
+          "name_gu": "Mirdha (excluding Jat Muslims)"
+        }
+      ]
+    },
+    {
+      "id": "thanapati_obc",
+      "name": "Thanapati",
+      "name_gu": "Thanapati",
+      "name_hi": "ठनापति",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Chhattisgarh state OBC list (not in central list)"
+    },
+    {
+      "id": "halwai_guriya_obc",
+      "name": "Halwai (Guriya)",
+      "name_gu": "Halwai (Guriya)",
+      "name_hi": "हलवाई (गुड़िया)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "halwai_guriya_obc__halwai",
+          "name": "Halwai",
+          "name_gu": "Halwai"
+        },
+        {
+          "id": "halwai_guriya_obc__guriya",
+          "name": "Guriya",
+          "name_gu": "Guriya"
+        }
+      ],
+      "source": "Chhattisgarh state OBC list (not in central list)"
+    },
+    {
+      "id": "gabel_obc",
+      "name": "Gabel",
+      "name_gu": "Gabel",
+      "name_hi": "गाबेल",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Chhattisgarh state OBC list (not in central list)"
+    },
+    {
+      "id": "chhudihar_obc",
+      "name": "Chhudihar",
+      "name_gu": "Chhudihar",
+      "name_hi": "छुड़ीहार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Chhattisgarh state OBC list (not in central list)"
+    },
+    {
+      "id": "bind_obc",
+      "name": "Bind",
+      "name_gu": "Bind",
+      "name_hi": "बिन्द",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bind_obc__beend",
+          "name": "Beend",
+          "name_gu": "Beend"
+        }
+      ],
+      "source": "Chhattisgarh state OBC list (not in central list)"
+    },
+    {
+      "id": "jhora_obc",
+      "name": "Jhora",
+      "name_gu": "Jhora",
+      "name_hi": "झोरा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Chhattisgarh state OBC list (not in central list)"
+    },
+    {
+      "id": "agharia_obc",
+      "name": "Agharia",
+      "name_gu": "Agharia",
+      "name_hi": "अघरिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Chhattisgarh state OBC list (not in central list)"
+    },
+    {
+      "id": "audhelia_sc",
+      "name": "Audhelia",
+      "name_gu": "Audhelia",
+      "name_hi": "अवधेलिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bagri_bagdi_sc",
+      "name": "Bagri / Bagdi",
+      "name_gu": "Bagri / Bagdi",
+      "name_hi": "बागरी / बगड़ी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bahna_sc",
+      "name": "Bahna",
+      "name_gu": "Bahna",
+      "name_hi": "बहना",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bahna_sc__bahana",
+          "name": "Bahana",
+          "name_gu": "Bahana"
+        }
+      ]
+    },
+    {
+      "id": "balahi_sc",
+      "name": "Balahi",
+      "name_gu": "Balahi",
+      "name_hi": "बलाही",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "balahi_sc__balai",
+          "name": "Balai",
+          "name_gu": "Balai"
+        }
+      ]
+    },
+    {
+      "id": "banchada_sc",
+      "name": "Banchada",
+      "name_gu": "Banchada",
+      "name_hi": "बांछड़ा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "barahar_sc",
+      "name": "Barahar",
+      "name_gu": "Barahar",
+      "name_hi": "बराहर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "barahar_sc__basod",
+          "name": "Basod",
+          "name_gu": "Basod"
+        }
+      ]
+    },
+    {
+      "id": "bargunda_sc",
+      "name": "Bargunda",
+      "name_gu": "Bargunda",
+      "name_hi": "बरगुंडा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "basor_sc",
+      "name": "Basor",
+      "name_gu": "Basor",
+      "name_hi": "बसोर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "basor_sc__burud",
+          "name": "Burud",
+          "name_gu": "Burud"
+        },
+        {
+          "id": "basor_sc__bansor",
+          "name": "Bansor",
+          "name_gu": "Bansor"
+        },
+        {
+          "id": "basor_sc__bansodi",
+          "name": "Bansodi",
+          "name_gu": "Bansodi"
+        },
+        {
+          "id": "basor_sc__bansphor",
+          "name": "Bansphor",
+          "name_gu": "Bansphor"
+        },
+        {
+          "id": "basor_sc__basar",
+          "name": "Basar",
+          "name_gu": "Basar"
+        },
+        {
+          "id": "basor_sc__barud",
+          "name": "Barud",
+          "name_gu": "Barud"
+        },
+        {
+          "id": "basor_sc__basod",
+          "name": "Basod",
+          "name_gu": "Basod"
+        }
+      ]
+    },
+    {
+      "id": "bedia_sc",
+      "name": "Bedia",
+      "name_gu": "Bedia",
+      "name_hi": "बेड़िया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "beldar_sc",
+      "name": "Beldar",
+      "name_gu": "Beldar",
+      "name_hi": "बेलदार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "beldar_sc__sunkar",
+          "name": "Sunkar",
+          "name_gu": "Sunkar"
+        }
+      ]
+    },
+    {
+      "id": "bhangi_sc",
+      "name": "Bhangi",
+      "name_gu": "Bhangi",
+      "name_hi": "भंगी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bhangi_sc__mehtar",
+          "name": "Mehtar",
+          "name_gu": "Mehtar"
+        },
+        {
+          "id": "bhangi_sc__balmiki",
+          "name": "Balmiki",
+          "name_gu": "Balmiki"
+        },
+        {
+          "id": "bhangi_sc__lalbegi",
+          "name": "Lalbegi",
+          "name_gu": "Lalbegi"
+        },
+        {
+          "id": "bhangi_sc__dharkar",
+          "name": "Dharkar",
+          "name_gu": "Dharkar"
+        },
+        {
+          "id": "bhangi_sc__balmik",
+          "name": "Balmik",
+          "name_gu": "Balmik"
+        },
+        {
+          "id": "bhangi_sc__valmiki",
+          "name": "Valmiki",
+          "name_gu": "Valmiki"
+        }
+      ]
+    },
+    {
+      "id": "bhanumati_sc",
+      "name": "Bhanumati",
+      "name_gu": "Bhanumati",
+      "name_hi": "भानुमती",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chadar_sc",
+      "name": "Chadar",
+      "name_gu": "Chadar",
+      "name_hi": "चादर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "chadar_sc__chader",
+          "name": "Chader",
+          "name_gu": "Chader"
+        },
+        {
+          "id": "chadar_sc__chandar",
+          "name": "Chandar",
+          "name_gu": "Chandar"
+        },
+        {
+          "id": "chadar_sc__chaadar",
+          "name": "Chaadar",
+          "name_gu": "Chaadar"
+        }
+      ]
+    },
+    {
+      "id": "chamar_sc",
+      "name": "Chamar",
+      "name_gu": "Chamar",
+      "name_hi": "चमार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "chamar_sc__chamari",
+          "name": "Chamari",
+          "name_gu": "Chamari"
+        },
+        {
+          "id": "chamar_sc__bairwa",
+          "name": "Bairwa",
+          "name_gu": "Bairwa"
+        },
+        {
+          "id": "chamar_sc__bhambhi",
+          "name": "Bhambhi",
+          "name_gu": "Bhambhi"
+        },
+        {
+          "id": "chamar_sc__jatav",
+          "name": "Jatav",
+          "name_gu": "Jatav"
+        },
+        {
+          "id": "chamar_sc__mochi",
+          "name": "Mochi",
+          "name_gu": "Mochi"
+        },
+        {
+          "id": "chamar_sc__regar",
+          "name": "Regar",
+          "name_gu": "Regar"
+        },
+        {
+          "id": "chamar_sc__nona",
+          "name": "Nona",
+          "name_gu": "Nona"
+        },
+        {
+          "id": "chamar_sc__rohidas",
+          "name": "Rohidas",
+          "name_gu": "Rohidas"
+        },
+        {
+          "id": "chamar_sc__ramnami",
+          "name": "Ramnami",
+          "name_gu": "Ramnami"
+        },
+        {
+          "id": "chamar_sc__satnami",
+          "name": "Satnami",
+          "name_gu": "Satnami"
+        },
+        {
+          "id": "chamar_sc__surjyabanshi",
+          "name": "Surjyabanshi",
+          "name_gu": "Surjyabanshi"
+        },
+        {
+          "id": "chamar_sc__surjyaramnami",
+          "name": "Surjyaramnami",
+          "name_gu": "Surjyaramnami"
+        },
+        {
+          "id": "chamar_sc__ahirwar",
+          "name": "Ahirwar",
+          "name_gu": "Ahirwar"
+        },
+        {
+          "id": "chamar_sc__mangan",
+          "name": "Mangan",
+          "name_gu": "Mangan"
+        },
+        {
+          "id": "chamar_sc__raidas",
+          "name": "Raidas",
+          "name_gu": "Raidas"
+        },
+        {
+          "id": "chamar_sc__berwa",
+          "name": "Berwa",
+          "name_gu": "Berwa"
+        }
+      ]
+    },
+    {
+      "id": "chidar_sc",
+      "name": "Chidar",
+      "name_gu": "Chidar",
+      "name_hi": "चीदर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "chikwa_sc",
+      "name": "Chikwa",
+      "name_gu": "Chikwa",
+      "name_hi": "चिकवा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "chikwa_sc__chikvi",
+          "name": "Chikvi",
+          "name_gu": "Chikvi"
+        }
+      ]
+    },
+    {
+      "id": "chitar_sc",
+      "name": "Chitar",
+      "name_gu": "Chitar",
+      "name_hi": "चितार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dahait_sc",
+      "name": "Dahait",
+      "name_gu": "Dahait",
+      "name_hi": "दहाइत",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "dahait_sc__dahayat",
+          "name": "Dahayat",
+          "name_gu": "Dahayat"
+        },
+        {
+          "id": "dahait_sc__dahat",
+          "name": "Dahat",
+          "name_gu": "Dahat"
+        }
+      ]
+    },
+    {
+      "id": "dewar_sc",
+      "name": "Dewar",
+      "name_gu": "Dewar",
+      "name_hi": "देवार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhanuk_sc",
+      "name": "Dhanuk",
+      "name_gu": "Dhanuk",
+      "name_hi": "धानुक",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dhed_sc",
+      "name": "Dhed",
+      "name_gu": "Dhed",
+      "name_hi": "ढेड",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "dhed_sc__dher",
+          "name": "Dher",
+          "name_gu": "Dher"
+        }
+      ]
+    },
+    {
+      "id": "dohor_sc",
+      "name": "Dohor",
+      "name_gu": "Dohor",
+      "name_hi": "दोहोर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "dom_sc",
+      "name": "Dom",
+      "name_gu": "Dom",
+      "name_hi": "डोम",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "dom_sc__dumar",
+          "name": "Dumar",
+          "name_gu": "Dumar"
+        },
+        {
+          "id": "dom_sc__dome",
+          "name": "Dome",
+          "name_gu": "Dome"
+        },
+        {
+          "id": "dom_sc__domar",
+          "name": "Domar",
+          "name_gu": "Domar"
+        },
+        {
+          "id": "dom_sc__doris",
+          "name": "Doris",
+          "name_gu": "Doris"
+        }
+      ]
+    },
+    {
+      "id": "ganda_sc",
+      "name": "Ganda",
+      "name_gu": "Ganda",
+      "name_hi": "गांडा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "ganda_sc__gandi",
+          "name": "Gandi",
+          "name_gu": "Gandi"
+        },
+        {
+          "id": "ganda_sc__gada",
+          "name": "Gada",
+          "name_gu": "Gada"
+        }
+      ]
+    },
+    {
+      "id": "ghasi_sc",
+      "name": "Ghasi",
+      "name_gu": "Ghasi",
+      "name_hi": "घासी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "ghasi_sc__ghasia",
+          "name": "Ghasia",
+          "name_gu": "Ghasia"
+        }
+      ]
+    },
+    {
+      "id": "holiya_sc",
+      "name": "Holiya",
+      "name_gu": "Holiya",
+      "name_hi": "होलिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kanjar_sc",
+      "name": "Kanjar",
+      "name_gu": "Kanjar",
+      "name_hi": "कंजर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "katia_sc",
+      "name": "Katia",
+      "name_gu": "Katia",
+      "name_hi": "कटिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "katia_sc__patharia",
+          "name": "Patharia",
+          "name_gu": "Patharia"
+        }
+      ]
+    },
+    {
+      "id": "khatik_sc",
+      "name": "Khatik",
+      "name_gu": "Khatik",
+      "name_hi": "खटीक",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "koli_kori_sc",
+      "name": "Koli / Kori",
+      "name_gu": "Koli / Kori",
+      "name_hi": "कोली / कोरी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "koli_kori_sc__kotwal_kori",
+          "name": "Kotwal Kori",
+          "name_gu": "Kotwal Kori"
+        }
+      ]
+    },
+    {
+      "id": "khangar_sc",
+      "name": "Khangar",
+      "name_gu": "Khangar",
+      "name_hi": "खंगार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "khangar_sc__kanera",
+          "name": "Kanera",
+          "name_gu": "Kanera"
+        },
+        {
+          "id": "khangar_sc__mirdha",
+          "name": "Mirdha",
+          "name_gu": "Mirdha"
+        }
+      ]
+    },
+    {
+      "id": "kuchbandhia_sc",
+      "name": "Kuchbandhia",
+      "name_gu": "Kuchbandhia",
+      "name_hi": "कुचबंदिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mahar_sc",
+      "name": "Mahar",
+      "name_gu": "Mahar",
+      "name_hi": "महार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "mahar_sc__mahara",
+          "name": "Mahara",
+          "name_gu": "Mahara"
+        },
+        {
+          "id": "mahar_sc__mahra",
+          "name": "Mahra",
+          "name_gu": "Mahra"
+        },
+        {
+          "id": "mahar_sc__mehar",
+          "name": "Mehar",
+          "name_gu": "Mehar"
+        },
+        {
+          "id": "mahar_sc__mehra",
+          "name": "Mehra",
+          "name_gu": "Mehra"
+        }
+      ]
+    },
+    {
+      "id": "mang_sc",
+      "name": "Mang",
+      "name_gu": "Mang",
+      "name_hi": "मांग",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "mang_sc__mang_garodi",
+          "name": "Mang Garodi",
+          "name_gu": "Mang Garodi"
+        },
+        {
+          "id": "mang_sc__mang_garudi",
+          "name": "Mang Garudi",
+          "name_gu": "Mang Garudi"
+        },
+        {
+          "id": "mang_sc__dankhani_mang",
+          "name": "Dankhani Mang",
+          "name_gu": "Dankhani Mang"
+        },
+        {
+          "id": "mang_sc__mang_mahasi",
+          "name": "Mang Mahasi",
+          "name_gu": "Mang Mahasi"
+        },
+        {
+          "id": "mang_sc__madari",
+          "name": "Madari",
+          "name_gu": "Madari"
+        },
+        {
+          "id": "mang_sc__garudi",
+          "name": "Garudi",
+          "name_gu": "Garudi"
+        },
+        {
+          "id": "mang_sc__radhe_mang",
+          "name": "Radhe Mang",
+          "name_gu": "Radhe Mang"
+        },
+        {
+          "id": "mang_sc__mang_mahashi",
+          "name": "Mang Mahashi",
+          "name_gu": "Mang Mahashi"
+        },
+        {
+          "id": "mang_sc__dakhani_mang",
+          "name": "Dakhani Mang",
+          "name_gu": "Dakhani Mang"
+        }
+      ]
+    },
+    {
+      "id": "meghwal_sc",
+      "name": "Meghwal",
+      "name_gu": "Meghwal",
+      "name_hi": "मेघवाल",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "moghia_sc",
+      "name": "Moghia",
+      "name_gu": "Moghia",
+      "name_hi": "मोघिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "muskhan_sc",
+      "name": "Muskhan",
+      "name_gu": "Muskhan",
+      "name_hi": "मुसखान",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nat_sc",
+      "name": "Nat",
+      "name_gu": "Nat",
+      "name_hi": "नट",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "nat_sc__kalbelia",
+          "name": "Kalbelia",
+          "name_gu": "Kalbelia"
+        },
+        {
+          "id": "nat_sc__sapera",
+          "name": "Sapera",
+          "name_gu": "Sapera"
+        },
+        {
+          "id": "nat_sc__navdigar",
+          "name": "Navdigar",
+          "name_gu": "Navdigar"
+        },
+        {
+          "id": "nat_sc__kubutar",
+          "name": "Kubutar",
+          "name_gu": "Kubutar"
+        }
+      ]
+    },
+    {
+      "id": "pasi_sc",
+      "name": "Pasi",
+      "name_gu": "Pasi",
+      "name_hi": "पासी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "rujjhar_sc",
+      "name": "Rujjhar",
+      "name_gu": "Rujjhar",
+      "name_hi": "रुज्झर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sansi_sc",
+      "name": "Sansi",
+      "name_gu": "Sansi",
+      "name_hi": "सांसी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "sansi_sc__sansia",
+          "name": "Sansia",
+          "name_gu": "Sansia"
+        }
+      ]
+    },
+    {
+      "id": "silawat_sc",
+      "name": "Silawat",
+      "name_gu": "Silawat",
+      "name_hi": "सिलावट",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "zamral_sc",
+      "name": "Zamral",
+      "name_gu": "Zamral",
+      "name_hi": "जमराल",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "turi_sc",
+      "name": "Turi",
+      "name_gu": "Turi",
+      "name_hi": "तुरी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "agariya_st",
+      "name": "Agariya",
+      "name_gu": "Agariya",
+      "name_hi": "अगरिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "andh_st",
+      "name": "Andh",
+      "name_gu": "Andh",
+      "name_hi": "आंध",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "baiga_st",
+      "name": "Baiga",
+      "name_gu": "Baiga",
+      "name_hi": "बैगा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhaina_st",
+      "name": "Bhaina",
+      "name_gu": "Bhaina",
+      "name_hi": "भैना",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bharia_bhumia_st",
+      "name": "Bharia Bhumia",
+      "name_gu": "Bharia Bhumia",
+      "name_hi": "भारिया भूमिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bharia_bhumia_st__bhuinhar_bhumia",
+          "name": "Bhuinhar Bhumia",
+          "name_gu": "Bhuinhar Bhumia"
+        },
+        {
+          "id": "bharia_bhumia_st__bhumiya",
+          "name": "Bhumiya",
+          "name_gu": "Bhumiya"
+        },
+        {
+          "id": "bharia_bhumia_st__bharia",
+          "name": "Bharia",
+          "name_gu": "Bharia"
+        },
+        {
+          "id": "bharia_bhumia_st__paliha",
+          "name": "Paliha",
+          "name_gu": "Paliha"
+        },
+        {
+          "id": "bharia_bhumia_st__pando",
+          "name": "Pando",
+          "name_gu": "Pando"
+        },
+        {
+          "id": "bharia_bhumia_st__bhuyan",
+          "name": "Bhuyan",
+          "name_gu": "Bhuyan"
+        },
+        {
+          "id": "bharia_bhumia_st__bhuinya",
+          "name": "Bhuinya",
+          "name_gu": "Bhuinya"
+        },
+        {
+          "id": "bharia_bhumia_st__bhuiyan",
+          "name": "Bhuiyan",
+          "name_gu": "Bhuiyan"
+        },
+        {
+          "id": "bharia_bhumia_st__bhumia",
+          "name": "Bhumia",
+          "name_gu": "Bhumia"
+        },
+        {
+          "id": "bharia_bhumia_st__bhuinhar",
+          "name": "Bhuinhar",
+          "name_gu": "Bhuinhar"
+        },
+        {
+          "id": "bharia_bhumia_st__pandu",
+          "name": "Pandu",
+          "name_gu": "Pandu"
+        }
+      ]
+    },
+    {
+      "id": "bhattra_st",
+      "name": "Bhattra",
+      "name_gu": "Bhattra",
+      "name_hi": "भट्टरा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhil_st",
+      "name": "Bhil",
+      "name_gu": "Bhil",
+      "name_hi": "भील",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bhil_st__bhilala",
+          "name": "Bhilala",
+          "name_gu": "Bhilala"
+        },
+        {
+          "id": "bhil_st__barela",
+          "name": "Barela",
+          "name_gu": "Barela"
+        },
+        {
+          "id": "bhil_st__patelia",
+          "name": "Patelia",
+          "name_gu": "Patelia"
+        }
+      ]
+    },
+    {
+      "id": "bhil_mina_st",
+      "name": "Bhil Mina",
+      "name_gu": "Bhil Mina",
+      "name_hi": "भील मीणा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "bhunjia_st",
+      "name": "Bhunjia",
+      "name_gu": "Bhunjia",
+      "name_hi": "भुंजिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "biar_st",
+      "name": "Biar",
+      "name_gu": "Biar",
+      "name_hi": "बियार",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "biar_st__biyar",
+          "name": "Biyar",
+          "name_gu": "Biyar"
+        }
+      ]
+    },
+    {
+      "id": "binjhwar_st",
+      "name": "Binjhwar",
+      "name_gu": "Binjhwar",
+      "name_hi": "बिंझवार",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "birhul_st",
+      "name": "Birhul",
+      "name_gu": "Birhul",
+      "name_hi": "बिरहुल",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "birhul_st__birhor",
+          "name": "Birhor",
+          "name_gu": "Birhor"
+        }
+      ]
+    },
+    {
+      "id": "damor_st",
+      "name": "Damor",
+      "name_gu": "Damor",
+      "name_hi": "दामोर",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "damor_st__damaria",
+          "name": "Damaria",
+          "name_gu": "Damaria"
+        }
+      ]
+    },
+    {
+      "id": "dhanwar_st",
+      "name": "Dhanwar",
+      "name_gu": "Dhanwar",
+      "name_hi": "धनवार",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "dhanwar_st__dhanuhar",
+          "name": "Dhanuhar",
+          "name_gu": "Dhanuhar"
+        },
+        {
+          "id": "dhanwar_st__dhanuwar",
+          "name": "Dhanuwar",
+          "name_gu": "Dhanuwar"
+        }
+      ]
+    },
+    {
+      "id": "gadaba_st",
+      "name": "Gadaba",
+      "name_gu": "Gadaba",
+      "name_hi": "गदबा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "gadaba_st__gadba",
+          "name": "Gadba",
+          "name_gu": "Gadba"
+        },
+        {
+          "id": "gadaba_st__gdaba",
+          "name": "Gdaba",
+          "name_gu": "Gdaba"
+        }
+      ]
+    },
+    {
+      "id": "gond_st",
+      "name": "Gond",
+      "name_gu": "Gond",
+      "name_hi": "गोंड",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "gond_st__arakh",
+          "name": "Arakh",
+          "name_gu": "Arakh"
+        },
+        {
+          "id": "gond_st__arrakh",
+          "name": "Arrakh",
+          "name_gu": "Arrakh"
+        },
+        {
+          "id": "gond_st__agaria",
+          "name": "Agaria",
+          "name_gu": "Agaria"
+        },
+        {
+          "id": "gond_st__asur",
+          "name": "Asur",
+          "name_gu": "Asur"
+        },
+        {
+          "id": "gond_st__badi_maria",
+          "name": "Badi Maria",
+          "name_gu": "Badi Maria"
+        },
+        {
+          "id": "gond_st__bada_maria",
+          "name": "Bada Maria",
+          "name_gu": "Bada Maria"
+        },
+        {
+          "id": "gond_st__bhatola",
+          "name": "Bhatola",
+          "name_gu": "Bhatola"
+        },
+        {
+          "id": "gond_st__bhimma",
+          "name": "Bhimma",
+          "name_gu": "Bhimma"
+        },
+        {
+          "id": "gond_st__bhuta",
+          "name": "Bhuta",
+          "name_gu": "Bhuta"
+        },
+        {
+          "id": "gond_st__koilabhuta",
+          "name": "Koilabhuta",
+          "name_gu": "Koilabhuta"
+        },
+        {
+          "id": "gond_st__koi",
+          "name": "Koi",
+          "name_gu": "Koi"
+        },
+        {
+          "id": "gond_st__koya",
+          "name": "Koya",
+          "name_gu": "Koya"
+        },
+        {
+          "id": "gond_st__khirwar",
+          "name": "Khirwar",
+          "name_gu": "Khirwar"
+        },
+        {
+          "id": "gond_st__kucha_maria",
+          "name": "Kucha Maria",
+          "name_gu": "Kucha Maria"
+        },
+        {
+          "id": "gond_st__dandami_maria",
+          "name": "Dandami Maria",
+          "name_gu": "Dandami Maria"
+        },
+        {
+          "id": "gond_st__dhurwa",
+          "name": "Dhurwa",
+          "name_gu": "Dhurwa"
+        },
+        {
+          "id": "gond_st__dhoba",
+          "name": "Dhoba",
+          "name_gu": "Dhoba"
+        },
+        {
+          "id": "gond_st__dorla",
+          "name": "Dorla",
+          "name_gu": "Dorla"
+        },
+        {
+          "id": "gond_st__gaiki",
+          "name": "Gaiki",
+          "name_gu": "Gaiki"
+        },
+        {
+          "id": "gond_st__gond_gowari",
+          "name": "Gond Gowari",
+          "name_gu": "Gond Gowari"
+        },
+        {
+          "id": "gond_st__hill_maria",
+          "name": "Hill Maria",
+          "name_gu": "Hill Maria"
+        },
+        {
+          "id": "gond_st__kandra",
+          "name": "Kandra",
+          "name_gu": "Kandra"
+        },
+        {
+          "id": "gond_st__kalanga",
+          "name": "Kalanga",
+          "name_gu": "Kalanga"
+        },
+        {
+          "id": "gond_st__khatola",
+          "name": "Khatola",
+          "name_gu": "Khatola"
+        },
+        {
+          "id": "gond_st__koitar",
+          "name": "Koitar",
+          "name_gu": "Koitar"
+        },
+        {
+          "id": "gond_st__maria",
+          "name": "Maria",
+          "name_gu": "Maria"
+        },
+        {
+          "id": "gond_st__mana",
+          "name": "Mana",
+          "name_gu": "Mana"
+        },
+        {
+          "id": "gond_st__mannewar",
+          "name": "Mannewar",
+          "name_gu": "Mannewar"
+        },
+        {
+          "id": "gond_st__moghya",
+          "name": "Moghya",
+          "name_gu": "Moghya"
+        },
+        {
+          "id": "gond_st__mogia",
+          "name": "Mogia",
+          "name_gu": "Mogia"
+        },
+        {
+          "id": "gond_st__monghya",
+          "name": "Monghya",
+          "name_gu": "Monghya"
+        },
+        {
+          "id": "gond_st__mudia",
+          "name": "Mudia",
+          "name_gu": "Mudia"
+        },
+        {
+          "id": "gond_st__muria",
+          "name": "Muria",
+          "name_gu": "Muria"
+        },
+        {
+          "id": "gond_st__nagarchi",
+          "name": "Nagarchi",
+          "name_gu": "Nagarchi"
+        },
+        {
+          "id": "gond_st__nagwanshi",
+          "name": "Nagwanshi",
+          "name_gu": "Nagwanshi"
+        },
+        {
+          "id": "gond_st__ojha",
+          "name": "Ojha",
+          "name_gu": "Ojha"
+        },
+        {
+          "id": "gond_st__raj_gond",
+          "name": "Raj Gond",
+          "name_gu": "Raj Gond"
+        },
+        {
+          "id": "gond_st__sonjhari_jhareka",
+          "name": "Sonjhari Jhareka",
+          "name_gu": "Sonjhari Jhareka"
+        },
+        {
+          "id": "gond_st__thatia",
+          "name": "Thatia",
+          "name_gu": "Thatia"
+        },
+        {
+          "id": "gond_st__thotya",
+          "name": "Thotya",
+          "name_gu": "Thotya"
+        },
+        {
+          "id": "gond_st__wade_maria",
+          "name": "Wade Maria",
+          "name_gu": "Wade Maria"
+        },
+        {
+          "id": "gond_st__daroi",
+          "name": "Daroi",
+          "name_gu": "Daroi"
+        },
+        {
+          "id": "gond_st__ahuj_maria",
+          "name": "Ahuj Maria",
+          "name_gu": "Ahuj Maria"
+        },
+        {
+          "id": "gond_st__abujhmaria",
+          "name": "Abujhmaria",
+          "name_gu": "Abujhmaria"
+        },
+        {
+          "id": "gond_st__chota_maria",
+          "name": "Chota Maria",
+          "name_gu": "Chota Maria"
+        },
+        {
+          "id": "gond_st__bade_maria",
+          "name": "Bade Maria",
+          "name_gu": "Bade Maria"
+        },
+        {
+          "id": "gond_st__kuchaki_maria",
+          "name": "Kuchaki Maria",
+          "name_gu": "Kuchaki Maria"
+        },
+        {
+          "id": "gond_st__bison_horn_maria",
+          "name": "Bison-horn Maria",
+          "name_gu": "Bison-horn Maria"
+        },
+        {
+          "id": "gond_st__dhuru",
+          "name": "Dhuru",
+          "name_gu": "Dhuru"
+        },
+        {
+          "id": "gond_st__dhuliya",
+          "name": "Dhuliya",
+          "name_gu": "Dhuliya"
+        },
+        {
+          "id": "gond_st__gatta",
+          "name": "Gatta",
+          "name_gu": "Gatta"
+        },
+        {
+          "id": "gond_st__gatti",
+          "name": "Gatti",
+          "name_gu": "Gatti"
+        },
+        {
+          "id": "gond_st__koilabutal",
+          "name": "Koilabutal",
+          "name_gu": "Koilabutal"
+        },
+        {
+          "id": "gond_st__khirwara",
+          "name": "Khirwara",
+          "name_gu": "Khirwara"
+        },
+        {
+          "id": "gond_st__madia",
+          "name": "Madia",
+          "name_gu": "Madia"
+        },
+        {
+          "id": "gond_st__modhya",
+          "name": "Modhya",
+          "name_gu": "Modhya"
+        },
+        {
+          "id": "gond_st__pataliya",
+          "name": "Pataliya",
+          "name_gu": "Pataliya"
+        },
+        {
+          "id": "gond_st__bhima",
+          "name": "Bhima",
+          "name_gu": "Bhima"
+        },
+        {
+          "id": "gond_st__dhulia",
+          "name": "Dhulia",
+          "name_gu": "Dhulia"
+        },
+        {
+          "id": "gond_st__gondh",
+          "name": "Gondh",
+          "name_gu": "Gondh"
+        },
+        {
+          "id": "gond_st__kosalya",
+          "name": "Kosalya",
+          "name_gu": "Kosalya"
+        }
+      ]
+    },
+    {
+      "id": "halba_st",
+      "name": "Halba",
+      "name_gu": "Halba",
+      "name_hi": "हल्बा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "halba_st__halbi",
+          "name": "Halbi",
+          "name_gu": "Halbi"
+        }
+      ]
+    },
+    {
+      "id": "kamar_st",
+      "name": "Kamar",
+      "name_gu": "Kamar",
+      "name_hi": "कमार",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "karku_st",
+      "name": "Karku",
+      "name_gu": "Karku",
+      "name_hi": "कर्कु",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kawar_st",
+      "name": "Kawar",
+      "name_gu": "Kawar",
+      "name_hi": "कंवर",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kawar_st__kanwar",
+          "name": "Kanwar",
+          "name_gu": "Kanwar"
+        },
+        {
+          "id": "kawar_st__kaur",
+          "name": "Kaur",
+          "name_gu": "Kaur"
+        },
+        {
+          "id": "kawar_st__cherwa",
+          "name": "Cherwa",
+          "name_gu": "Cherwa"
+        },
+        {
+          "id": "kawar_st__rathia",
+          "name": "Rathia",
+          "name_gu": "Rathia"
+        },
+        {
+          "id": "kawar_st__tanwar",
+          "name": "Tanwar",
+          "name_gu": "Tanwar"
+        },
+        {
+          "id": "kawar_st__chhatri",
+          "name": "Chhatri",
+          "name_gu": "Chhatri"
+        }
+      ]
+    },
+    {
+      "id": "khairwar_st",
+      "name": "Khairwar",
+      "name_gu": "Khairwar",
+      "name_hi": "खैरवार",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "khairwar_st__kondar",
+          "name": "Kondar",
+          "name_gu": "Kondar"
+        }
+      ]
+    },
+    {
+      "id": "kharia_st",
+      "name": "Kharia",
+      "name_gu": "Kharia",
+      "name_hi": "खड़िया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kondh_st",
+      "name": "Kondh",
+      "name_gu": "Kondh",
+      "name_hi": "कोंध",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kondh_st__khond",
+          "name": "Khond",
+          "name_gu": "Khond"
+        },
+        {
+          "id": "kondh_st__kandh",
+          "name": "Kandh",
+          "name_gu": "Kandh"
+        },
+        {
+          "id": "kondh_st__kond",
+          "name": "Kond",
+          "name_gu": "Kond"
+        }
+      ]
+    },
+    {
+      "id": "kol_st",
+      "name": "Kol",
+      "name_gu": "Kol",
+      "name_hi": "कोल",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "kolam_st",
+      "name": "Kolam",
+      "name_gu": "Kolam",
+      "name_hi": "कोलाम",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "korku_st",
+      "name": "Korku",
+      "name_gu": "Korku",
+      "name_hi": "कोरकू",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "korku_st__bopchi",
+          "name": "Bopchi",
+          "name_gu": "Bopchi"
+        },
+        {
+          "id": "korku_st__mouasi",
+          "name": "Mouasi",
+          "name_gu": "Mouasi"
+        },
+        {
+          "id": "korku_st__nihal",
+          "name": "Nihal",
+          "name_gu": "Nihal"
+        },
+        {
+          "id": "korku_st__nahul",
+          "name": "Nahul",
+          "name_gu": "Nahul"
+        },
+        {
+          "id": "korku_st__bondhi",
+          "name": "Bondhi",
+          "name_gu": "Bondhi"
+        },
+        {
+          "id": "korku_st__bondeya",
+          "name": "Bondeya",
+          "name_gu": "Bondeya"
+        }
+      ]
+    },
+    {
+      "id": "korwa_st",
+      "name": "Korwa",
+      "name_gu": "Korwa",
+      "name_hi": "कोरवा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "korwa_st__hill_korwa",
+          "name": "Hill Korwa",
+          "name_gu": "Hill Korwa"
+        },
+        {
+          "id": "korwa_st__kodaku",
+          "name": "Kodaku",
+          "name_gu": "Kodaku"
+        }
+      ]
+    },
+    {
+      "id": "majhi_st",
+      "name": "Majhi",
+      "name_gu": "Majhi",
+      "name_hi": "माझी",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "majhwar_st",
+      "name": "Majhwar",
+      "name_gu": "Majhwar",
+      "name_hi": "मंझवार",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "mawasi_st",
+      "name": "Mawasi",
+      "name_gu": "Mawasi",
+      "name_hi": "मवासी",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "munda_st",
+      "name": "Munda",
+      "name_gu": "Munda",
+      "name_hi": "मुंडा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "nagesia_st",
+      "name": "Nagesia",
+      "name_gu": "Nagesia",
+      "name_hi": "नगेसिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "nagesia_st__nagasia",
+          "name": "Nagasia",
+          "name_gu": "Nagasia"
+        },
+        {
+          "id": "nagesia_st__kisan",
+          "name": "Kisan",
+          "name_gu": "Kisan"
+        },
+        {
+          "id": "nagesia_st__nagasiya",
+          "name": "Nagasiya",
+          "name_gu": "Nagasiya"
+        }
+      ]
+    },
+    {
+      "id": "oraon_st",
+      "name": "Oraon",
+      "name_gu": "Oraon",
+      "name_hi": "उरांव",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "oraon_st__dhanka",
+          "name": "Dhanka",
+          "name_gu": "Dhanka"
+        },
+        {
+          "id": "oraon_st__dhangad",
+          "name": "Dhangad",
+          "name_gu": "Dhangad"
+        },
+        {
+          "id": "oraon_st__dhangadh",
+          "name": "Dhangadh",
+          "name_gu": "Dhangadh"
+        },
+        {
+          "id": "oraon_st__koda",
+          "name": "Koda",
+          "name_gu": "Koda"
+        }
+      ]
+    },
+    {
+      "id": "pao_st",
+      "name": "Pao",
+      "name_gu": "Pao",
+      "name_hi": "पाव",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "pardhan_st",
+      "name": "Pardhan",
+      "name_gu": "Pardhan",
+      "name_hi": "पारधान",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "pardhan_st__pathari",
+          "name": "Pathari",
+          "name_gu": "Pathari"
+        },
+        {
+          "id": "pardhan_st__saroti",
+          "name": "Saroti",
+          "name_gu": "Saroti"
+        }
+      ]
+    },
+    {
+      "id": "pardhi_st",
+      "name": "Pardhi",
+      "name_gu": "Pardhi",
+      "name_hi": "पारधी",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "pardhi_st__bahelia",
+          "name": "Bahelia",
+          "name_gu": "Bahelia"
+        },
+        {
+          "id": "pardhi_st__chita_pardhi",
+          "name": "Chita Pardhi",
+          "name_gu": "Chita Pardhi"
+        },
+        {
+          "id": "pardhi_st__langoli_pardhi",
+          "name": "Langoli Pardhi",
+          "name_gu": "Langoli Pardhi"
+        },
+        {
+          "id": "pardhi_st__phans_pardhi",
+          "name": "Phans Pardhi",
+          "name_gu": "Phans Pardhi"
+        },
+        {
+          "id": "pardhi_st__shikari",
+          "name": "Shikari",
+          "name_gu": "Shikari"
+        },
+        {
+          "id": "pardhi_st__takankar",
+          "name": "Takankar",
+          "name_gu": "Takankar"
+        },
+        {
+          "id": "pardhi_st__takia",
+          "name": "Takia",
+          "name_gu": "Takia"
+        }
+      ]
+    },
+    {
+      "id": "parja_st",
+      "name": "Parja",
+      "name_gu": "Parja",
+      "name_hi": "परजा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sahariya_st",
+      "name": "Sahariya",
+      "name_gu": "Sahariya",
+      "name_hi": "सहरिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "sahariya_st__saharia",
+          "name": "Saharia",
+          "name_gu": "Saharia"
+        },
+        {
+          "id": "sahariya_st__seharia",
+          "name": "Seharia",
+          "name_gu": "Seharia"
+        },
+        {
+          "id": "sahariya_st__sehria",
+          "name": "Sehria",
+          "name_gu": "Sehria"
+        },
+        {
+          "id": "sahariya_st__sosia",
+          "name": "Sosia",
+          "name_gu": "Sosia"
+        },
+        {
+          "id": "sahariya_st__sor",
+          "name": "Sor",
+          "name_gu": "Sor"
+        }
+      ]
+    },
+    {
+      "id": "saonta_st",
+      "name": "Saonta",
+      "name_gu": "Saonta",
+      "name_hi": "सौंता",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "saonta_st__saunta",
+          "name": "Saunta",
+          "name_gu": "Saunta"
+        }
+      ]
+    },
+    {
+      "id": "saur_st",
+      "name": "Saur",
+      "name_gu": "Saur",
+      "name_hi": "सौर",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "sawar_st",
+      "name": "Sawar",
+      "name_gu": "Sawar",
+      "name_hi": "सवर",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "sawar_st__sawara",
+          "name": "Sawara",
+          "name_gu": "Sawara"
+        },
+        {
+          "id": "sawar_st__saonra",
+          "name": "Saonra",
+          "name_gu": "Saonra"
+        },
+        {
+          "id": "sawar_st__saunra",
+          "name": "Saunra",
+          "name_gu": "Saunra"
+        },
+        {
+          "id": "sawar_st__sauwara",
+          "name": "Sauwara",
+          "name_gu": "Sauwara"
+        }
+      ]
+    },
+    {
+      "id": "sonr_st",
+      "name": "Sonr",
+      "name_gu": "Sonr",
+      "name_hi": "सोंर",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": []
+    },
+    {
+      "id": "binjhia_st",
+      "name": "Binjhia",
+      "name_gu": "Binjhia",
+      "name_hi": "बिंझिया",
+      "category": "ST",
+      "also_known_as": [
+        "Binjhia"
+      ],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Added to ST list by Constitution (ST) Order (Fifth Amendment) Act, 2023"
+    },
+    {
+      "id": "dakaut_obc",
+      "name": "Dakaut",
+      "name_gu": "Dakaut",
+      "name_hi": "डकौत",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "dakaut_obc__rangaswami",
+          "name": "Rangaswami",
+          "name_gu": "Rangaswami"
+        },
+        {
+          "id": "dakaut_obc__adbhopa",
+          "name": "Adbhopa",
+          "name_gu": "Adbhopa"
+        },
+        {
+          "id": "dakaut_obc__deshantri",
+          "name": "Deshantri",
+          "name_gu": "Deshantri"
+        }
+      ],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "darogha_obc",
+      "name": "Darogha",
+      "name_gu": "Darogha",
+      "name_hi": "दरोगा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "darogha_obc__darogha_rajot",
+          "name": "Darogha-Rajot",
+          "name_gu": "Darogha-Rajot"
+        }
+      ],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "dhakad_obc",
+      "name": "Dhakad",
+      "name_gu": "Dhakad",
+      "name_hi": "धाकड़",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "ghanchi_obc",
+      "name": "Ghanchi",
+      "name_gu": "Ghanchi",
+      "name_hi": "घांची",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "jangid_khati_obc",
+      "name": "Jangid / Khati",
+      "name_gu": "Jangid / Khati",
+      "name_hi": "जांगिड / खाती",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "jangid_khati_obc__jangid",
+          "name": "Jangid",
+          "name_gu": "Jangid"
+        },
+        {
+          "id": "jangid_khati_obc__khati",
+          "name": "Khati",
+          "name_gu": "Khati"
+        }
+      ],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "janwa_sirvi_obc",
+      "name": "Janwa / Sirvi",
+      "name_gu": "Janwa / Sirvi",
+      "name_hi": "जनवा / सिरवी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "janwa_sirvi_obc__sirvi",
+          "name": "Sirvi",
+          "name_gu": "Sirvi"
+        }
+      ],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "satiya_sindhi_obc",
+      "name": "Satiya-Sindhi",
+      "name_gu": "Satiya-Sindhi",
+      "name_hi": "सतिया सिन्धी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "rai_sikh_obc",
+      "name": "Rai-Sikh",
+      "name_gu": "Rai-Sikh",
+      "name_hi": "राय-सिख",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "sindhi_muslim_obc",
+      "name": "Sindhi Muslim",
+      "name_gu": "Sindhi Muslim",
+      "name_hi": "सिन्धी मुसलमान",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "damami_nagarchi_obc",
+      "name": "Damami / Nagarchi",
+      "name_gu": "Damami / Nagarchi",
+      "name_hi": "दमामी / नगारची",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "damami_nagarchi_obc__damami",
+          "name": "Damami",
+          "name_gu": "Damami"
+        },
+        {
+          "id": "damami_nagarchi_obc__nagarchi",
+          "name": "Nagarchi",
+          "name_gu": "Nagarchi"
+        }
+      ],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "kumawat_obc",
+      "name": "Kumawat",
+      "name_gu": "Kumawat",
+      "name_hi": "कुमावत",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "charan_obc",
+      "name": "Charan",
+      "name_gu": "Charan",
+      "name_hi": "चरण",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "julaha_hindu_and_muslim_obc",
+      "name": "Julaha (Hindu and Muslim)",
+      "name_gu": "Julaha (Hindu and Muslim)",
+      "name_hi": "जुलाहा (हिन्दू और मुस्लिम)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "mochi_obc_obc",
+      "name": "Mochi (OBC)",
+      "name_gu": "Mochi (OBC)",
+      "name_hi": "मोची",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "source": "Older state OBC list (still on CG certificate lists)"
+    },
+    {
+      "id": "other_obc_names_on_cg_e_district_certificate_list_obc",
+      "name": "Other OBC names on CG e-District certificate list",
+      "name_gu": "Other OBC names on CG e-District certificate list",
+      "name_hi": "अन्य ओबीसी नाम (ई-डिस्ट्रिक्ट सूची)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__anjana",
+          "name": "Anjana",
+          "name_gu": "Anjana"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__asada",
+          "name": "Asada",
+          "name_gu": "Asada"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__usrete",
+          "name": "Usrete",
+          "name_gu": "Usrete"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__kankar",
+          "name": "Kankar",
+          "name_gu": "Kankar"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__kanware",
+          "name": "Kanware",
+          "name_gu": "Kanware"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__kaushal",
+          "name": "Kaushal",
+          "name_gu": "Kaushal"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__kauraw",
+          "name": "Kauraw",
+          "name_gu": "Kauraw"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__koier",
+          "name": "Koier",
+          "name_gu": "Koier"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__kodar",
+          "name": "Kodar",
+          "name_gu": "Kodar"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__kolhati",
+          "name": "Kolhati",
+          "name_gu": "Kolhati"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__gehlot",
+          "name": "Gehlot",
+          "name_gu": "Gehlot"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__jhariya",
+          "name": "Jhariya",
+          "name_gu": "Jhariya"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__dadsena",
+          "name": "Dadsena",
+          "name_gu": "Dadsena"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__dukar",
+          "name": "Dukar",
+          "name_gu": "Dukar"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__tadvi",
+          "name": "Tadvi",
+          "name_gu": "Tadvi"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__telanga",
+          "name": "Telanga",
+          "name_gu": "Telanga"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__panwar",
+          "name": "Panwar",
+          "name_gu": "Panwar"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__batham",
+          "name": "Batham",
+          "name_gu": "Batham"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__bhopa",
+          "name": "Bhopa",
+          "name_gu": "Bhopa"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__mina",
+          "name": "Mina",
+          "name_gu": "Mina"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__mowar",
+          "name": "Mowar",
+          "name_gu": "Mowar"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__rewari",
+          "name": "Rewari",
+          "name_gu": "Rewari"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__lingayat",
+          "name": "Lingayat",
+          "name_gu": "Lingayat"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__shishgar",
+          "name": "Shishgar",
+          "name_gu": "Shishgar"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__shaundik",
+          "name": "Shaundik",
+          "name_gu": "Shaundik"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__singarha",
+          "name": "Singarha",
+          "name_gu": "Singarha"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__hammal",
+          "name": "Hammal",
+          "name_gu": "Hammal"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__haridas",
+          "name": "Haridas",
+          "name_gu": "Haridas"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__hardiha",
+          "name": "Hardiha",
+          "name_gu": "Hardiha"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__kharra",
+          "name": "Kharra",
+          "name_gu": "Kharra"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__khadara",
+          "name": "Khadara",
+          "name_gu": "Khadara"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__gahira",
+          "name": "Gahira",
+          "name_gu": "Gahira"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__bhuliya",
+          "name": "Bhuliya",
+          "name_gu": "Bhuliya"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__gudiya",
+          "name": "Gudiya",
+          "name_gu": "Gudiya"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__thuriya",
+          "name": "Thuriya",
+          "name_gu": "Thuriya"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__tirwahi",
+          "name": "Tirwahi",
+          "name_gu": "Tirwahi"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__tilaga",
+          "name": "Tilaga",
+          "name_gu": "Tilaga"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__dawej",
+          "name": "Dawej",
+          "name_gu": "Dawej"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__damani",
+          "name": "Damani",
+          "name_gu": "Damani"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__dhariya",
+          "name": "Dhariya",
+          "name_gu": "Dhariya"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__jalari",
+          "name": "Jalari",
+          "name_gu": "Jalari"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__jinnagar",
+          "name": "Jinnagar",
+          "name_gu": "Jinnagar"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__joshi",
+          "name": "Joshi",
+          "name_gu": "Joshi"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__jandra",
+          "name": "Jandra",
+          "name_gu": "Jandra"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__kasadi",
+          "name": "Kasadi",
+          "name_gu": "Kasadi"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__kisadi",
+          "name": "Kisadi",
+          "name_gu": "Kisadi"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__kulwandhya",
+          "name": "Kulwandhya",
+          "name_gu": "Kulwandhya"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__mandhav",
+          "name": "Mandhav",
+          "name_gu": "Mandhav"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__manbhav",
+          "name": "Manbhav",
+          "name_gu": "Manbhav"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__mahakul",
+          "name": "Mahakul",
+          "name_gu": "Mahakul"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__mudha",
+          "name": "Mudha",
+          "name_gu": "Mudha"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__murha",
+          "name": "Murha",
+          "name_gu": "Murha"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__mewada",
+          "name": "Mewada",
+          "name_gu": "Mewada"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__nahal",
+          "name": "Nahal",
+          "name_gu": "Nahal"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__nirali",
+          "name": "Nirali",
+          "name_gu": "Nirali"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__nilgar",
+          "name": "Nilgar",
+          "name_gu": "Nilgar"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__pobiya",
+          "name": "Pobiya",
+          "name_gu": "Pobiya"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__rajgir",
+          "name": "Rajgir",
+          "name_gu": "Rajgir"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__rauniyar",
+          "name": "Rauniyar",
+          "name_gu": "Rauniyar"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__raikawar",
+          "name": "Raikawar",
+          "name_gu": "Raikawar"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__salgara",
+          "name": "Salgara",
+          "name_gu": "Salgara"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__salvi",
+          "name": "Salvi",
+          "name_gu": "Salvi"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__tharwar",
+          "name": "Tharwar",
+          "name_gu": "Tharwar"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__vilopit",
+          "name": "Vilopit",
+          "name_gu": "Vilopit"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__wowariya",
+          "name": "Wowariya",
+          "name_gu": "Wowariya"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__waya",
+          "name": "Waya",
+          "name_gu": "Waya"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__baya",
+          "name": "Baya",
+          "name_gu": "Baya"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__bargaha",
+          "name": "Bargaha",
+          "name_gu": "Bargaha"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__bargahi",
+          "name": "Bargahi",
+          "name_gu": "Bargahi"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__bitiya",
+          "name": "Bitiya",
+          "name_gu": "Bitiya"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__bhaddari",
+          "name": "Bhaddari",
+          "name_gu": "Bhaddari"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__bhadari",
+          "name": "Bhadari",
+          "name_gu": "Bhadari"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__bhatari",
+          "name": "Bhatari",
+          "name_gu": "Bhatari"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__bhathari",
+          "name": "Bhathari",
+          "name_gu": "Bhathari"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__bhishti",
+          "name": "Bhishti",
+          "name_gu": "Bhishti"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__behna",
+          "name": "Behna",
+          "name_gu": "Behna"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__dafali",
+          "name": "Dafali",
+          "name_gu": "Dafali"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__dafani",
+          "name": "Dafani",
+          "name_gu": "Dafani"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__naddaf",
+          "name": "Naddaf",
+          "name_gu": "Naddaf"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__nalband",
+          "name": "Nalband",
+          "name_gu": "Nalband"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__tawayaf",
+          "name": "Tawayaf",
+          "name_gu": "Tawayaf"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__hela",
+          "name": "Hela",
+          "name_gu": "Hela"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__kamlapuri",
+          "name": "Kamlapuri",
+          "name_gu": "Kamlapuri"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__sut_saees",
+          "name": "Sut (Saees)",
+          "name_gu": "Sut (Saees)"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__sut_sarthi",
+          "name": "Sut (Sarthi)",
+          "name_gu": "Sut (Sarthi)"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__suddi",
+          "name": "Suddi",
+          "name_gu": "Suddi"
+        },
+        {
+          "id": "other_obc_names_on_cg_e_district_certificate_list_obc__nathyogi",
+          "name": "Nathyogi",
+          "name_gu": "Nathyogi"
+        }
+      ],
+      "source": "Names accepted on Chhattisgarh e-District caste certificates; many are spelling variants or sub-groups of the castes above",
+      "supplementary": true
+    },
+    {
+      "id": "barnwal_gen",
+      "name": "Barnwal",
+      "name_gu": "Barnwal",
+      "name_hi": "बरनवाल",
+      "category": "General",
+      "also_known_as": [
+        "Barnwal"
+      ],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Listed as General on CG caste certificate lists"
+    },
+    {
+      "id": "kshatriya_gen",
+      "name": "Kshatriya",
+      "name_gu": "Kshatriya",
+      "name_hi": "क्षत्रिय",
+      "category": "General",
+      "also_known_as": [
+        "Kshatriya"
+      ],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kshatriya_gen__chhatri",
+          "name": "Chhatri",
+          "name_gu": "Chhatri"
+        }
+      ],
+      "supplementary": true,
+      "source": "Listed as General on CG caste certificate lists"
+    },
+    {
+      "id": "bhumihar_gen",
+      "name": "Bhumihar",
+      "name_gu": "Bhumihar",
+      "name_hi": "भूमिहार",
+      "category": "General",
+      "also_known_as": [
+        "Bhumihar Brahmin"
+      ],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Listed as General on CG caste certificate lists"
+    },
+    {
+      "id": "khan_pathan_gen",
+      "name": "Khan / Pathan",
+      "name_gu": "Khan / Pathan",
+      "name_hi": "खान / पठान",
+      "category": "General",
+      "also_known_as": [
+        "Khan/Pathan"
+      ],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "khan_pathan_gen__khan",
+          "name": "Khan",
+          "name_gu": "Khan"
+        },
+        {
+          "id": "khan_pathan_gen__pathan",
+          "name": "Pathan",
+          "name_gu": "Pathan"
+        },
+        {
+          "id": "khan_pathan_gen__paithan",
+          "name": "Paithan",
+          "name_gu": "Paithan"
+        }
+      ],
+      "supplementary": true,
+      "source": "Listed as General on CG caste certificate lists"
+    },
+    {
+      "id": "sheikh_gen",
+      "name": "Sheikh",
+      "name_gu": "Sheikh",
+      "name_hi": "शेख",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Listed as General on CG e-District"
+    },
+    {
+      "id": "sao_gen",
+      "name": "Sao",
+      "name_gu": "Sao",
+      "name_hi": "साओ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Listed as General on CG e-District (name also appears among OBC Teli/Sahu names)"
+    },
+    {
+      "id": "bareth_gen",
+      "name": "Bareth",
+      "name_gu": "Bareth",
+      "name_hi": "बरेठ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bareth_gen__baretha",
+          "name": "Baretha",
+          "name_gu": "Baretha"
+        }
+      ],
+      "supplementary": true,
+      "source": "Listed as General on CG e-District (name also appears among OBC names)"
+    },
+    {
+      "id": "gavel_gen",
+      "name": "Gavel",
+      "name_gu": "Gavel",
+      "name_hi": "गवेल",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "gavel_gen__gabel",
+          "name": "Gabel",
+          "name_gu": "Gabel"
+        },
+        {
+          "id": "gavel_gen__gawel",
+          "name": "Gawel",
+          "name_gu": "Gawel"
+        }
+      ],
+      "supplementary": true,
+      "source": "Listed as General on CG e-District (also appears among OBC names)"
+    },
+    {
+      "id": "khangar_gen",
+      "name": "Khangar",
+      "name_gu": "Khangar",
+      "name_hi": "खंगार",
+      "category": "General",
+      "also_known_as": [
+        "Khangar Kshatriya"
+      ],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "khangar_gen__kanera",
+          "name": "Kanera",
+          "name_gu": "Kanera"
+        },
+        {
+          "id": "khangar_gen__mirdha",
+          "name": "Mirdha",
+          "name_gu": "Mirdha"
+        }
+      ],
+      "supplementary": true,
+      "source": "Shown as General on some CG certificate lists; also in the SC list (Khangar, Kanera, Mirdha)"
+    },
+    {
+      "id": "karan_gen",
+      "name": "Karan",
+      "name_gu": "Karan",
+      "name_hi": "कायस्थ - कर्ण",
+      "category": "General",
+      "also_known_as": [
+        "Mahanti",
+        "Karnam"
+      ],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "karan_gen__jhadua",
+          "name": "Jhadua",
+          "name_gu": "Jhadua"
+        },
+        {
+          "id": "karan_gen__utkali",
+          "name": "Utkali",
+          "name_gu": "Utkali"
+        },
+        {
+          "id": "karan_gen__gayawale",
+          "name": "Gayawale",
+          "name_gu": "Gayawale"
+        },
+        {
+          "id": "karan_gen__tirhutia",
+          "name": "Tirhutia",
+          "name_gu": "Tirhutia"
+        }
+      ],
+      "supplementary": true,
+      "source": "Russell 1916; Odia writer caste in Raigarh/Sambalpur region"
+    },
+    {
+      "id": "khatri_gen",
+      "name": "Khatri",
+      "name_gu": "Khatri",
+      "name_hi": "खत्री",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "khatri_gen__dhaighar",
+          "name": "Dhaighar",
+          "name_gu": "Dhaighar"
+        }
+      ],
+      "supplementary": true,
+      "source": "Russell 1916"
+    },
+    {
+      "id": "bhatia_gen",
+      "name": "Bhatia",
+      "name_gu": "Bhatia",
+      "name_hi": "भाटिया",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Russell 1916"
+    },
+    {
+      "id": "bohra_gen",
+      "name": "Bohra",
+      "name_gu": "Bohra",
+      "name_hi": "बोहरा",
+      "category": "General",
+      "also_known_as": [
+        "Bohora"
+      ],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bohra_gen__dawoodi_bohra",
+          "name": "Dawoodi Bohra",
+          "name_gu": "Dawoodi Bohra"
+        }
+      ],
+      "supplementary": true,
+      "source": "Russell 1916; Muslim trader community"
+    },
+    {
+      "id": "gujarati_gen",
+      "name": "Gujarati",
+      "name_gu": "Gujarati",
+      "name_hi": "गुजराती",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "odia_gen",
+      "name": "Odia",
+      "name_gu": "Odia",
+      "name_hi": "उड़िया",
+      "category": "General",
+      "also_known_as": [
+        "Uriya"
+      ],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "bengali_gen",
+      "name": "Bengali",
+      "name_gu": "Bengali",
+      "name_hi": "बंगाली",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    },
+    {
+      "id": "memon_gen",
+      "name": "Memon",
+      "name_gu": "Memon",
+      "name_hi": "मेमन",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [
+        {
+          "id": "memon_gen__cutchi_memon",
+          "name": "Cutchi Memon",
+          "name_gu": "Cutchi Memon"
+        }
+      ],
+      "supplementary": true
+    },
+    {
+      "id": "khoja_gen",
+      "name": "Khoja",
+      "name_gu": "Khoja",
+      "name_hi": "खोजा",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chhattisgarh"
+      ],
+      "subcastes": [],
+      "supplementary": true
+    }
+  ]
+}
