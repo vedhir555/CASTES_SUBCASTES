@@ -1,2295 +1,2294 @@
 {
- "state": "Meghalaya",
- "state_hi": "मेघालय",
- "categories": [
-  "General",
-  "SC",
-  "ST",
-  "OBC",
-  "DNT",
-  "Nomadic"
- ],
- "entries": [
-  {
-   "id": "ml_0001",
-   "name": "Bansphor",
-   "name_hi": "बंसफोर",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0002",
-   "name": "Bhuinmali",
-   "name_hi": "भुइनमाली",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0003",
-   "name": "Mali",
-   "name_hi": "माली",
-   "category": "SC",
-   "parent_id": "ml_0002",
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0004",
-   "name": "Brittial Bania",
-   "name_hi": "ब्रिटियाल बनिया",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0005",
-   "name": "Bania",
-   "name_hi": "बनिया",
-   "category": "SC",
-   "parent_id": "ml_0004",
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0006",
-   "name": "Dhupi",
-   "name_hi": "धूपी",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0007",
-   "name": "Dhobi",
-   "name_hi": "धोबी",
-   "category": "SC",
-   "parent_id": "ml_0006",
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0008",
-   "name": "Dugla",
-   "name_hi": "दुग्ला",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0009",
-   "name": "Dholi",
-   "name_hi": "ढोली",
-   "category": "SC",
-   "parent_id": "ml_0008",
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0010",
-   "name": "Hira",
-   "name_hi": "हीरा",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0011",
-   "name": "Jalkeot",
-   "name_hi": "जलकेओट",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0012",
-   "name": "Jhalo",
-   "name_hi": "झालो",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0013",
-   "name": "Malo",
-   "name_hi": "मालो",
-   "category": "SC",
-   "parent_id": "ml_0012",
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0014",
-   "name": "Jhalo-Malo",
-   "name_hi": "झालो-मालो",
-   "category": "SC",
-   "parent_id": "ml_0012",
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0015",
-   "name": "Kaibartta",
-   "name_hi": "कैबर्त",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0016",
-   "name": "Jaliya",
-   "name_hi": "जलिया",
-   "category": "SC",
-   "parent_id": "ml_0015",
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0017",
-   "name": "Lalbegi",
-   "name_hi": "लालबेगी",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0018",
-   "name": "Mahara",
-   "name_hi": "महारा",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0019",
-   "name": "Mehtar",
-   "name_hi": "मेहतर",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0020",
-   "name": "Bhangi",
-   "name_hi": "भंगी",
-   "category": "SC",
-   "parent_id": "ml_0019",
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0021",
-   "name": "Muchi",
-   "name_hi": "मुची",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0022",
-   "name": "Rishi",
-   "name_hi": "ऋषि",
-   "category": "SC",
-   "parent_id": "ml_0021",
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0023",
-   "name": "Namasudra",
-   "name_hi": "नमशूद्र",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0024",
-   "name": "Patni",
-   "name_hi": "पाटनी",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0025",
-   "name": "Sutradhar",
-   "name_hi": "सूत्रधार",
-   "category": "SC",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
-  },
-  {
-   "id": "ml_0026",
-   "name": "Boro Kachari",
-   "name_hi": "बोरो कछारी",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0027",
-   "name": "Chakma",
-   "name_hi": "चकमा",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0028",
-   "name": "Dimasa (Kachari)",
-   "name_hi": "दिमासा (कछारी)",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0029",
-   "name": "Garo",
-   "name_hi": "गारो",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0030",
-   "name": "Achik",
-   "name_hi": "आचिक",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0031",
-   "name": "Awe",
-   "name_hi": "आवे",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0032",
-   "name": "Abeng",
-   "name_hi": "आबेंग",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0033",
-   "name": "Atong",
-   "name_hi": "आतोंग",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0034",
-   "name": "Chibok",
-   "name_hi": "चिबोक",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0035",
-   "name": "Chisak",
-   "name_hi": "चिसक",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0036",
-   "name": "Matchi",
-   "name_hi": "मात्छी",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0037",
-   "name": "Ruga",
-   "name_hi": "रुगा",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0038",
-   "name": "Gara-Ganching",
-   "name_hi": "गारा-गांचिंग",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0039",
-   "name": "Dual",
-   "name_hi": "दुआल",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0040",
-   "name": "Megam",
-   "name_hi": "मेगाम",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0041",
-   "name": "Marak",
-   "name_hi": "मारक",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0042",
-   "name": "Sangma",
-   "name_hi": "संगमा",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0043",
-   "name": "Momin",
-   "name_hi": "मोमिन",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0044",
-   "name": "Shira",
-   "name_hi": "शिरा",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0045",
-   "name": "Arengh",
-   "name_hi": "आरेंग",
-   "category": "ST",
-   "parent_id": "ml_0029",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0046",
-   "name": "Hajong",
-   "name_hi": "हाजोंग",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0047",
-   "name": "Hmar",
-   "name_hi": "ह्मार",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0048",
-   "name": "Khasi and Jaintia",
-   "name_hi": "खासी और जयंतिया",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0049",
-   "name": "Khasi",
-   "name_hi": "खासी",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (named in the entry)"
-  },
-  {
-   "id": "ml_0050",
-   "name": "Synteng or Pnar",
-   "name_hi": "सिंटेंग या पनार",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (named in the entry)"
-  },
-  {
-   "id": "ml_0051",
-   "name": "War",
-   "name_hi": "वार",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (named in the entry)"
-  },
-  {
-   "id": "ml_0052",
-   "name": "Bhoi or Lyngngam",
-   "name_hi": "भोई या लिंगनगाम",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (named in the entry)"
-  },
-  {
-   "id": "ml_0053",
-   "name": "Khynriam",
-   "name_hi": "खिनरियम",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0054",
-   "name": "Maram",
-   "name_hi": "मारम",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Academic/community sub-group, not gazetted - verify"
-  },
-  {
-   "id": "ml_0055",
-   "name": "Koch",
-   "name_hi": "कोच",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0056",
-   "name": "Any Kuki Tribes",
-   "name_hi": "कोई कुकी जनजातियाँ",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0057",
-   "name": "Biate or Biete",
-   "name_hi": "बियाते / बियेते",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0058",
-   "name": "Changsan",
-   "name_hi": "चांगसन",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0059",
-   "name": "Chongloi",
-   "name_hi": "चोंगलोई",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0060",
-   "name": "Doungel",
-   "name_hi": "डोंगेल",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0061",
-   "name": "Gamalhou",
-   "name_hi": "गामलहौ",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0062",
-   "name": "Gangte",
-   "name_hi": "गंगते",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0063",
-   "name": "Guite",
-   "name_hi": "गुइते",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0064",
-   "name": "Hanneng",
-   "name_hi": "हन्नेंग",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0065",
-   "name": "Haokip or Haupit",
-   "name_hi": "हाओकिप / हौपित",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0066",
-   "name": "Haolai",
-   "name_hi": "हाओलाई",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0067",
-   "name": "Hengna",
-   "name_hi": "हेंगना",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0068",
-   "name": "Hongsungh",
-   "name_hi": "होंगसुंग",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0069",
-   "name": "Hrangkhwal or Rangkhol",
-   "name_hi": "ह्रांगख्वल / रांगखोल",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0070",
-   "name": "Jongbe",
-   "name_hi": "जोंगबे",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0071",
-   "name": "Khawchung",
-   "name_hi": "खौचुंग",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0072",
-   "name": "Khawathlang or Khothalong",
-   "name_hi": "खावथलांग / खोथालोंग",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0073",
-   "name": "Khelma",
-   "name_hi": "खेलमा",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0074",
-   "name": "Kholhou",
-   "name_hi": "खोलहौ",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0075",
-   "name": "Kipgen",
-   "name_hi": "किपगेन",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0076",
-   "name": "Kuki",
-   "name_hi": "कुकी",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0077",
-   "name": "Lengthang",
-   "name_hi": "लेंगथांग",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0078",
-   "name": "Lhangum",
-   "name_hi": "ल्हांगुम",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0079",
-   "name": "Lhoujem",
-   "name_hi": "ल्हौजेम",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0080",
-   "name": "Lhouvum",
-   "name_hi": "ल्हौवुम",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0081",
-   "name": "Lupheng",
-   "name_hi": "लुफेंग",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0082",
-   "name": "Mangjel",
-   "name_hi": "मांगजेल",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0083",
-   "name": "Misao",
-   "name_hi": "मिसाओ",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0084",
-   "name": "Riang",
-   "name_hi": "रियांग",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0085",
-   "name": "Siarhem",
-   "name_hi": "सियारहेम",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0086",
-   "name": "Selnam",
-   "name_hi": "सेलनाम",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0087",
-   "name": "Singson",
-   "name_hi": "सिंगसन",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0088",
-   "name": "Sitlhou",
-   "name_hi": "सित्ल्हौ",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0089",
-   "name": "Sukte",
-   "name_hi": "सुक्ते",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0090",
-   "name": "Thado",
-   "name_hi": "थाडो",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0091",
-   "name": "Thangngeu",
-   "name_hi": "थांग्न्यू",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0092",
-   "name": "Uibuh",
-   "name_hi": "उइबुह",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0093",
-   "name": "Vaiphei",
-   "name_hi": "वैफेई",
-   "category": "ST",
-   "parent_id": "ml_0056",
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
-  },
-  {
-   "id": "ml_0094",
-   "name": "Lakher",
-   "name_hi": "लाखेर",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0095",
-   "name": "Man (Tai-Speaking)",
-   "name_hi": "मान (ताई-भाषी)",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0096",
-   "name": "Any Mizo (Lushai) Tribes",
-   "name_hi": "कोई मिज़ो (लुशाई) जनजातियाँ",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0097",
-   "name": "Mikir (Karbi)",
-   "name_hi": "मिकिर (कार्बी)",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0098",
-   "name": "Any Naga Tribes",
-   "name_hi": "कोई नागा जनजातियाँ",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0099",
-   "name": "Pawi",
-   "name_hi": "पावी",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0100",
-   "name": "Raba, Rava (Rabha)",
-   "name_hi": "राभा, रावा",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0101",
-   "name": "Synteng",
-   "name_hi": "सिंटेंग",
-   "category": "ST",
-   "parent_id": null,
-   "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
-  },
-  {
-   "id": "ml_0102",
-   "name": "Bengali (Hindu)",
-   "name_hi": "बंगाली (हिंदू)",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0103",
-   "name": "Rarhi Brahmin",
-   "name_hi": "राढ़ी ब्राह्मण",
-   "category": "General",
-   "parent_id": "ml_0102",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0104",
-   "name": "Barendra Brahmin",
-   "name_hi": "बारेंद्र ब्राह्मण",
-   "category": "General",
-   "parent_id": "ml_0102",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0105",
-   "name": "Vaidik Brahmin",
-   "name_hi": "वैदिक ब्राह्मण",
-   "category": "General",
-   "parent_id": "ml_0102",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0106",
-   "name": "Bangaja Kayastha",
-   "name_hi": "बंगज कायस्थ",
-   "category": "General",
-   "parent_id": "ml_0102",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0107",
-   "name": "Dakshin Rarhi Kayastha",
-   "name_hi": "दक्षिण राढ़ी कायस्थ",
-   "category": "General",
-   "parent_id": "ml_0102",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0108",
-   "name": "Uttar Rarhi Kayastha",
-   "name_hi": "उत्तर राढ़ी कायस्थ",
-   "category": "General",
-   "parent_id": "ml_0102",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0109",
-   "name": "Baidya",
-   "name_hi": "बैद्य",
-   "category": "General",
-   "parent_id": "ml_0102",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0110",
-   "name": "Assamese (Hindu)",
-   "name_hi": "असमिया (हिंदू)",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0111",
-   "name": "Assamese Brahmin",
-   "name_hi": "असमिया ब्राह्मण",
-   "category": "General",
-   "parent_id": "ml_0110",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0112",
-   "name": "Kalita",
-   "name_hi": "कलिता",
-   "category": "General",
-   "parent_id": "ml_0110",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0113",
-   "name": "Assamese Kayastha",
-   "name_hi": "असमिया कायस्थ",
-   "category": "General",
-   "parent_id": "ml_0110",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0114",
-   "name": "Ahom",
-   "name_hi": "अहोम",
-   "category": "General",
-   "parent_id": "ml_0110",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0115",
-   "name": "Marwari (Baniya)",
-   "name_hi": "मारवाड़ी (बनिया)",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0116",
-   "name": "Agarwal",
-   "name_hi": "अग्रवाल",
-   "category": "General",
-   "parent_id": "ml_0115",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0117",
-   "name": "Maheshwari",
-   "name_hi": "माहेश्वरी",
-   "category": "General",
-   "parent_id": "ml_0115",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0118",
-   "name": "Oswal (Jain)",
-   "name_hi": "ओसवाल (जैन)",
-   "category": "General",
-   "parent_id": "ml_0115",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0119",
-   "name": "Khandelwal",
-   "name_hi": "खंडेलवाल",
-   "category": "General",
-   "parent_id": "ml_0115",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0120",
-   "name": "Porwal",
-   "name_hi": "पोरवाल",
-   "category": "General",
-   "parent_id": "ml_0115",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0121",
-   "name": "Shrimali",
-   "name_hi": "श्रीमाली",
-   "category": "General",
-   "parent_id": "ml_0115",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0122",
-   "name": "Rajasthani Rajput",
-   "name_hi": "राजस्थानी राजपूत",
-   "category": "General",
-   "parent_id": "ml_0115",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0123",
-   "name": "Nepali (Gorkha)",
-   "name_hi": "नेपाली (गोरखा)",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0124",
-   "name": "Bahun (Brahmin)",
-   "name_hi": "बाहुन (ब्राह्मण)",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0125",
-   "name": "Chhetri",
-   "name_hi": "क्षेत्री",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0126",
-   "name": "Thakuri",
-   "name_hi": "ठकुरी",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0127",
-   "name": "Newar",
-   "name_hi": "नेवार",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0128",
-   "name": "Gurung",
-   "name_hi": "गुरुंग",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0129",
-   "name": "Magar",
-   "name_hi": "मगर",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0130",
-   "name": "Rai",
-   "name_hi": "राई",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0131",
-   "name": "Limbu",
-   "name_hi": "लिम्बू",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0132",
-   "name": "Tamang",
-   "name_hi": "तमांग",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0133",
-   "name": "Sherpa",
-   "name_hi": "शेरपा",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0134",
-   "name": "Kami",
-   "name_hi": "कामी",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0135",
-   "name": "Damai",
-   "name_hi": "दमाई",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0136",
-   "name": "Sarki",
-   "name_hi": "सार्की",
-   "category": "General",
-   "parent_id": "ml_0123",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0137",
-   "name": "Punjabi / Sikh",
-   "name_hi": "पंजाबी / सिख",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0138",
-   "name": "Khatri",
-   "name_hi": "खत्री",
-   "category": "General",
-   "parent_id": "ml_0137",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0139",
-   "name": "Arora",
-   "name_hi": "अरोड़ा",
-   "category": "General",
-   "parent_id": "ml_0137",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0140",
-   "name": "Jat Sikh",
-   "name_hi": "जाट सिख",
-   "category": "General",
-   "parent_id": "ml_0137",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0141",
-   "name": "Ramgarhia",
-   "name_hi": "रामगढ़िया",
-   "category": "General",
-   "parent_id": "ml_0137",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0142",
-   "name": "Saini",
-   "name_hi": "सैनी",
-   "category": "General",
-   "parent_id": "ml_0137",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0143",
-   "name": "Punjabi Brahmin",
-   "name_hi": "पंजाबी ब्राह्मण",
-   "category": "General",
-   "parent_id": "ml_0137",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0144",
-   "name": "Bihari / Hindi-belt Hindu",
-   "name_hi": "बिहारी / हिंदी-भाषी हिंदू",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0145",
-   "name": "Brahmin",
-   "name_hi": "ब्राह्मण",
-   "category": "General",
-   "parent_id": "ml_0144",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0146",
-   "name": "Rajput",
-   "name_hi": "राजपूत",
-   "category": "General",
-   "parent_id": "ml_0144",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0147",
-   "name": "Bhumihar",
-   "name_hi": "भूमिहार",
-   "category": "General",
-   "parent_id": "ml_0144",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0148",
-   "name": "Kayastha",
-   "name_hi": "कायस्थ",
-   "category": "General",
-   "parent_id": "ml_0144",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0149",
-   "name": "Baniya",
-   "name_hi": "बनिया",
-   "category": "General",
-   "parent_id": "ml_0144",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0150",
-   "name": "Muslim (Bengali / Deshi / Other)",
-   "name_hi": "मुस्लिम (बंगाली / देशी / अन्य)",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0151",
-   "name": "Sheikh",
-   "name_hi": "शेख",
-   "category": "General",
-   "parent_id": "ml_0150",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0152",
-   "name": "Syed",
-   "name_hi": "सैयद",
-   "category": "General",
-   "parent_id": "ml_0150",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0153",
-   "name": "Pathan",
-   "name_hi": "पठान",
-   "category": "General",
-   "parent_id": "ml_0150",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0154",
-   "name": "Mughal",
-   "name_hi": "मुग़ल",
-   "category": "General",
-   "parent_id": "ml_0150",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0155",
-   "name": "Mondal",
-   "name_hi": "मंडल",
-   "category": "General",
-   "parent_id": "ml_0150",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0156",
-   "name": "Christian (non-tribal)",
-   "name_hi": "ईसाई (गैर-जनजातीय)",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0157",
-   "name": "Catholic",
-   "name_hi": "कैथोलिक",
-   "category": "General",
-   "parent_id": "ml_0156",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0158",
-   "name": "Presbyterian",
-   "name_hi": "प्रेस्बिटेरियन",
-   "category": "General",
-   "parent_id": "ml_0156",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0159",
-   "name": "Baptist",
-   "name_hi": "बैपटिस्ट",
-   "category": "General",
-   "parent_id": "ml_0156",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0160",
-   "name": "Tamil",
-   "name_hi": "तमिल",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0161",
-   "name": "Iyer",
-   "name_hi": "अय्यर",
-   "category": "General",
-   "parent_id": "ml_0160",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0162",
-   "name": "Iyengar",
-   "name_hi": "अय्यंगार",
-   "category": "General",
-   "parent_id": "ml_0160",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0163",
-   "name": "Gujarati",
-   "name_hi": "गुजराती",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0164",
-   "name": "Gujarati Brahmin",
-   "name_hi": "गुजराती ब्राह्मण",
-   "category": "General",
-   "parent_id": "ml_0163",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0165",
-   "name": "Gujarati Baniya",
-   "name_hi": "गुजराती बनिया",
-   "category": "General",
-   "parent_id": "ml_0163",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0166",
-   "name": "Malayali",
-   "name_hi": "मलयाली",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0167",
-   "name": "Nair",
-   "name_hi": "नायर",
-   "category": "General",
-   "parent_id": "ml_0166",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0168",
-   "name": "Namboodiri",
-   "name_hi": "नम्बूदिरी",
-   "category": "General",
-   "parent_id": "ml_0166",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0169",
-   "name": "Telugu",
-   "name_hi": "तेलुगु",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0170",
-   "name": "Jain",
-   "name_hi": "जैन",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0171",
-   "name": "Digambar",
-   "name_hi": "दिगंबर",
-   "category": "General",
-   "parent_id": "ml_0170",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0172",
-   "name": "Shwetambar",
-   "name_hi": "श्वेतांबर",
-   "category": "General",
-   "parent_id": "ml_0170",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0173",
-   "name": "Buddhist (non-tribal)",
-   "name_hi": "बौद्ध (गैर-जनजातीय)",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0174",
-   "name": "Brahmin (pan-Indian, settled)",
-   "name_hi": "ब्राह्मण (प्रवासी)",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0175",
-   "name": "Kanyakubja",
-   "name_hi": "कान्यकुब्ज",
-   "category": "General",
-   "parent_id": "ml_0174",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0176",
-   "name": "Saryupareen",
-   "name_hi": "सरयूपारीण",
-   "category": "General",
-   "parent_id": "ml_0174",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0177",
-   "name": "Maithil",
-   "name_hi": "मैथिल",
-   "category": "General",
-   "parent_id": "ml_0174",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0178",
-   "name": "Gaur",
-   "name_hi": "गौड़",
-   "category": "General",
-   "parent_id": "ml_0174",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0179",
-   "name": "Saraswat",
-   "name_hi": "सारस्वत",
-   "category": "General",
-   "parent_id": "ml_0174",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0180",
-   "name": "Kashmiri Pandit",
-   "name_hi": "कश्मीरी पंडित",
-   "category": "General",
-   "parent_id": "ml_0174",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0181",
-   "name": "Utkal Brahmin",
-   "name_hi": "उत्कल ब्राह्मण",
-   "category": "General",
-   "parent_id": "ml_0174",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0182",
-   "name": "Deshastha",
-   "name_hi": "देशस्थ",
-   "category": "General",
-   "parent_id": "ml_0174",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0183",
-   "name": "Chitpavan",
-   "name_hi": "चितपावन",
-   "category": "General",
-   "parent_id": "ml_0174",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0184",
-   "name": "Namboodiri",
-   "name_hi": "नम्बूदिरी",
-   "category": "General",
-   "parent_id": "ml_0174",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0185",
-   "name": "Rajput (settled)",
-   "name_hi": "राजपूत (प्रवासी)",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0186",
-   "name": "Chauhan",
-   "name_hi": "चौहान",
-   "category": "General",
-   "parent_id": "ml_0185",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0187",
-   "name": "Rathore",
-   "name_hi": "राठौड़",
-   "category": "General",
-   "parent_id": "ml_0185",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0188",
-   "name": "Sisodia",
-   "name_hi": "सिसोदिया",
-   "category": "General",
-   "parent_id": "ml_0185",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0189",
-   "name": "Parmar",
-   "name_hi": "परमार",
-   "category": "General",
-   "parent_id": "ml_0185",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0190",
-   "name": "Kachhwaha",
-   "name_hi": "कछवाहा",
-   "category": "General",
-   "parent_id": "ml_0185",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0191",
-   "name": "Tomar",
-   "name_hi": "तोमर",
-   "category": "General",
-   "parent_id": "ml_0185",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0192",
-   "name": "Bais",
-   "name_hi": "बैस",
-   "category": "General",
-   "parent_id": "ml_0185",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0193",
-   "name": "Solanki",
-   "name_hi": "सोलंकी",
-   "category": "General",
-   "parent_id": "ml_0185",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0194",
-   "name": "Kayastha (pan-Indian)",
-   "name_hi": "कायस्थ (प्रवासी)",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0195",
-   "name": "Srivastava",
-   "name_hi": "श्रीवास्तव",
-   "category": "General",
-   "parent_id": "ml_0194",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0196",
-   "name": "Mathur",
-   "name_hi": "माथुर",
-   "category": "General",
-   "parent_id": "ml_0194",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0197",
-   "name": "Saxena",
-   "name_hi": "सक्सेना",
-   "category": "General",
-   "parent_id": "ml_0194",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0198",
-   "name": "Gaur Kayastha",
-   "name_hi": "गौड़ कायस्थ",
-   "category": "General",
-   "parent_id": "ml_0194",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0199",
-   "name": "Nigam",
-   "name_hi": "निगम",
-   "category": "General",
-   "parent_id": "ml_0194",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0200",
-   "name": "Ambastha",
-   "name_hi": "अम्बष्ठ",
-   "category": "General",
-   "parent_id": "ml_0194",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0201",
-   "name": "Suryadhwaj",
-   "name_hi": "सूर्यध्वज",
-   "category": "General",
-   "parent_id": "ml_0194",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0202",
-   "name": "Bhatnagar",
-   "name_hi": "भटनागर",
-   "category": "General",
-   "parent_id": "ml_0194",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0203",
-   "name": "Karan",
-   "name_hi": "करण",
-   "category": "General",
-   "parent_id": "ml_0194",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0204",
-   "name": "Kulshreshtha",
-   "name_hi": "कुलश्रेष्ठ",
-   "category": "General",
-   "parent_id": "ml_0194",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0205",
-   "name": "Asthana",
-   "name_hi": "अस्थाना",
-   "category": "General",
-   "parent_id": "ml_0194",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0206",
-   "name": "Baniya / Vaishya (pan-Indian)",
-   "name_hi": "बनिया / वैश्य",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0207",
-   "name": "Gupta",
-   "name_hi": "गुप्ता",
-   "category": "General",
-   "parent_id": "ml_0206",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0208",
-   "name": "Jaiswal",
-   "name_hi": "जायसवाल",
-   "category": "General",
-   "parent_id": "ml_0206",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0209",
-   "name": "Rastogi",
-   "name_hi": "रस्तोगी",
-   "category": "General",
-   "parent_id": "ml_0206",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0210",
-   "name": "Barnwal",
-   "name_hi": "बर्नवाल",
-   "category": "General",
-   "parent_id": "ml_0206",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0211",
-   "name": "Kasarwani",
-   "name_hi": "कसरवानी",
-   "category": "General",
-   "parent_id": "ml_0206",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0212",
-   "name": "Gahoi",
-   "name_hi": "गहोई",
-   "category": "General",
-   "parent_id": "ml_0206",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0213",
-   "name": "Umre",
-   "name_hi": "उमरे",
-   "category": "General",
-   "parent_id": "ml_0206",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0214",
-   "name": "Maratha",
-   "name_hi": "मराठा",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0215",
-   "name": "Jadhav",
-   "name_hi": "जाधव",
-   "category": "General",
-   "parent_id": "ml_0214",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0216",
-   "name": "Pawar",
-   "name_hi": "पवार",
-   "category": "General",
-   "parent_id": "ml_0214",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0217",
-   "name": "Bhosale",
-   "name_hi": "भोसले",
-   "category": "General",
-   "parent_id": "ml_0214",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0218",
-   "name": "Shinde",
-   "name_hi": "शिंदे",
-   "category": "General",
-   "parent_id": "ml_0214",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0219",
-   "name": "Chavan",
-   "name_hi": "चव्हाण",
-   "category": "General",
-   "parent_id": "ml_0214",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0220",
-   "name": "More",
-   "name_hi": "मोरे",
-   "category": "General",
-   "parent_id": "ml_0214",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0221",
-   "name": "Sindhi",
-   "name_hi": "सिंधी",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0222",
-   "name": "Lohana",
-   "name_hi": "लोहाना",
-   "category": "General",
-   "parent_id": "ml_0221",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0223",
-   "name": "Bhatia",
-   "name_hi": "भाटिया",
-   "category": "General",
-   "parent_id": "ml_0221",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0224",
-   "name": "Amil",
-   "name_hi": "अमील",
-   "category": "General",
-   "parent_id": "ml_0221",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0225",
-   "name": "Sahiti",
-   "name_hi": "साहिती",
-   "category": "General",
-   "parent_id": "ml_0221",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0226",
-   "name": "Odia (non-tribal)",
-   "name_hi": "ओड़िया (गैर-जनजातीय)",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0227",
-   "name": "Odia Brahmin",
-   "name_hi": "ओड़िया ब्राह्मण",
-   "category": "General",
-   "parent_id": "ml_0226",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0228",
-   "name": "Karan",
-   "name_hi": "करण",
-   "category": "General",
-   "parent_id": "ml_0226",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0229",
-   "name": "Khandayat",
-   "name_hi": "खंडायत",
-   "category": "General",
-   "parent_id": "ml_0226",
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0230",
-   "name": "Parsi",
-   "name_hi": "पारसी",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0231",
-   "name": "Anglo-Indian",
-   "name_hi": "एंग्लो-इंडियन",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0232",
-   "name": "Tibetan (settled)",
-   "name_hi": "तिब्बती (बसे हुए)",
-   "category": "General",
-   "parent_id": null,
-   "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
-  },
-  {
-   "id": "ml_0233",
-   "name": "Syiem",
-   "name_hi": "स्यीम",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0234",
-   "name": "Lyngdoh",
-   "name_hi": "लिंगदोह",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0235",
-   "name": "Nongkynrih",
-   "name_hi": "नोंगकिनरिह",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0236",
-   "name": "Khongwir",
-   "name_hi": "खोंगवीर",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0237",
-   "name": "Marbaniang",
-   "name_hi": "मारबनियांग",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0238",
-   "name": "Lyngkhoi",
-   "name_hi": "लिंगखोई",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0239",
-   "name": "Mawlong",
-   "name_hi": "मावलोंग",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0240",
-   "name": "Nongbri",
-   "name_hi": "नोंगब्री",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0241",
-   "name": "Kharkongor",
-   "name_hi": "खारकोंगोर",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0242",
-   "name": "Khongsit",
-   "name_hi": "खोंगसित",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0243",
-   "name": "Dkhar",
-   "name_hi": "डखार",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0244",
-   "name": "Rynjah",
-   "name_hi": "रिंजा",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0245",
-   "name": "Sohkhlet",
-   "name_hi": "सोहखलेट",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0246",
-   "name": "Pyrtuh",
-   "name_hi": "पिरतुह",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0247",
-   "name": "Marngar",
-   "name_hi": "मारंगार",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0248",
-   "name": "Nongrum",
-   "name_hi": "नोंगरुम",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0249",
-   "name": "Lyngwa",
-   "name_hi": "लिंगवा",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0250",
-   "name": "Mawphlang",
-   "name_hi": "मावफ्लांग",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0251",
-   "name": "Nongsiej",
-   "name_hi": "नोंगसीज",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0252",
-   "name": "Khyriem",
-   "name_hi": "खिरीम",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0253",
-   "name": "Majaw",
-   "name_hi": "माजॉ",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0254",
-   "name": "Mawrie",
-   "name_hi": "मावरी",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0255",
-   "name": "Kharbuli",
-   "name_hi": "खारबुली",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0256",
-   "name": "Kharshiing",
-   "name_hi": "खारशिंग",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0257",
-   "name": "Nonglait",
-   "name_hi": "नोंगलाइट",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0258",
-   "name": "Lyngskor",
-   "name_hi": "लिंगस्कोर",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0259",
-   "name": "Rapthap",
-   "name_hi": "रैपथैप",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0260",
-   "name": "Lamare",
-   "name_hi": "लामारे",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0261",
-   "name": "Pde",
-   "name_hi": "पडे",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0262",
-   "name": "Shabong",
-   "name_hi": "शबोंग",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0263",
-   "name": "Sumer",
-   "name_hi": "सुमेर",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0264",
-   "name": "Rymbai",
-   "name_hi": "रिम्बाई",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0265",
-   "name": "Suchiang",
-   "name_hi": "सुचियांग",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0266",
-   "name": "Passah",
-   "name_hi": "पासाह",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0267",
-   "name": "Wahlang",
-   "name_hi": "वाहलांग",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0268",
-   "name": "Khymdeit",
-   "name_hi": "खिमदीत",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0269",
-   "name": "Nongtdu",
-   "name_hi": "नोंगत्दु",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0270",
-   "name": "Shullai",
-   "name_hi": "शुल्लाई",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0271",
-   "name": "Sutnga",
-   "name_hi": "सुतंगा",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0272",
-   "name": "Mukhim",
-   "name_hi": "मुखिम",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0273",
-   "name": "Warjri",
-   "name_hi": "वारजरी",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0274",
-   "name": "Nongkhlaw",
-   "name_hi": "नोंगखलाव",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0275",
-   "name": "Kurbah",
-   "name_hi": "कुरबाह",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0276",
-   "name": "Syngkon",
-   "name_hi": "सिंगकोन",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0277",
-   "name": "Lyngdoh Lyngkhoi",
-   "name_hi": "लिंगदोह लिंगखोई",
-   "category": "ST",
-   "parent_id": "ml_0048",
-   "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
-  },
-  {
-   "id": "ml_0278",
-   "name": "Rongdani",
-   "name_hi": "रोंगदानी",
-   "category": "ST",
-   "parent_id": "ml_0100",
-   "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
-  },
-  {
-   "id": "ml_0279",
-   "name": "Pati",
-   "name_hi": "पाटी",
-   "category": "ST",
-   "parent_id": "ml_0100",
-   "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
-  },
-  {
-   "id": "ml_0280",
-   "name": "Maitoria",
-   "name_hi": "मैतोरिया",
-   "category": "ST",
-   "parent_id": "ml_0100",
-   "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
-  },
-  {
-   "id": "ml_0281",
-   "name": "Dahori",
-   "name_hi": "दहोरी",
-   "category": "ST",
-   "parent_id": "ml_0100",
-   "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
-  },
-  {
-   "id": "ml_0282",
-   "name": "Bitolia",
-   "name_hi": "बिटोलिया",
-   "category": "ST",
-   "parent_id": "ml_0100",
-   "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
-  },
-  {
-   "id": "ml_0283",
-   "name": "Kocha",
-   "name_hi": "कोचा",
-   "category": "ST",
-   "parent_id": "ml_0100",
-   "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
-  },
-  {
-   "id": "ml_0284",
-   "name": "Totla",
-   "name_hi": "तोतला",
-   "category": "ST",
-   "parent_id": "ml_0100",
-   "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
-  },
-  {
-   "id": "ml_0285",
-   "name": "Hana",
-   "name_hi": "हाना",
-   "category": "ST",
-   "parent_id": "ml_0100",
-   "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+  "version": "1.0",
+  "state": "Meghalaya",
+  "state_hi": "मेघालय",
+  "last_updated": "2026-12-20",
+  "total_root_castes": 57,
+  "total_entries": 285,
+  "categories": {
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+  },
+  "castes": [
+    {
+      "id": "bansphor_sc",
+      "name": "Bansphor",
+      "name_gu": "Bansphor",
+      "name_hi": "बंसफोर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "bhuinmali_sc",
+      "name": "Bhuinmali",
+      "name_gu": "Bhuinmali",
+      "name_hi": "भुइनमाली",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "bhuinmali_sc__mali",
+          "name": "Mali",
+          "name_gu": "Mali",
+          "name_hi": "माली"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "brittial_bania_sc",
+      "name": "Brittial Bania",
+      "name_gu": "Brittial Bania",
+      "name_hi": "ब्रिटियाल बनिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "brittial_bania_sc__bania",
+          "name": "Bania",
+          "name_gu": "Bania",
+          "name_hi": "बनिया"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "dhupi_sc",
+      "name": "Dhupi",
+      "name_gu": "Dhupi",
+      "name_hi": "धूपी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "dhupi_sc__dhobi",
+          "name": "Dhobi",
+          "name_gu": "Dhobi",
+          "name_hi": "धोबी"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "dugla_sc",
+      "name": "Dugla",
+      "name_gu": "Dugla",
+      "name_hi": "दुग्ला",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "dugla_sc__dholi",
+          "name": "Dholi",
+          "name_gu": "Dholi",
+          "name_hi": "ढोली"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "hira_sc",
+      "name": "Hira",
+      "name_gu": "Hira",
+      "name_hi": "हीरा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "jalkeot_sc",
+      "name": "Jalkeot",
+      "name_gu": "Jalkeot",
+      "name_hi": "जलकेओट",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "jhalo_sc",
+      "name": "Jhalo",
+      "name_gu": "Jhalo",
+      "name_hi": "झालो",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "jhalo_sc__malo",
+          "name": "Malo",
+          "name_gu": "Malo",
+          "name_hi": "मालो"
+        },
+        {
+          "id": "jhalo_sc__jhalo_malo",
+          "name": "Jhalo-Malo",
+          "name_gu": "Jhalo-Malo",
+          "name_hi": "झालो-मालो"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "kaibartta_sc",
+      "name": "Kaibartta",
+      "name_gu": "Kaibartta",
+      "name_hi": "कैबर्त",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "kaibartta_sc__jaliya",
+          "name": "Jaliya",
+          "name_gu": "Jaliya",
+          "name_hi": "जलिया"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "lalbegi_sc",
+      "name": "Lalbegi",
+      "name_gu": "Lalbegi",
+      "name_hi": "लालबेगी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "mahara_sc",
+      "name": "Mahara",
+      "name_gu": "Mahara",
+      "name_hi": "महारा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "mehtar_sc",
+      "name": "Mehtar",
+      "name_gu": "Mehtar",
+      "name_hi": "मेहतर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "mehtar_sc__bhangi",
+          "name": "Bhangi",
+          "name_gu": "Bhangi",
+          "name_hi": "भंगी"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "muchi_sc",
+      "name": "Muchi",
+      "name_gu": "Muchi",
+      "name_hi": "मुची",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "muchi_sc__rishi",
+          "name": "Rishi",
+          "name_gu": "Rishi",
+          "name_hi": "ऋषि"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "namasudra_sc",
+      "name": "Namasudra",
+      "name_gu": "Namasudra",
+      "name_hi": "नमशूद्र",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "patni_sc",
+      "name": "Patni",
+      "name_gu": "Patni",
+      "name_hi": "पाटनी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "sutradhar_sc",
+      "name": "Sutradhar",
+      "name_gu": "Sutradhar",
+      "name_hi": "सूत्रधार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
+    },
+    {
+      "id": "boro_kachari_st",
+      "name": "Boro Kachari",
+      "name_gu": "Boro Kachari",
+      "name_hi": "बोरो कछारी",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "chakma_st",
+      "name": "Chakma",
+      "name_gu": "Chakma",
+      "name_hi": "चकमा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "dimasa_kachari_st",
+      "name": "Dimasa (Kachari)",
+      "name_gu": "Dimasa (Kachari)",
+      "name_hi": "दिमासा (कछारी)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "garo_st",
+      "name": "Garo",
+      "name_gu": "Garo",
+      "name_hi": "गारो",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "garo_st__achik",
+          "name": "Achik",
+          "name_gu": "Achik",
+          "name_hi": "आचिक",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__awe",
+          "name": "Awe",
+          "name_gu": "Awe",
+          "name_hi": "आवे",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__abeng",
+          "name": "Abeng",
+          "name_gu": "Abeng",
+          "name_hi": "आबेंग",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__atong",
+          "name": "Atong",
+          "name_gu": "Atong",
+          "name_hi": "आतोंग",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__chibok",
+          "name": "Chibok",
+          "name_gu": "Chibok",
+          "name_hi": "चिबोक",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__chisak",
+          "name": "Chisak",
+          "name_gu": "Chisak",
+          "name_hi": "चिसक",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__matchi",
+          "name": "Matchi",
+          "name_gu": "Matchi",
+          "name_hi": "मात्छी",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__ruga",
+          "name": "Ruga",
+          "name_gu": "Ruga",
+          "name_hi": "रुगा",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__gara_ganching",
+          "name": "Gara-Ganching",
+          "name_gu": "Gara-Ganching",
+          "name_hi": "गारा-गांचिंग",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__dual",
+          "name": "Dual",
+          "name_gu": "Dual",
+          "name_hi": "दुआल",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__megam",
+          "name": "Megam",
+          "name_gu": "Megam",
+          "name_hi": "मेगाम",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__marak",
+          "name": "Marak",
+          "name_gu": "Marak",
+          "name_hi": "मारक",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__sangma",
+          "name": "Sangma",
+          "name_gu": "Sangma",
+          "name_hi": "संगमा",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__momin",
+          "name": "Momin",
+          "name_gu": "Momin",
+          "name_hi": "मोमिन",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__shira",
+          "name": "Shira",
+          "name_gu": "Shira",
+          "name_hi": "शिरा",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__arengh",
+          "name": "Arengh",
+          "name_gu": "Arengh",
+          "name_hi": "आरेंग",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "hajong_st",
+      "name": "Hajong",
+      "name_gu": "Hajong",
+      "name_hi": "हाजोंग",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "hmar_st",
+      "name": "Hmar",
+      "name_gu": "Hmar",
+      "name_hi": "ह्मार",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "khasi_and_jaintia_st",
+      "name": "Khasi and Jaintia",
+      "name_gu": "Khasi and Jaintia",
+      "name_hi": "खासी और जयंतिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "khasi_and_jaintia_st__khasi",
+          "name": "Khasi",
+          "name_gu": "Khasi",
+          "name_hi": "खासी",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (named in the entry)"
+        },
+        {
+          "id": "khasi_and_jaintia_st__synteng_or_pnar",
+          "name": "Synteng or Pnar",
+          "name_gu": "Synteng or Pnar",
+          "name_hi": "सिंटेंग या पनार",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (named in the entry)"
+        },
+        {
+          "id": "khasi_and_jaintia_st__war",
+          "name": "War",
+          "name_gu": "War",
+          "name_hi": "वार",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (named in the entry)"
+        },
+        {
+          "id": "khasi_and_jaintia_st__bhoi_or_lyngngam",
+          "name": "Bhoi or Lyngngam",
+          "name_gu": "Bhoi or Lyngngam",
+          "name_hi": "भोई या लिंगनगाम",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (named in the entry)"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khynriam",
+          "name": "Khynriam",
+          "name_gu": "Khynriam",
+          "name_hi": "खिनरियम",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "khasi_and_jaintia_st__maram",
+          "name": "Maram",
+          "name_gu": "Maram",
+          "name_hi": "मारम",
+          "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "khasi_and_jaintia_st__syiem",
+          "name": "Syiem",
+          "name_gu": "Syiem",
+          "name_hi": "स्यीम",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lyngdoh",
+          "name": "Lyngdoh",
+          "name_gu": "Lyngdoh",
+          "name_hi": "लिंगदोह",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongkynrih",
+          "name": "Nongkynrih",
+          "name_gu": "Nongkynrih",
+          "name_hi": "नोंगकिनरिह",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongwir",
+          "name": "Khongwir",
+          "name_gu": "Khongwir",
+          "name_hi": "खोंगवीर",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__marbaniang",
+          "name": "Marbaniang",
+          "name_gu": "Marbaniang",
+          "name_hi": "मारबनियांग",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lyngkhoi",
+          "name": "Lyngkhoi",
+          "name_gu": "Lyngkhoi",
+          "name_hi": "लिंगखोई",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawlong",
+          "name": "Mawlong",
+          "name_gu": "Mawlong",
+          "name_hi": "मावलोंग",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongbri",
+          "name": "Nongbri",
+          "name_gu": "Nongbri",
+          "name_hi": "नोंगब्री",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharkongor",
+          "name": "Kharkongor",
+          "name_gu": "Kharkongor",
+          "name_hi": "खारकोंगोर",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongsit",
+          "name": "Khongsit",
+          "name_gu": "Khongsit",
+          "name_hi": "खोंगसित",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__dkhar",
+          "name": "Dkhar",
+          "name_gu": "Dkhar",
+          "name_hi": "डखार",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__rynjah",
+          "name": "Rynjah",
+          "name_gu": "Rynjah",
+          "name_hi": "रिंजा",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__sohkhlet",
+          "name": "Sohkhlet",
+          "name_gu": "Sohkhlet",
+          "name_hi": "सोहखलेट",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pyrtuh",
+          "name": "Pyrtuh",
+          "name_gu": "Pyrtuh",
+          "name_hi": "पिरतुह",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__marngar",
+          "name": "Marngar",
+          "name_gu": "Marngar",
+          "name_hi": "मारंगार",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongrum",
+          "name": "Nongrum",
+          "name_gu": "Nongrum",
+          "name_hi": "नोंगरुम",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lyngwa",
+          "name": "Lyngwa",
+          "name_gu": "Lyngwa",
+          "name_hi": "लिंगवा",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawphlang",
+          "name": "Mawphlang",
+          "name_gu": "Mawphlang",
+          "name_hi": "मावफ्लांग",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongsiej",
+          "name": "Nongsiej",
+          "name_gu": "Nongsiej",
+          "name_hi": "नोंगसीज",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khyriem",
+          "name": "Khyriem",
+          "name_gu": "Khyriem",
+          "name_hi": "खिरीम",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__majaw",
+          "name": "Majaw",
+          "name_gu": "Majaw",
+          "name_hi": "माजॉ",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawrie",
+          "name": "Mawrie",
+          "name_gu": "Mawrie",
+          "name_hi": "मावरी",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharbuli",
+          "name": "Kharbuli",
+          "name_gu": "Kharbuli",
+          "name_hi": "खारबुली",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharshiing",
+          "name": "Kharshiing",
+          "name_gu": "Kharshiing",
+          "name_hi": "खारशिंग",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nonglait",
+          "name": "Nonglait",
+          "name_gu": "Nonglait",
+          "name_hi": "नोंगलाइट",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lyngskor",
+          "name": "Lyngskor",
+          "name_gu": "Lyngskor",
+          "name_hi": "लिंगस्कोर",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__rapthap",
+          "name": "Rapthap",
+          "name_gu": "Rapthap",
+          "name_hi": "रैपथैप",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lamare",
+          "name": "Lamare",
+          "name_gu": "Lamare",
+          "name_hi": "लामारे",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pde",
+          "name": "Pde",
+          "name_gu": "Pde",
+          "name_hi": "पडे",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__shabong",
+          "name": "Shabong",
+          "name_gu": "Shabong",
+          "name_hi": "शबोंग",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__sumer",
+          "name": "Sumer",
+          "name_gu": "Sumer",
+          "name_hi": "सुमेर",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__rymbai",
+          "name": "Rymbai",
+          "name_gu": "Rymbai",
+          "name_hi": "रिम्बाई",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__suchiang",
+          "name": "Suchiang",
+          "name_gu": "Suchiang",
+          "name_hi": "सुचियांग",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__passah",
+          "name": "Passah",
+          "name_gu": "Passah",
+          "name_hi": "पासाह",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__wahlang",
+          "name": "Wahlang",
+          "name_gu": "Wahlang",
+          "name_hi": "वाहलांग",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khymdeit",
+          "name": "Khymdeit",
+          "name_gu": "Khymdeit",
+          "name_hi": "खिमदीत",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongtdu",
+          "name": "Nongtdu",
+          "name_gu": "Nongtdu",
+          "name_hi": "नोंगत्दु",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__shullai",
+          "name": "Shullai",
+          "name_gu": "Shullai",
+          "name_hi": "शुल्लाई",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__sutnga",
+          "name": "Sutnga",
+          "name_gu": "Sutnga",
+          "name_hi": "सुतंगा",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mukhim",
+          "name": "Mukhim",
+          "name_gu": "Mukhim",
+          "name_hi": "मुखिम",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__warjri",
+          "name": "Warjri",
+          "name_gu": "Warjri",
+          "name_hi": "वारजरी",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongkhlaw",
+          "name": "Nongkhlaw",
+          "name_gu": "Nongkhlaw",
+          "name_hi": "नोंगखलाव",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kurbah",
+          "name": "Kurbah",
+          "name_gu": "Kurbah",
+          "name_hi": "कुरबाह",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__syngkon",
+          "name": "Syngkon",
+          "name_gu": "Syngkon",
+          "name_hi": "सिंगकोन",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lyngdoh_lyngkhoi",
+          "name": "Lyngdoh Lyngkhoi",
+          "name_gu": "Lyngdoh Lyngkhoi",
+          "name_hi": "लिंगदोह लिंगखोई",
+          "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "koch_st",
+      "name": "Koch",
+      "name_gu": "Koch",
+      "name_hi": "कोच",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "any_kuki_tribes_st",
+      "name": "Any Kuki Tribes",
+      "name_gu": "Any Kuki Tribes",
+      "name_hi": "कोई कुकी जनजातियाँ",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "any_kuki_tribes_st__biate_or_biete",
+          "name": "Biate or Biete",
+          "name_gu": "Biate or Biete",
+          "name_hi": "बियाते / बियेते",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__changsan",
+          "name": "Changsan",
+          "name_gu": "Changsan",
+          "name_hi": "चांगसन",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__chongloi",
+          "name": "Chongloi",
+          "name_gu": "Chongloi",
+          "name_hi": "चोंगलोई",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__doungel",
+          "name": "Doungel",
+          "name_gu": "Doungel",
+          "name_hi": "डोंगेल",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__gamalhou",
+          "name": "Gamalhou",
+          "name_gu": "Gamalhou",
+          "name_hi": "गामलहौ",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__gangte",
+          "name": "Gangte",
+          "name_gu": "Gangte",
+          "name_hi": "गंगते",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__guite",
+          "name": "Guite",
+          "name_gu": "Guite",
+          "name_hi": "गुइते",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__hanneng",
+          "name": "Hanneng",
+          "name_gu": "Hanneng",
+          "name_hi": "हन्नेंग",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__haokip_or_haupit",
+          "name": "Haokip or Haupit",
+          "name_gu": "Haokip or Haupit",
+          "name_hi": "हाओकिप / हौपित",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__haolai",
+          "name": "Haolai",
+          "name_gu": "Haolai",
+          "name_hi": "हाओलाई",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__hengna",
+          "name": "Hengna",
+          "name_gu": "Hengna",
+          "name_hi": "हेंगना",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__hongsungh",
+          "name": "Hongsungh",
+          "name_gu": "Hongsungh",
+          "name_hi": "होंगसुंग",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__hrangkhwal_or_rangkhol",
+          "name": "Hrangkhwal or Rangkhol",
+          "name_gu": "Hrangkhwal or Rangkhol",
+          "name_hi": "ह्रांगख्वल / रांगखोल",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__jongbe",
+          "name": "Jongbe",
+          "name_gu": "Jongbe",
+          "name_hi": "जोंगबे",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__khawchung",
+          "name": "Khawchung",
+          "name_gu": "Khawchung",
+          "name_hi": "खौचुंग",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__khawathlang_or_khothalong",
+          "name": "Khawathlang or Khothalong",
+          "name_gu": "Khawathlang or Khothalong",
+          "name_hi": "खावथलांग / खोथालोंग",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__khelma",
+          "name": "Khelma",
+          "name_gu": "Khelma",
+          "name_hi": "खेलमा",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__kholhou",
+          "name": "Kholhou",
+          "name_gu": "Kholhou",
+          "name_hi": "खोलहौ",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__kipgen",
+          "name": "Kipgen",
+          "name_gu": "Kipgen",
+          "name_hi": "किपगेन",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__kuki",
+          "name": "Kuki",
+          "name_gu": "Kuki",
+          "name_hi": "कुकी",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__lengthang",
+          "name": "Lengthang",
+          "name_gu": "Lengthang",
+          "name_hi": "लेंगथांग",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__lhangum",
+          "name": "Lhangum",
+          "name_gu": "Lhangum",
+          "name_hi": "ल्हांगुम",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__lhoujem",
+          "name": "Lhoujem",
+          "name_gu": "Lhoujem",
+          "name_hi": "ल्हौजेम",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__lhouvum",
+          "name": "Lhouvum",
+          "name_gu": "Lhouvum",
+          "name_hi": "ल्हौवुम",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__lupheng",
+          "name": "Lupheng",
+          "name_gu": "Lupheng",
+          "name_hi": "लुफेंग",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__mangjel",
+          "name": "Mangjel",
+          "name_gu": "Mangjel",
+          "name_hi": "मांगजेल",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__misao",
+          "name": "Misao",
+          "name_gu": "Misao",
+          "name_hi": "मिसाओ",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__riang",
+          "name": "Riang",
+          "name_gu": "Riang",
+          "name_hi": "रियांग",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__siarhem",
+          "name": "Siarhem",
+          "name_gu": "Siarhem",
+          "name_hi": "सियारहेम",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__selnam",
+          "name": "Selnam",
+          "name_gu": "Selnam",
+          "name_hi": "सेलनाम",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__singson",
+          "name": "Singson",
+          "name_gu": "Singson",
+          "name_hi": "सिंगसन",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__sitlhou",
+          "name": "Sitlhou",
+          "name_gu": "Sitlhou",
+          "name_hi": "सित्ल्हौ",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__sukte",
+          "name": "Sukte",
+          "name_gu": "Sukte",
+          "name_hi": "सुक्ते",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__thado",
+          "name": "Thado",
+          "name_gu": "Thado",
+          "name_hi": "थाडो",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__thangngeu",
+          "name": "Thangngeu",
+          "name_gu": "Thangngeu",
+          "name_hi": "थांग्न्यू",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__uibuh",
+          "name": "Uibuh",
+          "name_gu": "Uibuh",
+          "name_hi": "उइबुह",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__vaiphei",
+          "name": "Vaiphei",
+          "name_gu": "Vaiphei",
+          "name_hi": "वैफेई",
+          "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "lakher_st",
+      "name": "Lakher",
+      "name_gu": "Lakher",
+      "name_hi": "लाखेर",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "man_tai_speaking_st",
+      "name": "Man (Tai-Speaking)",
+      "name_gu": "Man (Tai-Speaking)",
+      "name_hi": "मान (ताई-भाषी)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "any_mizo_lushai_tribes_st",
+      "name": "Any Mizo (Lushai) Tribes",
+      "name_gu": "Any Mizo (Lushai) Tribes",
+      "name_hi": "कोई मिज़ो (लुशाई) जनजातियाँ",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "mikir_karbi_st",
+      "name": "Mikir (Karbi)",
+      "name_gu": "Mikir (Karbi)",
+      "name_hi": "मिकिर (कार्बी)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "any_naga_tribes_st",
+      "name": "Any Naga Tribes",
+      "name_gu": "Any Naga Tribes",
+      "name_hi": "कोई नागा जनजातियाँ",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "pawi_st",
+      "name": "Pawi",
+      "name_gu": "Pawi",
+      "name_hi": "पावी",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "raba_rava_rabha_st",
+      "name": "Raba, Rava (Rabha)",
+      "name_gu": "Raba, Rava (Rabha)",
+      "name_hi": "राभा, रावा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "raba_rava_rabha_st__rongdani",
+          "name": "Rongdani",
+          "name_gu": "Rongdani",
+          "name_hi": "रोंगदानी",
+          "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+        },
+        {
+          "id": "raba_rava_rabha_st__pati",
+          "name": "Pati",
+          "name_gu": "Pati",
+          "name_hi": "पाटी",
+          "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+        },
+        {
+          "id": "raba_rava_rabha_st__maitoria",
+          "name": "Maitoria",
+          "name_gu": "Maitoria",
+          "name_hi": "मैतोरिया",
+          "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+        },
+        {
+          "id": "raba_rava_rabha_st__dahori",
+          "name": "Dahori",
+          "name_gu": "Dahori",
+          "name_hi": "दहोरी",
+          "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+        },
+        {
+          "id": "raba_rava_rabha_st__bitolia",
+          "name": "Bitolia",
+          "name_gu": "Bitolia",
+          "name_hi": "बिटोलिया",
+          "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+        },
+        {
+          "id": "raba_rava_rabha_st__kocha",
+          "name": "Kocha",
+          "name_gu": "Kocha",
+          "name_hi": "कोचा",
+          "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+        },
+        {
+          "id": "raba_rava_rabha_st__totla",
+          "name": "Totla",
+          "name_gu": "Totla",
+          "name_hi": "तोतला",
+          "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+        },
+        {
+          "id": "raba_rava_rabha_st__hana",
+          "name": "Hana",
+          "name_gu": "Hana",
+          "name_hi": "हाना",
+          "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "synteng_st",
+      "name": "Synteng",
+      "name_gu": "Synteng",
+      "name_hi": "सिंटेंग",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
+    },
+    {
+      "id": "bengali_hindu_gen",
+      "name": "Bengali (Hindu)",
+      "name_gu": "Bengali (Hindu)",
+      "name_hi": "बंगाली (हिंदू)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_hindu_gen__rarhi_brahmin",
+          "name": "Rarhi Brahmin",
+          "name_gu": "Rarhi Brahmin",
+          "name_hi": "राढ़ी ब्राह्मण"
+        },
+        {
+          "id": "bengali_hindu_gen__barendra_brahmin",
+          "name": "Barendra Brahmin",
+          "name_gu": "Barendra Brahmin",
+          "name_hi": "बारेंद्र ब्राह्मण"
+        },
+        {
+          "id": "bengali_hindu_gen__vaidik_brahmin",
+          "name": "Vaidik Brahmin",
+          "name_gu": "Vaidik Brahmin",
+          "name_hi": "वैदिक ब्राह्मण"
+        },
+        {
+          "id": "bengali_hindu_gen__bangaja_kayastha",
+          "name": "Bangaja Kayastha",
+          "name_gu": "Bangaja Kayastha",
+          "name_hi": "बंगज कायस्थ"
+        },
+        {
+          "id": "bengali_hindu_gen__dakshin_rarhi_kayastha",
+          "name": "Dakshin Rarhi Kayastha",
+          "name_gu": "Dakshin Rarhi Kayastha",
+          "name_hi": "दक्षिण राढ़ी कायस्थ"
+        },
+        {
+          "id": "bengali_hindu_gen__uttar_rarhi_kayastha",
+          "name": "Uttar Rarhi Kayastha",
+          "name_gu": "Uttar Rarhi Kayastha",
+          "name_hi": "उत्तर राढ़ी कायस्थ"
+        },
+        {
+          "id": "bengali_hindu_gen__baidya",
+          "name": "Baidya",
+          "name_gu": "Baidya",
+          "name_hi": "बैद्य"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "assamese_hindu_gen",
+      "name": "Assamese (Hindu)",
+      "name_gu": "Assamese (Hindu)",
+      "name_hi": "असमिया (हिंदू)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "assamese_hindu_gen__assamese_brahmin",
+          "name": "Assamese Brahmin",
+          "name_gu": "Assamese Brahmin",
+          "name_hi": "असमिया ब्राह्मण"
+        },
+        {
+          "id": "assamese_hindu_gen__kalita",
+          "name": "Kalita",
+          "name_gu": "Kalita",
+          "name_hi": "कलिता"
+        },
+        {
+          "id": "assamese_hindu_gen__assamese_kayastha",
+          "name": "Assamese Kayastha",
+          "name_gu": "Assamese Kayastha",
+          "name_hi": "असमिया कायस्थ"
+        },
+        {
+          "id": "assamese_hindu_gen__ahom",
+          "name": "Ahom",
+          "name_gu": "Ahom",
+          "name_hi": "अहोम"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "marwari_baniya_gen",
+      "name": "Marwari (Baniya)",
+      "name_gu": "Marwari (Baniya)",
+      "name_hi": "मारवाड़ी (बनिया)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "marwari_baniya_gen__agarwal",
+          "name": "Agarwal",
+          "name_gu": "Agarwal",
+          "name_hi": "अग्रवाल"
+        },
+        {
+          "id": "marwari_baniya_gen__maheshwari",
+          "name": "Maheshwari",
+          "name_gu": "Maheshwari",
+          "name_hi": "माहेश्वरी"
+        },
+        {
+          "id": "marwari_baniya_gen__oswal_jain",
+          "name": "Oswal (Jain)",
+          "name_gu": "Oswal (Jain)",
+          "name_hi": "ओसवाल (जैन)"
+        },
+        {
+          "id": "marwari_baniya_gen__khandelwal",
+          "name": "Khandelwal",
+          "name_gu": "Khandelwal",
+          "name_hi": "खंडेलवाल"
+        },
+        {
+          "id": "marwari_baniya_gen__porwal",
+          "name": "Porwal",
+          "name_gu": "Porwal",
+          "name_hi": "पोरवाल"
+        },
+        {
+          "id": "marwari_baniya_gen__shrimali",
+          "name": "Shrimali",
+          "name_gu": "Shrimali",
+          "name_hi": "श्रीमाली"
+        },
+        {
+          "id": "marwari_baniya_gen__rajasthani_rajput",
+          "name": "Rajasthani Rajput",
+          "name_gu": "Rajasthani Rajput",
+          "name_hi": "राजस्थानी राजपूत"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "nepali_gorkha_gen",
+      "name": "Nepali (Gorkha)",
+      "name_gu": "Nepali (Gorkha)",
+      "name_hi": "नेपाली (गोरखा)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "nepali_gorkha_gen__bahun_brahmin",
+          "name": "Bahun (Brahmin)",
+          "name_gu": "Bahun (Brahmin)",
+          "name_hi": "बाहुन (ब्राह्मण)"
+        },
+        {
+          "id": "nepali_gorkha_gen__chhetri",
+          "name": "Chhetri",
+          "name_gu": "Chhetri",
+          "name_hi": "क्षेत्री"
+        },
+        {
+          "id": "nepali_gorkha_gen__thakuri",
+          "name": "Thakuri",
+          "name_gu": "Thakuri",
+          "name_hi": "ठकुरी"
+        },
+        {
+          "id": "nepali_gorkha_gen__newar",
+          "name": "Newar",
+          "name_gu": "Newar",
+          "name_hi": "नेवार"
+        },
+        {
+          "id": "nepali_gorkha_gen__gurung",
+          "name": "Gurung",
+          "name_gu": "Gurung",
+          "name_hi": "गुरुंग"
+        },
+        {
+          "id": "nepali_gorkha_gen__magar",
+          "name": "Magar",
+          "name_gu": "Magar",
+          "name_hi": "मगर"
+        },
+        {
+          "id": "nepali_gorkha_gen__rai",
+          "name": "Rai",
+          "name_gu": "Rai",
+          "name_hi": "राई"
+        },
+        {
+          "id": "nepali_gorkha_gen__limbu",
+          "name": "Limbu",
+          "name_gu": "Limbu",
+          "name_hi": "लिम्बू"
+        },
+        {
+          "id": "nepali_gorkha_gen__tamang",
+          "name": "Tamang",
+          "name_gu": "Tamang",
+          "name_hi": "तमांग"
+        },
+        {
+          "id": "nepali_gorkha_gen__sherpa",
+          "name": "Sherpa",
+          "name_gu": "Sherpa",
+          "name_hi": "शेरपा"
+        },
+        {
+          "id": "nepali_gorkha_gen__kami",
+          "name": "Kami",
+          "name_gu": "Kami",
+          "name_hi": "कामी"
+        },
+        {
+          "id": "nepali_gorkha_gen__damai",
+          "name": "Damai",
+          "name_gu": "Damai",
+          "name_hi": "दमाई"
+        },
+        {
+          "id": "nepali_gorkha_gen__sarki",
+          "name": "Sarki",
+          "name_gu": "Sarki",
+          "name_hi": "सार्की"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "punjabi_sikh_gen",
+      "name": "Punjabi / Sikh",
+      "name_gu": "Punjabi / Sikh",
+      "name_hi": "पंजाबी / सिख",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "punjabi_sikh_gen__khatri",
+          "name": "Khatri",
+          "name_gu": "Khatri",
+          "name_hi": "खत्री"
+        },
+        {
+          "id": "punjabi_sikh_gen__arora",
+          "name": "Arora",
+          "name_gu": "Arora",
+          "name_hi": "अरोड़ा"
+        },
+        {
+          "id": "punjabi_sikh_gen__jat_sikh",
+          "name": "Jat Sikh",
+          "name_gu": "Jat Sikh",
+          "name_hi": "जाट सिख"
+        },
+        {
+          "id": "punjabi_sikh_gen__ramgarhia",
+          "name": "Ramgarhia",
+          "name_gu": "Ramgarhia",
+          "name_hi": "रामगढ़िया"
+        },
+        {
+          "id": "punjabi_sikh_gen__saini",
+          "name": "Saini",
+          "name_gu": "Saini",
+          "name_hi": "सैनी"
+        },
+        {
+          "id": "punjabi_sikh_gen__punjabi_brahmin",
+          "name": "Punjabi Brahmin",
+          "name_gu": "Punjabi Brahmin",
+          "name_hi": "पंजाबी ब्राह्मण"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "bihari_hindi_belt_hindu_gen",
+      "name": "Bihari / Hindi-belt Hindu",
+      "name_gu": "Bihari / Hindi-belt Hindu",
+      "name_hi": "बिहारी / हिंदी-भाषी हिंदू",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "bihari_hindi_belt_hindu_gen__brahmin",
+          "name": "Brahmin",
+          "name_gu": "Brahmin",
+          "name_hi": "ब्राह्मण"
+        },
+        {
+          "id": "bihari_hindi_belt_hindu_gen__rajput",
+          "name": "Rajput",
+          "name_gu": "Rajput",
+          "name_hi": "राजपूत"
+        },
+        {
+          "id": "bihari_hindi_belt_hindu_gen__bhumihar",
+          "name": "Bhumihar",
+          "name_gu": "Bhumihar",
+          "name_hi": "भूमिहार"
+        },
+        {
+          "id": "bihari_hindi_belt_hindu_gen__kayastha",
+          "name": "Kayastha",
+          "name_gu": "Kayastha",
+          "name_hi": "कायस्थ"
+        },
+        {
+          "id": "bihari_hindi_belt_hindu_gen__baniya",
+          "name": "Baniya",
+          "name_gu": "Baniya",
+          "name_hi": "बनिया"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "muslim_bengali_deshi_other_gen",
+      "name": "Muslim (Bengali / Deshi / Other)",
+      "name_gu": "Muslim (Bengali / Deshi / Other)",
+      "name_hi": "मुस्लिम (बंगाली / देशी / अन्य)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_bengali_deshi_other_gen__sheikh",
+          "name": "Sheikh",
+          "name_gu": "Sheikh",
+          "name_hi": "शेख"
+        },
+        {
+          "id": "muslim_bengali_deshi_other_gen__syed",
+          "name": "Syed",
+          "name_gu": "Syed",
+          "name_hi": "सैयद"
+        },
+        {
+          "id": "muslim_bengali_deshi_other_gen__pathan",
+          "name": "Pathan",
+          "name_gu": "Pathan",
+          "name_hi": "पठान"
+        },
+        {
+          "id": "muslim_bengali_deshi_other_gen__mughal",
+          "name": "Mughal",
+          "name_gu": "Mughal",
+          "name_hi": "मुग़ल"
+        },
+        {
+          "id": "muslim_bengali_deshi_other_gen__mondal",
+          "name": "Mondal",
+          "name_gu": "Mondal",
+          "name_hi": "मंडल"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "christian_non_tribal_gen",
+      "name": "Christian (non-tribal)",
+      "name_gu": "Christian (non-tribal)",
+      "name_hi": "ईसाई (गैर-जनजातीय)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "christian_non_tribal_gen__catholic",
+          "name": "Catholic",
+          "name_gu": "Catholic",
+          "name_hi": "कैथोलिक"
+        },
+        {
+          "id": "christian_non_tribal_gen__presbyterian",
+          "name": "Presbyterian",
+          "name_gu": "Presbyterian",
+          "name_hi": "प्रेस्बिटेरियन"
+        },
+        {
+          "id": "christian_non_tribal_gen__baptist",
+          "name": "Baptist",
+          "name_gu": "Baptist",
+          "name_hi": "बैपटिस्ट"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "tamil_gen",
+      "name": "Tamil",
+      "name_gu": "Tamil",
+      "name_hi": "तमिल",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "tamil_gen__iyer",
+          "name": "Iyer",
+          "name_gu": "Iyer",
+          "name_hi": "अय्यर"
+        },
+        {
+          "id": "tamil_gen__iyengar",
+          "name": "Iyengar",
+          "name_gu": "Iyengar",
+          "name_hi": "अय्यंगार"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "gujarati_gen",
+      "name": "Gujarati",
+      "name_gu": "Gujarati",
+      "name_hi": "गुजराती",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "gujarati_gen__gujarati_brahmin",
+          "name": "Gujarati Brahmin",
+          "name_gu": "Gujarati Brahmin",
+          "name_hi": "गुजराती ब्राह्मण"
+        },
+        {
+          "id": "gujarati_gen__gujarati_baniya",
+          "name": "Gujarati Baniya",
+          "name_gu": "Gujarati Baniya",
+          "name_hi": "गुजराती बनिया"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "malayali_gen",
+      "name": "Malayali",
+      "name_gu": "Malayali",
+      "name_hi": "मलयाली",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "malayali_gen__nair",
+          "name": "Nair",
+          "name_gu": "Nair",
+          "name_hi": "नायर"
+        },
+        {
+          "id": "malayali_gen__namboodiri",
+          "name": "Namboodiri",
+          "name_gu": "Namboodiri",
+          "name_hi": "नम्बूदिरी"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "telugu_gen",
+      "name": "Telugu",
+      "name_gu": "Telugu",
+      "name_hi": "तेलुगु",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "jain_gen",
+      "name": "Jain",
+      "name_gu": "Jain",
+      "name_hi": "जैन",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "jain_gen__digambar",
+          "name": "Digambar",
+          "name_gu": "Digambar",
+          "name_hi": "दिगंबर"
+        },
+        {
+          "id": "jain_gen__shwetambar",
+          "name": "Shwetambar",
+          "name_gu": "Shwetambar",
+          "name_hi": "श्वेतांबर"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "buddhist_non_tribal_gen",
+      "name": "Buddhist (non-tribal)",
+      "name_gu": "Buddhist (non-tribal)",
+      "name_hi": "बौद्ध (गैर-जनजातीय)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "brahmin_pan_indian_settled_gen",
+      "name": "Brahmin (pan-Indian, settled)",
+      "name_gu": "Brahmin (pan-Indian, settled)",
+      "name_hi": "ब्राह्मण (प्रवासी)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_pan_indian_settled_gen__kanyakubja",
+          "name": "Kanyakubja",
+          "name_gu": "Kanyakubja",
+          "name_hi": "कान्यकुब्ज"
+        },
+        {
+          "id": "brahmin_pan_indian_settled_gen__saryupareen",
+          "name": "Saryupareen",
+          "name_gu": "Saryupareen",
+          "name_hi": "सरयूपारीण"
+        },
+        {
+          "id": "brahmin_pan_indian_settled_gen__maithil",
+          "name": "Maithil",
+          "name_gu": "Maithil",
+          "name_hi": "मैथिल"
+        },
+        {
+          "id": "brahmin_pan_indian_settled_gen__gaur",
+          "name": "Gaur",
+          "name_gu": "Gaur",
+          "name_hi": "गौड़"
+        },
+        {
+          "id": "brahmin_pan_indian_settled_gen__saraswat",
+          "name": "Saraswat",
+          "name_gu": "Saraswat",
+          "name_hi": "सारस्वत"
+        },
+        {
+          "id": "brahmin_pan_indian_settled_gen__kashmiri_pandit",
+          "name": "Kashmiri Pandit",
+          "name_gu": "Kashmiri Pandit",
+          "name_hi": "कश्मीरी पंडित"
+        },
+        {
+          "id": "brahmin_pan_indian_settled_gen__utkal_brahmin",
+          "name": "Utkal Brahmin",
+          "name_gu": "Utkal Brahmin",
+          "name_hi": "उत्कल ब्राह्मण"
+        },
+        {
+          "id": "brahmin_pan_indian_settled_gen__deshastha",
+          "name": "Deshastha",
+          "name_gu": "Deshastha",
+          "name_hi": "देशस्थ"
+        },
+        {
+          "id": "brahmin_pan_indian_settled_gen__chitpavan",
+          "name": "Chitpavan",
+          "name_gu": "Chitpavan",
+          "name_hi": "चितपावन"
+        },
+        {
+          "id": "brahmin_pan_indian_settled_gen__namboodiri",
+          "name": "Namboodiri",
+          "name_gu": "Namboodiri",
+          "name_hi": "नम्बूदिरी"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "rajput_settled_gen",
+      "name": "Rajput (settled)",
+      "name_gu": "Rajput (settled)",
+      "name_hi": "राजपूत (प्रवासी)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "rajput_settled_gen__chauhan",
+          "name": "Chauhan",
+          "name_gu": "Chauhan",
+          "name_hi": "चौहान"
+        },
+        {
+          "id": "rajput_settled_gen__rathore",
+          "name": "Rathore",
+          "name_gu": "Rathore",
+          "name_hi": "राठौड़"
+        },
+        {
+          "id": "rajput_settled_gen__sisodia",
+          "name": "Sisodia",
+          "name_gu": "Sisodia",
+          "name_hi": "सिसोदिया"
+        },
+        {
+          "id": "rajput_settled_gen__parmar",
+          "name": "Parmar",
+          "name_gu": "Parmar",
+          "name_hi": "परमार"
+        },
+        {
+          "id": "rajput_settled_gen__kachhwaha",
+          "name": "Kachhwaha",
+          "name_gu": "Kachhwaha",
+          "name_hi": "कछवाहा"
+        },
+        {
+          "id": "rajput_settled_gen__tomar",
+          "name": "Tomar",
+          "name_gu": "Tomar",
+          "name_hi": "तोमर"
+        },
+        {
+          "id": "rajput_settled_gen__bais",
+          "name": "Bais",
+          "name_gu": "Bais",
+          "name_hi": "बैस"
+        },
+        {
+          "id": "rajput_settled_gen__solanki",
+          "name": "Solanki",
+          "name_gu": "Solanki",
+          "name_hi": "सोलंकी"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "kayastha_pan_indian_gen",
+      "name": "Kayastha (pan-Indian)",
+      "name_gu": "Kayastha (pan-Indian)",
+      "name_hi": "कायस्थ (प्रवासी)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "kayastha_pan_indian_gen__srivastava",
+          "name": "Srivastava",
+          "name_gu": "Srivastava",
+          "name_hi": "श्रीवास्तव"
+        },
+        {
+          "id": "kayastha_pan_indian_gen__mathur",
+          "name": "Mathur",
+          "name_gu": "Mathur",
+          "name_hi": "माथुर"
+        },
+        {
+          "id": "kayastha_pan_indian_gen__saxena",
+          "name": "Saxena",
+          "name_gu": "Saxena",
+          "name_hi": "सक्सेना"
+        },
+        {
+          "id": "kayastha_pan_indian_gen__gaur_kayastha",
+          "name": "Gaur Kayastha",
+          "name_gu": "Gaur Kayastha",
+          "name_hi": "गौड़ कायस्थ"
+        },
+        {
+          "id": "kayastha_pan_indian_gen__nigam",
+          "name": "Nigam",
+          "name_gu": "Nigam",
+          "name_hi": "निगम"
+        },
+        {
+          "id": "kayastha_pan_indian_gen__ambastha",
+          "name": "Ambastha",
+          "name_gu": "Ambastha",
+          "name_hi": "अम्बष्ठ"
+        },
+        {
+          "id": "kayastha_pan_indian_gen__suryadhwaj",
+          "name": "Suryadhwaj",
+          "name_gu": "Suryadhwaj",
+          "name_hi": "सूर्यध्वज"
+        },
+        {
+          "id": "kayastha_pan_indian_gen__bhatnagar",
+          "name": "Bhatnagar",
+          "name_gu": "Bhatnagar",
+          "name_hi": "भटनागर"
+        },
+        {
+          "id": "kayastha_pan_indian_gen__karan",
+          "name": "Karan",
+          "name_gu": "Karan",
+          "name_hi": "करण"
+        },
+        {
+          "id": "kayastha_pan_indian_gen__kulshreshtha",
+          "name": "Kulshreshtha",
+          "name_gu": "Kulshreshtha",
+          "name_hi": "कुलश्रेष्ठ"
+        },
+        {
+          "id": "kayastha_pan_indian_gen__asthana",
+          "name": "Asthana",
+          "name_gu": "Asthana",
+          "name_hi": "अस्थाना"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "baniya_vaishya_pan_indian_gen",
+      "name": "Baniya / Vaishya (pan-Indian)",
+      "name_gu": "Baniya / Vaishya (pan-Indian)",
+      "name_hi": "बनिया / वैश्य",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "baniya_vaishya_pan_indian_gen__gupta",
+          "name": "Gupta",
+          "name_gu": "Gupta",
+          "name_hi": "गुप्ता"
+        },
+        {
+          "id": "baniya_vaishya_pan_indian_gen__jaiswal",
+          "name": "Jaiswal",
+          "name_gu": "Jaiswal",
+          "name_hi": "जायसवाल"
+        },
+        {
+          "id": "baniya_vaishya_pan_indian_gen__rastogi",
+          "name": "Rastogi",
+          "name_gu": "Rastogi",
+          "name_hi": "रस्तोगी"
+        },
+        {
+          "id": "baniya_vaishya_pan_indian_gen__barnwal",
+          "name": "Barnwal",
+          "name_gu": "Barnwal",
+          "name_hi": "बर्नवाल"
+        },
+        {
+          "id": "baniya_vaishya_pan_indian_gen__kasarwani",
+          "name": "Kasarwani",
+          "name_gu": "Kasarwani",
+          "name_hi": "कसरवानी"
+        },
+        {
+          "id": "baniya_vaishya_pan_indian_gen__gahoi",
+          "name": "Gahoi",
+          "name_gu": "Gahoi",
+          "name_hi": "गहोई"
+        },
+        {
+          "id": "baniya_vaishya_pan_indian_gen__umre",
+          "name": "Umre",
+          "name_gu": "Umre",
+          "name_hi": "उमरे"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "maratha_gen",
+      "name": "Maratha",
+      "name_gu": "Maratha",
+      "name_hi": "मराठा",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "maratha_gen__jadhav",
+          "name": "Jadhav",
+          "name_gu": "Jadhav",
+          "name_hi": "जाधव"
+        },
+        {
+          "id": "maratha_gen__pawar",
+          "name": "Pawar",
+          "name_gu": "Pawar",
+          "name_hi": "पवार"
+        },
+        {
+          "id": "maratha_gen__bhosale",
+          "name": "Bhosale",
+          "name_gu": "Bhosale",
+          "name_hi": "भोसले"
+        },
+        {
+          "id": "maratha_gen__shinde",
+          "name": "Shinde",
+          "name_gu": "Shinde",
+          "name_hi": "शिंदे"
+        },
+        {
+          "id": "maratha_gen__chavan",
+          "name": "Chavan",
+          "name_gu": "Chavan",
+          "name_hi": "चव्हाण"
+        },
+        {
+          "id": "maratha_gen__more",
+          "name": "More",
+          "name_gu": "More",
+          "name_hi": "मोरे"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "sindhi_gen",
+      "name": "Sindhi",
+      "name_gu": "Sindhi",
+      "name_hi": "सिंधी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "sindhi_gen__lohana",
+          "name": "Lohana",
+          "name_gu": "Lohana",
+          "name_hi": "लोहाना"
+        },
+        {
+          "id": "sindhi_gen__bhatia",
+          "name": "Bhatia",
+          "name_gu": "Bhatia",
+          "name_hi": "भाटिया"
+        },
+        {
+          "id": "sindhi_gen__amil",
+          "name": "Amil",
+          "name_gu": "Amil",
+          "name_hi": "अमील"
+        },
+        {
+          "id": "sindhi_gen__sahiti",
+          "name": "Sahiti",
+          "name_gu": "Sahiti",
+          "name_hi": "साहिती"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "odia_non_tribal_gen",
+      "name": "Odia (non-tribal)",
+      "name_gu": "Odia (non-tribal)",
+      "name_hi": "ओड़िया (गैर-जनजातीय)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [
+        {
+          "id": "odia_non_tribal_gen__odia_brahmin",
+          "name": "Odia Brahmin",
+          "name_gu": "Odia Brahmin",
+          "name_hi": "ओड़िया ब्राह्मण"
+        },
+        {
+          "id": "odia_non_tribal_gen__karan",
+          "name": "Karan",
+          "name_gu": "Karan",
+          "name_hi": "करण"
+        },
+        {
+          "id": "odia_non_tribal_gen__khandayat",
+          "name": "Khandayat",
+          "name_gu": "Khandayat",
+          "name_hi": "खंडायत"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "parsi_gen",
+      "name": "Parsi",
+      "name_gu": "Parsi",
+      "name_hi": "पारसी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "anglo_indian_gen",
+      "name": "Anglo-Indian",
+      "name_gu": "Anglo-Indian",
+      "name_hi": "एंग्लो-इंडियन",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    },
+    {
+      "id": "tibetan_settled_gen",
+      "name": "Tibetan (settled)",
+      "name_gu": "Tibetan (settled)",
+      "name_hi": "तिब्बती (बसे हुए)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Meghalaya"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - General has no official list; community/sub-group names from community and academic sources, verify locally"
+    }
+  ],
+  "source_notes": {
+    "summary": "Gazetted (official) part: ST - Constitution (Scheduled Tribes) Order 1950 Part XV Meghalaya as set by the North-Eastern Areas (Reorganisation) Act 1971, plus the later additions shown in Census 2011 (Boro Kachari, Koch, Raba/Rava). Khasi-Jaintia group and the 37 Kuki tribes are as named in the Order. SC - Constitution (Scheduled Castes) Order 1950 Part XII Meghalaya, 16 entries. NOT gazetted: Garo sub-groups and clans (Achik, Awe, Abeng, Atong, Chibok, Chisak, Matchi, Ruga, Gara-Ganching, Dual, Megam; Marak, Sangma, Momin, Shira, Arengh), Khasi sub-groups Khynriam and Maram (academic); General (compiled from community sources; no official list exists, so completeness cannot be guaranteed). OBC: no notified OBC list for Meghalaya was found (state reservation policy is ST/SC based; a Deshi Muslim OBC demand is pending), so there are no OBC entries. No official DNT or Nomadic list. Khasi/Jaintia clans (kur) listed are only the commonly used set (no complete list found); a complete Garo machong list does not exist (the South Garo Hills district site itself says no one has listed all machongs), so only the chatchi/division names are given. Verify against the latest gazette before use."
   }
- ],
- "note": "Gazetted (official) part: ST - Constitution (Scheduled Tribes) Order 1950 Part XV Meghalaya as set by the North-Eastern Areas (Reorganisation) Act 1971, plus the later additions shown in Census 2011 (Boro Kachari, Koch, Raba/Rava). Khasi-Jaintia group and the 37 Kuki tribes are as named in the Order. SC - Constitution (Scheduled Castes) Order 1950 Part XII Meghalaya, 16 entries. NOT gazetted: Garo sub-groups and clans (Achik, Awe, Abeng, Atong, Chibok, Chisak, Matchi, Ruga, Gara-Ganching, Dual, Megam; Marak, Sangma, Momin, Shira, Arengh), Khasi sub-groups Khynriam and Maram (academic); General (compiled from community sources; no official list exists, so completeness cannot be guaranteed). OBC: no notified OBC list for Meghalaya was found (state reservation policy is ST/SC based; a Deshi Muslim OBC demand is pending), so there are no OBC entries. No official DNT or Nomadic list. Khasi/Jaintia clans (kur) listed are only the commonly used set (no complete list found); a complete Garo machong list does not exist (the South Garo Hills district site itself says no one has listed all machongs), so only the chatchi/division names are given. Verify against the latest gazette before use."
 }
