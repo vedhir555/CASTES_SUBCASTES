@@ -1,0 +1,70 @@
+{
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "field": "name"
+    },
+    {
+      "code": "hi",
+      "name": "Hindi",
+      "field": "name_hi"
+    },
+    {
+      "code": "gu",
+      "name": "Gujarati",
+      "field": "name_gu"
+    },
+    {
+      "code": "mr",
+      "name": "Marathi",
+      "field": "name_mr"
+    },
+    {
+      "code": "bn",
+      "name": "Bengali",
+      "field": "name_bn"
+    },
+    {
+      "code": "ta",
+      "name": "Tamil",
+      "field": "name_ta"
+    },
+    {
+      "code": "te",
+      "name": "Telugu",
+      "field": "name_te"
+    },
+    {
+      "code": "kn",
+      "name": "Kannada",
+      "field": "name_kn"
+    },
+    {
+      "code": "ml",
+      "name": "Malayalam",
+      "field": "name_ml"
+    },
+    {
+      "code": "ur",
+      "name": "Urdu",
+      "field": "name_ur"
+    },
+    {
+      "code": "pa",
+      "name": "Punjabi",
+      "field": "name_pa"
+    },
+    {
+      "code": "or",
+      "name": "Odia",
+      "field": "name_or"
+    },
+    {
+      "code": "as",
+      "name": "Assamese",
+      "field": "name_as"
+    }
+  ],
+  "rule": "'name' is always English. Each state file may add only the field(s) of its own state language, if that language is in this list; otherwise the state stays English-only."
+}
