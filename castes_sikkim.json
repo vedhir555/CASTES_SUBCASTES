@@ -3,15 +3,10 @@
   "state": "Sikkim",
   "state_hi": "सिक्किम",
   "languages": [
-    "en",
-    "ne"
+    "en"
   ],
-  "local_language": {
-    "code": "ne",
-    "name": "Nepali",
-    "field": "name_ne"
-  },
-  "local_name_coverage": "177/177",
+  "local_language": null,
+  "local_name_coverage": "0/177",
   "last_updated": "2026-12-20",
   "total_root_castes": 24,
   "total_entries": 177,
@@ -34,114 +29,96 @@
         {
           "id": "bhutia_st__chumbipa",
           "name": "Chumbipa",
-          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)",
-          "name_ne": "चुम्बिपा"
+          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)"
         },
         {
           "id": "bhutia_st__dopthapa",
           "name": "Dopthapa",
-          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)",
-          "name_ne": "डोपथापा"
+          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)"
         },
         {
           "id": "bhutia_st__dukpa",
           "name": "Dukpa",
-          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)",
-          "name_ne": "दुकपा"
+          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)"
         },
         {
           "id": "bhutia_st__kagatey",
           "name": "Kagatey",
-          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)",
-          "name_ne": "कागाते"
+          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)"
         },
         {
           "id": "bhutia_st__sherpa",
           "name": "Sherpa",
-          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)",
-          "name_ne": "शेरपा"
+          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)"
         },
         {
           "id": "bhutia_st__tibetan",
           "name": "Tibetan",
-          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)",
-          "name_ne": "तिब्बती"
+          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)"
         },
         {
           "id": "bhutia_st__tromopa",
           "name": "Tromopa",
-          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)",
-          "name_ne": "त्रोमोपा"
+          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)"
         },
         {
           "id": "bhutia_st__yolmo",
           "name": "Yolmo",
-          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)",
-          "name_ne": "योल्मो"
+          "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1 (included under Bhutia)"
         },
         {
           "id": "bhutia_st__denzongpa",
           "name": "Denzongpa",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "देनजोंगपा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "bhutia_st__lachenpa",
           "name": "Lachenpa",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "लाचेनपा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "bhutia_st__lachungpa",
           "name": "Lachungpa",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "लाचुंगपा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "bhutia_st__minyagpa",
           "name": "Minyagpa",
           "group": "Sherpa",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "मिन्यागपा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "bhutia_st__thimmi",
           "name": "Thimmi",
           "group": "Sherpa",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "थिम्मी"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "bhutia_st__serwa",
           "name": "Serwa",
           "group": "Sherpa",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "सेरवा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "bhutia_st__chagpa",
           "name": "Chagpa",
           "group": "Sherpa",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "छागपा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "bhutia_st__gole",
           "name": "Gole",
           "group": "Sherpa",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "गोले"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "bhutia_st__salaka",
           "name": "Salaka",
           "group": "Sherpa",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "सलाका"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         }
       ],
-      "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1",
-      "name_ne": "भूटिया"
+      "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1"
     },
     {
       "id": "lepcha_st",
@@ -155,96 +132,80 @@
         {
           "id": "lepcha_st__foning",
           "name": "Foning",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "फोनिंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__namchu",
           "name": "Namchu",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "नामचु"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__simik",
           "name": "Simik",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "सिमिक"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__sada",
           "name": "Sada",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "सादा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__barphungputso",
           "name": "Barphungputso",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "बारफुंगपुत्सो"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__rongong",
           "name": "Rongong",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "रोंगोंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__karthakmu",
           "name": "Karthakmu",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "कर्थकमु"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__zurabu",
           "name": "Zurabu",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "जुराबु"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__sungutmu",
           "name": "Sungutmu",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "सुंगुतमु"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__phipon",
           "name": "Phipon",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "फिपोन"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__brimu",
           "name": "Brimu",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "ब्रिमु"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__lickchingmu",
           "name": "Lickchingmu",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "लिकचिंगमु"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__kabomoo",
           "name": "Kabomoo",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "काबोमु"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__molomoo",
           "name": "Molomoo",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "मोलोमु"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "lepcha_st__lingdamoo",
           "name": "Lingdamoo",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "लिंगदामु"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         }
       ],
-      "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 2",
-      "name_ne": "लेप्चा"
+      "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 2"
     },
     {
       "id": "limboo_st",
@@ -258,156 +219,130 @@
         {
           "id": "limboo_st__tsong",
           "name": "Tsong",
-          "source": "Names from former Central OBC entry 3 'Limboo (including Tsong, Subba and Yakthungba)'; community now ST",
-          "name_ne": "सोंग"
+          "source": "Names from former Central OBC entry 3 'Limboo (including Tsong, Subba and Yakthungba)'; community now ST"
         },
         {
           "id": "limboo_st__subba",
           "name": "Subba",
-          "source": "Names from former Central OBC entry 3 'Limboo (including Tsong, Subba and Yakthungba)'; community now ST",
-          "name_ne": "सुब्बा"
+          "source": "Names from former Central OBC entry 3 'Limboo (including Tsong, Subba and Yakthungba)'; community now ST"
         },
         {
           "id": "limboo_st__yakthungba",
           "name": "Yakthungba",
-          "source": "Names from former Central OBC entry 3 'Limboo (including Tsong, Subba and Yakthungba)'; community now ST",
-          "name_ne": "याक्थुंगबा"
+          "source": "Names from former Central OBC entry 3 'Limboo (including Tsong, Subba and Yakthungba)'; community now ST"
         },
         {
           "id": "limboo_st__ajibungia",
           "name": "Ajibungia",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "अजिबुंगिया"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__ambung",
           "name": "Ambung",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "अम्बुंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__angbuhang",
           "name": "Angbuhang",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "अंगबुहांग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__angdembe",
           "name": "Angdembe",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "अंगदेम्बे"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__anglabang",
           "name": "Anglabang",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "अंगलाबांग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__chemjong",
           "name": "Chemjong",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "चेमजोंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__chintung",
           "name": "Chintung",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "चिन्तुंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__ingwaba",
           "name": "Ingwaba",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "इंगवा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__kambang",
           "name": "Kambang",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "कम्बांग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__kebok",
           "name": "Kebok",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "केबोक"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__keiba",
           "name": "Keiba",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "केइबा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__kerung",
           "name": "Kerung",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "केरुंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__khamdak",
           "name": "Khamdak",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "खमदक"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__lingden",
           "name": "Lingden",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "लिंगदेन"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__lingdom",
           "name": "Lingdom",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "लिंगदम"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__loktam",
           "name": "Loktam",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "लोकतम"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__naika",
           "name": "Naika",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "नाइका"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__nalbo",
           "name": "Nalbo",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "नलबो"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__namdehang",
           "name": "Namdehang",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "नामदेहांग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__nembang",
           "name": "Nembang",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "नेम्बांग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__phedap",
           "name": "Phedap",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "फेदाप"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "limboo_st__thebe",
           "name": "Thebe",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "थेबे"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         }
       ],
-      "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), as amended by SC/ST Orders (Amendment) Act 2002 (No. 10 of 2003)",
-      "name_ne": "लिम्बू"
+      "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), as amended by SC/ST Orders (Amendment) Act 2002 (No. 10 of 2003)"
     },
     {
       "id": "tamang_st",
@@ -421,132 +356,110 @@
         {
           "id": "tamang_st__baju",
           "name": "Baju",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "बाजु"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__bal",
           "name": "Bal",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "बल"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__dumjan",
           "name": "Dumjan",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "दुमजन"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__ghising",
           "name": "Ghising",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "घिसिंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__giaba",
           "name": "Giaba",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "ग्याबा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__goley",
           "name": "Goley",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "गोले (तमांग)"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__mikchan",
           "name": "Mikchan",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "मिकचन"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__moktan",
           "name": "Moktan",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "मोक्तान"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__pakhrin",
           "name": "Pakhrin",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "पाखरिन"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__syangden",
           "name": "Syangden",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "स्यांगदेन"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__theeng",
           "name": "Theeng",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "थिङ"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__yonjan",
           "name": "Yonjan",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "योंजन"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__bomjan",
           "name": "Bomjan",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "बोमजन"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__lopchan",
           "name": "Lopchan",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "लोपचन"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__titung",
           "name": "Titung",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "तितुंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__dong",
           "name": "Dong",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "डोंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__gangtang",
           "name": "Gangtang",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "गांगतांग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__bamten",
           "name": "Bamten",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "बामतेन"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__blone",
           "name": "Blone",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "ब्लोने"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__nyasur",
           "name": "Nyasur",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "न्यासुर"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "tamang_st__lama_tamang_title",
           "name": "Lama (Tamang title)",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "लामा (तमांग उपाधि)"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         }
       ],
-      "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), as amended by SC/ST Orders (Amendment) Act 2002 (No. 10 of 2003)",
-      "name_ne": "तमांग"
+      "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), as amended by SC/ST Orders (Amendment) Act 2002 (No. 10 of 2003)"
     },
     {
       "id": "damai_sc",
@@ -560,18 +473,15 @@
         {
           "id": "damai_sc__darji",
           "name": "Darji",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "दर्जी"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "damai_sc__pariyar",
           "name": "Pariyar",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "परियार"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         }
       ],
-      "source": "Constitution (Sikkim) Scheduled Castes Order 1978 (C.O. 110), Schedule entry 1 (Damai (Nepali))",
-      "name_ne": "दमाई"
+      "source": "Constitution (Sikkim) Scheduled Castes Order 1978 (C.O. 110), Schedule entry 1 (Damai (Nepali))"
     },
     {
       "id": "kami_sc",
@@ -585,24 +495,20 @@
         {
           "id": "kami_sc__bishwakarma",
           "name": "Bishwakarma",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "विश्वकर्मा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "kami_sc__sunar",
           "name": "Sunar",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "सुनार"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "kami_sc__chunara",
           "name": "Chunara",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "चुनारा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         }
       ],
-      "source": "Constitution (Sikkim) Scheduled Castes Order 1978 (C.O. 110), Schedule entry 2 (Kami (Nepali))",
-      "name_ne": "कामी"
+      "source": "Constitution (Sikkim) Scheduled Castes Order 1978 (C.O. 110), Schedule entry 2 (Kami (Nepali))"
     },
     {
       "id": "lohar_sc",
@@ -613,8 +519,7 @@
         "Sikkim"
       ],
       "subcastes": [],
-      "source": "Constitution (Sikkim) Scheduled Castes Order 1978 (C.O. 110), Schedule entry 2 (Lohar (Nepali))",
-      "name_ne": "लोहार"
+      "source": "Constitution (Sikkim) Scheduled Castes Order 1978 (C.O. 110), Schedule entry 2 (Lohar (Nepali))"
     },
     {
       "id": "sarki_sc",
@@ -628,12 +533,10 @@
         {
           "id": "sarki_sc__mijar",
           "name": "Mijar",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "मिजार"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         }
       ],
-      "source": "Constitution (Sikkim) Scheduled Castes Order 1978 (C.O. 110), Schedule entry 4 (Sarki (Nepali))",
-      "name_ne": "सार्की"
+      "source": "Constitution (Sikkim) Scheduled Castes Order 1978 (C.O. 110), Schedule entry 4 (Sarki (Nepali))"
     },
     {
       "id": "bhujel_obc",
@@ -647,12 +550,10 @@
         {
           "id": "bhujel_obc__gharti_bhujel",
           "name": "Gharti (Bhujel)",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "घर्ती (भुजेल)"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         }
       ],
-      "source": "Central List of OBCs for Sikkim (NCBC), entry 1",
-      "name_ne": "भुजेल"
+      "source": "Central List of OBCs for Sikkim (NCBC), entry 1"
     },
     {
       "id": "gurung_obc",
@@ -666,42 +567,35 @@
         {
           "id": "gurung_obc__ghale",
           "name": "Ghale",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "घले"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "gurung_obc__ghotane",
           "name": "Ghotane",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "घोटाने"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "gurung_obc__lamichhane",
           "name": "Lamichhane",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "लामिछाने"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "gurung_obc__lama_gurung",
           "name": "Lama (Gurung)",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "लामा (गुरुंग)"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "gurung_obc__kongi",
           "name": "Kongi",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "कोंगी"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "gurung_obc__paija",
           "name": "Paija",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "पैजा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         }
       ],
-      "source": "Central List of OBCs for Sikkim (NCBC), entry 2",
-      "name_ne": "गुरुंग"
+      "source": "Central List of OBCs for Sikkim (NCBC), entry 2"
     },
     {
       "id": "mangar_manger_obc",
@@ -715,48 +609,40 @@
         {
           "id": "mangar_manger_obc__thapa_mangar",
           "name": "Thapa (Mangar)",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "थापा (मंगर)"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "mangar_manger_obc__ale",
           "name": "Ale",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "आले"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "mangar_manger_obc__rana_mangar",
           "name": "Rana (Mangar)",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "राणा (मंगर)"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "mangar_manger_obc__pun",
           "name": "Pun",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "पुन"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "mangar_manger_obc__roka",
           "name": "Roka",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "रोका"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "mangar_manger_obc__gharti_mangar",
           "name": "Gharti (Mangar)",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "घर्ती (मंगर)"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "mangar_manger_obc__budha",
           "name": "Budha",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "बुढा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         }
       ],
-      "source": "Central List of OBCs for Sikkim (NCBC), entry 4 (listed as 'Manger')",
-      "name_ne": "मंगर"
+      "source": "Central List of OBCs for Sikkim (NCBC), entry 4 (listed as 'Manger')"
     },
     {
       "id": "rai_obc",
@@ -770,132 +656,110 @@
         {
           "id": "rai_obc__khambu",
           "name": "Khambu",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "खम्बू"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__jimdar",
           "name": "Jimdar",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "जिम्दार"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__bantawa",
           "name": "Bantawa",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "बान्तावा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__chamling",
           "name": "Chamling",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "चाम्लिंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__kulung",
           "name": "Kulung",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "कुलुंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__thulung",
           "name": "Thulung",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "थुलुंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__dumi",
           "name": "Dumi",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "दुमी"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__khaling",
           "name": "Khaling",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "खालिंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__yamphu",
           "name": "Yamphu",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "याम्फु"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__lohorung",
           "name": "Lohorung",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "लोहोरुंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__sampang",
           "name": "Sampang",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "सम्पांग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__puma",
           "name": "Puma",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "पुमा"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__nachhiring",
           "name": "Nachhiring",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "नाछिरिंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__jerung",
           "name": "Jerung",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "जेरुंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__mewahang",
           "name": "Mewahang",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "मेवाहांग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__bahing",
           "name": "Bahing",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "बाहिंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__wambule",
           "name": "Wambule",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "वाम्बुले"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__athpahariya",
           "name": "Athpahariya",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "आठपहरिया"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__dungmali",
           "name": "Dungmali",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "दुंगमाली"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__koyu",
           "name": "Koyu",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "कोयु"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "rai_obc__tilung",
           "name": "Tilung",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "तिलुंग"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         }
       ],
-      "source": "Central List of OBCs for Sikkim (NCBC), entry 5",
-      "name_ne": "राई"
+      "source": "Central List of OBCs for Sikkim (NCBC), entry 5"
     },
     {
       "id": "sunuwar_obc",
@@ -909,18 +773,15 @@
         {
           "id": "sunuwar_obc__koincha",
           "name": "Koincha",
-          "source": "Central List of OBCs for Sikkim (NCBC), entry 6 (included under Sunuwar)",
-          "name_ne": "कोइंचा"
+          "source": "Central List of OBCs for Sikkim (NCBC), entry 6 (included under Sunuwar)"
         },
         {
           "id": "sunuwar_obc__mukhia",
           "name": "Mukhia",
-          "source": "Central List of OBCs for Sikkim (NCBC), entry 6 (included under Sunuwar)",
-          "name_ne": "मुखिया"
+          "source": "Central List of OBCs for Sikkim (NCBC), entry 6 (included under Sunuwar)"
         }
       ],
-      "source": "Central List of OBCs for Sikkim (NCBC), entry 6 (Sunuwar including Koincha/Mukhia)",
-      "name_ne": "सुनुवार"
+      "source": "Central List of OBCs for Sikkim (NCBC), entry 6 (Sunuwar including Koincha/Mukhia)"
     },
     {
       "id": "sanyasi_obc",
@@ -934,24 +795,20 @@
         {
           "id": "sanyasi_obc__giri",
           "name": "Giri",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "गिरी"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "sanyasi_obc__puri",
           "name": "Puri",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "पुरी"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         },
         {
           "id": "sanyasi_obc__bharati",
           "name": "Bharati",
-          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally",
-          "name_ne": "भारती"
+          "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
         }
       ],
-      "source": "Central List of OBCs for Sikkim (NCBC), entry 8",
-      "name_ne": "संन्यासी"
+      "source": "Central List of OBCs for Sikkim (NCBC), entry 8"
     },
     {
       "id": "thami_obc",
@@ -962,8 +819,7 @@
         "Sikkim"
       ],
       "subcastes": [],
-      "source": "Central List of OBCs for Sikkim (NCBC), entry 9",
-      "name_ne": "थामी"
+      "source": "Central List of OBCs for Sikkim (NCBC), entry 9"
     },
     {
       "id": "jogi_obc",
@@ -974,8 +830,7 @@
         "Sikkim"
       ],
       "subcastes": [],
-      "source": "Central List of OBCs for Sikkim (NCBC), entry 10",
-      "name_ne": "जोगी"
+      "source": "Central List of OBCs for Sikkim (NCBC), entry 10"
     },
     {
       "id": "khas_gen",
@@ -988,137 +843,114 @@
       "subcastes": [
         {
           "id": "khas_gen__chhetri",
-          "name": "Chhetri",
-          "name_ne": "छेत्री"
+          "name": "Chhetri"
         },
         {
           "id": "khas_gen__basnet",
           "name": "Basnet",
-          "group": "Chhetri",
-          "name_ne": "बस्नेत"
+          "group": "Chhetri"
         },
         {
           "id": "khas_gen__bhandari",
           "name": "Bhandari",
-          "group": "Chhetri",
-          "name_ne": "भण्डारी"
+          "group": "Chhetri"
         },
         {
           "id": "khas_gen__karki",
           "name": "Karki",
-          "group": "Chhetri",
-          "name_ne": "कार्की"
+          "group": "Chhetri"
         },
         {
           "id": "khas_gen__khadka",
           "name": "Khadka",
-          "group": "Chhetri",
-          "name_ne": "खड्का"
+          "group": "Chhetri"
         },
         {
           "id": "khas_gen__bista",
           "name": "Bista",
-          "group": "Chhetri",
-          "name_ne": "बिष्ट"
+          "group": "Chhetri"
         },
         {
           "id": "khas_gen__katwal",
           "name": "Katwal",
-          "group": "Chhetri",
-          "name_ne": "कटवाल"
+          "group": "Chhetri"
         },
         {
           "id": "khas_gen__adhikari_chhetri",
           "name": "Adhikari (Chhetri)",
-          "group": "Chhetri",
-          "name_ne": "अधिकारी (छेत्री)"
+          "group": "Chhetri"
         },
         {
           "id": "khas_gen__thakuri",
-          "name": "Thakuri",
-          "name_ne": "ठकुरी"
+          "name": "Thakuri"
         },
         {
           "id": "khas_gen__bahun_brahmin",
-          "name": "Bahun (Brahmin)",
-          "name_ne": "बाहुन (ब्राह्मण)"
+          "name": "Bahun (Brahmin)"
         },
         {
           "id": "khas_gen__sharma",
           "name": "Sharma",
-          "group": "Bahun (Brahmin)",
-          "name_ne": "शर्मा"
+          "group": "Bahun (Brahmin)"
         },
         {
           "id": "khas_gen__subedi",
           "name": "Subedi",
-          "group": "Bahun (Brahmin)",
-          "name_ne": "सुवेदी"
+          "group": "Bahun (Brahmin)"
         },
         {
           "id": "khas_gen__dahal",
           "name": "Dahal",
-          "group": "Bahun (Brahmin)",
-          "name_ne": "दाहाल"
+          "group": "Bahun (Brahmin)"
         },
         {
           "id": "khas_gen__bhattarai",
           "name": "Bhattarai",
-          "group": "Bahun (Brahmin)",
-          "name_ne": "भट्टराई"
+          "group": "Bahun (Brahmin)"
         },
         {
           "id": "khas_gen__dhakal",
           "name": "Dhakal",
-          "group": "Bahun (Brahmin)",
-          "name_ne": "ढकाल"
+          "group": "Bahun (Brahmin)"
         },
         {
           "id": "khas_gen__pokhrel",
           "name": "Pokhrel",
-          "group": "Bahun (Brahmin)",
-          "name_ne": "पोखरेल"
+          "group": "Bahun (Brahmin)"
         },
         {
           "id": "khas_gen__gautam",
           "name": "Gautam",
-          "group": "Bahun (Brahmin)",
-          "name_ne": "गौतम"
+          "group": "Bahun (Brahmin)"
         },
         {
           "id": "khas_gen__khanal",
           "name": "Khanal",
-          "group": "Bahun (Brahmin)",
-          "name_ne": "खनाल"
+          "group": "Bahun (Brahmin)"
         },
         {
           "id": "khas_gen__upadhyay",
           "name": "Upadhyay",
-          "group": "Bahun (Brahmin)",
-          "name_ne": "उपाध्याय"
+          "group": "Bahun (Brahmin)"
         },
         {
           "id": "khas_gen__neupane",
           "name": "Neupane",
-          "group": "Bahun (Brahmin)",
-          "name_ne": "नेउपाने"
+          "group": "Bahun (Brahmin)"
         },
         {
           "id": "khas_gen__rizal",
           "name": "Rizal",
-          "group": "Bahun (Brahmin)",
-          "name_ne": "रिजाल"
+          "group": "Bahun (Brahmin)"
         },
         {
           "id": "khas_gen__adhikari_bahun",
           "name": "Adhikari (Bahun)",
-          "group": "Bahun (Brahmin)",
-          "name_ne": "अधिकारी (बाहुन)"
+          "group": "Bahun (Brahmin)"
         }
       ],
       "supplementary": true,
-      "source": "Compiled - General has no official list; community/surname groups, verify locally",
-      "name_ne": "खस"
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
     },
     {
       "id": "newar_gen",
@@ -1131,33 +963,27 @@
       "subcastes": [
         {
           "id": "newar_gen__pradhan",
-          "name": "Pradhan",
-          "name_ne": "प्रधान"
+          "name": "Pradhan"
         },
         {
           "id": "newar_gen__shrestha",
-          "name": "Shrestha",
-          "name_ne": "श्रेष्ठ"
+          "name": "Shrestha"
         },
         {
           "id": "newar_gen__maharjan",
-          "name": "Maharjan",
-          "name_ne": "महर्जन"
+          "name": "Maharjan"
         },
         {
           "id": "newar_gen__rajbhandari",
-          "name": "Rajbhandari",
-          "name_ne": "राजभण्डारी"
+          "name": "Rajbhandari"
         },
         {
           "id": "newar_gen__joshi_newar",
-          "name": "Joshi (Newar)",
-          "name_ne": "जोशी (नेवार)"
+          "name": "Joshi (Newar)"
         }
       ],
       "supplementary": true,
-      "source": "Compiled - General has no official list; community/surname groups, verify locally",
-      "name_ne": "नेवार"
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
     },
     {
       "id": "yakha_dewan_gen",
@@ -1170,18 +996,15 @@
       "subcastes": [
         {
           "id": "yakha_dewan_gen__dewan",
-          "name": "Dewan",
-          "name_ne": "दीवान"
+          "name": "Dewan"
         },
         {
           "id": "yakha_dewan_gen__yakha",
-          "name": "Yakha",
-          "name_ne": "याखा"
+          "name": "Yakha"
         }
       ],
       "supplementary": true,
-      "source": "Compiled - General has no official list; community/surname groups, verify locally",
-      "name_ne": "याखा (दीवान)"
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
     },
     {
       "id": "majhi_gen",
@@ -1193,8 +1016,7 @@
       ],
       "subcastes": [],
       "supplementary": true,
-      "source": "Removed from Sikkim SC list by Act 34 of 2014 (Schedule entry 3 omitted); not in OBC list; compiled here, verify locally",
-      "name_ne": "माझी"
+      "source": "Removed from Sikkim SC list by Act 34 of 2014 (Schedule entry 3 omitted); not in OBC list; compiled here, verify locally"
     },
     {
       "id": "marwari_gen",
@@ -1206,8 +1028,7 @@
       ],
       "subcastes": [],
       "supplementary": true,
-      "source": "Compiled - General has no official list; community/surname groups, verify locally",
-      "name_ne": "मारवाड़ी"
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
     },
     {
       "id": "bengali_gen",
@@ -1219,8 +1040,7 @@
       ],
       "subcastes": [],
       "supplementary": true,
-      "source": "Compiled - General has no official list; community/surname groups, verify locally",
-      "name_ne": "बंगाली"
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
     },
     {
       "id": "bihari_gen",
@@ -1232,8 +1052,7 @@
       ],
       "subcastes": [],
       "supplementary": true,
-      "source": "Compiled - General has no official list; community/surname groups, verify locally",
-      "name_ne": "बिहारी"
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
     },
     {
       "id": "punjabi_gen",
@@ -1245,8 +1064,7 @@
       ],
       "subcastes": [],
       "supplementary": true,
-      "source": "Compiled - General has no official list; community/surname groups, verify locally",
-      "name_ne": "पंजाबी"
+      "source": "Compiled - General has no official list; community/surname groups, verify locally"
     }
   ],
   "source_notes": {
@@ -1256,7 +1074,6 @@
       "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
       "OBC": "Other Backward Classes (central list plus state-list additions)",
       "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
-    },
-    "name_ne": "Devanagari spellings carried over from earlier Hindi-labelled names; needs native Nepali review"
+    }
   }
 }
