@@ -6,10 +6,10 @@
   "total_root_castes": 24,
   "total_entries": 177,
   "categories": {
-    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
     "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
-    "OBC": "Other Backward Classes (central list plus state-list additions)",
-    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
   },
   "castes": [
     {
@@ -1417,6 +1417,12 @@
     }
   ],
   "source_notes": {
-    "summary": "Rebuilt and extended. Gazetted (official) part: ST - Constitution (Sikkim) Scheduled Tribes Order 1978 (Bhutia with 8 included groups, Lepcha) plus Limboo and Tamang added by the SC/ST Orders (Amendment) Act 2002; SC - Constitution (Sikkim) Scheduled Castes Order 1978 (Damai, Kami, Lohar, Sarki; Majhi omitted by Act 34 of 2014); OBC - Central List of OBCs for Sikkim (8 active entries; entries 3 Limboo and 7 Tamang deleted after ST inclusion). Entries whose source says 'Clan/sub-group/surname' or 'Compiled' (Lepcha, Limboo, Tamang, Sherpa, Gurung, Mangar, Rai clans; Bhutia sub-groups; surname groups of Kami/Damai/Sarki, Chhetri, Bahun, Newar; General) are NOT gazetted - they come from academic and community sources and are less certain. The 12 left-out communities (Bhujel, Gurung, Jogi, Khas, Kirat Rai, Kirat Dewan/Yakha, Majhi, Mangar, Newar, Sanyasi, Sunuwar, Thami) are recommended for ST status but not yet notified. Sikkim's own state OBC list, if any, was not checked. No official DNT or Nomadic list. Verify against the latest gazette before use."
+    "summary": "Rebuilt and extended. Gazetted (official) part: ST - Constitution (Sikkim) Scheduled Tribes Order 1978 (Bhutia with 8 included groups, Lepcha) plus Limboo and Tamang added by the SC/ST Orders (Amendment) Act 2002; SC - Constitution (Sikkim) Scheduled Castes Order 1978 (Damai, Kami, Lohar, Sarki; Majhi omitted by Act 34 of 2014); OBC - Central List of OBCs for Sikkim (8 active entries; entries 3 Limboo and 7 Tamang deleted after ST inclusion). Entries whose source says 'Clan/sub-group/surname' or 'Compiled' (Lepcha, Limboo, Tamang, Sherpa, Gurung, Mangar, Rai clans; Bhutia sub-groups; surname groups of Kami/Damai/Sarki, Chhetri, Bahun, Newar; General) are NOT gazetted - they come from academic and community sources and are less certain. The 12 left-out communities (Bhujel, Gurung, Jogi, Khas, Kirat Rai, Kirat Dewan/Yakha, Majhi, Mangar, Newar, Sanyasi, Sunuwar, Thami) are recommended for ST status but not yet notified. Sikkim's own state OBC list, if any, was not checked. No official DNT or Nomadic list. Verify against the latest gazette before use.",
+    "original_category_descriptions": {
+      "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+      "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+      "OBC": "Other Backward Classes (central list plus state-list additions)",
+      "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    }
   }
 }

@@ -1,14 +1,14 @@
 {
   "version": "1.0",
   "state": "Chhattisgarh",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "total_root_castes": 210,
   "total_entries": 909,
   "categories": {
-    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true; names from CG caste certificate lists and Russell (1916)",
-    "OBC": "Other Backward Classes (central list for Chhattisgarh plus state-list additions)",
-    "SC": "Scheduled Castes (44 entries, Constitution (SC) Order, Part XXIII)",
-    "ST": "Scheduled Tribes (43 entries incl. Binjhia added 2023; Constitution (ST) Order, Part XX)"
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
   },
   "castes": [
     {
@@ -6236,5 +6236,13 @@
       "subcastes": [],
       "supplementary": true
     }
-  ]
+  ],
+  "source_notes": {
+    "original_category_descriptions": {
+      "General": "Unreserved communities; no official list exists. Roots marked supplementary:true; names from CG caste certificate lists and Russell (1916)",
+      "OBC": "Other Backward Classes (central list for Chhattisgarh plus state-list additions)",
+      "SC": "Scheduled Castes (44 entries, Constitution (SC) Order, Part XXIII)",
+      "ST": "Scheduled Tribes (43 entries incl. Binjhia added 2023; Constitution (ST) Order, Part XX)"
+    }
+  }
 }

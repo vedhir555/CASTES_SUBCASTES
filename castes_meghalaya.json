@@ -6,9 +6,9 @@
   "total_root_castes": 57,
   "total_entries": 285,
   "categories": {
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
     "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
-    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
-    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
   },
   "castes": [
     {
@@ -2289,6 +2289,11 @@
     }
   ],
   "source_notes": {
-    "summary": "Gazetted (official) part: ST - Constitution (Scheduled Tribes) Order 1950 Part XV Meghalaya as set by the North-Eastern Areas (Reorganisation) Act 1971, plus the later additions shown in Census 2011 (Boro Kachari, Koch, Raba/Rava). Khasi-Jaintia group and the 37 Kuki tribes are as named in the Order. SC - Constitution (Scheduled Castes) Order 1950 Part XII Meghalaya, 16 entries. NOT gazetted: Garo sub-groups and clans (Achik, Awe, Abeng, Atong, Chibok, Chisak, Matchi, Ruga, Gara-Ganching, Dual, Megam; Marak, Sangma, Momin, Shira, Arengh), Khasi sub-groups Khynriam and Maram (academic); General (compiled from community sources; no official list exists, so completeness cannot be guaranteed). OBC: no notified OBC list for Meghalaya was found (state reservation policy is ST/SC based; a Deshi Muslim OBC demand is pending), so there are no OBC entries. No official DNT or Nomadic list. Khasi/Jaintia clans (kur) listed are only the commonly used set (no complete list found); a complete Garo machong list does not exist (the South Garo Hills district site itself says no one has listed all machongs), so only the chatchi/division names are given. Verify against the latest gazette before use."
+    "summary": "Gazetted (official) part: ST - Constitution (Scheduled Tribes) Order 1950 Part XV Meghalaya as set by the North-Eastern Areas (Reorganisation) Act 1971, plus the later additions shown in Census 2011 (Boro Kachari, Koch, Raba/Rava). Khasi-Jaintia group and the 37 Kuki tribes are as named in the Order. SC - Constitution (Scheduled Castes) Order 1950 Part XII Meghalaya, 16 entries. NOT gazetted: Garo sub-groups and clans (Achik, Awe, Abeng, Atong, Chibok, Chisak, Matchi, Ruga, Gara-Ganching, Dual, Megam; Marak, Sangma, Momin, Shira, Arengh), Khasi sub-groups Khynriam and Maram (academic); General (compiled from community sources; no official list exists, so completeness cannot be guaranteed). OBC: no notified OBC list for Meghalaya was found (state reservation policy is ST/SC based; a Deshi Muslim OBC demand is pending), so there are no OBC entries. No official DNT or Nomadic list. Khasi/Jaintia clans (kur) listed are only the commonly used set (no complete list found); a complete Garo machong list does not exist (the South Garo Hills district site itself says no one has listed all machongs), so only the chatchi/division names are given. Verify against the latest gazette before use.",
+    "original_category_descriptions": {
+      "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+      "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+      "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    }
   }
 }

@@ -1,23 +1,14 @@
 {
   "version": "1.2",
   "state": "Jammu and Kashmir",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-20",
   "total_root_castes": 78,
   "total_entries": 483,
   "categories": {
-    "SC": "Scheduled Castes of J&K: 13 entries in the Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956, as amended in 2002 and 2024. Applies to J&K and Ladakh.",
-    "ST": "Scheduled Tribes of J&K: 16 after the 2024 Act (Gadda Brahmin, Koli, Paddari Tribe, Pahari Ethnic Group added to the older 12).",
-    "OBC": "J&K 'Other Backward Classes' (earlier 'weak and under-privileged classes / social castes'): 41 entries in Annexure-D to SO 176 of 2024.",
-    "General": "Unreserved / open category (no official list; supplementary:true)."
-  },
-  "source_notes": {
-    "sc": "From the order text on socialjustice.gov.in (checked). 1961 census book says SC are in 5 Jammu districts only. No public source gives subcastes, so none are listed.",
-    "st": "From the 2024 Gazette Act and news reports. Gujjar and Bakarwal clans come from Wikipedia and Daily Excelsior pages; Bakarwal gotras are described as the same as Gujjar. Many clans are shared with Punjab and HP Gujjars.",
-    "obc": "From the Kashmir Life article on SO 176 of 2024. Names are as notified; 'Markabans' appears twice in the notified list and is merged here, Yogi and Bouria are split.",
-    "general": "Not an official list. Dogra Rajput clans from Wikipedia (Dogra dynasty, Jamwal, Mankotia, Jasrotia, Lalotra, Rakwal). Kashmiri surnames (krams) from the Wikipedia list of Kashmiri tribes; many are used by both Pandits and Muslims, and some Muslim groups (Zargar, Hanji, Bhand, Chopan, Dar) also appear in OBC.",
-    "needs_native_check": "name_hi is empty everywhere; needs a native Hindi/Urdu check.",
-    "not_covered": "Searched again: no usable public source found for SC or OBC subcastes, Dogra Brahmin gotras (sub-castes now added from a blog list), Khatri or Mahajan clans, Sikh groups, Pahari Ethnic Group divisions or Ladakh groups. Use a free-text 'Other' field in the app. Rajput clans added from a social-media clan list (weak source) - verify. Mohyal Brahmin clans Datt and Chhibber from Wikipedia only.",
-    "dogra_brahmin": "From a blog post (Dogra Brahman Pratinidhi Sabha page) listing sub-castes, plus an old British-era list of Dogra Saraswat Brahmins posted in its comments. Weak source; spellings are old and vary. Near-duplicates merged (Badyal/Badiyal, Dubey/Dube, Chibber/Chibar, Raina/Raine, Khajuria/Khajure, Vaid/Vaidya, Jamwal/Jamval). The high/middle/lower class grouping in the source is not kept. Some entries are gotras, not sub-castes (e.g. Bhardwaj, Mishra, Parashara). Not included: 'aliye' (unreadable), Kashmiri Pandit (already its own entry)."
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
   },
   "castes": [
     {
@@ -3499,5 +3490,20 @@
         }
       ]
     }
-  ]
+  ],
+  "source_notes": {
+    "sc": "From the order text on socialjustice.gov.in (checked). 1961 census book says SC are in 5 Jammu districts only. No public source gives subcastes, so none are listed.",
+    "st": "From the 2024 Gazette Act and news reports. Gujjar and Bakarwal clans come from Wikipedia and Daily Excelsior pages; Bakarwal gotras are described as the same as Gujjar. Many clans are shared with Punjab and HP Gujjars.",
+    "obc": "From the Kashmir Life article on SO 176 of 2024. Names are as notified; 'Markabans' appears twice in the notified list and is merged here, Yogi and Bouria are split.",
+    "general": "Not an official list. Dogra Rajput clans from Wikipedia (Dogra dynasty, Jamwal, Mankotia, Jasrotia, Lalotra, Rakwal). Kashmiri surnames (krams) from the Wikipedia list of Kashmiri tribes; many are used by both Pandits and Muslims, and some Muslim groups (Zargar, Hanji, Bhand, Chopan, Dar) also appear in OBC.",
+    "needs_native_check": "name_hi is empty everywhere; needs a native Hindi/Urdu check.",
+    "not_covered": "Searched again: no usable public source found for SC or OBC subcastes, Dogra Brahmin gotras (sub-castes now added from a blog list), Khatri or Mahajan clans, Sikh groups, Pahari Ethnic Group divisions or Ladakh groups. Use a free-text 'Other' field in the app. Rajput clans added from a social-media clan list (weak source) - verify. Mohyal Brahmin clans Datt and Chhibber from Wikipedia only.",
+    "dogra_brahmin": "From a blog post (Dogra Brahman Pratinidhi Sabha page) listing sub-castes, plus an old British-era list of Dogra Saraswat Brahmins posted in its comments. Weak source; spellings are old and vary. Near-duplicates merged (Badyal/Badiyal, Dubey/Dube, Chibber/Chibar, Raina/Raine, Khajuria/Khajure, Vaid/Vaidya, Jamwal/Jamval). The high/middle/lower class grouping in the source is not kept. Some entries are gotras, not sub-castes (e.g. Bhardwaj, Mishra, Parashara). Not included: 'aliye' (unreadable), Kashmiri Pandit (already its own entry).",
+    "original_category_descriptions": {
+      "SC": "Scheduled Castes of J&K: 13 entries in the Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956, as amended in 2002 and 2024. Applies to J&K and Ladakh.",
+      "ST": "Scheduled Tribes of J&K: 16 after the 2024 Act (Gadda Brahmin, Koli, Paddari Tribe, Pahari Ethnic Group added to the older 12).",
+      "OBC": "J&K 'Other Backward Classes' (earlier 'weak and under-privileged classes / social castes'): 41 entries in Annexure-D to SO 176 of 2024.",
+      "General": "Unreserved / open category (no official list; supplementary:true)."
+    }
+  }
 }

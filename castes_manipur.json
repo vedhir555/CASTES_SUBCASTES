@@ -6,10 +6,10 @@
   "total_root_castes": 68,
   "total_entries": 389,
   "categories": {
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
     "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
-    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
-    "OBC": "Other Backward Classes (central list plus state-list additions)",
-    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
   },
   "castes": [
     {
@@ -3204,6 +3204,12 @@
     }
   ],
   "source_notes": {
-    "summary": "Gazetted (official) part: ST - Constitution (Scheduled Tribes) Order 1950 Part X Manipur, 34 entries (list as tabled in Lok Sabha, 3 Apr 2025), with the aliases the Order itself includes (Kabui = Inpui, Rongmei; Kacha Naga = Liangmai, Zeme; Koirao = Thangal). SC - Constitution (Scheduled Castes) Order 1950 Part XI Manipur, 7 entries. OBC - Meitei, Meitei Brahmin and Meitei Pangal are the recognised Manipuri OBC groups (Mandal Commission / Manipur state list); the NCBC central-list PDF for Manipur was not retrievable, so which of the three are in the central list is not confirmed. Meitei yumnak: the Luwang salai list is complete (~100 names); Mangang is partial; Angom, Khuman, Moirang, Kha Nganba and Sarang Leishangthem yumnak lists could not be retrieved (sources are blocked or have no list), so ~350+ Meitei surnames are still missing. NOT gazetted: the 15 Kuki sub-tribes under 'Any Kuki Tribes' (community/academic), the 7 Meitei salai clans, and General (compiled from community sources; no official list exists, so completeness cannot be guaranteed). Manipur has no official DNT or Nomadic list. Verify against the latest gazette before use."
+    "summary": "Gazetted (official) part: ST - Constitution (Scheduled Tribes) Order 1950 Part X Manipur, 34 entries (list as tabled in Lok Sabha, 3 Apr 2025), with the aliases the Order itself includes (Kabui = Inpui, Rongmei; Kacha Naga = Liangmai, Zeme; Koirao = Thangal). SC - Constitution (Scheduled Castes) Order 1950 Part XI Manipur, 7 entries. OBC - Meitei, Meitei Brahmin and Meitei Pangal are the recognised Manipuri OBC groups (Mandal Commission / Manipur state list); the NCBC central-list PDF for Manipur was not retrievable, so which of the three are in the central list is not confirmed. Meitei yumnak: the Luwang salai list is complete (~100 names); Mangang is partial; Angom, Khuman, Moirang, Kha Nganba and Sarang Leishangthem yumnak lists could not be retrieved (sources are blocked or have no list), so ~350+ Meitei surnames are still missing. NOT gazetted: the 15 Kuki sub-tribes under 'Any Kuki Tribes' (community/academic), the 7 Meitei salai clans, and General (compiled from community sources; no official list exists, so completeness cannot be guaranteed). Manipur has no official DNT or Nomadic list. Verify against the latest gazette before use.",
+    "original_category_descriptions": {
+      "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+      "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+      "OBC": "Other Backward Classes (central list plus state-list additions)",
+      "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    }
   }
 }

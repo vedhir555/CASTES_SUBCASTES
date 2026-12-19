@@ -6,11 +6,11 @@
   "total_root_castes": 252,
   "total_entries": 1281,
   "categories": {
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
     "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
     "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
-    "OBC": "Other Backward Classes (central list plus state-list additions)",
     "DNT": "De-notified / Vimukt Jati communities",
-    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
     "Nomadic": "Nomadic and semi-nomadic communities"
   },
   "castes": [
@@ -9544,5 +9544,15 @@
       "supplementary": true,
       "source": "Added: semi-nomadic communities — compiled, verify with MP Ghumantu list"
     }
-  ]
+  ],
+  "source_notes": {
+    "original_category_descriptions": {
+      "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+      "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+      "OBC": "Other Backward Classes (central list plus state-list additions)",
+      "DNT": "De-notified / Vimukt Jati communities",
+      "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+      "Nomadic": "Nomadic and semi-nomadic communities"
+    }
+  }
 }

@@ -6,9 +6,9 @@
   "total_root_castes": 62,
   "total_entries": 754,
   "categories": {
-    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
     "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
-    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
   },
   "castes": [
     {
@@ -5271,6 +5271,11 @@
     }
   ],
   "source_notes": {
-    "summary": "ST = official Part XVIII list (all tribes in the State, 15 entries after 2021 amendment) with census/compiled sub-tribes. SC = Assam list applies (16 castes, ~6,000 people). Arunachal has NO state/central OBC list, and no DNT/Nomadic list, so those categories are empty. 26 major tribes / 100+ sub-tribes exist; the ST list is open-ended."
+    "summary": "ST = official Part XVIII list (all tribes in the State, 15 entries after 2021 amendment) with census/compiled sub-tribes. SC = Assam list applies (16 castes, ~6,000 people). Arunachal has NO state/central OBC list, and no DNT/Nomadic list, so those categories are empty. 26 major tribes / 100+ sub-tribes exist; the ST list is open-ended.",
+    "original_category_descriptions": {
+      "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+      "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+      "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    }
   }
 }

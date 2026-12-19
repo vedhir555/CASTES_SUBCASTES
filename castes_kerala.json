@@ -1,24 +1,14 @@
 {
   "version": "1.0",
   "state": "Kerala",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "total_root_castes": 272,
   "total_entries": 717,
   "categories": {
-    "SC": "Scheduled Castes of Kerala (Constitution (Scheduled Castes) Order, Part VIII Kerala, as amended up to 2016). Entries that were deleted from the order are not included.",
-    "ST": "Scheduled Tribes of Kerala (Constitution (Scheduled Tribes) Order, Part VII Kerala, as amended up to 2014).",
-    "OBC": "Socially and Educationally Backward Classes (SEBC) of Kerala from the state list (G.O. up to 2021): groups I-VIII and 83 Other Backward Hindu entries. Entries marked oec:true are Other Eligible Communities (OEC).",
-    "General": "Unreserved / forward communities (no official list; supplementary:true)."
-  },
-  "source_notes": {
-    "official": "SC, ST, OEC and SEBC lists come from the Kerala community lists (Annexure VI a-e, Directorate of Technical Education, copied from the government orders: Scheduled Castes Order, Scheduled Tribes Order, G.O.(Ms) 14/2017/BCDD, 8/2021/BCDD and others). Deleted entries (marked xxx) were left out. Grouped entries use the first names as the caste name and list the other names as subcastes.",
-    "sourced_not_official": "Nair, Namboothiri, Ambalavasi, Tamil Brahmin, Konkani, Tulu Brahmin, Bunt, Syrian Christian and Jain entries are supplementary (no official list). Nair subgroups come from Wikipedia (Kiriyathil, Swaroopathil, Charna Nairs and titles) and a Kerala Nair community blog; Ambalavasi names from Wikipedia 'Malayali Brahmin'. Muslim sections (Mappila, Rowther, Labba, Marakkar, Thangal, Pathan, Ossan, Dakhni) are added from general knowledge and need a check.",
-    "needs_native_check": "All name_ml values are my own Malayalam transliterations and need a native Malayalam check. 7 entries still have no name_ml.",
-    "central_vs_state": "Kerala's state SEBC list and the central OBC list for Kerala differ in places. Check which one your users need.",
-    "no_source_found": "No public source divides Scheduled Castes or most OBC castes into subcastes beyond the synonym lists above. Use a free-text 'Other' field in the app and add frequent entries later.",
-    "known_gap": "Searched for SC and ST sub-groups, Latin Catholic divisions and Hindu OBC divisions: no public source lists them, so they are left as listed. The state lists treat Kerala castes by synonym groups, not by sub-castes. 'Other / not listed' free text is the way to fill these.",
-    "general_official": "General: the 164-community forward (EWS) list is Annexure V.B of the Kerala University B.Ed prospectus 2026, which copies the Kerala government list made by the Forward Communities Commission. The government treats sub-castes as castes there, so I grouped them under Nair, Ambalavasi, Kshatriya, Nedungadi, Samantha, Brahmin (Kerala), Vellala and Syrian Christian and kept the rest as separate castes. Extra OBC entries (Kongu Vellala Gounder, Naidu, Kodangi Naicken, Yogis/Kurukkal/Chettiar and others) come from the same prospectus's SEBC list (Annexure II).",
-    "muslim_sections": "Kerala Muslim sections (Sayyid/Thangal, Koya, Barami, Themim, Pusalar, Ossan, Sait, Pathan, Afghani, Rowther, Nawayat, Bahri, Beary, Marakkar, Labbay, Dakhni) come from Wikipedia (Malabar Muslims) and the Kerala Tourism history page. The state SEBC list treats all Muslims as one group, so there is no official division."
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
   },
   "castes": [
     {
@@ -6116,5 +6106,21 @@
         }
       ]
     }
-  ]
+  ],
+  "source_notes": {
+    "official": "SC, ST, OEC and SEBC lists come from the Kerala community lists (Annexure VI a-e, Directorate of Technical Education, copied from the government orders: Scheduled Castes Order, Scheduled Tribes Order, G.O.(Ms) 14/2017/BCDD, 8/2021/BCDD and others). Deleted entries (marked xxx) were left out. Grouped entries use the first names as the caste name and list the other names as subcastes.",
+    "sourced_not_official": "Nair, Namboothiri, Ambalavasi, Tamil Brahmin, Konkani, Tulu Brahmin, Bunt, Syrian Christian and Jain entries are supplementary (no official list). Nair subgroups come from Wikipedia (Kiriyathil, Swaroopathil, Charna Nairs and titles) and a Kerala Nair community blog; Ambalavasi names from Wikipedia 'Malayali Brahmin'. Muslim sections (Mappila, Rowther, Labba, Marakkar, Thangal, Pathan, Ossan, Dakhni) are added from general knowledge and need a check.",
+    "needs_native_check": "All name_ml values are my own Malayalam transliterations and need a native Malayalam check. 7 entries still have no name_ml.",
+    "central_vs_state": "Kerala's state SEBC list and the central OBC list for Kerala differ in places. Check which one your users need.",
+    "no_source_found": "No public source divides Scheduled Castes or most OBC castes into subcastes beyond the synonym lists above. Use a free-text 'Other' field in the app and add frequent entries later.",
+    "known_gap": "Searched for SC and ST sub-groups, Latin Catholic divisions and Hindu OBC divisions: no public source lists them, so they are left as listed. The state lists treat Kerala castes by synonym groups, not by sub-castes. 'Other / not listed' free text is the way to fill these.",
+    "general_official": "General: the 164-community forward (EWS) list is Annexure V.B of the Kerala University B.Ed prospectus 2026, which copies the Kerala government list made by the Forward Communities Commission. The government treats sub-castes as castes there, so I grouped them under Nair, Ambalavasi, Kshatriya, Nedungadi, Samantha, Brahmin (Kerala), Vellala and Syrian Christian and kept the rest as separate castes. Extra OBC entries (Kongu Vellala Gounder, Naidu, Kodangi Naicken, Yogis/Kurukkal/Chettiar and others) come from the same prospectus's SEBC list (Annexure II).",
+    "muslim_sections": "Kerala Muslim sections (Sayyid/Thangal, Koya, Barami, Themim, Pusalar, Ossan, Sait, Pathan, Afghani, Rowther, Nawayat, Bahri, Beary, Marakkar, Labbay, Dakhni) come from Wikipedia (Malabar Muslims) and the Kerala Tourism history page. The state SEBC list treats all Muslims as one group, so there is no official division.",
+    "original_category_descriptions": {
+      "SC": "Scheduled Castes of Kerala (Constitution (Scheduled Castes) Order, Part VIII Kerala, as amended up to 2016). Entries that were deleted from the order are not included.",
+      "ST": "Scheduled Tribes of Kerala (Constitution (Scheduled Tribes) Order, Part VII Kerala, as amended up to 2014).",
+      "OBC": "Socially and Educationally Backward Classes (SEBC) of Kerala from the state list (G.O. up to 2021): groups I-VIII and 83 Other Backward Hindu entries. Entries marked oec:true are Other Eligible Communities (OEC).",
+      "General": "Unreserved / forward communities (no official list; supplementary:true)."
+    }
+  }
 }

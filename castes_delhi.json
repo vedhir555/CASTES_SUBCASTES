@@ -1,24 +1,13 @@
 {
   "version": "1.0",
   "state": "Delhi",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-20",
   "total_root_castes": 121,
   "total_entries": 1411,
   "categories": {
-    "SC": "Scheduled Castes of Delhi (Constitution (Scheduled Castes) (Union Territories) Order, 1951, Part I - Delhi: 36 numbered entries).",
-    "OBC": "Other Backward Classes in the Delhi state list (64 numbered entries, Revenue Department, GNCT Delhi). Some entries carry 'excluding those in SCs'. Jat is in the Delhi state list only.",
-    "General": "Unreserved / open category (no official list; supplementary:true)."
-  },
-  "source_notes": {
-    "official": "SC: 36 entries from the Union Territories SC Order 1951, Part I Delhi (socialjustice.gov.in). OBC: 64 entries from the Delhi Revenue Department list 'List of Other Backward Classes notified for Delhi' (revenue.delhi.gov.in). Delhi has no Scheduled Tribes. Grouped OBC entries use the first names as the caste name and list the rest in also_known_as or as subcastes.",
-    "central_vs_state": "Delhi has a state OBC list and a separate central OBC list; they differ (for example Jat is in the state list only). Check which one your users need before using this for certificates.",
-    "sourced_not_official": "General castes and all subcastes beyond the official names are clans or gotras copied from castes_haryana.json (the same communities live in Delhi) plus Kayastha branches. They are not an official list.",
-    "needs_native_check": "All name_hi values are my own transliterations and need a native Hindi check.",
-    "no_source_found": "No public source lists divisions for most SC and OBC castes in Delhi. They have no subcastes rather than invented ones. Use a free-text 'Other' field in the app.",
-    "not_covered": "Migrant communities (Purvanchali from UP/Bihar/Jharkhand, Bengali, Uttarakhandi, South Indian, Rajasthani, Gujarati, North-East) are not listed here beyond Bhumihar, Maithil Brahmin and the SC/OBC entries. Use that state's own file for them. Sindhi, Punjabi Khatri, Arora, Jain, Kayastha and Brahmin clans are supplementary lists, not official.",
-    "delhi_population": "Delhi's own dominant communities (Jat, Gujjar, Ahir, Rajput, Tyagi/Taga, Brahmin, Baniya, Muslim groups such as Taga Musalman, Saiyid, Shaikh, Pathan, Baloch, Meo) come from the Gazetteer of Delhi District 1883-84 table and Wikipedia 'Ethnic groups in Delhi'. Jat villages are dominated by one gotra each (Tokas, Maan, Solanki, Dagar, Kharb, Shokeen, Sehrawat and others).",
-    "sindhi": "Sindhi groups and surnames (Amil, Bhaiband Lohana) come from the Wikipedia 'Lohana' and 'Sindhi Hindus' surname tables (U.T. Thakur, Sindhi Culture, 1959). They are surnames, not strict subcastes. name_hi for surnames is empty and needs filling.",
-    "tyagi": "Tyagi/Taga Dasa and Bisa divisions come from Joshua Project's Taga profile. No gotra list was found."
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)"
   },
   "castes": [
     {
@@ -9313,5 +9302,21 @@
       ],
       "supplementary": true
     }
-  ]
+  ],
+  "source_notes": {
+    "official": "SC: 36 entries from the Union Territories SC Order 1951, Part I Delhi (socialjustice.gov.in). OBC: 64 entries from the Delhi Revenue Department list 'List of Other Backward Classes notified for Delhi' (revenue.delhi.gov.in). Delhi has no Scheduled Tribes. Grouped OBC entries use the first names as the caste name and list the rest in also_known_as or as subcastes.",
+    "central_vs_state": "Delhi has a state OBC list and a separate central OBC list; they differ (for example Jat is in the state list only). Check which one your users need before using this for certificates.",
+    "sourced_not_official": "General castes and all subcastes beyond the official names are clans or gotras copied from castes_haryana.json (the same communities live in Delhi) plus Kayastha branches. They are not an official list.",
+    "needs_native_check": "All name_hi values are my own transliterations and need a native Hindi check.",
+    "no_source_found": "No public source lists divisions for most SC and OBC castes in Delhi. They have no subcastes rather than invented ones. Use a free-text 'Other' field in the app.",
+    "not_covered": "Migrant communities (Purvanchali from UP/Bihar/Jharkhand, Bengali, Uttarakhandi, South Indian, Rajasthani, Gujarati, North-East) are not listed here beyond Bhumihar, Maithil Brahmin and the SC/OBC entries. Use that state's own file for them. Sindhi, Punjabi Khatri, Arora, Jain, Kayastha and Brahmin clans are supplementary lists, not official.",
+    "delhi_population": "Delhi's own dominant communities (Jat, Gujjar, Ahir, Rajput, Tyagi/Taga, Brahmin, Baniya, Muslim groups such as Taga Musalman, Saiyid, Shaikh, Pathan, Baloch, Meo) come from the Gazetteer of Delhi District 1883-84 table and Wikipedia 'Ethnic groups in Delhi'. Jat villages are dominated by one gotra each (Tokas, Maan, Solanki, Dagar, Kharb, Shokeen, Sehrawat and others).",
+    "sindhi": "Sindhi groups and surnames (Amil, Bhaiband Lohana) come from the Wikipedia 'Lohana' and 'Sindhi Hindus' surname tables (U.T. Thakur, Sindhi Culture, 1959). They are surnames, not strict subcastes. name_hi for surnames is empty and needs filling.",
+    "tyagi": "Tyagi/Taga Dasa and Bisa divisions come from Joshua Project's Taga profile. No gotra list was found.",
+    "original_category_descriptions": {
+      "SC": "Scheduled Castes of Delhi (Constitution (Scheduled Castes) (Union Territories) Order, 1951, Part I - Delhi: 36 numbered entries).",
+      "OBC": "Other Backward Classes in the Delhi state list (64 numbered entries, Revenue Department, GNCT Delhi). Some entries carry 'excluding those in SCs'. Jat is in the Delhi state list only.",
+      "General": "Unreserved / open category (no official list; supplementary:true)."
+    }
+  }
 }

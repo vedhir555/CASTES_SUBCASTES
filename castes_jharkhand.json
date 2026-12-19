@@ -1,23 +1,14 @@
 {
   "version": "1.1",
   "state": "Jharkhand",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "total_root_castes": 216,
   "total_entries": 545,
   "categories": {
-    "SC": "22 Scheduled Castes in Part VIA (Jharkhand) of the Constitution (Scheduled Castes) Order 1950, with the synonyms notified in the 2002 amendment. Bhogta is still listed as SC; a 2022 bill proposed moving it to ST.",
-    "ST": "32 Scheduled Tribes (Part XXII, Jharkhand). Eight are PVTG: Asur, Birhor, Birjia, Korwa, Mal Paharia, Parhaiya, Sauria Paharia, Savar.",
-    "OBC": "Backward classes list used for Jharkhand caste certificates (134 numbered entries, split by the state into BC Annexure-I and Annexure-II) plus a few names that appear only in the state annexures.",
-    "General": "Open category; no official list (supplementary:true)."
-  },
-  "source_notes": {
-    "sc": "Wikipedia list of SC in Jharkhand (22) plus the synonyms from the Order text on legislative.gov.in. No public source lists SC subcastes, so none are added.",
-    "st": "NCST/Census list of 32 STs. Santal 12 clans, Oraon clans, Munda killis and Kharia clans are from published ethnographic and Wikipedia sources; clan lists differ by region and spelling. Ho, Bhumij, Gond, Chero, Kharwar and others have no sourced clan list here.",
-    "obc": "jharnet.com copy of the Jharkhand OBC / BC-I / BC-II lists and the central OBC list for Jharkhand (sanjaykumarnishad.wordpress.com). Composite entries (Bania/Vaishya group, Teli, Kurmi, Koiri) are split into subcastes. Kurmi subgroups are from Indpaedia and biodataji.",
-    "general": "Not official. Brahmin, Kayastha, Rajput, Marwari, Sikh, Jain and Muslim groups are standard regional groupings from general knowledge and were not checked against a Jharkhand list; treat as a starting point.",
-    "needs_native_check": "name_hi is empty everywhere and needs a native Hindi check.",
-    "not_covered": "No source found for subcastes of most SC castes, Ho/Bhumij/Gond/Chero/Kharwar clans, Rajput clans, Brahmin gotras, or the BC-I / BC-II split per entry. Keep a free-text 'Other' field.",
-    "v1_1": "Added: Chero, Mahli, Lohra, Korwa, Bhumij, Kharwar, Asur subgroups and clans (Wikipedia, JPSC tribe notes, 2016 ST bill); Musahar/Dusadh groups; Gour, Kamar/Lohar groups; Bhumihar sections (Crooke via Wikipedia); Bihar Rajput clans; Kanyakubja Brahmin branches. General additions are community groupings, not an official list."
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
   },
   "castes": [
     {
@@ -4898,5 +4889,20 @@
       ],
       "subcastes": []
     }
-  ]
+  ],
+  "source_notes": {
+    "sc": "Wikipedia list of SC in Jharkhand (22) plus the synonyms from the Order text on legislative.gov.in. No public source lists SC subcastes, so none are added.",
+    "st": "NCST/Census list of 32 STs. Santal 12 clans, Oraon clans, Munda killis and Kharia clans are from published ethnographic and Wikipedia sources; clan lists differ by region and spelling. Ho, Bhumij, Gond, Chero, Kharwar and others have no sourced clan list here.",
+    "obc": "jharnet.com copy of the Jharkhand OBC / BC-I / BC-II lists and the central OBC list for Jharkhand (sanjaykumarnishad.wordpress.com). Composite entries (Bania/Vaishya group, Teli, Kurmi, Koiri) are split into subcastes. Kurmi subgroups are from Indpaedia and biodataji.",
+    "general": "Not official. Brahmin, Kayastha, Rajput, Marwari, Sikh, Jain and Muslim groups are standard regional groupings from general knowledge and were not checked against a Jharkhand list; treat as a starting point.",
+    "needs_native_check": "name_hi is empty everywhere and needs a native Hindi check.",
+    "not_covered": "No source found for subcastes of most SC castes, Ho/Bhumij/Gond/Chero/Kharwar clans, Rajput clans, Brahmin gotras, or the BC-I / BC-II split per entry. Keep a free-text 'Other' field.",
+    "v1_1": "Added: Chero, Mahli, Lohra, Korwa, Bhumij, Kharwar, Asur subgroups and clans (Wikipedia, JPSC tribe notes, 2016 ST bill); Musahar/Dusadh groups; Gour, Kamar/Lohar groups; Bhumihar sections (Crooke via Wikipedia); Bihar Rajput clans; Kanyakubja Brahmin branches. General additions are community groupings, not an official list.",
+    "original_category_descriptions": {
+      "SC": "22 Scheduled Castes in Part VIA (Jharkhand) of the Constitution (Scheduled Castes) Order 1950, with the synonyms notified in the 2002 amendment. Bhogta is still listed as SC; a 2022 bill proposed moving it to ST.",
+      "ST": "32 Scheduled Tribes (Part XXII, Jharkhand). Eight are PVTG: Asur, Birhor, Birjia, Korwa, Mal Paharia, Parhaiya, Sauria Paharia, Savar.",
+      "OBC": "Backward classes list used for Jharkhand caste certificates (134 numbered entries, split by the state into BC Annexure-I and Annexure-II) plus a few names that appear only in the state annexures.",
+      "General": "Open category; no official list (supplementary:true)."
+    }
+  }
 }

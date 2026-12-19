@@ -1,25 +1,13 @@
 {
   "version": "1.0",
   "state": "Haryana",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-20",
   "total_root_castes": 135,
   "total_entries": 1449,
   "categories": {
-    "General": "Unreserved / open category (no official list; supplementary:true). Jat, Jat Sikh, Ror, Tyagi, Bishnoi and Rajput are listed here; Haryana has given some of them separate reservation schemes from time to time.",
-    "BC": "Backward Classes. bc_group is BC-A (72-entry Block A list) or BC-B (Ahir/Yadav, Gujjar, Lodh, Saini, Meo, Gosai).",
-    "SC": "Scheduled Castes of Haryana (Constitution (Scheduled Castes) Order, 1950, Part V)."
-  },
-  "source_notes": {
-    "official": "SC and BC lists follow the Haryana lists (advocatetanmoy.com copy of the state lists, updated Nov 2019) with the 2023-24 changes: Aheria/Aheri/Heri/Hari/Thori/Turi and Rai Sikh moved from BC-A to SC; the BC-A entry 'Naik' remains; Sain is now a separate BC-A entry. Haryana has no Scheduled Tribes.",
-    "sourced_not_official": "General castes and all subcastes beyond the official synonyms come from Wikipedia, SikhiWiki, Jatland and community sites. Jat, Rajput, Khatri, Arora, Agarwal, Kamboj, Saini, Gujjar, Ahir and Meo entries are clans or gotras, not strict subcastes. The Meo 13 pals are marked '(pal)'.",
-    "reused_from_punjab": "Kamboj, Saini, Labana, Ramgarhia, Balmiki, Khatri, Arora, Agarwal gotras, Jain and Muslim subgroups are copied from castes_punjab.json because the same communities live in both states.",
-    "needs_native_check": "All name_hi values are my transliterations (the reused Punjab entries were converted from Gurmukhi by script) and need a native Hindi/Haryanvi check.",
-    "no_source_found": "Searched again: no public source lists divisions of Mazhabi, Ad Dharmi, Lohar, Nai, Teli, Dhobi, Sunar, Julaha, Khatik and most small SC/BC-A castes (the Census 1951 glossary has names only as scanned images). They stay without subcastes rather than invented ones. Use a free-text 'Other' field in the app and add frequent entries later.",
-    "known_gap": "BC-A has 72 numbered entries in the 2019 list; after the 2023-24 changes and merged names, the file has a slightly different count. Check against the current official Haryana Gazette before launch.",
-    "jat_gotras": "Jat gotras come from the Jatland Wiki Haryana and Hisar lists, the Jat Itihaas list and Ram Sarup Joon's 'History of the Jats' (Chapter V). Jat gotras number in the hundreds, so this is large but not complete.",
-    "kumhar_bishnoi": "Kumhar gotras (Haryana) from a community page; Bishnoi gotras are a few named in Wikipedia/Jatland (Bishnoi have about 360 gotras in total, so this is partial). Rajput clans added from Wikipedia clan lists.",
-    "ahir_chamar_gujjar": "Ahir gotras, Chamar gotras and extra Gujjar clans come from Ram Sarup Joon's 'History of the Jats' (Chapter VI, on Jatland Wiki). The online text is OCR-scanned and some names are garbled, so the spellings need a check. Some gotras are shared with Jats.",
-    "sunar_sikligar_sirkiband": "Sunar divisions (Hindu, Sikh, Baari, Shudre, Khatri) come from Wikipedia and a community blog. The Mair Rajput clan list (Haryana Sunars) is from a Wikipedia mirror; its list has gaps for some letters. Sikligar and Sirkiband clans are from Wikipedia."
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)"
   },
   "castes": [
     {
@@ -3671,7 +3659,7 @@
       "name": "Naik",
       "name_gu": "Naik",
       "name_hi": "नायक",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Aheria (earlier entry)"
@@ -3679,27 +3667,29 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "barra_bca",
       "name": "Barra",
       "name_gu": "Barra",
       "name_hi": "बर्रा",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "beta_bca",
       "name": "Beta",
       "name_gu": "Beta",
       "name_hi": "बेटा",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Hensi",
@@ -3708,40 +3698,43 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "bagria_bca",
       "name": "Bagria",
       "name_gu": "Bagria",
       "name_hi": "बागड़िया",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "barwar_bca",
       "name": "Barwar",
       "name_gu": "Barwar",
       "name_hi": "बरवार",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "barai_bca",
       "name": "Barai",
       "name_gu": "Barai",
       "name_hi": "बरई",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Tamboli"
@@ -3749,14 +3742,15 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "baragi_bca",
       "name": "Baragi",
       "name_gu": "Baragi",
       "name_hi": "बैरागी",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Bairagi",
@@ -3765,27 +3759,29 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "battera_bca",
       "name": "Battera",
       "name_gu": "Battera",
       "name_hi": "बटेरा",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "bharbhunja_bca",
       "name": "Bharbhunja",
       "name_gu": "Bharbhunja",
       "name_hi": "भड़भूंजा",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Bharbhuja"
@@ -3793,14 +3789,15 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "bhat_bca",
       "name": "Bhat",
       "name_gu": "Bhat",
       "name_hi": "भाट",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Bhatra",
@@ -3810,66 +3807,71 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "bhuhalia_lohar_bca",
       "name": "Bhuhalia Lohar",
       "name_gu": "Bhuhalia Lohar",
       "name_hi": "भुहालिया लोहार",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "changar_bca",
       "name": "Changar",
       "name_gu": "Changar",
       "name_hi": "चंगर",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "chirimar_bca",
       "name": "Chirimar",
       "name_gu": "Chirimar",
       "name_hi": "चिड़ीमार",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "chang_bca",
       "name": "Chang",
       "name_gu": "Chang",
       "name_hi": "चांग",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "chimba_chhipi_bca",
       "name": "Chimba / Chhipi",
       "name_gu": "Chimba / Chhipi",
       "name_hi": "छींबा / छीपी",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Chimpa"
@@ -3890,53 +3892,57 @@
           "name_gu": "Rohilla",
           "name_hi": "रोहिल्ला"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "daiya_bca",
       "name": "Daiya",
       "name_gu": "Daiya",
       "name_hi": "दइया",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "dhobi_bca",
       "name": "Dhobi",
       "name_gu": "Dhobi",
       "name_hi": "धोबी",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "dakaut_bca",
       "name": "Dakaut",
       "name_gu": "Dakaut",
       "name_hi": "डकौत",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "dhimar_mallah_kashyap_rajput_bca",
       "name": "Dhimar / Mallah / Kashyap Rajput",
       "name_gu": "Dhimar / Mallah / Kashyap Rajput",
       "name_hi": "धीमर / मल्लाह / कश्यप राजपूत",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
@@ -4027,14 +4033,15 @@
           "name_gu": "Daurha",
           "name_hi": "दौड़हा"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "dhosali_bca",
       "name": "Dhosali",
       "name_gu": "Dhosali",
       "name_hi": "ढोसाली",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Dosali"
@@ -4042,27 +4049,29 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "faquir_bca",
       "name": "Faquir",
       "name_gu": "Faquir",
       "name_hi": "फकीर",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "gwaria_bca",
       "name": "Gwaria",
       "name_gu": "Gwaria",
       "name_hi": "ग्वारिया",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Gauria",
@@ -4071,27 +4080,29 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "ghirath_bca",
       "name": "Ghirath",
       "name_gu": "Ghirath",
       "name_hi": "घिरथ",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "ghasi_bca",
       "name": "Ghasi",
       "name_gu": "Ghasi",
       "name_hi": "घासी",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Ghasiara",
@@ -4100,27 +4111,29 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "gorkha_bca",
       "name": "Gorkha",
       "name_gu": "Gorkha",
       "name_hi": "गोरखा",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "gawala_bca",
       "name": "Gawala",
       "name_gu": "Gawala",
       "name_hi": "ग्वाला",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Gowala"
@@ -4128,14 +4141,15 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "gadaria_bca",
       "name": "Gadaria",
       "name_gu": "Gadaria",
       "name_hi": "गडरिया",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
@@ -4154,27 +4168,29 @@
           "name_gu": "Baghel",
           "name_hi": "बघेल"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "garhi_lohar_bca",
       "name": "Garhi Lohar",
       "name_gu": "Garhi Lohar",
       "name_hi": "गाड़ी लोहार",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "nai_hajjam_bca",
       "name": "Nai / Hajjam",
       "name_gu": "Nai / Hajjam",
       "name_hi": "नाई / हज्जाम",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Nais"
@@ -4182,27 +4198,29 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "sain_bca",
       "name": "Sain",
       "name_gu": "Sain",
       "name_hi": "सैन",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "khati_tarkhan_jhangra_brahman_bca",
       "name": "Khati / Tarkhan / Jhangra Brahman",
       "name_gu": "Khati / Tarkhan / Jhangra Brahman",
       "name_hi": "खाती / तरखान / झंगड़ा ब्राह्मण",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
@@ -4251,14 +4269,15 @@
           "name_gu": "Baddi",
           "name_hi": "बड्डी"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "joginath_bca",
       "name": "Joginath",
       "name_gu": "Joginath",
       "name_hi": "जोगीनाथ",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Jogi",
@@ -4268,14 +4287,15 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "kanjar_bca",
       "name": "Kanjar",
       "name_gu": "Kanjar",
       "name_hi": "कंजर",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Kanchan"
@@ -4283,27 +4303,29 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "kurmi_bca",
       "name": "Kurmi",
       "name_gu": "Kurmi",
       "name_hi": "कुर्मी",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "kumhar_bca",
       "name": "Kumhar",
       "name_gu": "Kumhar",
       "name_hi": "कुम्हार",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Prajapati"
@@ -4360,14 +4382,15 @@
           "name_gu": "Chhapolia",
           "name_hi": "छपोलिया"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "kamboj_bca",
       "name": "Kamboj",
       "name_gu": "Kamboj",
       "name_hi": "कंबोज",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
@@ -5862,40 +5885,43 @@
           "name_gu": "Wirk",
           "name_hi": "विरक"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "khanghera_bca",
       "name": "Khanghera",
       "name_gu": "Khanghera",
       "name_hi": "खंघेड़ा",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "kuchband_bca",
       "name": "Kuchband",
       "name_gu": "Kuchband",
       "name_hi": "कुचबंद",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "labana_bca",
       "name": "Labana",
       "name_gu": "Labana",
       "name_hi": "लबाना",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
@@ -5980,14 +6006,15 @@
           "name_gu": "Bakrea",
           "name_hi": "बकरेआ"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "lakhera_bca",
       "name": "Lakhera",
       "name_gu": "Lakhera",
       "name_hi": "लखेरा",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Manihar",
@@ -5996,14 +6023,15 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "lohar_bca",
       "name": "Lohar",
       "name_gu": "Lohar",
       "name_hi": "लोहार",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Panchal Brahmin"
@@ -6011,92 +6039,99 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "madari_bca",
       "name": "Madari",
       "name_gu": "Madari",
       "name_hi": "मदारी",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "mochi_bca",
       "name": "Mochi",
       "name_gu": "Mochi",
       "name_hi": "मोची",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "mirasi_bca",
       "name": "Mirasi",
       "name_gu": "Mirasi",
       "name_hi": "मिरासी",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "nar_bca",
       "name": "Nar",
       "name_gu": "Nar",
       "name_hi": "नार",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "noongar_bca",
       "name": "Noongar",
       "name_gu": "Noongar",
       "name_hi": "नूंगर",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "nalband_bca",
       "name": "Nalband",
       "name_gu": "Nalband",
       "name_hi": "नालबंद",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "pinja_bca",
       "name": "Pinja",
       "name_gu": "Pinja",
       "name_hi": "पिंजा",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Penja"
@@ -6104,14 +6139,15 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "rehar_bca",
       "name": "Rehar",
       "name_gu": "Rehar",
       "name_hi": "रेहड़",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Rehara",
@@ -6120,40 +6156,43 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "raigar_bca",
       "name": "Raigar",
       "name_gu": "Raigar",
       "name_hi": "रैगर",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "rechband_bca",
       "name": "Rechband",
       "name_gu": "Rechband",
       "name_hi": "रेचबंद",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "shorgir_bca",
       "name": "Shorgir",
       "name_gu": "Shorgir",
       "name_hi": "शोरगीर",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Shergir"
@@ -6161,27 +6200,29 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "soi_bca",
       "name": "Soi",
       "name_gu": "Soi",
       "name_hi": "सोई",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "singhikant_bca",
       "name": "Singhikant",
       "name_gu": "Singhikant",
       "name_hi": "सिंघीकांट",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Singiwala"
@@ -6189,14 +6230,15 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "sunar_bca",
       "name": "Sunar",
       "name_gu": "Sunar",
       "name_hi": "सुनार",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Zargar",
@@ -6842,14 +6884,15 @@
           "name_gu": "Waddar",
           "name_hi": "वड्डर"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "thathera_bca",
       "name": "Thathera",
       "name_gu": "Thathera",
       "name_hi": "ठठेरा",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Tamera"
@@ -6857,27 +6900,29 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "teli_bca",
       "name": "Teli",
       "name_gu": "Teli",
       "name_hi": "तेली",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "banjara_bca",
       "name": "Banjara",
       "name_gu": "Banjara",
       "name_hi": "बंजारा",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Banzara"
@@ -6885,118 +6930,127 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "julaha_weaver_bca",
       "name": "Julaha (Weaver)",
       "name_gu": "Julaha (Weaver)",
       "name_hi": "जुलाहा",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "badi_baddon_bca",
       "name": "Badi / Baddon",
       "name_gu": "Badi / Baddon",
       "name_hi": "बड़ी / बड्डन",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "bhattu_chattu_bca",
       "name": "Bhattu / Chattu",
       "name_gu": "Bhattu / Chattu",
       "name_hi": "भट्टू / चट्टू",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "mina_bca",
       "name": "Mina",
       "name_gu": "Mina",
       "name_hi": "मीणा",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "rahbari_bca",
       "name": "Rahbari",
       "name_gu": "Rahbari",
       "name_hi": "रहबारी",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "charan_bca",
       "name": "Charan",
       "name_gu": "Charan",
       "name_hi": "चारण",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "chaaraj_mahabrahman_bca",
       "name": "Chaaraj / Mahabrahman",
       "name_gu": "Chaaraj / Mahabrahman",
       "name_hi": "चाराज / महाब्राह्मण",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "udasin_bca",
       "name": "Udasin",
       "name_gu": "Udasin",
       "name_hi": "उदासीन",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "ramgarhia_bca",
       "name": "Ramgarhia",
       "name_gu": "Ramgarhia",
       "name_hi": "रामगढ़िया",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
@@ -7165,14 +7219,15 @@
           "name_gu": "Sohal (Tarkhan)",
           "name_hi": "सोहल"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "rangrez_bca",
       "name": "Rangrez",
       "name_gu": "Rangrez",
       "name_hi": "रंगरेज",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Lilgar",
@@ -7182,14 +7237,15 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "dawala_bca",
       "name": "Dawala",
       "name_gu": "Dawala",
       "name_hi": "दवाला",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Soni-Dawala",
@@ -7198,14 +7254,15 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "bhar_bca",
       "name": "Bhar",
       "name_gu": "Bhar",
       "name_hi": "भर",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [
         "Rajbhar"
@@ -7213,40 +7270,43 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "nat_muslim_bca",
       "name": "Nat (Muslim)",
       "name_gu": "Nat (Muslim)",
       "name_hi": "नट (मुस्लिम)",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "jangam_bca",
       "name": "Jangam",
       "name_gu": "Jangam",
       "name_hi": "जंगम",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-A",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "ahir_yadav_bcb",
       "name": "Ahir / Yadav",
       "name_gu": "Ahir / Yadav",
       "name_hi": "अहीर / यादव",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-B",
       "also_known_as": [],
       "regions": [
@@ -7841,14 +7901,15 @@
           "name_gu": "Ahrodhia",
           "name_hi": "अहरोधिया"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "gujjar_bcb",
       "name": "Gujjar",
       "name_gu": "Gujjar",
       "name_hi": "गुज्जर",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-B",
       "also_known_as": [],
       "regions": [
@@ -8281,27 +8342,29 @@
           "name_gu": "Duhal",
           "name_hi": "दुहाल"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "lodh_lodha_lodhi_bcb",
       "name": "Lodh / Lodha / Lodhi",
       "name_gu": "Lodh / Lodha / Lodhi",
       "name_hi": "लोध / लोधा / लोधी",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-B",
       "also_known_as": [],
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "saini_bcb",
       "name": "Saini",
       "name_gu": "Saini",
       "name_hi": "सैनी",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-B",
       "also_known_as": [
         "Shakya",
@@ -8565,14 +8628,15 @@
           "name_gu": "Maurya",
           "name_hi": "मौर्य"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "meo_bcb",
       "name": "Meo",
       "name_gu": "Meo",
       "name_hi": "मेव",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-B",
       "also_known_as": [],
       "regions": [
@@ -8873,14 +8937,15 @@
           "name_gu": "Nai (Bhamdawat)",
           "name_hi": "नई (भामदावत)"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "gosai_goswami_bcb",
       "name": "Gosai / Goswami",
       "name_gu": "Gosai / Goswami",
       "name_hi": "गोसाईं / गोस्वामी",
-      "category": "BC",
+      "category": "OBC",
       "bc_group": "BC-B",
       "also_known_as": [
         "Gosain"
@@ -8888,7 +8953,8 @@
       "regions": [
         "Haryana"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "ad_dharmi_sc",
@@ -9776,5 +9842,22 @@
       "subcastes": [],
       "supplementary": true
     }
-  ]
+  ],
+  "source_notes": {
+    "official": "SC and BC lists follow the Haryana lists (advocatetanmoy.com copy of the state lists, updated Nov 2019) with the 2023-24 changes: Aheria/Aheri/Heri/Hari/Thori/Turi and Rai Sikh moved from BC-A to SC; the BC-A entry 'Naik' remains; Sain is now a separate BC-A entry. Haryana has no Scheduled Tribes.",
+    "sourced_not_official": "General castes and all subcastes beyond the official synonyms come from Wikipedia, SikhiWiki, Jatland and community sites. Jat, Rajput, Khatri, Arora, Agarwal, Kamboj, Saini, Gujjar, Ahir and Meo entries are clans or gotras, not strict subcastes. The Meo 13 pals are marked '(pal)'.",
+    "reused_from_punjab": "Kamboj, Saini, Labana, Ramgarhia, Balmiki, Khatri, Arora, Agarwal gotras, Jain and Muslim subgroups are copied from castes_punjab.json because the same communities live in both states.",
+    "needs_native_check": "All name_hi values are my transliterations (the reused Punjab entries were converted from Gurmukhi by script) and need a native Hindi/Haryanvi check.",
+    "no_source_found": "Searched again: no public source lists divisions of Mazhabi, Ad Dharmi, Lohar, Nai, Teli, Dhobi, Sunar, Julaha, Khatik and most small SC/BC-A castes (the Census 1951 glossary has names only as scanned images). They stay without subcastes rather than invented ones. Use a free-text 'Other' field in the app and add frequent entries later.",
+    "known_gap": "BC-A has 72 numbered entries in the 2019 list; after the 2023-24 changes and merged names, the file has a slightly different count. Check against the current official Haryana Gazette before launch.",
+    "jat_gotras": "Jat gotras come from the Jatland Wiki Haryana and Hisar lists, the Jat Itihaas list and Ram Sarup Joon's 'History of the Jats' (Chapter V). Jat gotras number in the hundreds, so this is large but not complete.",
+    "kumhar_bishnoi": "Kumhar gotras (Haryana) from a community page; Bishnoi gotras are a few named in Wikipedia/Jatland (Bishnoi have about 360 gotras in total, so this is partial). Rajput clans added from Wikipedia clan lists.",
+    "ahir_chamar_gujjar": "Ahir gotras, Chamar gotras and extra Gujjar clans come from Ram Sarup Joon's 'History of the Jats' (Chapter VI, on Jatland Wiki). The online text is OCR-scanned and some names are garbled, so the spellings need a check. Some gotras are shared with Jats.",
+    "sunar_sikligar_sirkiband": "Sunar divisions (Hindu, Sikh, Baari, Shudre, Khatri) come from Wikipedia and a community blog. The Mair Rajput clan list (Haryana Sunars) is from a Wikipedia mirror; its list has gaps for some letters. Sikligar and Sirkiband clans are from Wikipedia.",
+    "original_category_descriptions": {
+      "General": "Unreserved / open category (no official list; supplementary:true). Jat, Jat Sikh, Ror, Tyagi, Bishnoi and Rajput are listed here; Haryana has given some of them separate reservation schemes from time to time.",
+      "BC": "Backward Classes. bc_group is BC-A (72-entry Block A list) or BC-B (Ahir/Yadav, Gujjar, Lodh, Saini, Meo, Gosai).",
+      "SC": "Scheduled Castes of Haryana (Constitution (Scheduled Castes) Order, 1950, Part V)."
+    }
+  }
 }

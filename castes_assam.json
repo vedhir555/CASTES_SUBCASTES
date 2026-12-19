@@ -6,10 +6,10 @@
   "total_root_castes": 103,
   "total_entries": 1880,
   "categories": {
-    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
     "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
-    "OBC": "Other Backward Classes (central list plus state-list additions)",
-    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
   },
   "castes": [
     {
@@ -13632,6 +13632,12 @@
     }
   ],
   "source_notes": {
-    "summary": "ST = 29 official codes (Plains/Hills in note). SC = 16 official castes. OBC = Central list entries 1-28 incl. 96 Tea Garden Tribes + state MOBC additions. Sub-groups marked Compiled are not from the gazette. Assam has no official DNT/Nomadic list. Kalita, Kayastha etc. are General."
+    "summary": "ST = 29 official codes (Plains/Hills in note). SC = 16 official castes. OBC = Central list entries 1-28 incl. 96 Tea Garden Tribes + state MOBC additions. Sub-groups marked Compiled are not from the gazette. Assam has no official DNT/Nomadic list. Kalita, Kayastha etc. are General.",
+    "original_category_descriptions": {
+      "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+      "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+      "OBC": "Other Backward Classes (central list plus state-list additions)",
+      "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    }
   }
 }

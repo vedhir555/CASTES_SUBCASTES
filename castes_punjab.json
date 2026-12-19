@@ -1,22 +1,13 @@
 {
   "version": "1.0",
   "state": "Punjab",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-20",
   "total_root_castes": 127,
   "total_entries": 798,
   "categories": {
-    "General": "Unreserved / open category (no official list; supplementary:true)",
-    "BC": "Backward Classes (Punjab state list; also the central OBC list for Punjab)",
-    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950, Punjab)"
-  },
-  "source_notes": {
-    "official": "SC follows the 39 castes in the Punjab SC list (census 2011 handbook). BC follows the Punjab state backward classes list (welfare dept, 74 numbered entries; merged entries below). Punjab has no Scheduled Tribes.",
-    "sourced_not_official": "General castes and their subcastes come from Wikipedia and census glossaries. Jat Sikh entries are clans (gotras), not subcastes. Government lists give synonyms, not true subcastes.",
-    "needs_native_check": "All name_pa (Gurmukhi) values are my transliterations and need a native Punjabi check.",
-    "known_gap": "BC list rebuilt from three copies because the welfare page was blocked: file has 72 BC roots vs 74 numbered entries (Hajjam/Nai and Chang/Ghirath were merged; Bhar and Mochi come from the central OBC list). Check against the official PDF before launch.",
-    "clans": "Jat Sikh, Khatri, Arora, Agarwal (Bania), Kamboj, Tarkhan, Labana and Mohyal entries are clans or gotras. They are kept because people use them to say who they are.",
-    "kamboj": "Kamboj gotras come from the kambojsociety.com directory (248 records, with its 52 Bawan / 84 Chaurasi labels left out). Similar spellings are not proof that families are related.",
-    "no_source_found": "No public source lists divisions for Mazhabi, Ad Dharmi, Sood, Ahluwalia, Kayastha, Lohar, Kumhar, Nai, Arain, Gujjar and most other SC and BC castes. They stay without subcastes rather than invented ones. Use the app's free-text 'Other' option to collect them from users."
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)"
   },
   "castes": [
     {
@@ -2087,7 +2078,7 @@
       "name": "Aheria",
       "name_gu": "Aheria",
       "name_pa": "ਅਹੇੜੀਆ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Aheri",
         "Heri",
@@ -2098,26 +2089,28 @@
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "barra_bc",
       "name": "Barra",
       "name_gu": "Barra",
       "name_pa": "ਬਾਰਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "beta_bc",
       "name": "Beta",
       "name_gu": "Beta",
       "name_pa": "ਬੇਟਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Hensi",
         "Hesi"
@@ -2125,50 +2118,54 @@
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "changar_bc",
       "name": "Changar",
       "name_gu": "Changar",
       "name_pa": "ਚੰਗੜ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "chirimar_bc",
       "name": "Chirimar",
       "name_gu": "Chirimar",
       "name_pa": "ਚਿੜੀਮਾਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "daiya_bc",
       "name": "Daiya",
       "name_gu": "Daiya",
       "name_pa": "ਦਈਆ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "gwaria_bc",
       "name": "Gwaria",
       "name_gu": "Gwaria",
       "name_pa": "ਗਵਾਰੀਆ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Gauria",
         "Gwar"
@@ -2176,52 +2173,56 @@
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "kanjar_bc",
       "name": "Kanjar",
       "name_gu": "Kanjar",
       "name_pa": "ਕੰਜਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Kanchan"
       ],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "kurmi_bc",
       "name": "Kurmi",
       "name_gu": "Kurmi",
       "name_pa": "ਕੁਰਮੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "nar_bc",
       "name": "Nar",
       "name_gu": "Nar",
       "name_pa": "ਨਾਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "rehar_bc",
       "name": "Rehar",
       "name_gu": "Rehar",
       "name_pa": "ਰੇਹੜ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Rehara",
         "Re"
@@ -2229,14 +2230,15 @@
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "ghirath_bc",
       "name": "Ghirath",
       "name_gu": "Ghirath",
       "name_pa": "ਘਿਰਥ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
@@ -2254,14 +2256,15 @@
           "name_gu": "Bahti",
           "name_pa": "ਬਾਹਤੀ"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "kahar_bc",
       "name": "Kahar",
       "name_gu": "Kahar",
       "name_pa": "ਕਹਾਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Jhinwar",
         "Dhinwar"
@@ -2294,14 +2297,15 @@
           "name_gu": "Kashyap",
           "name_pa": "ਕਸ਼ਯਪ"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "ghasi_bc",
       "name": "Ghasi",
       "name_gu": "Ghasi",
       "name_pa": "ਘਸੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Ghasiara",
         "Ghosi"
@@ -2309,50 +2313,54 @@
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "bagria_bc",
       "name": "Bagria",
       "name_gu": "Bagria",
       "name_pa": "ਬਾਗੜੀਆ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "raigar_bc_bc",
       "name": "Raigar (BC)",
       "name_gu": "Raigar (BC)",
       "name_pa": "ਰੈਗਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "julaha_weaver_bc",
       "name": "Julaha (Weaver)",
       "name_gu": "Julaha (Weaver)",
       "name_pa": "ਜੁਲਾਹਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "labana_bc",
       "name": "Labana",
       "name_gu": "Labana",
       "name_pa": "ਲੁਬਾਣਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
@@ -2436,26 +2444,28 @@
           "name_gu": "Bakrea",
           "name_pa": "ਬਕਰੇਆ"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "gorkha_bc",
       "name": "Gorkha",
       "name_gu": "Gorkha",
       "name_pa": "ਗੋਰਖਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "kumhar_bc",
       "name": "Kumhar",
       "name_gu": "Kumhar",
       "name_pa": "ਕੁਮਹਾਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Prajapat",
         "Prajapati",
@@ -2464,14 +2474,15 @@
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "nai_bc",
       "name": "Nai",
       "name_gu": "Nai",
       "name_pa": "ਨਾਈ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Hajjam",
         "Sain",
@@ -2487,26 +2498,28 @@
           "name_gu": "Kuleen Brahman",
           "name_pa": "ਕੁਲੀਨ ਬ੍ਰਾਹਮਣ"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "dhobi_other_than_sc_bc",
       "name": "Dhobi (other than SC)",
       "name_gu": "Dhobi (other than SC)",
       "name_pa": "ਧੋਬੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "kamboj_bc",
       "name": "Kamboj",
       "name_gu": "Kamboj",
       "name_pa": "ਕੰਬੋਜ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
@@ -4000,80 +4013,86 @@
           "name_gu": "Wirk",
           "name_pa": "ਵਿਰਕ"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "barwar_bc",
       "name": "Barwar",
       "name_gu": "Barwar",
       "name_pa": "ਬਰਵਾਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "barai_bc",
       "name": "Barai",
       "name_gu": "Barai",
       "name_pa": "ਬਰਾਈ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Tamboli"
       ],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "baragi_bc",
       "name": "Baragi",
       "name_gu": "Baragi",
       "name_pa": "ਬੈਰਾਗੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Bairagi"
       ],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "batterha_bc",
       "name": "Batterha",
       "name_gu": "Batterha",
       "name_pa": "ਬਟੇਰਹਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "bharbhunja_bc",
       "name": "Bharbhunja",
       "name_gu": "Bharbhunja",
       "name_pa": "ਭੜਭੂੰਜਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Bharbhuja"
       ],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "bhat_bc",
       "name": "Bhat",
       "name_gu": "Bhat",
       "name_pa": "ਭੱਟ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Bhatra",
         "Darpi",
@@ -4082,38 +4101,41 @@
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "bhuhalia_lohar_bc",
       "name": "Bhuhalia Lohar",
       "name_gu": "Bhuhalia Lohar",
       "name_pa": "ਭੂਹਲੀਆ ਲੋਹਾਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "dakaut_bc",
       "name": "Dakaut",
       "name_gu": "Dakaut",
       "name_pa": "ਡਕੌਤ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "dhimar_mallah_kashyap_rajput_bc",
       "name": "Dhimar / Mallah / Kashyap Rajput",
       "name_gu": "Dhimar / Mallah / Kashyap Rajput",
       "name_pa": "ਧੀਮਰ / ਮੱਲਾਹ / ਕਸ਼ਯਪ ਰਾਜਪੂਤ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
@@ -4137,14 +4159,15 @@
           "name_gu": "Kashyap Rajput",
           "name_pa": "ਕਸ਼ਯਪ ਰਾਜਪੂਤ"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "chimba_chhippi_bc",
       "name": "Chimba / Chhippi",
       "name_gu": "Chimba / Chhippi",
       "name_pa": "ਛੀਂਬਾ / ਛਿੱਪੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Chimpa"
       ],
@@ -4164,338 +4187,365 @@
           "name_gu": "Tank",
           "name_pa": "ਟਾਂਕ"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "dhosali_bc",
       "name": "Dhosali",
       "name_gu": "Dhosali",
       "name_pa": "ਢੋਸਲੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Dosali"
       ],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "faquir_bc",
       "name": "Faquir",
       "name_gu": "Faquir",
       "name_pa": "ਫ਼ਕੀਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "gadaria_bc",
       "name": "Gadaria",
       "name_gu": "Gadaria",
       "name_pa": "ਗਡਰੀਆ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "gawala_bc",
       "name": "Gawala",
       "name_gu": "Gawala",
       "name_pa": "ਗਵਾਲਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Gowala"
       ],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "jhangra_brahman_bc",
       "name": "Jhangra Brahman",
       "name_gu": "Jhangra Brahman",
       "name_pa": "ਝੰਗੜਾ ਬ੍ਰਾਹਮਣ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "khati_bc",
       "name": "Khati",
       "name_gu": "Khati",
       "name_pa": "ਖਾਤੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "jogi_nath_bc",
       "name": "Jogi Nath",
       "name_gu": "Jogi Nath",
       "name_pa": "ਜੋਗੀ ਨਾਥ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "khanghera_bc",
       "name": "Khanghera",
       "name_gu": "Khanghera",
       "name_pa": "ਖੰਘੇੜਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "rachband_bc",
       "name": "Rachband",
       "name_gu": "Rachband",
       "name_pa": "ਰਚਬੰਦ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "thathora_bc",
       "name": "Thathora",
       "name_gu": "Thathora",
       "name_pa": "ਠਠੇਰਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Tampora"
       ],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "kuchband_bc",
       "name": "Kuchband",
       "name_gu": "Kuchband",
       "name_pa": "ਕੁੱਚਬੰਦ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "lakhera_bc",
       "name": "Lakhera",
       "name_gu": "Lakhera",
       "name_pa": "ਲਖੇਰਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Manihar"
       ],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "vanzara_bc",
       "name": "Vanzara",
       "name_gu": "Vanzara",
       "name_pa": "ਵਣਜਾਰਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "lohar_bc",
       "name": "Lohar",
       "name_gu": "Lohar",
       "name_pa": "ਲੋਹਾਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "madari_bc",
       "name": "Madari",
       "name_gu": "Madari",
       "name_pa": "ਮਦਾਰੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "mirasi_bc",
       "name": "Mirasi",
       "name_gu": "Mirasi",
       "name_pa": "ਮਿਰਾਸੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "nalband_bc",
       "name": "Nalband",
       "name_gu": "Nalband",
       "name_pa": "ਨਾਲਬੰਦ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "noongar_bc",
       "name": "Noongar",
       "name_gu": "Noongar",
       "name_pa": "ਨੂੰਗਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Noongarh"
       ],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "pinja_bc",
       "name": "Pinja",
       "name_gu": "Pinja",
       "name_pa": "ਪਿੰਜਾ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Penja"
       ],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "shorgir_bc",
       "name": "Shorgir",
       "name_gu": "Shorgir",
       "name_pa": "ਸ਼ੋਰਗਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "soi_bc",
       "name": "Soi",
       "name_gu": "Soi",
       "name_pa": "ਸੋਈ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "mehra_rajput_bc",
       "name": "Mehra Rajput",
       "name_gu": "Mehra Rajput",
       "name_pa": "ਮਹਿਰਾ ਰਾਜਪੂਤ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "christian_converted_from_scheduled_caste_bc",
       "name": "Christian (converted from Scheduled Caste)",
       "name_gu": "Christian (converted from Scheduled Caste)",
       "name_pa": "ਇਸਾਈ (ਅਨੁਸੂਚਿਤ ਜਾਤੀ ਤੋਂ ਧਰਮ ਬਦਲੇ)",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "daula_soni_biradri_bc",
       "name": "Daula / Soni Biradri",
       "name_gu": "Daula / Soni Biradri",
       "name_pa": "ਡੌਲਾ / ਸੋਨੀ ਬਰਾਦਰੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "arain_bc",
       "name": "Arain",
       "name_gu": "Arain",
       "name_pa": "ਅਰਾਈਂ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "gujjar_bc",
       "name": "Gujjar",
       "name_gu": "Gujjar",
       "name_pa": "ਗੁੱਜਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "sanyasi_bc",
       "name": "Sanyasi",
       "name_gu": "Sanyasi",
       "name_pa": "ਸੰਨਿਆਸੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Sadhu",
         "Sanyasi Bawa"
@@ -4503,38 +4553,41 @@
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "buzroos_bc",
       "name": "Buzroos",
       "name_gu": "Buzroos",
       "name_pa": "ਬੁਜ਼ਰੂਸ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "soni_rajput_bc",
       "name": "Soni Rajput",
       "name_gu": "Soni Rajput",
       "name_pa": "ਸੋਨੀ ਰਾਜਪੂਤ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "ramgarhia_tarkhan_dhiman_bc",
       "name": "Ramgarhia / Tarkhan / Dhiman",
       "name_gu": "Ramgarhia / Tarkhan / Dhiman",
       "name_pa": "ਰਾਮਗੜ੍ਹੀਆ / ਤਰਖਾਣ / ਧੀਮਾਨ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
@@ -4702,14 +4755,15 @@
           "name_gu": "Sohal (Tarkhan)",
           "name_pa": "ਸੋਹਲ"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "kachhi_bc",
       "name": "Kachhi",
       "name_gu": "Kachhi",
       "name_pa": "ਕੱਛੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
@@ -4733,28 +4787,30 @@
           "name_gu": "Kushwaha",
           "name_pa": "ਕੁਸ਼ਵਾਹਾ"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "swarnkar_bc",
       "name": "Swarnkar",
       "name_gu": "Swarnkar",
       "name_pa": "ਸਵਰਨਕਾਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Suniar"
       ],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "saini_bc",
       "name": "Saini",
       "name_gu": "Saini",
       "name_pa": "ਸੈਣੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
@@ -4988,81 +5044,88 @@
           "name_gu": "Tondwal",
           "name_pa": "ਟੌਂਡਵਾਲ"
         }
-      ]
+      ],
+      "state_category": "BC"
     },
     {
       "id": "gosai_goswami_bc",
       "name": "Gosai / Goswami",
       "name_gu": "Gosai / Goswami",
       "name_pa": "ਗੁਸਾਈਂ / ਗੋਸਵਾਮੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "yadav_ahir_bc",
       "name": "Yadav / Ahir",
       "name_gu": "Yadav / Ahir",
       "name_pa": "ਯਾਦਵ / ਅਹੀਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "rabari_bc",
       "name": "Rabari",
       "name_gu": "Rabari",
       "name_pa": "ਰਬਾਰੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "sikh_rajput_bc",
       "name": "Sikh Rajput",
       "name_gu": "Sikh Rajput",
       "name_pa": "ਸਿੱਖ ਰਾਜਪੂਤ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "bhar_bc",
       "name": "Bhar",
       "name_gu": "Bhar",
       "name_pa": "ਭਰ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [
         "Rajbhar"
       ],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "mochi_other_than_sc_bc",
       "name": "Mochi (other than SC)",
       "name_gu": "Mochi (other than SC)",
       "name_pa": "ਮੋਚੀ",
-      "category": "BC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Punjab"
       ],
-      "subcastes": []
+      "subcastes": [],
+      "state_category": "BC"
     },
     {
       "id": "ad_dharmi_sc",
@@ -5708,5 +5771,19 @@
       ],
       "subcastes": []
     }
-  ]
+  ],
+  "source_notes": {
+    "official": "SC follows the 39 castes in the Punjab SC list (census 2011 handbook). BC follows the Punjab state backward classes list (welfare dept, 74 numbered entries; merged entries below). Punjab has no Scheduled Tribes.",
+    "sourced_not_official": "General castes and their subcastes come from Wikipedia and census glossaries. Jat Sikh entries are clans (gotras), not subcastes. Government lists give synonyms, not true subcastes.",
+    "needs_native_check": "All name_pa (Gurmukhi) values are my transliterations and need a native Punjabi check.",
+    "known_gap": "BC list rebuilt from three copies because the welfare page was blocked: file has 72 BC roots vs 74 numbered entries (Hajjam/Nai and Chang/Ghirath were merged; Bhar and Mochi come from the central OBC list). Check against the official PDF before launch.",
+    "clans": "Jat Sikh, Khatri, Arora, Agarwal (Bania), Kamboj, Tarkhan, Labana and Mohyal entries are clans or gotras. They are kept because people use them to say who they are.",
+    "kamboj": "Kamboj gotras come from the kambojsociety.com directory (248 records, with its 52 Bawan / 84 Chaurasi labels left out). Similar spellings are not proof that families are related.",
+    "no_source_found": "No public source lists divisions for Mazhabi, Ad Dharmi, Sood, Ahluwalia, Kayastha, Lohar, Kumhar, Nai, Arain, Gujjar and most other SC and BC castes. They stay without subcastes rather than invented ones. Use the app's free-text 'Other' option to collect them from users.",
+    "original_category_descriptions": {
+      "General": "Unreserved / open category (no official list; supplementary:true)",
+      "BC": "Backward Classes (Punjab state list; also the central OBC list for Punjab)",
+      "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950, Punjab)"
+    }
+  }
 }

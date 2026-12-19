@@ -6,10 +6,10 @@
   "total_root_castes": 109,
   "total_entries": 315,
   "categories": {
-    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
     "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
-    "OBC": "Other Backward Classes (central list plus state-list additions)",
-    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
   },
   "castes": [
     {
@@ -2825,6 +2825,12 @@
     }
   ],
   "source_notes": {
-    "summary": "Rebuilt from official lists. ST: Constitution (Scheduled Tribes) Order Part XVI (19 tribes, 17 Kuki sub-tribes, Halam/Noatia sub-tribes); clans marked as academic are not gazetted. SC: Constitution (Scheduled Castes) Order Part XVII Tripura (33 communities; 'Dhuli, Sabdakar, Badyakar' is shown omitted from SC by Act 18 of 2021 and appears in the OBC list). OBC: Central List of OBCs for Tripura (43 entries) plus 3 state-listed communities pending GoI approval. General has no official list and is compiled. Tripura has no official DNT or Nomadic list. Verify against the latest gazette before use."
+    "summary": "Rebuilt from official lists. ST: Constitution (Scheduled Tribes) Order Part XVI (19 tribes, 17 Kuki sub-tribes, Halam/Noatia sub-tribes); clans marked as academic are not gazetted. SC: Constitution (Scheduled Castes) Order Part XVII Tripura (33 communities; 'Dhuli, Sabdakar, Badyakar' is shown omitted from SC by Act 18 of 2021 and appears in the OBC list). OBC: Central List of OBCs for Tripura (43 entries) plus 3 state-listed communities pending GoI approval. General has no official list and is compiled. Tripura has no official DNT or Nomadic list. Verify against the latest gazette before use.",
+    "original_category_descriptions": {
+      "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+      "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+      "OBC": "Other Backward Classes (central list plus state-list additions)",
+      "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    }
   }
 }

@@ -1,26 +1,14 @@
 {
   "version": "1.0",
   "state": "Himachal Pradesh",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-20",
   "total_root_castes": 132,
   "total_entries": 268,
   "categories": {
-    "SC": "Scheduled Castes of Himachal Pradesh (Constitution (Scheduled Castes) Order, 1950, HP part). The page I fetched listed 56 numbered entries.",
-    "ST": "Scheduled Tribes of Himachal Pradesh (Constitution (Scheduled Tribes) Order, 1950, Part V): 10 numbered entries.",
-    "OBC": "Other Backward Classes in Himachal Pradesh, from a copy of the central OBC list for HP (55 numbered entries, 3 marked deleted, leaving 52).",
-    "General": "Unreserved / open category (no official list; supplementary:true)."
-  },
-  "source_notes": {
-    "sc": "Taken from the legitquest copy of the Constitution (Scheduled Castes) Order, 1950, Himachal Pradesh part. Entries with several names use the first as the caste name and the rest as also_known_as. Chamar's listed names are also subcastes. Verify the count against socialjustice.gov.in before certificate use.",
-    "st": "Taken from the legitquest copy of the Constitution (Scheduled Tribes) Order, 1950, Part V. Gaddi and Gujjar carry footnotes in that copy (area restriction removed by Act 10 of 2003). Beta/Beda and Domba/Gara/Zoba were inserted by that Act.",
-    "obc": "Taken from a 2016 blog copy of the central OBC list for Himachal Pradesh. The HP state OBC list was not found and may differ. Entries marked 'Deleted' in the source are left out.",
-    "general": "Brahmin gotras, Rajput grades and clans, Sood clans, Mahajan groups, Sunar groups (Tank, Mair), Ghirath and Kumhar and Thathiar divisions come from the hpgeneralstudies.com caste article and Wikipedia pages on Rajputs in Himachal Pradesh, Kanet, Ghirth. They are not an official list. The Brahmin list is not exhaustive.",
-    "needs_native_check": "name_hi values for roots are my own transliterations and need a native Hindi check. name_hi for subcastes is empty.",
-    "no_source_found": "No public source lists divisions for most SC, ST and OBC castes. They have no subcastes rather than invented ones. Use a free-text 'Other' field in the app.",
-    "gaddi": "Gaddi groups and clans come from Wikipedia, indianetzone, a University of Edinburgh Himalaya journal article and a core.ac.uk study. Some are caste groups inside the Gaddi community, not clans.",
-    "rajput_clans": "Jaswal, Siba/Sibaia, Guleria, Dadwal, Jamwal, Chambial, Suketia, Sibial come from the Wikipedia Katoch page; Parmar from Rajputs in Himachal Pradesh.",
-    "hattee": "Hattee (Trans-Giri, Sirmaur) was given ST status in 2023 (Constitution (Scheduled Tribes) Order (Fourth Amendment) Act, 2022, per Wikipedia). Sub-groups from the same page.",
-    "not_covered": "Most Kanet, Rathi and Rana clans, Khatri clans, and migrant communities are not listed because no public source I could fetch names them. Sunar is not in the OBC list I found, so it is under General."
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
   },
   "castes": [
     {
@@ -2591,5 +2579,23 @@
       "subcastes": [],
       "supplementary": true
     }
-  ]
+  ],
+  "source_notes": {
+    "sc": "Taken from the legitquest copy of the Constitution (Scheduled Castes) Order, 1950, Himachal Pradesh part. Entries with several names use the first as the caste name and the rest as also_known_as. Chamar's listed names are also subcastes. Verify the count against socialjustice.gov.in before certificate use.",
+    "st": "Taken from the legitquest copy of the Constitution (Scheduled Tribes) Order, 1950, Part V. Gaddi and Gujjar carry footnotes in that copy (area restriction removed by Act 10 of 2003). Beta/Beda and Domba/Gara/Zoba were inserted by that Act.",
+    "obc": "Taken from a 2016 blog copy of the central OBC list for Himachal Pradesh. The HP state OBC list was not found and may differ. Entries marked 'Deleted' in the source are left out.",
+    "general": "Brahmin gotras, Rajput grades and clans, Sood clans, Mahajan groups, Sunar groups (Tank, Mair), Ghirath and Kumhar and Thathiar divisions come from the hpgeneralstudies.com caste article and Wikipedia pages on Rajputs in Himachal Pradesh, Kanet, Ghirth. They are not an official list. The Brahmin list is not exhaustive.",
+    "needs_native_check": "name_hi values for roots are my own transliterations and need a native Hindi check. name_hi for subcastes is empty.",
+    "no_source_found": "No public source lists divisions for most SC, ST and OBC castes. They have no subcastes rather than invented ones. Use a free-text 'Other' field in the app.",
+    "gaddi": "Gaddi groups and clans come from Wikipedia, indianetzone, a University of Edinburgh Himalaya journal article and a core.ac.uk study. Some are caste groups inside the Gaddi community, not clans.",
+    "rajput_clans": "Jaswal, Siba/Sibaia, Guleria, Dadwal, Jamwal, Chambial, Suketia, Sibial come from the Wikipedia Katoch page; Parmar from Rajputs in Himachal Pradesh.",
+    "hattee": "Hattee (Trans-Giri, Sirmaur) was given ST status in 2023 (Constitution (Scheduled Tribes) Order (Fourth Amendment) Act, 2022, per Wikipedia). Sub-groups from the same page.",
+    "not_covered": "Most Kanet, Rathi and Rana clans, Khatri clans, and migrant communities are not listed because no public source I could fetch names them. Sunar is not in the OBC list I found, so it is under General.",
+    "original_category_descriptions": {
+      "SC": "Scheduled Castes of Himachal Pradesh (Constitution (Scheduled Castes) Order, 1950, HP part). The page I fetched listed 56 numbered entries.",
+      "ST": "Scheduled Tribes of Himachal Pradesh (Constitution (Scheduled Tribes) Order, 1950, Part V): 10 numbered entries.",
+      "OBC": "Other Backward Classes in Himachal Pradesh, from a copy of the central OBC list for HP (55 numbered entries, 3 marked deleted, leaving 52).",
+      "General": "Unreserved / open category (no official list; supplementary:true)."
+    }
+  }
 }
