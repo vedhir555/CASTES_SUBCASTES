@@ -1,0 +1,684 @@
+{
+  "version": "1.0",
+  "state": "Goa",
+  "languages": [
+    "en"
+  ],
+  "local_language": null,
+  "local_name_coverage": "0/56",
+  "last_updated": "2026-12-20",
+  "total_root_castes": 47,
+  "total_entries": 56,
+  "categories": {
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order 1950, Goa)",
+    "SC": "Scheduled Caste (Constitution (Goa, Daman and Diu) Scheduled Castes Order 1968)",
+    "OBC": "Other Backward Classes (Central list for Goa + Goa State list)",
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+  },
+  "castes": [
+    {
+      "id": "dhodia_st",
+      "name": "Dhodia",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part Goa (as amended by Act 10 of 2003; Kunbi, Gawda, Velip added)"
+    },
+    {
+      "id": "dubla_st",
+      "name": "Dubla",
+      "category": "ST",
+      "also_known_as": [
+        "Halpati"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part Goa (as amended by Act 10 of 2003; Kunbi, Gawda, Velip added)"
+    },
+    {
+      "id": "naikda_st",
+      "name": "Naikda",
+      "category": "ST",
+      "also_known_as": [
+        "Talavia"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part Goa (as amended by Act 10 of 2003; Kunbi, Gawda, Velip added)"
+    },
+    {
+      "id": "siddi_st",
+      "name": "Siddi",
+      "category": "ST",
+      "also_known_as": [
+        "Nayaka"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part Goa (as amended by Act 10 of 2003; Kunbi, Gawda, Velip added)"
+    },
+    {
+      "id": "varli_st",
+      "name": "Varli",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part Goa (as amended by Act 10 of 2003; Kunbi, Gawda, Velip added)"
+    },
+    {
+      "id": "kunbi_st",
+      "name": "Kunbi",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part Goa (as amended by Act 10 of 2003; Kunbi, Gawda, Velip added)"
+    },
+    {
+      "id": "gawda_st",
+      "name": "Gawda",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part Goa (as amended by Act 10 of 2003; Kunbi, Gawda, Velip added)"
+    },
+    {
+      "id": "velip_st",
+      "name": "Velip",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950, Part Goa (as amended by Act 10 of 2003; Kunbi, Gawda, Velip added)"
+    },
+    {
+      "id": "bhangi_sc",
+      "name": "Bhangi",
+      "category": "SC",
+      "also_known_as": [
+        "Hadi"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Goa, Daman and Diu) Scheduled Castes Order 1968 (C.O. 81), as amended; Goa list of 5"
+    },
+    {
+      "id": "chambhar_sc",
+      "name": "Chambhar",
+      "category": "SC",
+      "also_known_as": [
+        "Mochi"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Goa, Daman and Diu) Scheduled Castes Order 1968 (C.O. 81), as amended; Goa list of 5"
+    },
+    {
+      "id": "mahar_sc",
+      "name": "Mahar",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Goa, Daman and Diu) Scheduled Castes Order 1968 (C.O. 81), as amended; Goa list of 5"
+    },
+    {
+      "id": "mahyavanshi_sc",
+      "name": "Mahyavanshi",
+      "category": "SC",
+      "also_known_as": [
+        "Vankar"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Goa, Daman and Diu) Scheduled Castes Order 1968 (C.O. 81), as amended; Goa list of 5"
+    },
+    {
+      "id": "mang_sc",
+      "name": "Mang",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Goa, Daman and Diu) Scheduled Castes Order 1968 (C.O. 81), as amended; Goa list of 5"
+    },
+    {
+      "id": "dhangar_obc",
+      "name": "Dhangar",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Goa (NCBC), entry 3; Goa State OBC list",
+      "central_list": true
+    },
+    {
+      "id": "dhobi_obc",
+      "name": "Dhobi",
+      "category": "OBC",
+      "also_known_as": [
+        "Rajak",
+        "Madval"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [
+        {
+          "id": "dhobi_obc__christian_dhobi",
+          "name": "Christian Dhobi"
+        }
+      ],
+      "source": "Central List of OBCs for Goa (NCBC), entry 4; Goa State OBC list",
+      "note": "Central list includes Christian Dhobies",
+      "central_list": true
+    },
+    {
+      "id": "nhavi_obc",
+      "name": "Nhavi",
+      "category": "OBC",
+      "also_known_as": [
+        "Nai",
+        "Nabhik",
+        "Napit",
+        "Mahalo",
+        "Barber"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [
+        {
+          "id": "nhavi_obc__christian_barber",
+          "name": "Christian Barber"
+        }
+      ],
+      "source": "Central List of OBCs for Goa (NCBC), entry 5; Goa State OBC list",
+      "note": "Central list includes Christians",
+      "central_list": true
+    },
+    {
+      "id": "koli_obc",
+      "name": "Koli",
+      "category": "OBC",
+      "also_known_as": [
+        "Kharvi"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [
+        {
+          "id": "koli_obc__christian_kharvi",
+          "name": "Christian Kharvi"
+        }
+      ],
+      "source": "Central List of OBCs for Goa (NCBC), entry 6; Goa State OBC list",
+      "note": "Central list: Koli, Kharvi (including Christian Kharvi)",
+      "central_list": true
+    },
+    {
+      "id": "nathjogi_obc",
+      "name": "Nathjogi",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Goa (NCBC), entry 7; Goa State OBC list",
+      "central_list": true
+    },
+    {
+      "id": "gosavi_obc",
+      "name": "Gosavi",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Goa (NCBC), entry 8; Goa State OBC list",
+      "central_list": true
+    },
+    {
+      "id": "kumbhar_obc",
+      "name": "Kumbhar",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [
+        {
+          "id": "kumbhar_obc__christian_kumbhar",
+          "name": "Christian Kumbhar"
+        }
+      ],
+      "source": "Central List of OBCs for Goa (NCBC), entry 9; Goa State OBC list",
+      "note": "Central list includes Christians",
+      "central_list": true
+    },
+    {
+      "id": "teli_obc",
+      "name": "Teli",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [
+        {
+          "id": "teli_obc__christian_teli",
+          "name": "Christian Teli"
+        }
+      ],
+      "source": "Central List of OBCs for Goa (NCBC), entry 10; Goa State OBC list",
+      "note": "State list includes Christian Teli (2025 notification)",
+      "central_list": true
+    },
+    {
+      "id": "shimpi_obc",
+      "name": "Shimpi",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Goa (NCBC), entry 11; Goa State OBC list",
+      "central_list": true
+    },
+    {
+      "id": "mahar_obc_obc",
+      "name": "Mahar (OBC)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [
+        {
+          "id": "mahar_obc_obc__christian_mahar",
+          "name": "Christian Mahar"
+        }
+      ],
+      "source": "Central List of OBCs for Goa (NCBC), entry 12; Goa State OBC list",
+      "note": "Central list: Mahar including Christians, excluding those already in the SC list",
+      "central_list": true
+    },
+    {
+      "id": "pagui_obc",
+      "name": "Pagui",
+      "category": "OBC",
+      "also_known_as": [
+        "Gabit"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Goa (NCBC), entry 13; Goa State OBC list",
+      "central_list": true
+    },
+    {
+      "id": "kalaikar_obc",
+      "name": "Kalaikar",
+      "category": "OBC",
+      "also_known_as": [
+        "Blacksmith",
+        "Tinsmith"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Goa (NCBC), entry 15/16; Goa State OBC list",
+      "central_list": true
+    },
+    {
+      "id": "bhandari_naik_obc",
+      "name": "Bhandari Naik",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Goa (NCBC), entry 16; Goa State OBC list",
+      "central_list": true
+    },
+    {
+      "id": "christian_render_obc",
+      "name": "Christian Render",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Goa (NCBC), entry 17; Goa State OBC list",
+      "note": "Toddy tapping community",
+      "central_list": true
+    },
+    {
+      "id": "komarpant_obc",
+      "name": "Komarpant",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Goa (NCBC), entry 18; Goa State OBC list",
+      "central_list": true
+    },
+    {
+      "id": "thakar_obc",
+      "name": "Thakar",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Goa (NCBC), entry 19; Goa State OBC list",
+      "central_list": true
+    },
+    {
+      "id": "vishwakarma_obc",
+      "name": "Vishwakarma",
+      "category": "OBC",
+      "also_known_as": [
+        "Chari",
+        "Mesta"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Goa (NCBC), entry 20; Goa State OBC list",
+      "note": "Added by resolution 12015/05/2011-BC II dt 17/02/2014; Christian inclusion only where notification names it",
+      "central_list": true
+    },
+    {
+      "id": "satarkar_obc",
+      "name": "Satarkar",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Goa State OBC list (not in Central list)",
+      "central_list": false
+    },
+    {
+      "id": "saraswat_brahmin_gen",
+      "name": "Saraswat Brahmin",
+      "category": "General",
+      "also_known_as": [
+        "Gaud Saraswat Brahmin",
+        "GSB"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [
+        {
+          "id": "saraswat_brahmin_gen__bardezkar",
+          "name": "Bardezkar"
+        },
+        {
+          "id": "saraswat_brahmin_gen__salcete",
+          "name": "Salcete"
+        },
+        {
+          "id": "saraswat_brahmin_gen__pednekar",
+          "name": "Pednekar"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "note": "Goan Hindu",
+      "supplementary": true
+    },
+    {
+      "id": "daivadnya_brahmin_gen",
+      "name": "Daivadnya Brahmin",
+      "category": "General",
+      "also_known_as": [
+        "Daivadnya",
+        "Sonar"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "padye_gen",
+      "name": "Padye",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "karhade_brahmin_gen",
+      "name": "Karhade Brahmin",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "chitpavan_brahmin_gen",
+      "name": "Chitpavan Brahmin",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "vani_gen",
+      "name": "Vani",
+      "category": "General",
+      "also_known_as": [
+        "Vaishya Vani",
+        "Vani Vaishya"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "shenvi_gen",
+      "name": "Shenvi",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "maratha_gen",
+      "name": "Maratha",
+      "category": "General",
+      "also_known_as": [
+        "Kshatriya Maratha"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "chardo_gen",
+      "name": "Chardo",
+      "category": "General",
+      "also_known_as": [
+        "Catholic Kshatriya"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "note": "Goan Catholic",
+      "supplementary": true
+    },
+    {
+      "id": "bamon_gen",
+      "name": "Bamon",
+      "category": "General",
+      "also_known_as": [
+        "Catholic Brahmin"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "note": "Goan Catholic",
+      "supplementary": true
+    },
+    {
+      "id": "sudir_gen",
+      "name": "Sudir",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "note": "Goan Catholic",
+      "supplementary": true
+    },
+    {
+      "id": "goan_catholic_gen",
+      "name": "Goan Catholic",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "muslim_goan_gen",
+      "name": "Muslim (Goan)",
+      "category": "General",
+      "also_known_as": [
+        "Konkani Muslim",
+        "Sunni Muslim"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "jain_gen",
+      "name": "Jain",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "sikh_gen",
+      "name": "Sikh",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "parsi_gen",
+      "name": "Parsi",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    }
+  ],
+  "source_notes": {
+    "summary": "ST: 8 entries (Dhodia, Dubla/Halpati, Naikda/Talavia, Siddi/Nayaka, Varli, Kunbi, Gawda, Velip); Dhangar is NOT an ST in Goa. SC: 5 castes per C.O. 81 (1968): Bhangi/Hadi, Chambhar, Mahar, Mahyavanshi/Vankar, Mang. OBC: NCBC Central List entries 3-20 (entries 1, 2, 14 deleted) plus the Goa State list additions (Satarkar). General is compiled from community sources, not official; completeness cannot be guaranteed. Konkani is not in languages.json so this file is English-only. Verify against the latest gazette before relying on it.",
+    "counts": {
+      "ST": 8,
+      "SC": 5,
+      "OBC": 18,
+      "General": 16
+    }
+  }
+}
