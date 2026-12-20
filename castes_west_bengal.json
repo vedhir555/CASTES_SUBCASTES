@@ -1,0 +1,8489 @@
+{
+ "version": "1.0",
+ "state": "West Bengal",
+ "languages": [
+  "en",
+  "bn"
+ ],
+ "local_language": {
+  "code": "bn",
+  "name": "Bengali",
+  "field": "name_bn"
+ },
+ "local_name_coverage": "619/619",
+ "last_updated": "2026-12-20",
+ "total_root_castes": 304,
+ "total_entries": 619,
+ "categories": {
+  "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+  "OBC": "Other Backward Classes. West Bengal: 66-class state list notified 18 May 2026 (7% reservation), plus central NCBC list entries and the former A/B state list (see state_category)",
+  "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+  "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+  "DNT": "De-notified / Vimukt Jati communities",
+  "Nomadic": "Nomadic and semi-nomadic communities"
+ },
+ "castes": [
+  {
+   "id": "brahmin",
+   "name": "Brahmin (Bengali)",
+   "category": "General",
+   "also_known_as": [
+    "Bamun",
+    "Bangiya Brahmin"
+   ],
+   "regions": [
+    "Kolkata",
+    "Howrah",
+    "Hooghly",
+    "Nadia",
+    "North 24 Parganas",
+    "South 24 Parganas",
+    "Bardhaman",
+    "Murshidabad"
+   ],
+   "subcastes": [
+    {
+     "id": "rarhi_brahmin",
+     "name": "Rarhi Brahmin",
+     "also_known_as": [
+      "Radhiya"
+     ],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "রাঢ়ী ব্রাহ্মণ"
+    },
+    {
+     "id": "barendra_brahmin",
+     "name": "Barendra Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "বারেন্দ্র ব্রাহ্মণ"
+    },
+    {
+     "id": "vaidik_brahmin",
+     "name": "Vaidik Brahmin (Paschatya)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "বৈদিক ব্রাহ্মণ (পাশ্চাত্য)"
+    },
+    {
+     "id": "vaidik_brahmin_brahmin",
+     "name": "Vaidik Brahmin (Dakshinatya)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "বৈদিক ব্রাহ্মণ (দাক্ষিণাত্য)"
+    },
+    {
+     "id": "saptasati_brahmin",
+     "name": "Saptasati Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সপ্তশতী ব্রাহ্মণ"
+    },
+    {
+     "id": "madhyashreni_brahmin",
+     "name": "Madhyashreni Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "মধ্যশ্রেণী ব্রাহ্মণ"
+    },
+    {
+     "id": "sakadwipi_brahmin",
+     "name": "Sakadwipi Brahmin (Graha Vipra / Acharya)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "শাকদ্বীপী ব্রাহ্মণ (গ্রহবিপ্র / আচার্য)"
+    },
+    {
+     "id": "agradani_brahmin",
+     "name": "Agradani Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "অগ্রদানী ব্রাহ্মণ"
+    },
+    {
+     "id": "utkal_brahmin",
+     "name": "Utkal Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "উৎকল ব্রাহ্মণ"
+    },
+    {
+     "id": "maithil_brahmin",
+     "name": "Maithil Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "মৈথিল ব্রাহ্মণ"
+    },
+    {
+     "id": "kanyakubja_brahmin",
+     "name": "Kanyakubja Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "কান্যকুব্জ ব্রাহ্মণ"
+    },
+    {
+     "id": "saraswat_brahmin",
+     "name": "Saraswat Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সারস্বত ব্রাহ্মণ"
+    },
+    {
+     "id": "vaishnav_goswami",
+     "name": "Vaishnav Goswami",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "বৈষ্ণব গোস্বামী"
+    },
+    {
+     "id": "banerjee",
+     "name": "Banerjee (Bandyopadhyay)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "ব্যানার্জী (বন্দ্যোপাধ্যায়)",
+     "supplementary": true
+    },
+    {
+     "id": "mukherjee",
+     "name": "Mukherjee (Mukhopadhyay)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "মুখার্জী (মুখোপাধ্যায়)",
+     "supplementary": true
+    },
+    {
+     "id": "chatterjee",
+     "name": "Chatterjee (Chattopadhyay)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "চ্যাটার্জী (চট্টোপাধ্যায়)",
+     "supplementary": true
+    },
+    {
+     "id": "ganguly",
+     "name": "Ganguly (Gangopadhyay)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "গাঙ্গুলী (গঙ্গোপাধ্যায়)",
+     "supplementary": true
+    },
+    {
+     "id": "ghoshal",
+     "name": "Ghoshal",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "ঘোষাল",
+     "supplementary": true
+    },
+    {
+     "id": "putitunda",
+     "name": "Putitunda",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "পুতিতুণ্ড",
+     "supplementary": true
+    },
+    {
+     "id": "kanjilal",
+     "name": "Kanjilal",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "কাঞ্জিলাল",
+     "supplementary": true
+    },
+    {
+     "id": "kundagrami",
+     "name": "Kundagrami",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "কুন্দগ্রামী",
+     "supplementary": true
+    },
+    {
+     "id": "bhattacharya",
+     "name": "Bhattacharya (Bhattacharjee)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "ভট্টাচার্য",
+     "supplementary": true
+    },
+    {
+     "id": "chakraborty",
+     "name": "Chakraborty (Chakravarty)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "চক্রবর্তী",
+     "supplementary": true
+    },
+    {
+     "id": "lahiri",
+     "name": "Lahiri",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "লাহিড়ী",
+     "supplementary": true
+    },
+    {
+     "id": "sanyal",
+     "name": "Sanyal",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সান্যাল",
+     "supplementary": true
+    },
+    {
+     "id": "maitra",
+     "name": "Maitra (Moitra)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "মৈত্র",
+     "supplementary": true
+    },
+    {
+     "id": "bagchi",
+     "name": "Bagchi",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "বাগচী",
+     "supplementary": true
+    },
+    {
+     "id": "bhaduri",
+     "name": "Bhaduri",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "ভাদুড়ী",
+     "supplementary": true
+    },
+    {
+     "id": "acharya",
+     "name": "Acharya",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "আচার্য",
+     "supplementary": true
+    },
+    {
+     "id": "adhikari",
+     "name": "Adhikari",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "অধিকারী",
+     "supplementary": true
+    },
+    {
+     "id": "goswami",
+     "name": "Goswami",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "গোস্বামী",
+     "supplementary": true
+    },
+    {
+     "id": "thakur",
+     "name": "Thakur (Tagore)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "ঠাকুর",
+     "supplementary": true
+    },
+    {
+     "id": "ghatak",
+     "name": "Ghatak",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "ঘটক",
+     "supplementary": true
+    },
+    {
+     "id": "joardar",
+     "name": "Joardar",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "জোয়ারদার",
+     "supplementary": true
+    },
+    {
+     "id": "pakrashi",
+     "name": "Pakrashi",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "পাকড়াশী",
+     "supplementary": true
+    },
+    {
+     "id": "chaki",
+     "name": "Chaki",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "চাকী",
+     "supplementary": true
+    },
+    {
+     "id": "dikshit",
+     "name": "Dikshit",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "দীক্ষিত",
+     "supplementary": true
+    },
+    {
+     "id": "sarkar_brahmin",
+     "name": "Sarkar (Brahmin)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সরকার (ব্রাহ্মণ)",
+     "supplementary": true
+    },
+    {
+     "id": "majumdar",
+     "name": "Majumdar (Brahmin)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "মজুমদার (ব্রাহ্মণ)",
+     "supplementary": true
+    },
+    {
+     "id": "roy",
+     "name": "Roy (Brahmin)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "রায় (ব্রাহ্মণ)",
+     "supplementary": true
+    },
+    {
+     "id": "chowdhury_brahmin",
+     "name": "Chowdhury (Brahmin)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "চৌধুরী (ব্রাহ্মণ)",
+     "supplementary": true
+    },
+    {
+     "id": "bhattashali",
+     "name": "Bhattashali",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "ভট্টশালী",
+     "supplementary": true
+    },
+    {
+     "id": "sinha",
+     "name": "Sinha (Brahmin)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সিংহ (ব্রাহ্মণ)",
+     "supplementary": true
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "ব্রাহ্মণ (বাঙালি)",
+   "note": "Sub-entries after the divisions are surname/gain families (Kulin and others), not separate castes"
+  },
+  {
+   "id": "brahmin_gotras",
+   "name": "Brahmin Gotras (reference)",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "shandilya",
+     "name": "Shandilya",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "শাণ্ডিল্য"
+    },
+    {
+     "id": "kashyapa",
+     "name": "Kashyapa",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "কাশ্যপ"
+    },
+    {
+     "id": "bharadwaja",
+     "name": "Bharadwaja",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "ভরদ্বাজ"
+    },
+    {
+     "id": "savarna",
+     "name": "Savarna",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "সাবর্ণ"
+    },
+    {
+     "id": "vatsya",
+     "name": "Vatsya",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "বাৎস্য"
+    },
+    {
+     "id": "alamayana",
+     "name": "Alamayana",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "আলম্যায়ন"
+    },
+    {
+     "id": "gautama",
+     "name": "Gautama",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "গৌতম"
+    },
+    {
+     "id": "maudgalya",
+     "name": "Maudgalya",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "মৌদ্গল্য"
+    },
+    {
+     "id": "parashara",
+     "name": "Parashara",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "পরাশর"
+    },
+    {
+     "id": "kaushika",
+     "name": "Kaushika",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "কৌশিক"
+    },
+    {
+     "id": "atreya",
+     "name": "Atreya",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "আত্রেয়"
+    },
+    {
+     "id": "vasishtha",
+     "name": "Vasishtha",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "বশিষ্ঠ"
+    }
+   ],
+   "supplementary": true,
+   "note": "Gotras, not castes; shown for reference in matrimony",
+   "name_bn": "ব্রাহ্মণ গোত্র (তথ্যসূত্র)"
+  },
+  {
+   "id": "kayastha",
+   "name": "Kayastha (Bengali)",
+   "category": "General",
+   "also_known_as": [
+    "Kayet"
+   ],
+   "regions": [
+    "Kolkata",
+    "Howrah",
+    "Hooghly",
+    "Nadia",
+    "North 24 Parganas",
+    "South 24 Parganas",
+    "Bardhaman",
+    "Murshidabad"
+   ],
+   "subcastes": [
+    {
+     "id": "dakshin_rarhi_kayastha",
+     "name": "Dakshin Rarhi Kayastha",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "দক্ষিণ রাঢ়ী কায়স্থ"
+    },
+    {
+     "id": "uttar_rarhi_kayastha",
+     "name": "Uttar Rarhi Kayastha",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "উত্তর রাঢ়ী কায়স্থ"
+    },
+    {
+     "id": "bangaja_kayastha",
+     "name": "Bangaja Kayastha",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "বঙ্গজ কায়স্থ"
+    },
+    {
+     "id": "barendra_kayastha",
+     "name": "Barendra Kayastha",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "বারেন্দ্র কায়স্থ"
+    },
+    {
+     "id": "ghosh_kayastha",
+     "name": "Ghosh",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "ঘোষ",
+     "supplementary": true
+    },
+    {
+     "id": "bose_kayastha",
+     "name": "Bose (Basu)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "বসু",
+     "supplementary": true
+    },
+    {
+     "id": "mitra_kayastha",
+     "name": "Mitra",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "মিত্র",
+     "supplementary": true
+    },
+    {
+     "id": "guha_kayastha",
+     "name": "Guha",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "গুহ",
+     "supplementary": true
+    },
+    {
+     "id": "dutta_kayastha",
+     "name": "Dutta (Datta)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "দত্ত",
+     "supplementary": true
+    },
+    {
+     "id": "dey_kayastha",
+     "name": "Dey",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "দে",
+     "supplementary": true
+    },
+    {
+     "id": "kar_kayastha",
+     "name": "Kar",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "কর",
+     "supplementary": true
+    },
+    {
+     "id": "palit_kayastha",
+     "name": "Palit",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "পালিত",
+     "supplementary": true
+    },
+    {
+     "id": "sinha_kayastha",
+     "name": "Sinha (Singha)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সিংহ",
+     "supplementary": true
+    },
+    {
+     "id": "dhar_kayastha",
+     "name": "Dhar",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "ধর",
+     "supplementary": true
+    },
+    {
+     "id": "nag_kayastha",
+     "name": "Nag",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "নাগ",
+     "supplementary": true
+    },
+    {
+     "id": "nandi_kayastha",
+     "name": "Nandi",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "নন্দী",
+     "supplementary": true
+    },
+    {
+     "id": "sen_kayastha",
+     "name": "Sen",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সেন",
+     "supplementary": true
+    },
+    {
+     "id": "pal",
+     "name": "Pal",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "পাল",
+     "supplementary": true
+    },
+    {
+     "id": "roy_kayastha",
+     "name": "Roy",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "রায়",
+     "supplementary": true
+    },
+    {
+     "id": "mallick_kayastha",
+     "name": "Mallick",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "মল্লিক",
+     "supplementary": true
+    },
+    {
+     "id": "biswas",
+     "name": "Biswas",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "বিশ্বাস",
+     "supplementary": true
+    },
+    {
+     "id": "chaudhuri",
+     "name": "Chaudhuri (Chowdhury)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "চৌধুরী",
+     "supplementary": true
+    },
+    {
+     "id": "majumdar_kayastha",
+     "name": "Majumdar",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "মজুমদার",
+     "supplementary": true
+    },
+    {
+     "id": "das",
+     "name": "Das (Kayastha)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "দাস (কায়স্থ)",
+     "supplementary": true
+    },
+    {
+     "id": "bhadra",
+     "name": "Bhadra",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "ভদ্র",
+     "supplementary": true
+    },
+    {
+     "id": "chanda",
+     "name": "Chanda",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "চন্দ",
+     "supplementary": true
+    },
+    {
+     "id": "aich",
+     "name": "Aich",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "আইচ",
+     "supplementary": true
+    },
+    {
+     "id": "sur",
+     "name": "Sur",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সুর",
+     "supplementary": true
+    },
+    {
+     "id": "som",
+     "name": "Som",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সোম",
+     "supplementary": true
+    },
+    {
+     "id": "dam",
+     "name": "Dam",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "দাম",
+     "supplementary": true
+    },
+    {
+     "id": "rakshit",
+     "name": "Rakshit",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "রক্ষিত",
+     "supplementary": true
+    },
+    {
+     "id": "haldar",
+     "name": "Haldar",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "হালদার",
+     "supplementary": true
+    },
+    {
+     "id": "sarkar_kayastha",
+     "name": "Sarkar",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সরকার",
+     "supplementary": true
+    },
+    {
+     "id": "mustafi",
+     "name": "Mustafi",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "মুস্তাফি",
+     "supplementary": true
+    },
+    {
+     "id": "talukdar",
+     "name": "Talukdar",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "তালুকদার",
+     "supplementary": true
+    },
+    {
+     "id": "bakshi",
+     "name": "Bakshi",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "বক্সী",
+     "supplementary": true
+    },
+    {
+     "id": "sarma",
+     "name": "Sarma",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "শর্মা",
+     "supplementary": true
+    },
+    {
+     "id": "kundu",
+     "name": "Kundu",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "কুণ্ডু",
+     "supplementary": true
+    },
+    {
+     "id": "chakladar",
+     "name": "Chakladar",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "চাকলাদার",
+     "supplementary": true
+    },
+    {
+     "id": "biswas_kayastha",
+     "name": "Biswas (Kayastha)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "বিশ্বাস (কায়স্থ)",
+     "supplementary": true
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "কায়স্থ (বাঙালি)"
+  },
+  {
+   "id": "kayastha_families",
+   "name": "Kayastha Families (Dakshin Rarhi Kulin and Maulik)",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "ghosh",
+     "name": "Ghosh",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "ঘোষ"
+    },
+    {
+     "id": "bose",
+     "name": "Bose (Basu)",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "বসু"
+    },
+    {
+     "id": "mitra",
+     "name": "Mitra",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "মিত্র"
+    },
+    {
+     "id": "guha",
+     "name": "Guha",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "গুহ"
+    },
+    {
+     "id": "dutta",
+     "name": "Dutta",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "দত্ত"
+    },
+    {
+     "id": "dey",
+     "name": "Dey",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "দে"
+    },
+    {
+     "id": "kar",
+     "name": "Kar",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "কর"
+    },
+    {
+     "id": "palit",
+     "name": "Palit",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "পালিত"
+    },
+    {
+     "id": "singha",
+     "name": "Singha",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "সিংহ"
+    },
+    {
+     "id": "dhar",
+     "name": "Dhar",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "ধর"
+    },
+    {
+     "id": "nag",
+     "name": "Nag",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "নাগ"
+    },
+    {
+     "id": "nandi",
+     "name": "Nandi",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "নন্দী"
+    }
+   ],
+   "supplementary": true,
+   "note": "Kulin (Ghosh, Bose, Mitra, Guha, Dutta) and Maulik families",
+   "name_bn": "কায়স্থ বংশ (দক্ষিণ রাঢ়ী কুলীন ও মৌলিক)"
+  },
+  {
+   "id": "baidya",
+   "name": "Baidya",
+   "category": "General",
+   "also_known_as": [
+    "Vaidya"
+   ],
+   "regions": [
+    "Kolkata",
+    "Howrah",
+    "Hooghly",
+    "Nadia",
+    "North 24 Parganas",
+    "South 24 Parganas",
+    "Bardhaman",
+    "Murshidabad"
+   ],
+   "subcastes": [
+    {
+     "id": "rarhi_baidya",
+     "name": "Rarhi Baidya",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "রাঢ়ী বৈদ্য"
+    },
+    {
+     "id": "bangaja_baidya",
+     "name": "Bangaja Baidya",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "বঙ্গজ বৈদ্য"
+    },
+    {
+     "id": "sen",
+     "name": "Sen",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সেন"
+    },
+    {
+     "id": "gupta",
+     "name": "Gupta",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "গুপ্ত"
+    },
+    {
+     "id": "sengupta",
+     "name": "Sengupta",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সেনগুপ্ত"
+    },
+    {
+     "id": "dasgupta",
+     "name": "Dasgupta",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "দাশগুপ্ত"
+    },
+    {
+     "id": "kaviraj",
+     "name": "Kaviraj",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "কবিরাজ",
+     "supplementary": true
+    },
+    {
+     "id": "sen_sharma",
+     "name": "Sen Sharma",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "সেন শর্মা",
+     "supplementary": true
+    },
+    {
+     "id": "das_baidya",
+     "name": "Das (Baidya)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "দাস (বৈদ্য)",
+     "supplementary": true
+    },
+    {
+     "id": "dhanvantari_gotra",
+     "name": "Dhanvantari gotra",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "ধন্বন্তরি গোত্র",
+     "supplementary": true
+    },
+    {
+     "id": "maudgalya_gotra",
+     "name": "Maudgalya gotra (Baidya)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "মৌদ্গল্য গোত্র (বৈদ্য)",
+     "supplementary": true
+    },
+    {
+     "id": "shakti_gotra",
+     "name": "Shakti gotra",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "শক্তি গোত্র",
+     "supplementary": true
+    },
+    {
+     "id": "kashyapa_gotra",
+     "name": "Kashyapa gotra (Baidya)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Hooghly",
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas",
+      "Bardhaman",
+      "Murshidabad"
+     ],
+     "name_bn": "কাশ্যপ গোত্র (বৈদ্য)",
+     "supplementary": true
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "বৈদ্য"
+  },
+  {
+   "id": "subarnabanik",
+   "name": "Subarnabanik",
+   "category": "General",
+   "also_known_as": [
+    "Suvarna Banik"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "saptagrami_subarnabanik",
+     "name": "Saptagrami Subarnabanik",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "সপ্তগ্রামী সুবর্ণবণিক",
+     "supplementary": true
+    },
+    {
+     "id": "dakshin_rarhi_subarnabanik",
+     "name": "Dakshin Rarhi Subarnabanik",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "দক্ষিণ রাঢ়ী সুবর্ণবণিক",
+     "supplementary": true
+    }
+   ],
+   "supplementary": true,
+   "note": "OBC status not confirmed in the BCW lists above; shown as General, verify",
+   "name_bn": "সুবর্ণবণিক"
+  },
+  {
+   "id": "gandhabanik",
+   "name": "Gandhabanik",
+   "category": "General",
+   "also_known_as": [
+    "Gandha Banik"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "supplementary": true,
+   "note": "OBC status not confirmed in the BCW lists above; shown as General, verify",
+   "name_bn": "গন্ধবণিক"
+  },
+  {
+   "id": "sankhabanik",
+   "name": "Sankhabanik",
+   "category": "General",
+   "also_known_as": [
+    "Sankha Banik"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "supplementary": true,
+   "note": "OBC status not confirmed in the BCW lists above; shown as General, verify",
+   "name_bn": "শঙ্খবণিক"
+  },
+  {
+   "id": "mahishya",
+   "name": "Mahishya",
+   "category": "General",
+   "also_known_as": [
+    "Mahisya"
+   ],
+   "regions": [
+    "Purba Medinipur",
+    "Paschim Medinipur",
+    "Howrah",
+    "Hooghly",
+    "South 24 Parganas"
+   ],
+   "subcastes": [],
+   "supplementary": true,
+   "note": "Hele/Halia/Chasi-Kaibartta/Das Kaibartta is OBC-B; Mahishya as a whole not confirmed in the lists, verify",
+   "name_bn": "মাহিষ্য"
+  },
+  {
+   "id": "aguri",
+   "name": "Aguri",
+   "category": "General",
+   "also_known_as": [
+    "Ugra Kshatriya"
+   ],
+   "regions": [
+    "Bardhaman",
+    "Hooghly",
+    "Birbhum",
+    "Bankura"
+   ],
+   "subcastes": [],
+   "supplementary": true,
+   "note": "Not found in the SC/OBC lists above, verify",
+   "name_bn": "আগুরি"
+  },
+  {
+   "id": "saha",
+   "name": "Saha (Shaha)",
+   "category": "General",
+   "also_known_as": [
+    "Sunri-Saha"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "supplementary": true,
+   "note": "Sunri SC is 'excluding Saha'; OBC status not confirmed, verify",
+   "name_bn": "সাহা"
+  },
+  {
+   "id": "karan",
+   "name": "Karan",
+   "category": "General",
+   "also_known_as": [
+    "Karana"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "odia_karan",
+     "name": "Odia Karan",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "ওড়িয়া করণ"
+    },
+    {
+     "id": "bengali_karan",
+     "name": "Bengali Karan",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "বাঙালি করণ"
+    }
+   ],
+   "supplementary": true,
+   "note": "Compiled",
+   "name_bn": "করণ"
+  },
+  {
+   "id": "marwari_baniya",
+   "name": "Marwari / Baniya",
+   "category": "General",
+   "also_known_as": [
+    "Marwari"
+   ],
+   "regions": [
+    "Kolkata",
+    "Howrah",
+    "Siliguri",
+    "Asansol",
+    "Durgapur"
+   ],
+   "subcastes": [
+    {
+     "id": "agarwal",
+     "name": "Agarwal",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "আগরওয়াল"
+    },
+    {
+     "id": "maheshwari",
+     "name": "Maheshwari",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "মাহেশ্বরী"
+    },
+    {
+     "id": "oswal",
+     "name": "Oswal (Jain)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "ওসওয়াল (জৈন)"
+    },
+    {
+     "id": "khandelwal",
+     "name": "Khandelwal",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "খাণ্ডেলওয়াল"
+    },
+    {
+     "id": "porwal",
+     "name": "Porwal",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "পোরওয়াল"
+    },
+    {
+     "id": "shrimali",
+     "name": "Shrimali",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "শ্রীমালী"
+    },
+    {
+     "id": "saraogi",
+     "name": "Saraogi",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "সারাওগি"
+    },
+    {
+     "id": "rajasthani_rajput",
+     "name": "Rajasthani Rajput",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "রাজস্থানি রাজপুত"
+    },
+    {
+     "id": "jhunjhunwala",
+     "name": "Jhunjhunwala",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "ঝুনঝুনওয়ালা",
+     "supplementary": true
+    },
+    {
+     "id": "goenka",
+     "name": "Goenka",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "গোয়েঙ্কা",
+     "supplementary": true
+    },
+    {
+     "id": "poddar",
+     "name": "Poddar",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "পোদ্দার",
+     "supplementary": true
+    },
+    {
+     "id": "birla",
+     "name": "Birla",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "বিড়লা",
+     "supplementary": true
+    },
+    {
+     "id": "jalan",
+     "name": "Jalan",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "জালান",
+     "supplementary": true
+    },
+    {
+     "id": "bajoria",
+     "name": "Bajoria",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "বাজোরিয়া",
+     "supplementary": true
+    },
+    {
+     "id": "kanoria",
+     "name": "Kanoria",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "কানোরিয়া",
+     "supplementary": true
+    },
+    {
+     "id": "mohta",
+     "name": "Mohta",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "মোহতা",
+     "supplementary": true
+    },
+    {
+     "id": "bagla",
+     "name": "Bagla",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "বাগলা",
+     "supplementary": true
+    },
+    {
+     "id": "singhania",
+     "name": "Singhania",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "সিংহানিয়া",
+     "supplementary": true
+    },
+    {
+     "id": "rungta",
+     "name": "Rungta",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "রুংটা",
+     "supplementary": true
+    },
+    {
+     "id": "daga",
+     "name": "Daga",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Siliguri",
+      "Asansol",
+      "Durgapur"
+     ],
+     "name_bn": "ডাগা",
+     "supplementary": true
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "মাড়োয়ারি / বেনিয়া"
+  },
+  {
+   "id": "gujarati",
+   "name": "Gujarati",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "Kolkata",
+    "Howrah"
+   ],
+   "subcastes": [
+    {
+     "id": "gujarati_brahmin",
+     "name": "Gujarati Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah"
+     ],
+     "name_bn": "গুজরাটি ব্রাহ্মণ"
+    },
+    {
+     "id": "gujarati_baniya",
+     "name": "Gujarati Baniya",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah"
+     ],
+     "name_bn": "গুজরাটি বেনিয়া"
+    },
+    {
+     "id": "patel",
+     "name": "Patel",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah"
+     ],
+     "name_bn": "প্যাটেল"
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "গুজরাটি"
+  },
+  {
+   "id": "bihari_hindi_belt_hindu",
+   "name": "Bihari / Hindi-belt Hindu",
+   "category": "General",
+   "also_known_as": [
+    "Hindustani"
+   ],
+   "regions": [
+    "Kolkata",
+    "Howrah",
+    "Asansol",
+    "Durgapur",
+    "North 24 Parganas"
+   ],
+   "subcastes": [
+    {
+     "id": "brahmin_bihari_hindi_belt_hindu",
+     "name": "Brahmin (Bihari)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Asansol",
+      "Durgapur",
+      "North 24 Parganas"
+     ],
+     "name_bn": "ব্রাহ্মণ (বিহারি)"
+    },
+    {
+     "id": "rajput",
+     "name": "Rajput",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Asansol",
+      "Durgapur",
+      "North 24 Parganas"
+     ],
+     "name_bn": "রাজপুত"
+    },
+    {
+     "id": "bhumihar",
+     "name": "Bhumihar",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Asansol",
+      "Durgapur",
+      "North 24 Parganas"
+     ],
+     "name_bn": "ভূমিহার"
+    },
+    {
+     "id": "kayastha_bihari_hindi_belt_hindu",
+     "name": "Kayastha (Hindi-belt)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Asansol",
+      "Durgapur",
+      "North 24 Parganas"
+     ],
+     "name_bn": "কায়স্থ (হিন্দিভাষী)"
+    },
+    {
+     "id": "baniya",
+     "name": "Baniya (Hindi-belt)",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Asansol",
+      "Durgapur",
+      "North 24 Parganas"
+     ],
+     "name_bn": "বেনিয়া (হিন্দিভাষী)"
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "বিহারি / হিন্দিভাষী হিন্দু"
+  },
+  {
+   "id": "odia",
+   "name": "Odia (non-tribal)",
+   "category": "General",
+   "also_known_as": [
+    "Oriya"
+   ],
+   "regions": [
+    "Purba Medinipur",
+    "Paschim Medinipur",
+    "Howrah",
+    "Kolkata"
+   ],
+   "subcastes": [
+    {
+     "id": "odia_brahmin",
+     "name": "Odia Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Purba Medinipur",
+      "Paschim Medinipur",
+      "Howrah",
+      "Kolkata"
+     ],
+     "name_bn": "ওড়িয়া ব্রাহ্মণ"
+    },
+    {
+     "id": "khandayat",
+     "name": "Khandayat",
+     "also_known_as": [],
+     "regions": [
+      "Purba Medinipur",
+      "Paschim Medinipur",
+      "Howrah",
+      "Kolkata"
+     ],
+     "name_bn": "খণ্ডায়ত"
+    },
+    {
+     "id": "karan_odia",
+     "name": "Karan (Odia)",
+     "also_known_as": [],
+     "regions": [
+      "Purba Medinipur",
+      "Paschim Medinipur",
+      "Howrah",
+      "Kolkata"
+     ],
+     "name_bn": "করণ (ওড়িয়া)"
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "ওড়িয়া (অ-উপজাতি)"
+  },
+  {
+   "id": "punjabi_sikh",
+   "name": "Punjabi / Sikh",
+   "category": "General",
+   "also_known_as": [
+    "Sikh"
+   ],
+   "regions": [
+    "Kolkata",
+    "Howrah",
+    "Asansol",
+    "Siliguri"
+   ],
+   "subcastes": [
+    {
+     "id": "khatri",
+     "name": "Khatri",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Asansol",
+      "Siliguri"
+     ],
+     "name_bn": "খত্রি"
+    },
+    {
+     "id": "arora",
+     "name": "Arora",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Asansol",
+      "Siliguri"
+     ],
+     "name_bn": "অরোরা"
+    },
+    {
+     "id": "jat_sikh",
+     "name": "Jat Sikh",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Asansol",
+      "Siliguri"
+     ],
+     "name_bn": "জাট শিখ"
+    },
+    {
+     "id": "ramgarhia",
+     "name": "Ramgarhia",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Asansol",
+      "Siliguri"
+     ],
+     "name_bn": "রামগড়িয়া"
+    },
+    {
+     "id": "saini",
+     "name": "Saini",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Asansol",
+      "Siliguri"
+     ],
+     "name_bn": "সাইনি"
+    },
+    {
+     "id": "punjabi_brahmin",
+     "name": "Punjabi Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Asansol",
+      "Siliguri"
+     ],
+     "name_bn": "পাঞ্জাবি ব্রাহ্মণ"
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "পাঞ্জাবি / শিখ"
+  },
+  {
+   "id": "sindhi",
+   "name": "Sindhi",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "Kolkata",
+    "Howrah"
+   ],
+   "subcastes": [
+    {
+     "id": "lohana",
+     "name": "Lohana",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah"
+     ],
+     "name_bn": "লোহানা"
+    },
+    {
+     "id": "bhatia",
+     "name": "Bhatia",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah"
+     ],
+     "name_bn": "ভাটিয়া"
+    },
+    {
+     "id": "amil",
+     "name": "Amil",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah"
+     ],
+     "name_bn": "আমিল"
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "সিন্ধি"
+  },
+  {
+   "id": "nepali",
+   "name": "Nepali (Gorkha, General groups)",
+   "category": "General",
+   "also_known_as": [
+    "Gorkha"
+   ],
+   "regions": [
+    "Darjeeling",
+    "Kalimpong",
+    "Jalpaiguri",
+    "Siliguri"
+   ],
+   "subcastes": [
+    {
+     "id": "chhetri",
+     "name": "Chhetri",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong",
+      "Jalpaiguri",
+      "Siliguri"
+     ],
+     "name_bn": "ছেত্রী"
+    },
+    {
+     "id": "thakuri",
+     "name": "Thakuri",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong",
+      "Jalpaiguri",
+      "Siliguri"
+     ],
+     "name_bn": "ঠাকুরি"
+    },
+    {
+     "id": "bahun",
+     "name": "Bahun (Brahmin)",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong",
+      "Jalpaiguri",
+      "Siliguri"
+     ],
+     "name_bn": "বাহুন (ব্রাহ্মণ)"
+    },
+    {
+     "id": "gurung_nepali",
+     "name": "Gurung (General)",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong",
+      "Jalpaiguri",
+      "Siliguri"
+     ],
+     "name_bn": "গুরুং (সাধারণ)",
+     "supplementary": true
+    },
+    {
+     "id": "magar",
+     "name": "Magar",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong",
+      "Jalpaiguri",
+      "Siliguri"
+     ],
+     "name_bn": "মাগার",
+     "supplementary": true
+    },
+    {
+     "id": "sherpa_nepali",
+     "name": "Sherpa (General)",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong",
+      "Jalpaiguri",
+      "Siliguri"
+     ],
+     "name_bn": "শেরপা (সাধারণ)",
+     "supplementary": true
+    },
+    {
+     "id": "kami_nepali",
+     "name": "Kami (General)",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong",
+      "Jalpaiguri",
+      "Siliguri"
+     ],
+     "name_bn": "কামি (সাধারণ)",
+     "supplementary": true
+    },
+    {
+     "id": "sarki_nepali",
+     "name": "Sarki (General)",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong",
+      "Jalpaiguri",
+      "Siliguri"
+     ],
+     "name_bn": "সার্কি (সাধারণ)",
+     "supplementary": true
+    }
+   ],
+   "supplementary": true,
+   "note": "Other Nepali groups appear in SC/ST/OBC; Nepali Brahmin is OBC-B",
+   "name_bn": "নেপালি (গোর্খা, সাধারণ শ্রেণি)"
+  },
+  {
+   "id": "assamese",
+   "name": "Assamese",
+   "category": "General",
+   "also_known_as": [
+    "Asomiya"
+   ],
+   "regions": [
+    "Cooch Behar",
+    "Jalpaiguri",
+    "Alipurduar",
+    "Kolkata"
+   ],
+   "subcastes": [
+    {
+     "id": "assamese_brahmin",
+     "name": "Assamese Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Cooch Behar",
+      "Jalpaiguri",
+      "Alipurduar",
+      "Kolkata"
+     ],
+     "name_bn": "অসমীয়া ব্রাহ্মণ"
+    },
+    {
+     "id": "kalita",
+     "name": "Kalita",
+     "also_known_as": [],
+     "regions": [
+      "Cooch Behar",
+      "Jalpaiguri",
+      "Alipurduar",
+      "Kolkata"
+     ],
+     "name_bn": "কলিতা"
+    },
+    {
+     "id": "ahom",
+     "name": "Ahom",
+     "also_known_as": [],
+     "regions": [
+      "Cooch Behar",
+      "Jalpaiguri",
+      "Alipurduar",
+      "Kolkata"
+     ],
+     "name_bn": "আহোম"
+    },
+    {
+     "id": "assamese_kayastha",
+     "name": "Assamese Kayastha",
+     "also_known_as": [],
+     "regions": [
+      "Cooch Behar",
+      "Jalpaiguri",
+      "Alipurduar",
+      "Kolkata"
+     ],
+     "name_bn": "অসমীয়া কায়স্থ"
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "অসমীয়া"
+  },
+  {
+   "id": "tamil",
+   "name": "Tamil",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "Kolkata"
+   ],
+   "subcastes": [
+    {
+     "id": "iyer",
+     "name": "Iyer",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata"
+     ],
+     "name_bn": "আইয়ার"
+    },
+    {
+     "id": "iyengar",
+     "name": "Iyengar",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata"
+     ],
+     "name_bn": "আয়েঙ্গার"
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "তামিল"
+  },
+  {
+   "id": "malayali",
+   "name": "Malayali",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "Kolkata"
+   ],
+   "subcastes": [
+    {
+     "id": "nair",
+     "name": "Nair",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata"
+     ],
+     "name_bn": "নায়ার"
+    },
+    {
+     "id": "namboodiri",
+     "name": "Namboodiri",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata"
+     ],
+     "name_bn": "নাম্বুদিরি"
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "মালয়ালি"
+  },
+  {
+   "id": "telugu",
+   "name": "Telugu",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "Kolkata",
+    "Howrah"
+   ],
+   "subcastes": [],
+   "supplementary": true,
+   "name_bn": "তেলুগু"
+  },
+  {
+   "id": "marathi",
+   "name": "Marathi",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "Kolkata"
+   ],
+   "subcastes": [
+    {
+     "id": "deshastha_brahmin",
+     "name": "Deshastha Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata"
+     ],
+     "name_bn": "দেশস্থ ব্রাহ্মণ"
+    },
+    {
+     "id": "chitpavan_brahmin",
+     "name": "Chitpavan Brahmin",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata"
+     ],
+     "name_bn": "চিৎপাবন ব্রাহ্মণ"
+    },
+    {
+     "id": "maratha",
+     "name": "Maratha",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata"
+     ],
+     "name_bn": "মারাঠা"
+    }
+   ],
+   "supplementary": true,
+   "name_bn": "মারাঠি"
+  },
+  {
+   "id": "muslim",
+   "name": "Muslim (General groups)",
+   "category": "General",
+   "also_known_as": [
+    "Ashraf"
+   ],
+   "regions": [
+    "Murshidabad",
+    "Malda",
+    "Uttar Dinajpur",
+    "Kolkata",
+    "North 24 Parganas"
+   ],
+   "subcastes": [
+    {
+     "id": "syed",
+     "name": "Syed (Sayyid)",
+     "also_known_as": [],
+     "regions": [
+      "Murshidabad",
+      "Malda",
+      "Uttar Dinajpur",
+      "Kolkata",
+      "North 24 Parganas"
+     ],
+     "name_bn": "সৈয়দ"
+    },
+    {
+     "id": "pathan",
+     "name": "Pathan",
+     "also_known_as": [],
+     "regions": [
+      "Murshidabad",
+      "Malda",
+      "Uttar Dinajpur",
+      "Kolkata",
+      "North 24 Parganas"
+     ],
+     "name_bn": "পাঠান"
+    },
+    {
+     "id": "mughal",
+     "name": "Mughal",
+     "also_known_as": [],
+     "regions": [
+      "Murshidabad",
+      "Malda",
+      "Uttar Dinajpur",
+      "Kolkata",
+      "North 24 Parganas"
+     ],
+     "name_bn": "মুঘল"
+    },
+    {
+     "id": "mirza",
+     "name": "Mirza",
+     "also_known_as": [],
+     "regions": [
+      "Murshidabad",
+      "Malda",
+      "Uttar Dinajpur",
+      "Kolkata",
+      "North 24 Parganas"
+     ],
+     "name_bn": "মির্জা"
+    },
+    {
+     "id": "siddiqui",
+     "name": "Siddiqui",
+     "also_known_as": [],
+     "regions": [
+      "Murshidabad",
+      "Malda",
+      "Uttar Dinajpur",
+      "Kolkata",
+      "North 24 Parganas"
+     ],
+     "name_bn": "সিদ্দিকী"
+    },
+    {
+     "id": "qureshi",
+     "name": "Qureshi",
+     "also_known_as": [],
+     "regions": [
+      "Murshidabad",
+      "Malda",
+      "Uttar Dinajpur",
+      "Kolkata",
+      "North 24 Parganas"
+     ],
+     "name_bn": "কুরেশি"
+    },
+    {
+     "id": "dawoodi_bohra",
+     "name": "Dawoodi Bohra",
+     "also_known_as": [],
+     "regions": [
+      "Murshidabad",
+      "Malda",
+      "Uttar Dinajpur",
+      "Kolkata",
+      "North 24 Parganas"
+     ],
+     "name_bn": "দাউদি বোহরা"
+    },
+    {
+     "id": "memon",
+     "name": "Memon",
+     "also_known_as": [],
+     "regions": [
+      "Murshidabad",
+      "Malda",
+      "Uttar Dinajpur",
+      "Kolkata",
+      "North 24 Parganas"
+     ],
+     "name_bn": "মেমন"
+    },
+    {
+     "id": "khoja",
+     "name": "Khoja (Ismaili)",
+     "also_known_as": [],
+     "regions": [
+      "Murshidabad",
+      "Malda",
+      "Uttar Dinajpur",
+      "Kolkata",
+      "North 24 Parganas"
+     ],
+     "name_bn": "খোজা (ইসমাইলি)"
+    }
+   ],
+   "state_category": "Muslim",
+   "community": "Muslim",
+   "supplementary": true,
+   "note": "Sekh/Sheikh, Khan, Shah and many other Muslim groups are in the OBC list above",
+   "name_bn": "মুসলিম (সাধারণ শ্রেণি)"
+  },
+  {
+   "id": "christian",
+   "name": "Christian",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "Kolkata",
+    "Darjeeling",
+    "Kalimpong",
+    "North 24 Parganas"
+   ],
+   "subcastes": [
+    {
+     "id": "catholic",
+     "name": "Catholic",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Darjeeling",
+      "Kalimpong",
+      "North 24 Parganas"
+     ],
+     "name_bn": "ক্যাথলিক"
+    },
+    {
+     "id": "protestant",
+     "name": "Protestant",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Darjeeling",
+      "Kalimpong",
+      "North 24 Parganas"
+     ],
+     "name_bn": "প্রোটেস্ট্যান্ট"
+    },
+    {
+     "id": "baptist",
+     "name": "Baptist",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Darjeeling",
+      "Kalimpong",
+      "North 24 Parganas"
+     ],
+     "name_bn": "ব্যাপটিস্ট"
+    },
+    {
+     "id": "church_of_north_india",
+     "name": "Church of North India",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Darjeeling",
+      "Kalimpong",
+      "North 24 Parganas"
+     ],
+     "name_bn": "চার্চ অফ নর্থ ইন্ডিয়া"
+    }
+   ],
+   "state_category": "Christian",
+   "community": "Christian",
+   "supplementary": true,
+   "name_bn": "খ্রিস্টান"
+  },
+  {
+   "id": "anglo_indian",
+   "name": "Anglo-Indian",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "Kolkata"
+   ],
+   "subcastes": [],
+   "community": "Anglo-Indian",
+   "supplementary": true,
+   "name_bn": "অ্যাংলো-ইন্ডিয়ান"
+  },
+  {
+   "id": "armenian",
+   "name": "Armenian",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "Kolkata"
+   ],
+   "subcastes": [],
+   "community": "Armenian",
+   "supplementary": true,
+   "name_bn": "আর্মেনীয়"
+  },
+  {
+   "id": "jewish",
+   "name": "Jewish (Baghdadi)",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "Kolkata"
+   ],
+   "subcastes": [],
+   "community": "Jewish",
+   "supplementary": true,
+   "name_bn": "ইহুদি (বাগদাদি)"
+  },
+  {
+   "id": "chinese_indian",
+   "name": "Chinese-Indian",
+   "category": "General",
+   "also_known_as": [
+    "Hakka"
+   ],
+   "regions": [
+    "Kolkata"
+   ],
+   "subcastes": [],
+   "community": "Chinese",
+   "supplementary": true,
+   "name_bn": "চীনা-ভারতীয়"
+  },
+  {
+   "id": "parsi",
+   "name": "Parsi",
+   "category": "General",
+   "also_known_as": [
+    "Zoroastrian"
+   ],
+   "regions": [
+    "Kolkata"
+   ],
+   "subcastes": [],
+   "community": "Parsi",
+   "supplementary": true,
+   "name_bn": "পারসি"
+  },
+  {
+   "id": "jain",
+   "name": "Jain",
+   "category": "General",
+   "also_known_as": [],
+   "regions": [
+    "Kolkata",
+    "Howrah",
+    "Murshidabad"
+   ],
+   "subcastes": [
+    {
+     "id": "digambar_jain",
+     "name": "Digambar Jain",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Murshidabad"
+     ],
+     "name_bn": "দিগম্বর জৈন"
+    },
+    {
+     "id": "shwetambar_jain",
+     "name": "Shwetambar Jain",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Murshidabad"
+     ],
+     "name_bn": "শ্বেতাম্বর জৈন"
+    },
+    {
+     "id": "sthanakvasi_jain",
+     "name": "Sthanakvasi Jain",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Murshidabad"
+     ],
+     "name_bn": "স্থানকবাসী জৈন"
+    },
+    {
+     "id": "terapanthi_jain",
+     "name": "Terapanthi Jain",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Murshidabad"
+     ],
+     "name_bn": "তেরাপন্থী জৈন"
+    },
+    {
+     "id": "oswal_jain",
+     "name": "Oswal Jain",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Howrah",
+      "Murshidabad"
+     ],
+     "name_bn": "ওসওয়াল জৈন"
+    }
+   ],
+   "state_category": "Jain",
+   "community": "Jain",
+   "supplementary": true,
+   "name_bn": "জৈন"
+  },
+  {
+   "id": "buddhist",
+   "name": "Buddhist (Barua / Bengali Buddhist)",
+   "category": "General",
+   "also_known_as": [
+    "Barua"
+   ],
+   "regions": [
+    "Kolkata",
+    "Darjeeling"
+   ],
+   "subcastes": [
+    {
+     "id": "barua",
+     "name": "Barua",
+     "also_known_as": [],
+     "regions": [
+      "Kolkata",
+      "Darjeeling"
+     ],
+     "name_bn": "বড়ুয়া"
+    }
+   ],
+   "state_category": "Buddhist",
+   "community": "Buddhist",
+   "supplementary": true,
+   "name_bn": "বৌদ্ধ (বড়ুয়া / বাঙালি বৌদ্ধ)"
+  },
+  {
+   "id": "dhanuk",
+   "name": "Dhanuk",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "ধানুক",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "goala",
+   "name": "Goala",
+   "category": "OBC",
+   "also_known_as": [
+    "Gope",
+    "Pallav Gope",
+    "Ballav Gope",
+    "Yadav Gope",
+    "Ahir",
+    "Yadav"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "pallav_gope",
+     "name": "Pallav Gope",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "পল্লব গোপ"
+    },
+    {
+     "id": "ballav_gope",
+     "name": "Ballav Gope",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "বল্লভ গোপ"
+    },
+    {
+     "id": "yadav_gope",
+     "name": "Yadav Gope",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "যাদব গোপ"
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "গোয়ালা",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "jolah",
+   "name": "Jolah",
+   "category": "OBC",
+   "also_known_as": [
+    "Ansari-Momin"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "ansari",
+     "name": "Ansari",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "আনসারী",
+     "supplementary": true
+    },
+    {
+     "id": "momin",
+     "name": "Momin",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "মোমিন",
+     "supplementary": true
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "জোলা",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "kahar",
+   "name": "Kahar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "কাহার",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "keori",
+   "name": "Keori",
+   "category": "OBC",
+   "also_known_as": [
+    "Koiri"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "কেওরি",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "khen",
+   "name": "Khen",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "খেন",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "kumbhakar",
+   "name": "Kumbhakar",
+   "category": "OBC",
+   "also_known_as": [
+    "Kumbhar",
+    "Pal"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "pal_kumbhakar",
+     "name": "Pal",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "পাল",
+     "supplementary": true
+    },
+    {
+     "id": "kumbhar",
+     "name": "Kumbhar",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "কুম্ভার",
+     "supplementary": true
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "কুম্ভকার",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "nagar",
+   "name": "Nagar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "নাগর",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "napit",
+   "name": "Napit",
+   "category": "OBC",
+   "also_known_as": [
+    "Nai",
+    "Hajam"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "nai",
+     "name": "Nai",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "নাই",
+     "supplementary": true
+    },
+    {
+     "id": "hajam",
+     "name": "Hajam",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "হাজাম",
+     "supplementary": true
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "নাপিত",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "nashya_sekh",
+   "name": "Nashya-Sekh",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "নশ্য-শেখ",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "patidar",
+   "name": "Patidar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "পাটিদার",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "satchasi",
+   "name": "Satchasi",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "সৎচাষী",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "tanti",
+   "name": "Tanti",
+   "category": "OBC",
+   "also_known_as": [
+    "Tantubaya",
+    "Basak"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "tantubaya",
+     "name": "Tantubaya",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "তন্তুবায়",
+     "supplementary": true
+    },
+    {
+     "id": "basak",
+     "name": "Basak",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "বসাক",
+     "supplementary": true
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "তাঁতি",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "yogi",
+   "name": "Yogi",
+   "category": "OBC",
+   "also_known_as": [
+    "Nath"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "যোগী",
+   "note": "Former OBC-A category; also on central NCBC list"
+  },
+  {
+   "id": "baishya_kapali",
+   "name": "Baishya Kapali",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "বৈশ্য কাপালি",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "bansi_barman",
+   "name": "Bansi Barman",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "বংশী বর্মণ",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "barujibi",
+   "name": "Barujibi",
+   "category": "OBC",
+   "also_known_as": [
+    "Barui"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "বারুজীবী",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "betkar",
+   "name": "Betkar",
+   "category": "OBC",
+   "also_known_as": [
+    "Bentkar"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "বেতকর",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "bhar",
+   "name": "Bhar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "ভর",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "bhujel",
+   "name": "Bhujel",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "ভুজেল",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "bungchheng",
+   "name": "Bungchheng",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "বুংছেং",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "chitrakar",
+   "name": "Chitrakar",
+   "category": "OBC",
+   "also_known_as": [
+    "Patua"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "চিত্রকর",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "chowduli",
+   "name": "Chowduli",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "চৌদুলি",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "dewan",
+   "name": "Dewan",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "দেওয়ান",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "dhimal",
+   "name": "Dhimal",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "ধিমাল",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "dhunia",
+   "name": "Dhunia",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "ধুনিয়া",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "fakir",
+   "name": "Fakir",
+   "category": "OBC",
+   "also_known_as": [
+    "Sain"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "ফকির",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "gangot",
+   "name": "Gangot",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "গাঙ্গোত",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "hajjam",
+   "name": "Hajjam",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "হাজ্জাম",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "hawari",
+   "name": "Hawari",
+   "category": "OBC",
+   "also_known_as": [
+    "Dhobi"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "হাওয়ারি",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "hele",
+   "name": "Hele",
+   "category": "OBC",
+   "also_known_as": [
+    "Halia",
+    "Chasi-Kaibartta",
+    "Das Kaibartta"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "halia",
+     "name": "Halia",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "হালিয়া"
+    },
+    {
+     "id": "chasi_kaibartta",
+     "name": "Chasi-Kaibartta",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "চাষী-কৈবর্ত"
+    },
+    {
+     "id": "das_kaibartta",
+     "name": "Das Kaibartta",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "দাস কৈবর্ত"
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "হেলে",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "jogi",
+   "name": "Jogi",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "যোগী",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "kansari",
+   "name": "Kansari",
+   "category": "OBC",
+   "also_known_as": [
+    "Kasera"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "কাঁসারি",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "kapali",
+   "name": "Kapali",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "কাপালি",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "karani",
+   "name": "Karani",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "করণী",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "karmakar",
+   "name": "Karmakar",
+   "category": "OBC",
+   "also_known_as": [
+    "Kamar"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "kamar",
+     "name": "Kamar",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "কামার",
+     "supplementary": true
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "কর্মকার",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "kasai",
+   "name": "Kasai",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "কসাই",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "khandait",
+   "name": "Khandait",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "খণ্ডাইত",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "kosta",
+   "name": "Kosta",
+   "category": "OBC",
+   "also_known_as": [
+    "Kostha"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "কোস্ট",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "kurmi",
+   "name": "Kurmi",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "mahato",
+     "name": "Mahato",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "মাহাতো",
+     "supplementary": true
+    },
+    {
+     "id": "kurmi_kurmi",
+     "name": "Kurmi (Jangalmahal)",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "কুর্মি (জঙ্গলমহল)",
+     "supplementary": true
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "কুর্মি",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "lakhera",
+   "name": "Lakhera",
+   "category": "OBC",
+   "also_known_as": [
+    "Laahera"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "লাখেরা",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "malakar",
+   "name": "Malakar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "মালাকার",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "mangar",
+   "name": "Mangar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "মঙ্গর",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "moira",
+   "name": "Moira",
+   "category": "OBC",
+   "also_known_as": [
+    "Modak",
+    "Halwai"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "modak",
+     "name": "Modak",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "মোদক"
+    },
+    {
+     "id": "halwai",
+     "name": "Halwai",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "হালওয়াই"
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "ময়রা",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "nembang",
+   "name": "Nembang",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "নেম্বাং",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "newar",
+   "name": "Newar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "Darjeeling",
+    "Kalimpong"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "নেওয়ার",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "pahadia_muslim",
+   "name": "Pahadia Muslim",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "পাহাড়িয়া মুসলিম",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "rai",
+   "name": "Rai",
+   "category": "OBC",
+   "also_known_as": [
+    "Chamling"
+   ],
+   "regions": [
+    "Darjeeling",
+    "Kalimpong"
+   ],
+   "subcastes": [
+    {
+     "id": "chamling",
+     "name": "Chamling",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong"
+     ],
+     "name_bn": "চামলিং",
+     "supplementary": true
+    },
+    {
+     "id": "khambu_rai",
+     "name": "Khambu Rai",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong"
+     ],
+     "name_bn": "খাম্বু রাই",
+     "supplementary": true
+    },
+    {
+     "id": "bantawa_rai",
+     "name": "Bantawa Rai",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong"
+     ],
+     "name_bn": "বান্তাওয়া রাই",
+     "supplementary": true
+    },
+    {
+     "id": "kulung_rai",
+     "name": "Kulung Rai",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong"
+     ],
+     "name_bn": "কুলুঙ রাই",
+     "supplementary": true
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "রাই",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "raju",
+   "name": "Raju",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "রাজু",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "rayeen",
+   "name": "Rayeen",
+   "category": "OBC",
+   "also_known_as": [
+    "Kunjra"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "রায়িন",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "roniwar",
+   "name": "Roniwar",
+   "category": "OBC",
+   "also_known_as": [
+    "Rauniyar"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "রোনিওয়ার",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "sampang",
+   "name": "Sampang",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "সাম্পাং",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "sarak",
+   "name": "Sarak",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "সরাক",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "scheduled_castes_converts_to_christianity_and_their_progeny",
+   "name": "Scheduled Castes converts to Christianity and their progeny",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "তফসিলি জাতি থেকে খ্রিস্টধর্মে ধর্মান্তরিত ব্যক্তি ও তাঁদের বংশধর",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "shankakar",
+   "name": "Shankakar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "শঙ্খকার",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "shershabadia",
+   "name": "Shershabadia",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "শেরশাবাদিয়া",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "sukli",
+   "name": "Sukli",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "সুকলি",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "sunuwar",
+   "name": "Sunuwar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "সুনুওয়ার",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "sutradhar",
+   "name": "Sutradhar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "sutar",
+     "name": "Sutar",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "সুতার",
+     "supplementary": true
+    },
+    {
+     "id": "chutor",
+     "name": "Chutor",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "ছুতার",
+     "supplementary": true
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "সূত্রধর",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "swarnakar",
+   "name": "Swarnakar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "sonar",
+     "name": "Sonar",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "সোনার",
+     "supplementary": true
+    },
+    {
+     "id": "swarnakar_swarnakar",
+     "name": "Swarnakar (Rarhi)",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "স্বর্ণকার (রাঢ়ী)",
+     "supplementary": true
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "স্বর্ণকার",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "tamboli",
+   "name": "Tamboli",
+   "category": "OBC",
+   "also_known_as": [
+    "Tamali"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "তাম্বুলি",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "teli",
+   "name": "Teli",
+   "category": "OBC",
+   "also_known_as": [
+    "Kolu",
+    "Tili"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "kolu",
+     "name": "Kolu",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "কোলু",
+     "supplementary": true
+    },
+    {
+     "id": "tili",
+     "name": "Tili",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "তিলি",
+     "supplementary": true
+    }
+   ],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "তেলি",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "thami",
+   "name": "Thami",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "থামি",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "turha",
+   "name": "Turha",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "name_bn": "তুরহা",
+   "note": "Former OBC-B category; also on central NCBC list"
+  },
+  {
+   "id": "bharbhuja",
+   "name": "Bharbhuja",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "note": "In 2026 state list (no. 59) and central list; West Bengal Commission re-surveying Bharbhuja and Devanga (as of mid-2025); also on central NCBC list",
+   "name_bn": "ভাড়ভুজা"
+  },
+  {
+   "id": "devanga",
+   "name": "Devanga",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (State list, 66 classes, 7%)",
+   "note": "In 2026 state list (no. 64); West Bengal Commission re-surveying Devanga and Bharbhuja (as of mid-2025)",
+   "name_bn": "দেবাঙ্গ"
+  },
+  {
+   "id": "kalwar",
+   "name": "Kalwar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Central list only)",
+   "name_bn": "কলওয়ার",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "churihar",
+   "name": "Churihar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Central list only)",
+   "note": "Central list entry 38 only",
+   "name_bn": "চুড়িহার"
+  },
+  {
+   "id": "rangwa",
+   "name": "Rangwa",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Central list only)",
+   "note": "Central list entry 44 only",
+   "name_bn": "রংওয়া"
+  },
+  {
+   "id": "akunji",
+   "name": "Akunji",
+   "category": "OBC",
+   "also_known_as": [
+    "Akan",
+    "Akhan"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "আকুঞ্জি",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "baidya_muslim",
+   "name": "Baidya Muslim",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "বৈদ্য মুসলিম",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "beldar_muslim",
+   "name": "Beldar Muslim",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "বেলদার মুসলিম",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "bhatia_muslim",
+   "name": "Bhatia Muslim",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "ভাটিয়া মুসলিম",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "chasatti",
+   "name": "Chasatti",
+   "category": "OBC",
+   "also_known_as": [
+    "Chasa"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "চাষাট্টি",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "dhabak",
+   "name": "Dhabak",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "ধবক",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "dhali",
+   "name": "Dhali",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "ঢালী",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "gayen",
+   "name": "Gayen",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "গায়েন",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "gazi",
+   "name": "Gazi",
+   "category": "OBC",
+   "also_known_as": [
+    "Par"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "গাজী",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "goldar",
+   "name": "Goldar",
+   "category": "OBC",
+   "also_known_as": [
+    "Golder"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "গোলদার",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "kayal",
+   "name": "Kayal",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "কায়াল",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "kazi",
+   "name": "Kazi",
+   "category": "OBC",
+   "also_known_as": [
+    "Kaji",
+    "Quazi",
+    "Quaji"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "কাজী",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "khan",
+   "name": "Khan",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "খান",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "khansama",
+   "name": "Khansama",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "খানসামা",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "layek",
+   "name": "Layek",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "লায়েক",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "mahaldar",
+   "name": "Mahaldar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মহলদার",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "majhi",
+   "name": "Majhi",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মাঝি",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "mal_muslim",
+   "name": "Mal Muslim",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মাল মুসলিম",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "malita",
+   "name": "Malita",
+   "category": "OBC",
+   "also_known_as": [
+    "Malitha",
+    "Malitya"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মালিতা",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "mistri",
+   "name": "Mistri",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মিস্ত্রি",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "muslim_biswas",
+   "name": "Muslim Biswas",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম বিশ্বাস",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "muslim_dafadar",
+   "name": "Muslim Dafadar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম দফাদার",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "muslim_darji",
+   "name": "Muslim Darji",
+   "category": "OBC",
+   "also_known_as": [
+    "Ostagar",
+    "Idrishi"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম দর্জি",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "muslim_mandal",
+   "name": "Muslim Mandal",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম মণ্ডল",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "muslim_molla",
+   "name": "Muslim Molla",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম মোল্লা",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "muslim_piyada",
+   "name": "Muslim Piyada",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম পিয়াদা",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "muslim_sanpui",
+   "name": "Muslim Sanpui",
+   "category": "OBC",
+   "also_known_as": [
+    "Sapui"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম সানপুই",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "muslim_sardar",
+   "name": "Muslim Sardar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম সর্দার",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "naiya",
+   "name": "Naiya",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "নাইয়া",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "paik",
+   "name": "Paik",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "পাইক",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "sarkar",
+   "name": "Sarkar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "সরকার",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "sekh",
+   "name": "Sekh",
+   "category": "OBC",
+   "also_known_as": [
+    "Seikh",
+    "Sheikh"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "শেখ",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "shah",
+   "name": "Shah",
+   "category": "OBC",
+   "also_known_as": [
+    "Sahaji"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "শাহ",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "siuli",
+   "name": "Siuli",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "শিউলি",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "tutia",
+   "name": "Tutia",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "তুতিয়া",
+   "note": "Former OBC-A category"
+  },
+  {
+   "id": "abdal",
+   "name": "Abdal",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "আবদাল",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "bairagi",
+   "name": "Bairagi",
+   "category": "OBC",
+   "also_known_as": [
+    "Baishnab"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "বৈরাগী",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "basni",
+   "name": "Basni",
+   "category": "OBC",
+   "also_known_as": [
+    "Bosni"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "বসনি",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "bayen",
+   "name": "Bayen",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "বায়েন",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "bepari",
+   "name": "Bepari",
+   "category": "OBC",
+   "also_known_as": [
+    "Byapari"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "বেপারী",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "bhangi",
+   "name": "Bhangi (Muslim)",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "ভাঙ্গি (মুসলিম)",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "bhuiya_obc",
+   "name": "Bhuiya (Muslim)",
+   "category": "OBC",
+   "also_known_as": [
+    "Bhunya"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "ভুঁইয়া (মুসলিম)",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "chowdhury",
+   "name": "Chowdhury (Muslim)",
+   "category": "OBC",
+   "also_known_as": [
+    "Chowdhuri"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "চৌধুরী (মুসলিম)",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "dalal",
+   "name": "Dalal",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "দালাল",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "daptari",
+   "name": "Daptari",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "দপ্তরি",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "dewan_obc",
+   "name": "Dewan (Muslim)",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "দেওয়ান (মুসলিম)",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "dhukre",
+   "name": "Dhukre",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "ঢুকরে",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "gharami",
+   "name": "Gharami",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "ঘরামি",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "gurung",
+   "name": "Gurung",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "Darjeeling",
+    "Kalimpong"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "গুরুং",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "halsana",
+   "name": "Halsana",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "হালসানা",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "hazari",
+   "name": "Hazari",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "হাজারি",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "kan",
+   "name": "Kan",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "কান",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "khas",
+   "name": "Khas",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "খাস",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "khondekar",
+   "name": "Khondekar",
+   "category": "OBC",
+   "also_known_as": [
+    "Khonkar"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "খোন্দকার",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "khotta_muslim",
+   "name": "Khotta Muslim",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "খোট্টা মুসলিম",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "mali",
+   "name": "Mali",
+   "category": "OBC",
+   "also_known_as": [
+    "Faraji"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মালি",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "mallick",
+   "name": "Mallick",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মল্লিক",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "midde",
+   "name": "Midde",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মিদ্দে",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "muchi_obc",
+   "name": "Muchi (Muslim)",
+   "category": "OBC",
+   "also_known_as": [
+    "Chamar Muslim"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুচি (মুসলিম)",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "mukti",
+   "name": "Mukti",
+   "category": "OBC",
+   "also_known_as": [
+    "Mufti"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুক্তি",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "muslim_barujibi",
+   "name": "Muslim Barujibi",
+   "category": "OBC",
+   "also_known_as": [
+    "Barui"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম বারুজীবী",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "muslim_chutor_mistri",
+   "name": "Muslim Chutor Mistri",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম ছুতার মিস্ত্রি",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "muslim_haldar",
+   "name": "Muslim Haldar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম হালদার",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "muslim_jamadar",
+   "name": "Muslim Jamadar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম জমাদার",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "muslim_laskar",
+   "name": "Muslim Laskar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম লস্কর",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "muslim_penchi",
+   "name": "Muslim Penchi",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম পেঁচি",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "muslim_rajmistri",
+   "name": "Muslim Rajmistri",
+   "category": "OBC",
+   "also_known_as": [
+    "Raj (Muslim)"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "মুসলিম রাজমিস্ত্রি",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "nepali_brahmin",
+   "name": "Nepali Brahmin",
+   "category": "OBC",
+   "also_known_as": [
+    "Bahun"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "নেপালি ব্রাহ্মণ",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "nikari",
+   "name": "Nikari",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "নিকারি",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "pailan",
+   "name": "Pailan",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "পাইলান",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "purkait",
+   "name": "Purkait",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "পুরকাইত",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "sadgope",
+   "name": "Sadgope",
+   "category": "OBC",
+   "also_known_as": [
+    "Sadgop"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "সদগোপ",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "sepai",
+   "name": "Sepai",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "সিপাই",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "shikari",
+   "name": "Shikari",
+   "category": "OBC",
+   "also_known_as": [
+    "Sikari"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "শিকারি",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "tarafdar",
+   "name": "Tarafdar",
+   "category": "OBC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "OBC (Former state list, not in 18 May 2026 notification)",
+   "name_bn": "তরফদার",
+   "note": "Former OBC-B category"
+  },
+  {
+   "id": "bagdi",
+   "name": "Bagdi",
+   "category": "SC",
+   "also_known_as": [
+    "Duley"
+   ],
+   "regions": [
+    "Bardhaman",
+    "Hooghly",
+    "Bankura",
+    "Birbhum",
+    "Nadia"
+   ],
+   "subcastes": [
+    {
+     "id": "tentulia_bagdi",
+     "name": "Tentulia Bagdi",
+     "also_known_as": [],
+     "regions": [
+      "Bardhaman",
+      "Hooghly",
+      "Bankura",
+      "Birbhum",
+      "Nadia"
+     ],
+     "name_bn": "তেঁতুলিয়া বাগদি",
+     "supplementary": true
+    },
+    {
+     "id": "machhua_bagdi",
+     "name": "Machhua Bagdi",
+     "also_known_as": [],
+     "regions": [
+      "Bardhaman",
+      "Hooghly",
+      "Bankura",
+      "Birbhum",
+      "Nadia"
+     ],
+     "name_bn": "মেছুয়া বাগদি",
+     "supplementary": true
+    },
+    {
+     "id": "duley_bagdi",
+     "name": "Duley Bagdi",
+     "also_known_as": [],
+     "regions": [
+      "Bardhaman",
+      "Hooghly",
+      "Bankura",
+      "Birbhum",
+      "Nadia"
+     ],
+     "name_bn": "দুলে বাগদি",
+     "supplementary": true
+    }
+   ],
+   "state_category": "SC",
+   "name_bn": "বাগদি"
+  },
+  {
+   "id": "bahelia",
+   "name": "Bahelia",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "বেহেলিয়া"
+  },
+  {
+   "id": "baiti",
+   "name": "Baiti",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "বাইতি"
+  },
+  {
+   "id": "bantar",
+   "name": "Bantar",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "বান্তার"
+  },
+  {
+   "id": "bauri",
+   "name": "Bauri",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "Bardhaman",
+    "Bankura",
+    "Purulia",
+    "Hooghly"
+   ],
+   "subcastes": [
+    {
+     "id": "bauri_bauri",
+     "name": "Bauri (Bankura)",
+     "also_known_as": [],
+     "regions": [
+      "Bardhaman",
+      "Bankura",
+      "Purulia",
+      "Hooghly"
+     ],
+     "name_bn": "বাউরি (বাঁকুড়া)",
+     "supplementary": true
+    },
+    {
+     "id": "bauri_bauri2",
+     "name": "Bauri (Purulia)",
+     "also_known_as": [],
+     "regions": [
+      "Bardhaman",
+      "Bankura",
+      "Purulia",
+      "Hooghly"
+     ],
+     "name_bn": "বাউরি (পুরুলিয়া)",
+     "supplementary": true
+    }
+   ],
+   "state_category": "SC",
+   "name_bn": "বাউরি"
+  },
+  {
+   "id": "beldar",
+   "name": "Beldar",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "বেলদার"
+  },
+  {
+   "id": "bhogta",
+   "name": "Bhogta",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "ভোগতা"
+  },
+  {
+   "id": "bhuimali",
+   "name": "Bhuimali",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "ভুঁইমালী"
+  },
+  {
+   "id": "bhuiya",
+   "name": "Bhuiya",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "ভুঁইয়া"
+  },
+  {
+   "id": "bind",
+   "name": "Bind",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "বিন্দ"
+  },
+  {
+   "id": "chamar",
+   "name": "Chamar",
+   "category": "SC",
+   "also_known_as": [
+    "Charmakar",
+    "Mochi",
+    "Muchi",
+    "Rabids",
+    "Ruidas",
+    "Rishi"
+   ],
+   "regions": [
+    "Bardhaman",
+    "Nadia",
+    "North 24 Parganas",
+    "Howrah"
+   ],
+   "subcastes": [
+    {
+     "id": "rishi",
+     "name": "Rishi",
+     "also_known_as": [],
+     "regions": [
+      "Bardhaman",
+      "Nadia",
+      "North 24 Parganas",
+      "Howrah"
+     ],
+     "name_bn": "ঋষি",
+     "supplementary": true
+    },
+    {
+     "id": "mochi",
+     "name": "Mochi",
+     "also_known_as": [],
+     "regions": [
+      "Bardhaman",
+      "Nadia",
+      "North 24 Parganas",
+      "Howrah"
+     ],
+     "name_bn": "মুচি",
+     "supplementary": true
+    },
+    {
+     "id": "muchi",
+     "name": "Muchi",
+     "also_known_as": [],
+     "regions": [
+      "Bardhaman",
+      "Nadia",
+      "North 24 Parganas",
+      "Howrah"
+     ],
+     "name_bn": "মুচি",
+     "supplementary": true
+    },
+    {
+     "id": "ruidas",
+     "name": "Ruidas",
+     "also_known_as": [],
+     "regions": [
+      "Bardhaman",
+      "Nadia",
+      "North 24 Parganas",
+      "Howrah"
+     ],
+     "name_bn": "রুইদাস",
+     "supplementary": true
+    }
+   ],
+   "state_category": "SC",
+   "name_bn": "চামার"
+  },
+  {
+   "id": "chaupal",
+   "name": "Chaupal",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "চৌপাল"
+  },
+  {
+   "id": "dabgar",
+   "name": "Dabgar",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "দাবগর"
+  },
+  {
+   "id": "damai",
+   "name": "Damai (Nepali)",
+   "category": "SC",
+   "also_known_as": [
+    "Pariyar"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "দামাই (নেপালি)"
+  },
+  {
+   "id": "dhoba",
+   "name": "Dhoba",
+   "category": "SC",
+   "also_known_as": [
+    "Dhobi"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "rajak",
+     "name": "Rajak",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "রজক",
+     "supplementary": true
+    },
+    {
+     "id": "dhobi",
+     "name": "Dhobi (Muslim converts)",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "ধোপা (ধর্মান্তরিত)",
+     "supplementary": true
+    }
+   ],
+   "state_category": "SC",
+   "name_bn": "ধোবা"
+  },
+  {
+   "id": "doai",
+   "name": "Doai",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "দোয়াই"
+  },
+  {
+   "id": "dom",
+   "name": "Dom",
+   "category": "SC",
+   "also_known_as": [
+    "Dhangad"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "dhangad",
+     "name": "Dhangad",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "ধাঙ্গড়",
+     "supplementary": true
+    },
+    {
+     "id": "maghaiya_dom",
+     "name": "Maghaiya Dom",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "মাঘাইয়া ডোম",
+     "supplementary": true
+    }
+   ],
+   "state_category": "SC",
+   "name_bn": "ডোম"
+  },
+  {
+   "id": "dosadh",
+   "name": "Dosadh",
+   "category": "SC",
+   "also_known_as": [
+    "Dusadh",
+    "Dhari",
+    "Dharhi"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "dhari",
+     "name": "Dhari",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "ধারি",
+     "supplementary": true
+    }
+   ],
+   "state_category": "SC",
+   "name_bn": "দোসাদ"
+  },
+  {
+   "id": "ghasi",
+   "name": "Ghasi",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "ঘাসি"
+  },
+  {
+   "id": "gonrhi",
+   "name": "Gonrhi",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "গোঁড়ি"
+  },
+  {
+   "id": "halalkhor",
+   "name": "Halalkhor",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "হালালখোর"
+  },
+  {
+   "id": "hari",
+   "name": "Hari",
+   "category": "SC",
+   "also_known_as": [
+    "Mehtar",
+    "Methor",
+    "Bhangi",
+    "Balmiki"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "mehtar",
+     "name": "Mehtar",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "মেথর",
+     "supplementary": true
+    },
+    {
+     "id": "balmiki",
+     "name": "Balmiki",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "বাল্মীকি",
+     "supplementary": true
+    }
+   ],
+   "state_category": "SC",
+   "name_bn": "হাড়ি"
+  },
+  {
+   "id": "jalia_kaibartta",
+   "name": "Jalia Kaibartta",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [
+    {
+     "id": "jele",
+     "name": "Jele",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "জেলে",
+     "supplementary": true
+    },
+    {
+     "id": "jaliya_das",
+     "name": "Jaliya Das",
+     "also_known_as": [],
+     "regions": [
+      "West Bengal"
+     ],
+     "name_bn": "জালিয়া দাস",
+     "supplementary": true
+    }
+   ],
+   "state_category": "SC",
+   "name_bn": "জালিয়া কৈবর্ত"
+  },
+  {
+   "id": "jhala_malo",
+   "name": "Jhala Malo",
+   "category": "SC",
+   "also_known_as": [
+    "Malo"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "ঝালো মালো"
+  },
+  {
+   "id": "kadar",
+   "name": "Kadar",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "কাদার"
+  },
+  {
+   "id": "kami",
+   "name": "Kami (Nepali)",
+   "category": "SC",
+   "also_known_as": [
+    "Biswakarma"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "কামি (নেপালি)"
+  },
+  {
+   "id": "kandra",
+   "name": "Kandra",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "কান্দ্রা"
+  },
+  {
+   "id": "kanjar",
+   "name": "Kanjar",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "কানজার"
+  },
+  {
+   "id": "kaora",
+   "name": "Kaora",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "কাওরা"
+  },
+  {
+   "id": "karenga",
+   "name": "Karenga",
+   "category": "SC",
+   "also_known_as": [
+    "Koranga"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "করেঙ্গা"
+  },
+  {
+   "id": "kaur",
+   "name": "Kaur",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "কৌর"
+  },
+  {
+   "id": "keot",
+   "name": "Keot",
+   "category": "SC",
+   "also_known_as": [
+    "Keyot"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "কেওট"
+  },
+  {
+   "id": "khaira",
+   "name": "Khaira",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "খাইরা"
+  },
+  {
+   "id": "khatik",
+   "name": "Khatik",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "খটিক"
+  },
+  {
+   "id": "koch",
+   "name": "Koch",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "কোচ"
+  },
+  {
+   "id": "konai",
+   "name": "Konai",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "কোনাই"
+  },
+  {
+   "id": "konwar",
+   "name": "Konwar",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "কোনওয়ার"
+  },
+  {
+   "id": "kotal",
+   "name": "Kotal",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "কোটাল"
+  },
+  {
+   "id": "kurariar",
+   "name": "Kurariar",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "কুরারিয়ার"
+  },
+  {
+   "id": "lalbegi",
+   "name": "Lalbegi",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "লালবেগি"
+  },
+  {
+   "id": "lohar",
+   "name": "Lohar",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "লোহার"
+  },
+  {
+   "id": "mahar",
+   "name": "Mahar",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "মাহার"
+  },
+  {
+   "id": "mal",
+   "name": "Mal",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "মাল"
+  },
+  {
+   "id": "mallah",
+   "name": "Mallah",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "মল্লাহ"
+  },
+  {
+   "id": "musahar",
+   "name": "Musahar",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "মুসহর"
+  },
+  {
+   "id": "namasudra",
+   "name": "Namasudra",
+   "category": "SC",
+   "also_known_as": [
+    "Namahsudra",
+    "Chandal"
+   ],
+   "regions": [
+    "Nadia",
+    "North 24 Parganas",
+    "South 24 Parganas"
+   ],
+   "subcastes": [
+    {
+     "id": "chandal",
+     "name": "Chandal",
+     "also_known_as": [],
+     "regions": [
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas"
+     ],
+     "name_bn": "চণ্ডাল",
+     "supplementary": true
+    },
+    {
+     "id": "namasudra_namasudra",
+     "name": "Namasudra (Matua followers)",
+     "also_known_as": [],
+     "regions": [
+      "Nadia",
+      "North 24 Parganas",
+      "South 24 Parganas"
+     ],
+     "name_bn": "নমঃশূদ্র (মতুয়া অনুসারী)",
+     "supplementary": true
+    }
+   ],
+   "state_category": "SC",
+   "name_bn": "নমঃশূদ্র"
+  },
+  {
+   "id": "nat",
+   "name": "Nat",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "নট"
+  },
+  {
+   "id": "nuniya",
+   "name": "Nuniya",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "নুনিয়া"
+  },
+  {
+   "id": "pailya",
+   "name": "Pailya",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "পাইলিয়া"
+  },
+  {
+   "id": "pan",
+   "name": "Pan",
+   "category": "SC",
+   "also_known_as": [
+    "Sawasi"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "পান"
+  },
+  {
+   "id": "pasi",
+   "name": "Pasi",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "পাসি"
+  },
+  {
+   "id": "patni",
+   "name": "Patni",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "পাটনি"
+  },
+  {
+   "id": "pod",
+   "name": "Pod",
+   "category": "SC",
+   "also_known_as": [
+    "Poundra",
+    "Paundra Kshatriya"
+   ],
+   "regions": [
+    "South 24 Parganas",
+    "North 24 Parganas",
+    "Purba Medinipur"
+   ],
+   "subcastes": [
+    {
+     "id": "poundra_kshatriya",
+     "name": "Poundra Kshatriya",
+     "also_known_as": [],
+     "regions": [
+      "South 24 Parganas",
+      "North 24 Parganas",
+      "Purba Medinipur"
+     ],
+     "name_bn": "পৌণ্ড্র ক্ষত্রিয়",
+     "supplementary": true
+    }
+   ],
+   "state_category": "SC",
+   "name_bn": "পোদ"
+  },
+  {
+   "id": "rajbanshi",
+   "name": "Rajbanshi",
+   "category": "SC",
+   "also_known_as": [
+    "Rajbongshi",
+    "Koch Rajbongshi"
+   ],
+   "regions": [
+    "Cooch Behar",
+    "Jalpaiguri",
+    "Alipurduar",
+    "Dinajpur",
+    "Darjeeling"
+   ],
+   "subcastes": [
+    {
+     "id": "kshatriya_rajbanshi",
+     "name": "Kshatriya Rajbanshi",
+     "also_known_as": [],
+     "regions": [
+      "Cooch Behar",
+      "Jalpaiguri",
+      "Alipurduar",
+      "Dinajpur",
+      "Darjeeling"
+     ],
+     "name_bn": "ক্ষত্রিয় রাজবংশী",
+     "supplementary": true
+    },
+    {
+     "id": "koch_rajbanshi",
+     "name": "Koch Rajbanshi",
+     "also_known_as": [],
+     "regions": [
+      "Cooch Behar",
+      "Jalpaiguri",
+      "Alipurduar",
+      "Dinajpur",
+      "Darjeeling"
+     ],
+     "name_bn": "কোচ রাজবংশী",
+     "supplementary": true
+    },
+    {
+     "id": "paliya",
+     "name": "Paliya",
+     "also_known_as": [],
+     "regions": [
+      "Cooch Behar",
+      "Jalpaiguri",
+      "Alipurduar",
+      "Dinajpur",
+      "Darjeeling"
+     ],
+     "name_bn": "পলিয়া",
+     "supplementary": true
+    },
+    {
+     "id": "desi",
+     "name": "Desi",
+     "also_known_as": [],
+     "regions": [
+      "Cooch Behar",
+      "Jalpaiguri",
+      "Alipurduar",
+      "Dinajpur",
+      "Darjeeling"
+     ],
+     "name_bn": "দেশি",
+     "supplementary": true
+    }
+   ],
+   "state_category": "SC",
+   "name_bn": "রাজবংশী"
+  },
+  {
+   "id": "rajwar",
+   "name": "Rajwar",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "রাজোয়ার"
+  },
+  {
+   "id": "sarki",
+   "name": "Sarki (Nepali)",
+   "category": "SC",
+   "also_known_as": [
+    "Mijar"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "সার্কি (নেপালি)"
+  },
+  {
+   "id": "sunri",
+   "name": "Sunri",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "note": "Sunri: excluding Saha",
+   "name_bn": "সুনরি"
+  },
+  {
+   "id": "tiyar",
+   "name": "Tiyar",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "তিয়র"
+  },
+  {
+   "id": "turi",
+   "name": "Turi",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "তুরি"
+  },
+  {
+   "id": "chain",
+   "name": "Chain",
+   "category": "SC",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "SC",
+   "name_bn": "চেইন"
+  },
+  {
+   "id": "asur",
+   "name": "Asur",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "অসুর"
+  },
+  {
+   "id": "baiga",
+   "name": "Baiga",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "বাইগা"
+  },
+  {
+   "id": "bedia",
+   "name": "Bedia",
+   "category": "ST",
+   "also_known_as": [
+    "Bediya"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "বেদিয়া"
+  },
+  {
+   "id": "bhumij",
+   "name": "Bhumij",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "Purulia",
+    "Bankura",
+    "Paschim Medinipur",
+    "Jhargram"
+   ],
+   "subcastes": [
+    {
+     "id": "singh_bhumij",
+     "name": "Singh Bhumij",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram"
+     ],
+     "name_bn": "সিং ভূমিজ",
+     "supplementary": true
+    },
+    {
+     "id": "bhumij_bhumij",
+     "name": "Bhumij (Purulia)",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram"
+     ],
+     "name_bn": "ভূমিজ (পুরুলিয়া)",
+     "supplementary": true
+    }
+   ],
+   "state_category": "ST",
+   "name_bn": "ভূমিজ"
+  },
+  {
+   "id": "bhutia",
+   "name": "Bhutia",
+   "category": "ST",
+   "also_known_as": [
+    "Sherpa",
+    "Toto",
+    "Dukpa",
+    "Kagatay",
+    "Tibetan",
+    "Yolmo"
+   ],
+   "regions": [
+    "Darjeeling",
+    "Kalimpong",
+    "Jalpaiguri"
+   ],
+   "subcastes": [
+    {
+     "id": "sherpa",
+     "name": "Sherpa",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling"
+     ],
+     "name_bn": "শেরপা"
+    },
+    {
+     "id": "toto",
+     "name": "Toto",
+     "also_known_as": [],
+     "regions": [
+      "Alipurduar"
+     ],
+     "name_bn": "টোটো"
+    },
+    {
+     "id": "dukpa",
+     "name": "Dukpa",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong",
+      "Jalpaiguri"
+     ],
+     "name_bn": "ডুকপা"
+    },
+    {
+     "id": "kagatay",
+     "name": "Kagatay",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong",
+      "Jalpaiguri"
+     ],
+     "name_bn": "কাগাতে"
+    },
+    {
+     "id": "tibetan",
+     "name": "Tibetan",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong",
+      "Jalpaiguri"
+     ],
+     "name_bn": "তিব্বতি"
+    },
+    {
+     "id": "yolmo",
+     "name": "Yolmo",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong",
+      "Jalpaiguri"
+     ],
+     "name_bn": "য়োলমো"
+    }
+   ],
+   "state_category": "ST",
+   "name_bn": "ভুটিয়া"
+  },
+  {
+   "id": "birhor",
+   "name": "Birhor",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "Purulia"
+   ],
+   "subcastes": [
+    {
+     "id": "uthlu",
+     "name": "Uthlu",
+     "also_known_as": [],
+     "regions": [
+      "Purulia"
+     ],
+     "name_bn": "উথলু",
+     "supplementary": true
+    },
+    {
+     "id": "jaghi",
+     "name": "Jaghi",
+     "also_known_as": [],
+     "regions": [
+      "Purulia"
+     ],
+     "name_bn": "জাঘি",
+     "supplementary": true
+    }
+   ],
+   "state_category": "ST",
+   "note": "PVTG",
+   "name_bn": "বীরহোড়"
+  },
+  {
+   "id": "birjia",
+   "name": "Birjia",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "বিরজিয়া"
+  },
+  {
+   "id": "chakma",
+   "name": "Chakma",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "North Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "চাকমা"
+  },
+  {
+   "id": "chero",
+   "name": "Chero",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "চেরো"
+  },
+  {
+   "id": "chik_baraik",
+   "name": "Chik Baraik",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "চিক বড়াইক"
+  },
+  {
+   "id": "garo",
+   "name": "Garo",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "গারো"
+  },
+  {
+   "id": "gond",
+   "name": "Gond",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "গোন্ড"
+  },
+  {
+   "id": "gorait",
+   "name": "Gorait",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "গোরাইত"
+  },
+  {
+   "id": "hajang",
+   "name": "Hajang",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "হাজং"
+  },
+  {
+   "id": "ho",
+   "name": "Ho",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "হো"
+  },
+  {
+   "id": "karmali",
+   "name": "Karmali",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "কর্মালি"
+  },
+  {
+   "id": "kharwar",
+   "name": "Kharwar",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "খারওয়ার"
+  },
+  {
+   "id": "khond",
+   "name": "Khond",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "খোন্দ"
+  },
+  {
+   "id": "kisan",
+   "name": "Kisan",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "কিসান"
+  },
+  {
+   "id": "kora",
+   "name": "Kora",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "Bankura",
+    "Paschim Medinipur",
+    "Purulia",
+    "Paschim Bardhaman"
+   ],
+   "subcastes": [
+    {
+     "id": "mudi_kora",
+     "name": "Mudi Kora",
+     "also_known_as": [],
+     "regions": [
+      "Bankura",
+      "Paschim Medinipur",
+      "Purulia",
+      "Paschim Bardhaman"
+     ],
+     "name_bn": "মুদি কোড়া",
+     "supplementary": true
+    },
+    {
+     "id": "kora_kora",
+     "name": "Kora (Bankura)",
+     "also_known_as": [],
+     "regions": [
+      "Bankura",
+      "Paschim Medinipur",
+      "Purulia",
+      "Paschim Bardhaman"
+     ],
+     "name_bn": "কোড়া (বাঁকুড়া)",
+     "supplementary": true
+    }
+   ],
+   "state_category": "ST",
+   "name_bn": "কোড়া"
+  },
+  {
+   "id": "korwa",
+   "name": "Korwa",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "কোরওয়া"
+  },
+  {
+   "id": "lepcha",
+   "name": "Lepcha",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "Darjeeling",
+    "Kalimpong"
+   ],
+   "subcastes": [
+    {
+     "id": "rong",
+     "name": "Rong (self-name)",
+     "also_known_as": [],
+     "regions": [
+      "Darjeeling",
+      "Kalimpong"
+     ],
+     "name_bn": "রং",
+     "supplementary": true
+    }
+   ],
+   "state_category": "ST",
+   "name_bn": "লেপচা"
+  },
+  {
+   "id": "lodha",
+   "name": "Lodha",
+   "category": "ST",
+   "also_known_as": [
+    "Kheria",
+    "Kharia"
+   ],
+   "regions": [
+    "Paschim Medinipur",
+    "Jhargram"
+   ],
+   "subcastes": [
+    {
+     "id": "kheria",
+     "name": "Kheria",
+     "also_known_as": [],
+     "regions": [
+      "Paschim Medinipur",
+      "Jhargram"
+     ],
+     "name_bn": "খেড়িয়া"
+    },
+    {
+     "id": "kharia",
+     "name": "Kharia",
+     "also_known_as": [],
+     "regions": [
+      "Paschim Medinipur",
+      "Jhargram"
+     ],
+     "name_bn": "খড়িয়া"
+    }
+   ],
+   "state_category": "ST",
+   "note": "PVTG",
+   "name_bn": "লোধা"
+  },
+  {
+   "id": "lohara",
+   "name": "Lohara",
+   "category": "ST",
+   "also_known_as": [
+    "Lohra"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "লোহারা"
+  },
+  {
+   "id": "magh",
+   "name": "Magh",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "মগ"
+  },
+  {
+   "id": "mahali",
+   "name": "Mahali",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "Purulia",
+    "Bankura",
+    "Birbhum"
+   ],
+   "subcastes": [
+    {
+     "id": "bansphor_mahali",
+     "name": "Bansphor Mahali",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Birbhum"
+     ],
+     "name_bn": "বাঁশফোড় মাহালি",
+     "supplementary": true
+    },
+    {
+     "id": "patkar_mahali",
+     "name": "Patkar Mahali",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Birbhum"
+     ],
+     "name_bn": "পাটকর মাহালি",
+     "supplementary": true
+    },
+    {
+     "id": "sulunkhi_mahali",
+     "name": "Sulunkhi Mahali",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Birbhum"
+     ],
+     "name_bn": "সুলুঙ্খি মাহালি",
+     "supplementary": true
+    },
+    {
+     "id": "tanti_mahali",
+     "name": "Tanti Mahali",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Birbhum"
+     ],
+     "name_bn": "তাঁতি মাহালি",
+     "supplementary": true
+    },
+    {
+     "id": "mahali_munda",
+     "name": "Mahali Munda",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Birbhum"
+     ],
+     "name_bn": "মাহালি মুণ্ডা",
+     "supplementary": true
+    }
+   ],
+   "state_category": "ST",
+   "name_bn": "মাহালি"
+  },
+  {
+   "id": "mahli",
+   "name": "Mahli",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "মাহলি"
+  },
+  {
+   "id": "mal_pahariya",
+   "name": "Mal Pahariya",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "Birbhum",
+    "Malda",
+    "Murshidabad"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "মাল পাহাড়িয়া"
+  },
+  {
+   "id": "mech",
+   "name": "Mech",
+   "category": "ST",
+   "also_known_as": [
+    "Meche"
+   ],
+   "regions": [
+    "Jalpaiguri",
+    "Alipurduar",
+    "Cooch Behar"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "মেচ"
+  },
+  {
+   "id": "mru",
+   "name": "Mru",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "ম্রু"
+  },
+  {
+   "id": "munda",
+   "name": "Munda",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "Jalpaiguri",
+    "Purulia",
+    "Paschim Medinipur",
+    "Bankura"
+   ],
+   "subcastes": [
+    {
+     "id": "purty",
+     "name": "Purty",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Purulia",
+      "Paschim Medinipur",
+      "Bankura"
+     ],
+     "name_bn": "পুর্তি",
+     "supplementary": true
+    },
+    {
+     "id": "sandil",
+     "name": "Sandil",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Purulia",
+      "Paschim Medinipur",
+      "Bankura"
+     ],
+     "name_bn": "সান্দিল",
+     "supplementary": true
+    },
+    {
+     "id": "soy",
+     "name": "Soy",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Purulia",
+      "Paschim Medinipur",
+      "Bankura"
+     ],
+     "name_bn": "সোয়",
+     "supplementary": true
+    },
+    {
+     "id": "bodra",
+     "name": "Bodra",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Purulia",
+      "Paschim Medinipur",
+      "Bankura"
+     ],
+     "name_bn": "বড়রা",
+     "supplementary": true
+    },
+    {
+     "id": "horo",
+     "name": "Horo",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Purulia",
+      "Paschim Medinipur",
+      "Bankura"
+     ],
+     "name_bn": "হোরো",
+     "supplementary": true
+    },
+    {
+     "id": "guria",
+     "name": "Guria",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Purulia",
+      "Paschim Medinipur",
+      "Bankura"
+     ],
+     "name_bn": "গুরিয়া",
+     "supplementary": true
+    },
+    {
+     "id": "tiru",
+     "name": "Tiru",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Purulia",
+      "Paschim Medinipur",
+      "Bankura"
+     ],
+     "name_bn": "তিরু",
+     "supplementary": true
+    }
+   ],
+   "state_category": "ST",
+   "name_bn": "মুণ্ডা"
+  },
+  {
+   "id": "nagesia",
+   "name": "Nagesia",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "নাগেসিয়া"
+  },
+  {
+   "id": "oraon",
+   "name": "Oraon",
+   "category": "ST",
+   "also_known_as": [
+    "Uraon",
+    "Dhangar"
+   ],
+   "regions": [
+    "Jalpaiguri",
+    "Alipurduar",
+    "Darjeeling",
+    "Uttar Dinajpur"
+   ],
+   "subcastes": [
+    {
+     "id": "kujur",
+     "name": "Kujur",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Alipurduar",
+      "Darjeeling",
+      "Uttar Dinajpur"
+     ],
+     "name_bn": "কুজুর",
+     "supplementary": true
+    },
+    {
+     "id": "toppo",
+     "name": "Toppo",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Alipurduar",
+      "Darjeeling",
+      "Uttar Dinajpur"
+     ],
+     "name_bn": "টপ্পো",
+     "supplementary": true
+    },
+    {
+     "id": "ekka",
+     "name": "Ekka",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Alipurduar",
+      "Darjeeling",
+      "Uttar Dinajpur"
+     ],
+     "name_bn": "একা",
+     "supplementary": true
+    },
+    {
+     "id": "minj",
+     "name": "Minj",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Alipurduar",
+      "Darjeeling",
+      "Uttar Dinajpur"
+     ],
+     "name_bn": "মিঞ্জ",
+     "supplementary": true
+    },
+    {
+     "id": "lakra",
+     "name": "Lakra",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Alipurduar",
+      "Darjeeling",
+      "Uttar Dinajpur"
+     ],
+     "name_bn": "লাকড়া",
+     "supplementary": true
+    },
+    {
+     "id": "tirkey",
+     "name": "Tirkey",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Alipurduar",
+      "Darjeeling",
+      "Uttar Dinajpur"
+     ],
+     "name_bn": "তিরকি",
+     "supplementary": true
+    },
+    {
+     "id": "kerketta",
+     "name": "Kerketta",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Alipurduar",
+      "Darjeeling",
+      "Uttar Dinajpur"
+     ],
+     "name_bn": "কেরকেট্টা",
+     "supplementary": true
+    },
+    {
+     "id": "khalkho",
+     "name": "Khalkho",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Alipurduar",
+      "Darjeeling",
+      "Uttar Dinajpur"
+     ],
+     "name_bn": "খালখো",
+     "supplementary": true
+    },
+    {
+     "id": "bilung",
+     "name": "Bilung",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Alipurduar",
+      "Darjeeling",
+      "Uttar Dinajpur"
+     ],
+     "name_bn": "বিলুং",
+     "supplementary": true
+    },
+    {
+     "id": "xalxo",
+     "name": "Xalxo",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Alipurduar",
+      "Darjeeling",
+      "Uttar Dinajpur"
+     ],
+     "name_bn": "খালখো",
+     "supplementary": true
+    },
+    {
+     "id": "kindo",
+     "name": "Kindo",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Alipurduar",
+      "Darjeeling",
+      "Uttar Dinajpur"
+     ],
+     "name_bn": "কিন্ডো",
+     "supplementary": true
+    },
+    {
+     "id": "beck",
+     "name": "Beck",
+     "also_known_as": [],
+     "regions": [
+      "Jalpaiguri",
+      "Alipurduar",
+      "Darjeeling",
+      "Uttar Dinajpur"
+     ],
+     "name_bn": "বেক",
+     "supplementary": true
+    }
+   ],
+   "state_category": "ST",
+   "name_bn": "ওরাওঁ"
+  },
+  {
+   "id": "parhaiya",
+   "name": "Parhaiya",
+   "category": "ST",
+   "also_known_as": [
+    "Pahariya"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "পরহাইয়া"
+  },
+  {
+   "id": "rabha",
+   "name": "Rabha",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "Alipurduar",
+    "Jalpaiguri"
+   ],
+   "subcastes": [
+    {
+     "id": "rongdani",
+     "name": "Rongdani",
+     "also_known_as": [],
+     "regions": [
+      "Alipurduar",
+      "Jalpaiguri"
+     ],
+     "name_bn": "রংদানি",
+     "supplementary": true
+    },
+    {
+     "id": "pati",
+     "name": "Pati",
+     "also_known_as": [],
+     "regions": [
+      "Alipurduar",
+      "Jalpaiguri"
+     ],
+     "name_bn": "পাতি",
+     "supplementary": true
+    },
+    {
+     "id": "maitoria",
+     "name": "Maitoria",
+     "also_known_as": [],
+     "regions": [
+      "Alipurduar",
+      "Jalpaiguri"
+     ],
+     "name_bn": "মাইতরিয়া",
+     "supplementary": true
+    },
+    {
+     "id": "dahori",
+     "name": "Dahori",
+     "also_known_as": [],
+     "regions": [
+      "Alipurduar",
+      "Jalpaiguri"
+     ],
+     "name_bn": "দহরি",
+     "supplementary": true
+    },
+    {
+     "id": "bitolia",
+     "name": "Bitolia",
+     "also_known_as": [],
+     "regions": [
+      "Alipurduar",
+      "Jalpaiguri"
+     ],
+     "name_bn": "বিটোলিয়া",
+     "supplementary": true
+    },
+    {
+     "id": "kocha",
+     "name": "Kocha",
+     "also_known_as": [],
+     "regions": [
+      "Alipurduar",
+      "Jalpaiguri"
+     ],
+     "name_bn": "কোচা",
+     "supplementary": true
+    },
+    {
+     "id": "totla",
+     "name": "Totla",
+     "also_known_as": [],
+     "regions": [
+      "Alipurduar",
+      "Jalpaiguri"
+     ],
+     "name_bn": "টোটলা",
+     "supplementary": true
+    },
+    {
+     "id": "hana",
+     "name": "Hana",
+     "also_known_as": [],
+     "regions": [
+      "Alipurduar",
+      "Jalpaiguri"
+     ],
+     "name_bn": "হানা",
+     "supplementary": true
+    }
+   ],
+   "state_category": "ST",
+   "name_bn": "রাভা"
+  },
+  {
+   "id": "santal",
+   "name": "Santal",
+   "category": "ST",
+   "also_known_as": [
+    "Santhal"
+   ],
+   "regions": [
+    "Purulia",
+    "Bankura",
+    "Paschim Medinipur",
+    "Jhargram",
+    "Birbhum",
+    "Jalpaiguri",
+    "Dakshin Dinajpur"
+   ],
+   "subcastes": [
+    {
+     "id": "hansdak",
+     "name": "Hansdak",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram",
+      "Birbhum",
+      "Jalpaiguri",
+      "Dakshin Dinajpur"
+     ],
+     "name_bn": "হাঁসদা",
+     "supplementary": true
+    },
+    {
+     "id": "murmu",
+     "name": "Murmu",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram",
+      "Birbhum",
+      "Jalpaiguri",
+      "Dakshin Dinajpur"
+     ],
+     "name_bn": "মুর্মু",
+     "supplementary": true
+    },
+    {
+     "id": "kisku",
+     "name": "Kisku",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram",
+      "Birbhum",
+      "Jalpaiguri",
+      "Dakshin Dinajpur"
+     ],
+     "name_bn": "কিস্কু",
+     "supplementary": true
+    },
+    {
+     "id": "hembrom",
+     "name": "Hembrom",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram",
+      "Birbhum",
+      "Jalpaiguri",
+      "Dakshin Dinajpur"
+     ],
+     "name_bn": "হেমব্রম",
+     "supplementary": true
+    },
+    {
+     "id": "marndi",
+     "name": "Marndi",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram",
+      "Birbhum",
+      "Jalpaiguri",
+      "Dakshin Dinajpur"
+     ],
+     "name_bn": "মার্ডি",
+     "supplementary": true
+    },
+    {
+     "id": "soren",
+     "name": "Soren",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram",
+      "Birbhum",
+      "Jalpaiguri",
+      "Dakshin Dinajpur"
+     ],
+     "name_bn": "সোরেন",
+     "supplementary": true
+    },
+    {
+     "id": "tudu",
+     "name": "Tudu",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram",
+      "Birbhum",
+      "Jalpaiguri",
+      "Dakshin Dinajpur"
+     ],
+     "name_bn": "টুডু",
+     "supplementary": true
+    },
+    {
+     "id": "baske",
+     "name": "Baske",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram",
+      "Birbhum",
+      "Jalpaiguri",
+      "Dakshin Dinajpur"
+     ],
+     "name_bn": "বাস্কে",
+     "supplementary": true
+    },
+    {
+     "id": "besra",
+     "name": "Besra",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram",
+      "Birbhum",
+      "Jalpaiguri",
+      "Dakshin Dinajpur"
+     ],
+     "name_bn": "বেসরা",
+     "supplementary": true
+    },
+    {
+     "id": "core",
+     "name": "Core",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram",
+      "Birbhum",
+      "Jalpaiguri",
+      "Dakshin Dinajpur"
+     ],
+     "name_bn": "কোড়ে",
+     "supplementary": true
+    },
+    {
+     "id": "pauria",
+     "name": "Pauria",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram",
+      "Birbhum",
+      "Jalpaiguri",
+      "Dakshin Dinajpur"
+     ],
+     "name_bn": "পাউরিয়া",
+     "supplementary": true
+    },
+    {
+     "id": "bedea",
+     "name": "Bedea",
+     "also_known_as": [],
+     "regions": [
+      "Purulia",
+      "Bankura",
+      "Paschim Medinipur",
+      "Jhargram",
+      "Birbhum",
+      "Jalpaiguri",
+      "Dakshin Dinajpur"
+     ],
+     "name_bn": "বেদেয়া",
+     "supplementary": true
+    }
+   ],
+   "state_category": "ST",
+   "name_bn": "সাঁওতাল"
+  },
+  {
+   "id": "sauria_paharia",
+   "name": "Sauria Paharia",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "সৌরিয়া পাহাড়িয়া"
+  },
+  {
+   "id": "savar",
+   "name": "Savar",
+   "category": "ST",
+   "also_known_as": [
+    "Sabar",
+    "Saora"
+   ],
+   "regions": [
+    "Purulia",
+    "Bankura",
+    "Paschim Medinipur",
+    "Jhargram"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "সবর"
+  },
+  {
+   "id": "limbu",
+   "name": "Limbu",
+   "category": "ST",
+   "also_known_as": [
+    "Subba"
+   ],
+   "regions": [
+    "Darjeeling",
+    "Kalimpong"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "লিম্বু"
+  },
+  {
+   "id": "tamang",
+   "name": "Tamang",
+   "category": "ST",
+   "also_known_as": [],
+   "regions": [
+    "Darjeeling",
+    "Kalimpong"
+   ],
+   "subcastes": [],
+   "state_category": "ST",
+   "name_bn": "তামাং"
+  },
+  {
+   "id": "bediya",
+   "name": "Bediya",
+   "category": "DNT",
+   "also_known_as": [
+    "Bedia",
+    "Beria"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "DT",
+   "note": "Renke Commission 2008 / National DNT list for West Bengal; ten communities are reported, the eight identified here were retrievable",
+   "name_bn": "বেদিয়া"
+  },
+  {
+   "id": "karwal_nat",
+   "name": "Karwal Nat",
+   "category": "DNT",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "DT",
+   "note": "Renke Commission 2008 / National DNT list for West Bengal; ten communities are reported, the eight identified here were retrievable",
+   "name_bn": "করওয়াল নট"
+  },
+  {
+   "id": "bhar_dnt",
+   "name": "Bhar",
+   "category": "DNT",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "DT",
+   "note": "Renke Commission 2008 / National DNT list for West Bengal; ten communities are reported, the eight identified here were retrievable",
+   "name_bn": "ভর"
+  },
+  {
+   "id": "dhekaru",
+   "name": "Dhekaru",
+   "category": "DNT",
+   "also_known_as": [
+    "Dhikaro"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "DT",
+   "note": "Renke Commission 2008 / National DNT list for West Bengal; ten communities are reported, the eight identified here were retrievable",
+   "name_bn": "ঢেকারু"
+  },
+  {
+   "id": "maghaiya_dom_dnt",
+   "name": "Maghaiya Dom",
+   "category": "DNT",
+   "also_known_as": [
+    "Moghaya Doms"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "DT",
+   "note": "Renke Commission 2008 / National DNT list for West Bengal; ten communities are reported, the eight identified here were retrievable",
+   "name_bn": "মাঘাইয়া ডোম"
+  },
+  {
+   "id": "gond_dnt",
+   "name": "Gond",
+   "category": "DNT",
+   "also_known_as": [
+    "Gonda"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "DT",
+   "note": "Renke Commission 2008 / National DNT list for West Bengal; ten communities are reported, the eight identified here were retrievable",
+   "name_bn": "গোন্ড"
+  },
+  {
+   "id": "lodha_dnt",
+   "name": "Lodha",
+   "category": "DNT",
+   "also_known_as": [
+    "Kheria",
+    "Kharia"
+   ],
+   "regions": [
+    "Paschim Medinipur",
+    "Jhargram"
+   ],
+   "subcastes": [],
+   "state_category": "DT",
+   "note": "Renke Commission 2008 / National DNT list for West Bengal; ten communities are reported, the eight identified here were retrievable",
+   "name_bn": "লোধা"
+  },
+  {
+   "id": "sabar",
+   "name": "Sabar",
+   "category": "DNT",
+   "also_known_as": [
+    "Savar"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "DT",
+   "note": "Renke Commission 2008 / National DNT list for West Bengal; ten communities are reported, the eight identified here were retrievable",
+   "name_bn": "সবর"
+  },
+  {
+   "id": "abdal_nomadic",
+   "name": "Abdal",
+   "category": "Nomadic",
+   "also_known_as": [
+    "Dafali"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "আবদাল"
+  },
+  {
+   "id": "bagdi_nomadic",
+   "name": "Bagdi",
+   "category": "Nomadic",
+   "also_known_as": [
+    "Duley"
+   ],
+   "regions": [
+    "Bardhaman",
+    "Hooghly",
+    "Bankura",
+    "Birbhum",
+    "Nadia"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "বাগদি"
+  },
+  {
+   "id": "bahelia_nomadic",
+   "name": "Bahelia",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "বেহেলিয়া"
+  },
+  {
+   "id": "bajkar",
+   "name": "Bajkar",
+   "category": "Nomadic",
+   "also_known_as": [
+    "Bazigar"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "বাজকর"
+  },
+  {
+   "id": "bantar_nomadic",
+   "name": "Bantar",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "বান্তার"
+  },
+  {
+   "id": "bauri_nomadic",
+   "name": "Bauri",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "Bardhaman",
+    "Bankura",
+    "Purulia",
+    "Hooghly"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "বাউরি"
+  },
+  {
+   "id": "bedia_nomadic",
+   "name": "Bedia",
+   "category": "Nomadic",
+   "also_known_as": [
+    "Bediya"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "বেদিয়া"
+  },
+  {
+   "id": "beldar_nomadic",
+   "name": "Beldar",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "বেলদার"
+  },
+  {
+   "id": "bhind",
+   "name": "Bhind",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "ভিন্দ"
+  },
+  {
+   "id": "bhuiya_nomadic",
+   "name": "Bhuiya",
+   "category": "Nomadic",
+   "also_known_as": [
+    "Birhor"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "ভুঁইয়া"
+  },
+  {
+   "id": "chakma_nomadic",
+   "name": "Chakma",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "North Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "চাকমা"
+  },
+  {
+   "id": "dhawa",
+   "name": "Dhawa",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "ধাওয়া"
+  },
+  {
+   "id": "dhimal_nomadic",
+   "name": "Dhimal",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "ধিমাল"
+  },
+  {
+   "id": "doai_nomadic",
+   "name": "Doai",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "দোয়াই"
+  },
+  {
+   "id": "fakir_nomadic",
+   "name": "Fakir",
+   "category": "Nomadic",
+   "also_known_as": [
+    "Sain"
+   ],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "ফকির"
+  },
+  {
+   "id": "gareri",
+   "name": "Gareri",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "গারেরি"
+  },
+  {
+   "id": "kakmara",
+   "name": "Kakmara",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "কাকমারা"
+  },
+  {
+   "id": "limbu_nomadic",
+   "name": "Limbu",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "Darjeeling",
+    "Kalimpong"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "লিম্বু"
+  },
+  {
+   "id": "malhar",
+   "name": "Malhar",
+   "category": "Nomadic",
+   "also_known_as": [],
+   "regions": [
+    "West Bengal"
+   ],
+   "subcastes": [],
+   "state_category": "NT",
+   "note": "Renke Commission 2008 (38 nomadic communities reported for West Bengal; the 19 shown here were retrievable)",
+   "name_bn": "মালহার"
+  }
+ ],
+ "source_notes": {
+  "original_category_descriptions": {
+   "General": "Open/unreserved - compiled; no official General list exists",
+   "OBC (State list, 66 classes, 7%)": "West Bengal Backward Classes Welfare Dept Notification No. 945-BCW/MR-23/2026 dated 18 May 2026",
+   "OBC (Central list only)": "On the NCBC central list for West Bengal but not in the 2026 state list",
+   "OBC (Former state list, not in 18 May 2026 notification)": "Former OBC-A/OBC-B entries not among the 66 classes; may still hold other status, verify",
+   "SC": "Scheduled Caste (60 entries)",
+   "ST": "Scheduled Tribe (40 entries)",
+   "DT": "De-notified Tribe (Renke Commission 2008)",
+   "NT": "Nomadic Tribe (Renke Commission 2008)",
+   "Muslim": "Muslim community",
+   "Jain": "Jain community",
+   "Christian": "Christian community",
+   "Buddhist": "Buddhist community"
+  },
+  "sources": [
+   "SC: Constitution (Scheduled Castes) Order 1950 as amended, West Bengal list (BCW Dept, Govt of West Bengal, via WBXPress)",
+   "ST: Constitution (Scheduled Tribes) Order 1950 as amended, West Bengal list (Tribal Development Dept, Govt of West Bengal)",
+   "OBC: West Bengal Backward Classes Welfare Dept Notification 945-BCW/MR-23/2026 (18 May 2026, 66 classes, Kolkata Gazette Extraordinary); NCBC central list for West Bengal (ncbc.nic.in/Writereaddata/cl/wb.pdf); former A/B list (anagrasarkalyan.gov.in, notified till 03.06.2025)",
+   "DNT/Nomadic: Renke Commission 2008 / National DNT list; partial (10 DNT and 38 nomadic communities reported, only the identified ones are listed)",
+   "General: compiled from community and academic sources"
+  ],
+  "caveats": [
+   "The state OBC list was reset to 66 classes on 18 May 2026 (single 7% quota, A/B split struck down by Calcutta High Court Division Bench order of 22 May 2024). Entries tagged Former state list are no longer on the state list - check the latest BCW/NCBC notification before relying on OBC",
+   "Entries marked supplementary:true are not gazetted",
+   "Santal/Oraon/Munda clans, Rabha groups, Mahali groups and Bagdi sub-groups are community/anthropological names, not gazetted subdivisions",
+   "Bengali (name_bn) names were written by hand; have a native speaker check them before release"
+  ]
+ }
+}
