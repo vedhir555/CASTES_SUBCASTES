@@ -11,10 +11,10 @@
     "name": "Gujarati",
     "field": "name_gu"
   },
-  "local_name_coverage": "39/141",
+  "local_name_coverage": "39/1003",
   "last_updated": "2026-12-20",
-  "total_root_castes": 73,
-  "total_entries": 141,
+  "total_root_castes": 86,
+  "total_entries": 1003,
   "categories": {
     "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
     "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
@@ -31,7 +31,73 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "dhodia_st__dhodia_patel",
+          "name": "Dhodia Patel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhodia_st__naik_dhodia",
+          "name": "Naik Dhodia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhodia_st__desai_dhodia",
+          "name": "Desai Dhodia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhodia_st__dhodia_thakor",
+          "name": "Dhodia Thakor",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhodia_st__mangela_dhodia",
+          "name": "Mangela Dhodia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhodia_st__dhodia_dodhi",
+          "name": "Dhodia Dodhi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhodia_st__choudhari_dhodia",
+          "name": "Choudhari Dhodia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhodia_st__bhoi_dhodia",
+          "name": "Bhoi Dhodia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhodia_st__kotwal_dhodia",
+          "name": "Kotwal Dhodia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhodia_st__dhodia_halpati",
+          "name": "Dhodia Halpati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhodia_st__vasava_dhodia",
+          "name": "Vasava Dhodia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhodia_st__dhodia_bhagat",
+          "name": "Dhodia Bhagat",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhodia_st__gamit_dhodia",
+          "name": "Gamit Dhodia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Constitution (ST) Orders - DNH and DD",
       "note": "Notified in both Dadra and Nagar Haveli and Daman and Diu."
     },
@@ -53,6 +119,56 @@
           "id": "dubla_including_halpati_st__talavia",
           "name": "Talavia",
           "source": "Synonym in the ST Order entry"
+        },
+        {
+          "id": "dubla_including_halpati_st__rathod_dubla",
+          "name": "Rathod (Dubla)",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dubla_including_halpati_st__solanki_dubla",
+          "name": "Solanki (Dubla)",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dubla_including_halpati_st__parmar_dubla",
+          "name": "Parmar (Dubla)",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dubla_including_halpati_st__dubla_patel",
+          "name": "Dubla Patel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dubla_including_halpati_st__dubla_bhagat",
+          "name": "Dubla Bhagat",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dubla_including_halpati_st__halpati_dubla",
+          "name": "Halpati Dubla",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dubla_including_halpati_st__talavia_dubla",
+          "name": "Talavia Dubla",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dubla_including_halpati_st__dubla_kotwal",
+          "name": "Dubla Kotwal",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dubla_including_halpati_st__dubla_naik",
+          "name": "Dubla Naik",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dubla_including_halpati_st__dubla_chaudhari",
+          "name": "Dubla Chaudhari",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Constitution (ST) Orders - DNH and DD",
@@ -66,7 +182,53 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kathodi_st__katkari",
+          "name": "Katkari",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kathodi_st__katodi",
+          "name": "Katodi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kathodi_st__kathodi_patel",
+          "name": "Kathodi Patel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kathodi_st__kathodi_bhagat",
+          "name": "Kathodi Bhagat",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kathodi_st__kathodi_maharaj",
+          "name": "Kathodi Maharaj",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kathodi_st__kathodi_naik",
+          "name": "Kathodi Naik",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kathodi_st__kathodi_pawar",
+          "name": "Kathodi Pawar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kathodi_st__kathodi_jadhav",
+          "name": "Kathodi Jadhav",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kathodi_st__kathodi_jathar",
+          "name": "Kathodi Jathar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Dadra and Nagar Haveli) Scheduled Tribes Order, 1962 - Part I Dadra and Nagar Haveli",
       "note": "Dadra and Nagar Haveli only."
     },
@@ -78,7 +240,58 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kokna_st__kokni",
+          "name": "Kokni",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kokna_st__kukna",
+          "name": "Kukna",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kokna_st__kokna_patil",
+          "name": "Kokna Patil",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kokna_st__kokna_gavit",
+          "name": "Kokna Gavit",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kokna_st__kokna_bhoye",
+          "name": "Kokna Bhoye",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kokna_st__kokna_thakare",
+          "name": "Kokna Thakare",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kokna_st__kokna_chaudhari",
+          "name": "Kokna Chaudhari",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kokna_st__kokna_powar",
+          "name": "Kokna Powar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kokna_st__kokna_jadhav",
+          "name": "Kokna Jadhav",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kokna_st__kokna_pawar",
+          "name": "Kokna Pawar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Dadra and Nagar Haveli) Scheduled Tribes Order, 1962 - Part I Dadra and Nagar Haveli",
       "note": "Dadra and Nagar Haveli only."
     },
@@ -95,6 +308,51 @@
           "id": "koli_dhor_including_kolgha_st__kolgha",
           "name": "Kolgha",
           "source": "Synonym in the ST Order entry"
+        },
+        {
+          "id": "koli_dhor_including_kolgha_st__dhor",
+          "name": "Dhor",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_dhor_including_kolgha_st__koli_dhor_patel",
+          "name": "Koli Dhor Patel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_dhor_including_kolgha_st__tokre_koli",
+          "name": "Tokre Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_dhor_including_kolgha_st__koli_dhor_naik",
+          "name": "Koli Dhor Naik",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_dhor_including_kolgha_st__koli_dhor_bhoye",
+          "name": "Koli Dhor Bhoye",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_dhor_including_kolgha_st__koli_mahadev",
+          "name": "Koli Mahadev",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_dhor_including_kolgha_st__kolcha",
+          "name": "Kolcha",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_dhor_including_kolgha_st__koli_dhor_jadhav",
+          "name": "Koli Dhor Jadhav",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_dhor_including_kolgha_st__koli_dhor_gavit",
+          "name": "Koli Dhor Gavit",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Constitution (Dadra and Nagar Haveli) Scheduled Tribes Order, 1962 - Part I Dadra and Nagar Haveli",
@@ -118,6 +376,61 @@
           "id": "naikda_or_nayaka_st__naikda_talavia",
           "name": "Naikda (Talavia)",
           "source": "Synonym in the ST Order entry"
+        },
+        {
+          "id": "naikda_or_nayaka_st__naikda",
+          "name": "Naikda",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naikda_or_nayaka_st__naik",
+          "name": "Naik",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naikda_or_nayaka_st__chodhri",
+          "name": "Chodhri",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naikda_or_nayaka_st__talavi",
+          "name": "Talavi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naikda_or_nayaka_st__nayka",
+          "name": "Nayka",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naikda_or_nayaka_st__naikda_patel",
+          "name": "Naikda Patel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naikda_or_nayaka_st__naikda_bhagat",
+          "name": "Naikda Bhagat",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naikda_or_nayaka_st__naikda_rathod",
+          "name": "Naikda Rathod",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naikda_or_nayaka_st__naikda_solanki",
+          "name": "Naikda Solanki",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naikda_or_nayaka_st__nayak_naikda",
+          "name": "Nayak Naikda",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naikda_or_nayaka_st__nayaka_dhodia",
+          "name": "Nayaka Dhodia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Constitution (ST) Orders - DNH and DD",
@@ -131,7 +444,83 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "varli_st__warli",
+          "name": "Warli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__murde",
+          "name": "Murde",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__davar",
+          "name": "Davar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__nihiri",
+          "name": "Nihiri",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__pavra",
+          "name": "Pavra",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__bhagat_varli",
+          "name": "Bhagat Varli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__varli_patel",
+          "name": "Varli Patel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__varli_gaikwad",
+          "name": "Varli Gaikwad",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__varli_dhodi",
+          "name": "Varli Dhodi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__varli_bhoye",
+          "name": "Varli Bhoye",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__varli_pawar",
+          "name": "Varli Pawar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__varli_chaudhari",
+          "name": "Varli Chaudhari",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__varli_jadhav",
+          "name": "Varli Jadhav",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__warli_rathod",
+          "name": "Warli Rathod",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "varli_st__warli_kokna",
+          "name": "Warli Kokna",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Constitution (ST) Orders - DNH and DD",
       "note": "Notified in both parts."
     },
@@ -143,7 +532,43 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "siddi_nayaka_st__siddi",
+          "name": "Siddi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "siddi_nayaka_st__habshi",
+          "name": "Habshi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "siddi_nayaka_st__siddi_badshah",
+          "name": "Siddi Badshah",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "siddi_nayaka_st__siddi_nayaka",
+          "name": "Siddi Nayaka",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "siddi_nayaka_st__siddi_muslim",
+          "name": "Siddi Muslim",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "siddi_nayaka_st__siddi_hindu",
+          "name": "Siddi Hindu",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "siddi_nayaka_st__siddi_christian",
+          "name": "Siddi Christian",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Goa, Daman and Diu) Scheduled Tribes Order, 1967 - Part II Daman and Diu",
       "note": "Daman and Diu only."
     },
@@ -160,6 +585,31 @@
           "id": "bhangi_hadi_sc__hadi",
           "name": "Hadi",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "bhangi_hadi_sc__valmiki",
+          "name": "Valmiki",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhangi_hadi_sc__balmiki",
+          "name": "Balmiki",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhangi_hadi_sc__bhangi_mehtar",
+          "name": "Bhangi Mehtar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhangi_hadi_sc__lalbegi",
+          "name": "Lalbegi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhangi_hadi_sc__mehtar",
+          "name": "Mehtar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Constitution (Dadra and Nagar Haveli) Scheduled Castes Order, 1962 and Constitution (Goa, Daman and Diu) Scheduled Castes Order, 1968",
@@ -194,6 +644,46 @@
           "name": "Mochi",
           "name_gu": "મોચી",
           "source": "Daman and Diu form"
+        },
+        {
+          "id": "chamar_rohit_sc__chamar_rohit",
+          "name": "Chamar (Rohit)",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "chamar_rohit_sc__chamadia",
+          "name": "Chamadia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "chamar_rohit_sc__ramnami",
+          "name": "Ramnami",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "chamar_rohit_sc__mochi_daman",
+          "name": "Mochi (Daman)",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "chamar_rohit_sc__ramdasia",
+          "name": "Ramdasia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "chamar_rohit_sc__jatav",
+          "name": "Jatav",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "chamar_rohit_sc__mochigar",
+          "name": "Mochigar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "chamar_rohit_sc__ravidassia",
+          "name": "Ravidassia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Constitution (Dadra and Nagar Haveli) Scheduled Castes Order, 1962 and Constitution (Goa, Daman and Diu) Scheduled Castes Order, 1968",
@@ -208,7 +698,28 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mahar_sc__mahar_buddhist",
+          "name": "Mahar Buddhist",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mahar_sc__mahar_hindu",
+          "name": "Mahar Hindu",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mahar_sc__maharashtrian_mahar",
+          "name": "Maharashtrian Mahar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mahar_sc__mahar_christian",
+          "name": "Mahar Christian",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Dadra and Nagar Haveli) Scheduled Castes Order, 1962 and Constitution (Goa, Daman and Diu) Scheduled Castes Order, 1968",
       "note": "Both parts."
     },
@@ -231,6 +742,46 @@
           "id": "mahyavanshi_vankar_dhed_sc__dhed",
           "name": "Dhed",
           "source": "Synonym in the SC Order entries"
+        },
+        {
+          "id": "mahyavanshi_vankar_dhed_sc__meghwal",
+          "name": "Meghwal",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mahyavanshi_vankar_dhed_sc__maru_vankar",
+          "name": "Maru Vankar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mahyavanshi_vankar_dhed_sc__valmiki_vankar",
+          "name": "Valmiki Vankar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mahyavanshi_vankar_dhed_sc__vankar_dalit",
+          "name": "Vankar Dalit",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mahyavanshi_vankar_dhed_sc__meghval",
+          "name": "Meghval",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mahyavanshi_vankar_dhed_sc__mahyavanshi_vankar",
+          "name": "Mahyavanshi Vankar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mahyavanshi_vankar_dhed_sc__dhed_mahyavanshi",
+          "name": "Dhed Mahyavanshi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mahyavanshi_vankar_dhed_sc__meghwar",
+          "name": "Meghwar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Constitution (Dadra and Nagar Haveli) Scheduled Castes Order, 1962 and Constitution (Goa, Daman and Diu) Scheduled Castes Order, 1968",
@@ -244,7 +795,38 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mang_sc__matang",
+          "name": "Matang",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mang_sc__madiga",
+          "name": "Madiga",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mang_sc__mang_garudi",
+          "name": "Mang Garudi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mang_sc__mang_hindu",
+          "name": "Mang Hindu",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mang_sc__mang_buddhist",
+          "name": "Mang Buddhist",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mang_sc__dakkalwar",
+          "name": "Dakkalwar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Dadra and Nagar Haveli) Scheduled Castes Order, 1962 and Constitution (Goa, Daman and Diu) Scheduled Castes Order, 1968",
       "note": "Daman and Diu only."
     },
@@ -276,6 +858,46 @@
           "id": "banjara_lambadi_lamani_sugali_obc__sugali",
           "name": "Sugali",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "banjara_lambadi_lamani_sugali_obc__gor_banjara",
+          "name": "Gor Banjara",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "banjara_lambadi_lamani_sugali_obc__lambani",
+          "name": "Lambani",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "banjara_lambadi_lamani_sugali_obc__banjara_mathura",
+          "name": "Banjara Mathura",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "banjara_lambadi_lamani_sugali_obc__labhana",
+          "name": "Labhana",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "banjara_lambadi_lamani_sugali_obc__charan_banjara",
+          "name": "Charan Banjara",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "banjara_lambadi_lamani_sugali_obc__rathod_banjara",
+          "name": "Rathod (Banjara)",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "banjara_lambadi_lamani_sugali_obc__chauhan_banjara",
+          "name": "Chauhan Banjara",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "banjara_lambadi_lamani_sugali_obc__jadhav_banjara",
+          "name": "Jadhav Banjara",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 1"
@@ -289,7 +911,33 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "bhandari_obc__bhandari_maharashtrian",
+          "name": "Bhandari Maharashtrian",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhandari_obc__bhandari_toddy_tapper",
+          "name": "Bhandari (Toddy tapper)",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhandari_obc__bhandari_marathi",
+          "name": "Bhandari Marathi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhandari_obc__bhandari_christian",
+          "name": "Bhandari Christian",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhandari_obc__bhandari_nai",
+          "name": "Bhandari Nai",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 2"
     },
     {
@@ -323,7 +971,48 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "dhangar_obc__hatkar_dhangar",
+          "name": "Hatkar Dhangar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhangar_obc__khutekar_dhangar",
+          "name": "Khutekar Dhangar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhangar_obc__gadaria_dhangar",
+          "name": "Gadaria Dhangar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhangar_obc__ahir_dhangar",
+          "name": "Ahir Dhangar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhangar_obc__zende_dhangar",
+          "name": "Zende Dhangar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhangar_obc__dhangar_pal",
+          "name": "Dhangar Pal",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhangar_obc__bharwad_dhangar",
+          "name": "Bharwad Dhangar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhangar_obc__holkar_dhangar",
+          "name": "Holkar Dhangar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 5"
     },
     {
@@ -335,7 +1024,38 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "dhobi_obc__rajak",
+          "name": "Rajak",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhobi_obc__parit",
+          "name": "Parit",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhobi_obc__madivala",
+          "name": "Madivala",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhobi_obc__dhobi_gujarati",
+          "name": "Dhobi Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhobi_obc__dhobi_marathi",
+          "name": "Dhobi Marathi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhobi_obc__warthi",
+          "name": "Warthi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 6",
       "note": "Also in the Dadra and Nagar Haveli list as entry 4 (Dhobi)."
     },
@@ -347,7 +1067,28 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "dhor_obc__dhor_chamar",
+          "name": "Dhor Chamar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhor_obc__dhor_koli",
+          "name": "Dhor Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhor_obc__dhor_mochi",
+          "name": "Dhor Mochi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "dhor_obc__dhor_harijan",
+          "name": "Dhor Harijan",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 7"
     },
     {
@@ -358,7 +1099,28 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "gauda_obc__gauda_brahmin",
+          "name": "Gauda Brahmin",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "gauda_obc__gouda_maratha",
+          "name": "Gouda Maratha",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "gauda_obc__gauda_muslim",
+          "name": "Gauda Muslim",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "gauda_obc__gauda_ghauda",
+          "name": "Gauda Ghauda",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 8"
     },
     {
@@ -369,7 +1131,23 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "goggi_obc__goggi_gujarati",
+          "name": "Goggi Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "goggi_obc__goggi_naik",
+          "name": "Goggi Naik",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "goggi_obc__goggi_rathod",
+          "name": "Goggi Rathod",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 9"
     },
     {
@@ -380,7 +1158,48 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "gosavi_obc__giri",
+          "name": "Giri",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "gosavi_obc__puri",
+          "name": "Puri",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "gosavi_obc__bharti",
+          "name": "Bharti",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "gosavi_obc__saraswati",
+          "name": "Saraswati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "gosavi_obc__parvat",
+          "name": "Parvat",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "gosavi_obc__sagar_gosavi",
+          "name": "Sagar (Gosavi)",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "gosavi_obc__bharati",
+          "name": "Bharati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "gosavi_obc__gosain",
+          "name": "Gosain",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 10"
     },
     {
@@ -391,7 +1210,38 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kasar_obc__kansara",
+          "name": "Kansara",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kasar_obc__tambat",
+          "name": "Tambat",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kasar_obc__tamrakar",
+          "name": "Tamrakar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kasar_obc__kasar_gujarati",
+          "name": "Kasar Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kasar_obc__kasar_marathi",
+          "name": "Kasar Marathi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kasar_obc__kansara_soni",
+          "name": "Kansara Soni",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 11"
     },
     {
@@ -423,6 +1273,71 @@
           "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__koli_kadia",
           "name": "Koli Kadia",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__tokre_koli",
+          "name": "Tokre Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__mahadev_koli",
+          "name": "Mahadev Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__koli_dhor",
+          "name": "Koli Dhor",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__koli_mangela",
+          "name": "Koli Mangela",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__dhorkoli",
+          "name": "Dhorkoli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__koli_dubla",
+          "name": "Koli Dubla",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__koli_patelia",
+          "name": "Koli Patelia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__koli_thakor",
+          "name": "Koli Thakor",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__koli_machhi_fisher",
+          "name": "Koli Machhi (fisher)",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__talpada_koli",
+          "name": "Talpada Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__chunvaliya_koli",
+          "name": "Chunvaliya Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__gabit_koli",
+          "name": "Gabit Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__machhi_koli",
+          "name": "Machhi Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 12",
@@ -436,7 +1351,43 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kunbi_obc__kunbi_patel",
+          "name": "Kunbi Patel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kunbi_obc__dungri_kunbi",
+          "name": "Dungri Kunbi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kunbi_obc__kanbi",
+          "name": "Kanbi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kunbi_obc__kunbi_kokna",
+          "name": "Kunbi Kokna",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kunbi_obc__kunbi_maratha",
+          "name": "Kunbi Maratha",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kunbi_obc__leva_kunbi",
+          "name": "Leva Kunbi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kunbi_obc__maratha_kunbi",
+          "name": "Maratha Kunbi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 13"
     },
     {
@@ -447,7 +1398,23 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mitna_obc__mitna_gujarati",
+          "name": "Mitna Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mitna_obc__mitna_patel",
+          "name": "Mitna Patel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mitna_obc__mitna_kharwa",
+          "name": "Mitna Kharwa",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 14"
     },
     {
@@ -458,7 +1425,38 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "naidu_obc__kapu_naidu",
+          "name": "Kapu Naidu",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naidu_obc__telaga_naidu",
+          "name": "Telaga Naidu",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naidu_obc__balija_naidu",
+          "name": "Balija Naidu",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naidu_obc__kamma_naidu",
+          "name": "Kamma Naidu",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naidu_obc__velama_naidu",
+          "name": "Velama Naidu",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "naidu_obc__naidu_christian",
+          "name": "Naidu Christian",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 15"
     },
     {
@@ -480,6 +1478,36 @@
           "name": "Jogi",
           "name_gu": "જોગી",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "nath_jogi_obc__jogi_gujarati",
+          "name": "Jogi Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nath_jogi_obc__jogi_marathi",
+          "name": "Jogi Marathi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nath_jogi_obc__gorakhnath",
+          "name": "Gorakhnath",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nath_jogi_obc__nath_panthi",
+          "name": "Nath Panthi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nath_jogi_obc__kanphata_nath",
+          "name": "Kanphata Nath",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nath_jogi_obc__gosai_nath",
+          "name": "Gosai Nath",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 16"
@@ -502,6 +1530,41 @@
           "id": "nhavi_nai_obc__nai",
           "name": "Nai",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "nhavi_nai_obc__hajam",
+          "name": "Hajam",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nhavi_nai_obc__valand",
+          "name": "Valand",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nhavi_nai_obc__nhavi_marathi",
+          "name": "Nhavi Marathi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nhavi_nai_obc__nai_gujarati",
+          "name": "Nai Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nhavi_nai_obc__khalifa_nai",
+          "name": "Khalifa (Nai)",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nhavi_nai_obc__nai_sen",
+          "name": "Nai Sen",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nhavi_nai_obc__nai_thakor",
+          "name": "Nai Thakor",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 17"
@@ -515,7 +1578,33 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "sagar_obc__sagar_machhi",
+          "name": "Sagar Machhi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "sagar_obc__sagar_gosavi",
+          "name": "Sagar Gosavi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "sagar_obc__sagar_brahmin",
+          "name": "Sagar Brahmin",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "sagar_obc__sagar_koli",
+          "name": "Sagar Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "sagar_obc__sagar_kharwa",
+          "name": "Sagar Kharwa",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 18"
     },
     {
@@ -539,6 +1628,51 @@
           "name": "Gavli",
           "name_gu": "ગવળી",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "yadav_gavli_obc__ahir",
+          "name": "Ahir",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "yadav_gavli_obc__ahir_yadav",
+          "name": "Ahir Yadav",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "yadav_gavli_obc__bharwad",
+          "name": "Bharwad",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "yadav_gavli_obc__rabari",
+          "name": "Rabari",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "yadav_gavli_obc__gwala",
+          "name": "Gwala",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "yadav_gavli_obc__gopal",
+          "name": "Gopal",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "yadav_gavli_obc__gujar_gavli",
+          "name": "Gujar Gavli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "yadav_gavli_obc__gavli_dhangar",
+          "name": "Gavli Dhangar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "yadav_gavli_obc__krishnaut",
+          "name": "Krishnaut",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 19"
@@ -551,7 +1685,38 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "rana_obc__rana_thakor",
+          "name": "Rana Thakor",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "rana_obc__rana_rajput",
+          "name": "Rana Rajput",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "rana_obc__rana_patel",
+          "name": "Rana Patel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "rana_obc__rana_dubla",
+          "name": "Rana Dubla",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "rana_obc__rana_koli",
+          "name": "Rana Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "rana_obc__rana_vasava",
+          "name": "Rana Vasava",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 20"
     },
     {
@@ -575,6 +1740,46 @@
           "name": "Panchal",
           "name_gu": "પંચાલ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "luhar_panchal_obc__luhar_sutar",
+          "name": "Luhar Sutar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "luhar_panchal_obc__sutar",
+          "name": "Sutar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "luhar_panchal_obc__gajjar",
+          "name": "Gajjar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "luhar_panchal_obc__mistri",
+          "name": "Mistri",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "luhar_panchal_obc__lohar",
+          "name": "Lohar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "luhar_panchal_obc__luhar_vishwakarma",
+          "name": "Luhar Vishwakarma",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "luhar_panchal_obc__bhatiya_luhar",
+          "name": "Bhatiya Luhar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "luhar_panchal_obc__marathi_lohar",
+          "name": "Marathi Lohar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 21"
@@ -609,6 +1814,36 @@
           "name": "Prajapati",
           "name_gu": "પ્રજાપતિ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "kumbhar_prajapati_obc__kumhar",
+          "name": "Kumhar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kumbhar_prajapati_obc__kumbhar_pandit",
+          "name": "Kumbhar Pandit",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kumbhar_prajapati_obc__gujar_kumhar",
+          "name": "Gujar Kumhar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kumbhar_prajapati_obc__marathi_kumbhar",
+          "name": "Marathi Kumbhar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kumbhar_prajapati_obc__kumbhar_lad",
+          "name": "Kumbhar Lad",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kumbhar_prajapati_obc__kumbhar_gujarati",
+          "name": "Kumbhar Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 23"
@@ -621,7 +1856,38 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kapdi_obc__kapadi",
+          "name": "Kapadi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kapdi_obc__kapdi_rajput",
+          "name": "Kapdi Rajput",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kapdi_obc__kapdi_gujarati",
+          "name": "Kapdi Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kapdi_obc__kapdi_marathi",
+          "name": "Kapdi Marathi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kapdi_obc__kapdia",
+          "name": "Kapdia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kapdi_obc__kapadia_dhobi",
+          "name": "Kapadia Dhobi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 24",
       "note": "Also in the Dadra and Nagar Haveli list as entry 6 (Kapadi)."
     },
@@ -646,6 +1912,31 @@
           "name": "Vankar",
           "name_gu": "વણકર",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "khatri_vankar_obc__khatri_weavers",
+          "name": "Khatri Weavers",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "khatri_vankar_obc__vankar_khatri",
+          "name": "Vankar Khatri",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "khatri_vankar_obc__vankar_muslim",
+          "name": "Vankar Muslim",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "khatri_vankar_obc__khatri_salvi",
+          "name": "Khatri Salvi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "khatri_vankar_obc__salvi",
+          "name": "Salvi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 25"
@@ -669,6 +1960,31 @@
           "id": "khatri_rangara_obc__rangara",
           "name": "Rangara",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "khatri_rangara_obc__rangrez",
+          "name": "Rangrez",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "khatri_rangara_obc__bhavsar_khatri",
+          "name": "Bhavsar Khatri",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "khatri_rangara_obc__chhipa_khatri",
+          "name": "Chhipa Khatri",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "khatri_rangara_obc__rangari_khatri",
+          "name": "Rangari Khatri",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "khatri_rangara_obc__khatri_dyers",
+          "name": "Khatri Dyers",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 26"
@@ -681,7 +1997,33 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "baria_obc__baria_gujarati",
+          "name": "Baria Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "baria_obc__baria_patel",
+          "name": "Baria Patel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "baria_obc__baria_rathwa",
+          "name": "Baria Rathwa",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "baria_obc__baria_koli",
+          "name": "Baria Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "baria_obc__baria_thakor",
+          "name": "Baria Thakor",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 27"
     },
     {
@@ -693,7 +2035,33 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "sorthi_obc__sorathi",
+          "name": "Sorathi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "sorthi_obc__sorathia",
+          "name": "Sorathia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "sorthi_obc__sorthi_ahir",
+          "name": "Sorthi Ahir",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "sorthi_obc__sorthi_koli",
+          "name": "Sorthi Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "sorthi_obc__sorthia",
+          "name": "Sorthia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 28"
     },
     {
@@ -715,6 +2083,36 @@
           "id": "soni_sonar_obc__sonar",
           "name": "Sonar",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "soni_sonar_obc__soni_vaishnav",
+          "name": "Soni Vaishnav",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "soni_sonar_obc__marathi_sonar",
+          "name": "Marathi Sonar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "soni_sonar_obc__daivadnya",
+          "name": "Daivadnya",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "soni_sonar_obc__ahir_soni",
+          "name": "Ahir Soni",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "soni_sonar_obc__panchal_soni",
+          "name": "Panchal Soni",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "soni_sonar_obc__soni_marwari",
+          "name": "Soni Marwari",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 29"
@@ -728,7 +2126,43 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mali_obc__phulmali",
+          "name": "Phulmali",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mali_obc__mali_saini",
+          "name": "Mali Saini",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mali_obc__mali_gujarati",
+          "name": "Mali Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mali_obc__kachhi_mali",
+          "name": "Kachhi (Mali)",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mali_obc__mali_maratha",
+          "name": "Mali Maratha",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mali_obc__halemali",
+          "name": "Halemali",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mali_obc__kachhia",
+          "name": "Kachhia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 30"
     },
     {
@@ -739,7 +2173,23 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kasbati_muslim_obc__kasbati_muslim",
+          "name": "Kasbati Muslim",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kasbati_muslim_obc__kasai",
+          "name": "Kasai",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kasbati_muslim_obc__kasbati_khatik",
+          "name": "Kasbati Khatik",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 31"
     },
     {
@@ -750,7 +2200,33 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mansuri_muslim_obc__mansoori",
+          "name": "Mansoori",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mansuri_muslim_obc__pinjara",
+          "name": "Pinjara",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mansuri_muslim_obc__dhunia",
+          "name": "Dhunia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mansuri_muslim_obc__mansuri_pinjara",
+          "name": "Mansuri Pinjara",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mansuri_muslim_obc__mansuri_muslim",
+          "name": "Mansuri Muslim",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 32"
     },
     {
@@ -762,7 +2238,43 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "darji_obc__darji_gujarati",
+          "name": "Darji (Gujarati)",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "darji_obc__shimpi",
+          "name": "Shimpi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "darji_obc__namdev_shimpi",
+          "name": "Namdev Shimpi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "darji_obc__chhipa",
+          "name": "Chhipa",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "darji_obc__bhavsar",
+          "name": "Bhavsar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "darji_obc__darji_vaishnav",
+          "name": "Darji Vaishnav",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "darji_obc__tailor_darji",
+          "name": "Tailor Darji",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 33"
     },
     {
@@ -774,7 +2286,38 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "bhoi_obc__bhoi_kahar",
+          "name": "Bhoi Kahar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhoi_obc__bhoi_dhimar",
+          "name": "Bhoi Dhimar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhoi_obc__bhoi_koli",
+          "name": "Bhoi Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhoi_obc__bhoi_machhi",
+          "name": "Bhoi Machhi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhoi_obc__kahar_bhoi",
+          "name": "Kahar Bhoi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "bhoi_obc__dhimar_bhoi",
+          "name": "Dhimar Bhoi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 34"
     },
     {
@@ -785,7 +2328,38 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "vanza_obc__vanza_gujarati",
+          "name": "Vanza Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "vanza_obc__vanjara",
+          "name": "Vanjara",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "vanza_obc__vanzara",
+          "name": "Vanzara",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "vanza_obc__gor_vanza",
+          "name": "Gor Vanza",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "vanza_obc__vanjari",
+          "name": "Vanjari",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "vanza_obc__ghantiwala_vanza",
+          "name": "Ghantiwala Vanza",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 35"
     },
     {
@@ -796,7 +2370,43 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kharva_obc__kharwa",
+          "name": "Kharwa",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kharva_obc__kharva_machhi",
+          "name": "Kharva Machhi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kharva_obc__kharva_gujarati",
+          "name": "Kharva Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kharva_obc__daman_kharva",
+          "name": "Daman Kharva",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kharva_obc__diu_kharva",
+          "name": "Diu Kharva",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kharva_obc__machhi_kharva",
+          "name": "Machhi Kharva",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kharva_obc__vahlakhi_kharva",
+          "name": "Vahlakhi Kharva",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 36"
     },
     {
@@ -838,6 +2448,41 @@
           "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc__vadhel_muslim",
           "name": "Vadhel (Muslim)",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc__qureshi",
+          "name": "Qureshi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc__muzavar",
+          "name": "Muzavar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc__mughal",
+          "name": "Mughal",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc__vadhel",
+          "name": "Vadhel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc__muslim_vadhel",
+          "name": "Muslim Vadhel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc__qureshi_khatik",
+          "name": "Qureshi Khatik",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc__muslim_thapania",
+          "name": "Muslim Thapania",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 38"
@@ -850,7 +2495,28 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mir_obc__mir_muslim",
+          "name": "Mir Muslim",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mir_obc__mir_gujarati",
+          "name": "Mir Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mir_obc__mir_fakir",
+          "name": "Mir Fakir",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mir_obc__mirasi",
+          "name": "Mirasi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 39"
     },
     {
@@ -861,7 +2527,33 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "fakir_obc__fakir_muslim",
+          "name": "Fakir Muslim",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "fakir_obc__fakir_gujarati",
+          "name": "Fakir Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "fakir_obc__fakir_sufi",
+          "name": "Fakir Sufi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "fakir_obc__fakir_qalandar",
+          "name": "Fakir Qalandar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "fakir_obc__fakir_sai",
+          "name": "Fakir Sai",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 40"
     },
     {
@@ -872,7 +2564,28 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "khalifa_nai_obc__khalifa",
+          "name": "Khalifa",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "khalifa_nai_obc__nai_khalifa",
+          "name": "Nai Khalifa",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "khalifa_nai_obc__khalifa_muslim",
+          "name": "Khalifa Muslim",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "khalifa_nai_obc__khalifa_hajam",
+          "name": "Khalifa Hajam",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 41"
     },
     {
@@ -883,7 +2596,28 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mangela_obc__mangela_dhodia",
+          "name": "Mangela Dhodia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mangela_obc__mangela_koli",
+          "name": "Mangela Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mangela_obc__mangela_patel",
+          "name": "Mangela Patel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "mangela_obc__mangela_daman",
+          "name": "Mangela Daman",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 42"
     },
     {
@@ -894,7 +2628,23 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "koli_khania_obc__khania_koli",
+          "name": "Khania Koli",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_khania_obc__koli_khania_daman",
+          "name": "Koli Khania Daman",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "koli_khania_obc__koli_khania_diu",
+          "name": "Koli Khania Diu",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 43"
     },
     {
@@ -906,7 +2656,33 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "salat_obc__salat_gujarati",
+          "name": "Salat Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "salat_obc__salat_muslim",
+          "name": "Salat Muslim",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "salat_obc__salat_hindu",
+          "name": "Salat Hindu",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "salat_obc__salat_sutar",
+          "name": "Salat Sutar",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "salat_obc__salat_mochi",
+          "name": "Salat Mochi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 44"
     },
     {
@@ -918,7 +2694,33 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "agri_obc__agri_maratha",
+          "name": "Agri Maratha",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "agri_obc__agri_gujarati",
+          "name": "Agri Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "agri_obc__agri_patil",
+          "name": "Agri Patil",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "agri_obc__agri_daman",
+          "name": "Agri Daman",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "agri_obc__agri_kolgha",
+          "name": "Agri Kolgha",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 1",
       "note": "Dadra and Nagar Haveli only."
     },
@@ -947,6 +2749,36 @@
           "name": "Yadav",
           "name_gu": "યાદવ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "ahir_bharvad_yadav_obc__rabari",
+          "name": "Rabari",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "ahir_bharvad_yadav_obc__ahir_patel",
+          "name": "Ahir Patel",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "ahir_bharvad_yadav_obc__gwala",
+          "name": "Gwala",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "ahir_bharvad_yadav_obc__gopal",
+          "name": "Gopal",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "ahir_bharvad_yadav_obc__ahir_sorathia",
+          "name": "Ahir Sorathia",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "ahir_bharvad_yadav_obc__ahir_kutchi",
+          "name": "Ahir Kutchi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 2",
@@ -982,6 +2814,16 @@
           "id": "kahari_kumbhar_obc__kumbhar",
           "name": "Kumbhar",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "kahari_kumbhar_obc__kahari_daman",
+          "name": "Kahari Daman",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kahari_kumbhar_obc__kahari_dadra",
+          "name": "Kahari Dadra",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 5",
@@ -995,7 +2837,28 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kolaga_misal_obc__kolaga",
+          "name": "Kolaga",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kolaga_misal_obc__misal",
+          "name": "Misal",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kolaga_misal_obc__kolaga_marathi",
+          "name": "Kolaga Marathi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "kolaga_misal_obc__kolaga_daman",
+          "name": "Kolaga Daman",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 7",
       "note": "Dadra and Nagar Haveli only."
     },
@@ -1007,7 +2870,23 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "makrana_muslim_obc__makrani_muslim",
+          "name": "Makrani Muslim",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "makrana_muslim_obc__makrana",
+          "name": "Makrana",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "makrana_muslim_obc__makrani_siddi",
+          "name": "Makrani Siddi",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 9",
       "note": "Dadra and Nagar Haveli only."
     },
@@ -1029,6 +2908,21 @@
           "id": "nai_valand_obc__valand",
           "name": "Valand",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "nai_valand_obc__nai_valand",
+          "name": "Nai Valand",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nai_valand_obc__valand_nai_gujarati",
+          "name": "Valand Nai Gujarati",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
+        },
+        {
+          "id": "nai_valand_obc__valand_daman",
+          "name": "Valand Daman",
+          "source": "Compiled from public sources (community/census/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 10",
@@ -1052,6 +2946,126 @@
           "id": "gujarati_vaniya_bania_gen__jain",
           "name": "Jain",
           "name_gu": "જૈન"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__jain_vania",
+          "name": "Jain Vania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__lad_vania",
+          "name": "Lad Vania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__modh_vania",
+          "name": "Modh Vania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__visa_oswal",
+          "name": "Visa Oswal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__dasa_oswal",
+          "name": "Dasa Oswal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__visa_porwad",
+          "name": "Visa Porwad",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__dasa_porwad",
+          "name": "Dasa Porwad",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__visa_nima",
+          "name": "Visa Nima",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__dasa_nima",
+          "name": "Dasa Nima",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__disawal",
+          "name": "Disawal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__khadayata",
+          "name": "Khadayata",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__mesri",
+          "name": "Mesri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__kapol_vania",
+          "name": "Kapol Vania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__lohana",
+          "name": "Lohana",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__bhatia",
+          "name": "Bhatia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__kutchi_bania",
+          "name": "Kutchi Bania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__halari_bania",
+          "name": "Halari Bania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__sorathia_vania",
+          "name": "Sorathia Vania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__zalawadi_vania",
+          "name": "Zalawadi Vania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__gujar_vania",
+          "name": "Gujar Vania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__shrimali_vania",
+          "name": "Shrimali Vania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__humad",
+          "name": "Humad",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__gola_vania",
+          "name": "Gola Vania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__dashora_vania",
+          "name": "Dashora Vania",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1078,6 +3092,421 @@
         {
           "id": "brahmin_gen__anavil",
           "name": "Anavil"
+        },
+        {
+          "id": "brahmin_gen__nagar_brahmin",
+          "name": "Nagar Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__audichya_brahmin",
+          "name": "Audichya Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__anavil_brahmin",
+          "name": "Anavil Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__modh_brahmin",
+          "name": "Modh Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__khedawal_brahmin",
+          "name": "Khedawal Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__girnara_brahmin",
+          "name": "Girnara Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__mevada_brahmin",
+          "name": "Mevada Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__rajgor",
+          "name": "Rajgor",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__tapodhan",
+          "name": "Tapodhan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__sachora",
+          "name": "Sachora",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__gujar_gaur",
+          "name": "Gujar Gaur",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__shrimali_brahmin",
+          "name": "Shrimali Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__deshastha_brahmin",
+          "name": "Deshastha Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__chitpavan_brahmin",
+          "name": "Chitpavan Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__karhade",
+          "name": "Karhade",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__saraswat_brahmin",
+          "name": "Saraswat Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__gaud_saraswat_brahmin",
+          "name": "Gaud Saraswat Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__goan_brahmin",
+          "name": "Goan Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__konkani_brahmin",
+          "name": "Konkani Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__marathi_brahmin",
+          "name": "Marathi Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__maharashtrian_brahmin",
+          "name": "Maharashtrian Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__jain_brahmin",
+          "name": "Jain Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__gaur",
+          "name": "Gaur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sanadhya",
+          "name": "Sanadhya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__saryupareen",
+          "name": "Saryupareen",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kanyakubja",
+          "name": "Kanyakubja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kanaujia",
+          "name": "Kanaujia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__maithil",
+          "name": "Maithil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shrimali",
+          "name": "Shrimali",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__malviya",
+          "name": "Malviya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhargava",
+          "name": "Bhargava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dadhich",
+          "name": "Dadhich",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__paliwal",
+          "name": "Paliwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__saraswat",
+          "name": "Saraswat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pushkarna",
+          "name": "Pushkarna",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__deshastha",
+          "name": "Deshastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__chitpavan",
+          "name": "Chitpavan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dakshinatya",
+          "name": "Dakshinatya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujarati_brahmin",
+          "name": "Gujarati Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kashmiri_pandit",
+          "name": "Kashmiri Pandit",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__utkal_brahmin",
+          "name": "Utkal Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bengali_brahmin",
+          "name": "Bengali Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dubey",
+          "name": "Dubey",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tiwari_tripathi",
+          "name": "Tiwari / Tripathi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mishra",
+          "name": "Mishra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shukla",
+          "name": "Shukla",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pandey",
+          "name": "Pandey",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__upadhyay",
+          "name": "Upadhyay",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__chaturvedi",
+          "name": "Chaturvedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dwivedi",
+          "name": "Dwivedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__trivedi",
+          "name": "Trivedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__joshi",
+          "name": "Joshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vyas",
+          "name": "Vyas",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sharma",
+          "name": "Sharma",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pathak",
+          "name": "Pathak",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__awasthi",
+          "name": "Awasthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bajpai",
+          "name": "Bajpai",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dixit",
+          "name": "Dixit",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__ojha",
+          "name": "Ojha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__parashar",
+          "name": "Parashar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhatt",
+          "name": "Bhatt",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gautam",
+          "name": "Gautam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shandilya",
+          "name": "Shandilya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kaushik",
+          "name": "Kaushik",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bharadwaj",
+          "name": "Bharadwaj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vashishtha",
+          "name": "Vashishtha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__khedawal",
+          "name": "Khedawal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nandwana",
+          "name": "Nandwana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mevada",
+          "name": "Mevada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__modh",
+          "name": "Modh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhumihar",
+          "name": "Bhumihar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tyagi",
+          "name": "Tyagi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mohyal",
+          "name": "Mohyal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gaud_saraswat",
+          "name": "Gaud Saraswat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kokanastha",
+          "name": "Kokanastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__iyer",
+          "name": "Iyer",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__iyengar",
+          "name": "Iyengar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nambudiri",
+          "name": "Nambudiri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__telugu_brahmin",
+          "name": "Telugu Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vaishnav_brahmin",
+          "name": "Vaishnav Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__ramanuj",
+          "name": "Ramanuj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sarwaria",
+          "name": "Sarwaria",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujarati_audichya",
+          "name": "Gujarati Audichya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
         }
       ],
       "supplementary": true,
@@ -1103,6 +3532,66 @@
         {
           "id": "patel_patidar_gen__desai",
           "name": "Desai"
+        },
+        {
+          "id": "patel_patidar_gen__leuva_patel",
+          "name": "Leuva Patel",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "patel_patidar_gen__kadva_patel",
+          "name": "Kadva Patel",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "patel_patidar_gen__anjana_patel_chaudhari",
+          "name": "Anjana Patel (Chaudhari)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "patel_patidar_gen__matiya_patel",
+          "name": "Matiya Patel",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "patel_patidar_gen__kutchi_leuva_patel",
+          "name": "Kutchi Leuva Patel",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "patel_patidar_gen__charotar_patel",
+          "name": "Charotar Patel",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "patel_patidar_gen__sorathia_patel",
+          "name": "Sorathia Patel",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "patel_patidar_gen__dharala_patel",
+          "name": "Dharala Patel",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "patel_patidar_gen__patidar_anavil",
+          "name": "Patidar Anavil",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "patel_patidar_gen__daman_patel",
+          "name": "Daman Patel",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "patel_patidar_gen__diu_patel",
+          "name": "Diu Patel",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "patel_patidar_gen__patel_zalawadi",
+          "name": "Patel Zalawadi",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1139,6 +3628,171 @@
           "id": "muslim_general_gen__pathan",
           "name": "Pathan",
           "name_gu": "પઠાણ"
+        },
+        {
+          "id": "muslim_general_gen__sunni_bohra_vohra",
+          "name": "Sunni Bohra (Vohra)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__dawoodi_bohra",
+          "name": "Dawoodi Bohra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__sulaimani_bohra",
+          "name": "Sulaimani Bohra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__alavi_bohra",
+          "name": "Alavi Bohra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__khoja_ismaili",
+          "name": "Khoja (Ismaili)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__khoja_ithna_ashari",
+          "name": "Khoja (Ithna Ashari)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__mughal",
+          "name": "Mughal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__siddique",
+          "name": "Siddique",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__kutchi_memon",
+          "name": "Kutchi Memon",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__halai_memon",
+          "name": "Halai Memon",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__sunni_muslim_ghanchi",
+          "name": "Sunni Muslim Ghanchi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__ghanchi_muslim",
+          "name": "Ghanchi Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__qureshi_muslim",
+          "name": "Qureshi Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__mansuri_muslim",
+          "name": "Mansuri Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__lohar_muslim",
+          "name": "Lohar Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__sai_muslim",
+          "name": "Sai Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__khoja",
+          "name": "Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__siddiqui",
+          "name": "Siddiqui",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__qureshi",
+          "name": "Qureshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__mirza",
+          "name": "Mirza",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__baig",
+          "name": "Baig",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__khan",
+          "name": "Khan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__farooqui",
+          "name": "Farooqui",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__usmani",
+          "name": "Usmani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__alvi",
+          "name": "Alvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__naqvi",
+          "name": "Naqvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__rizvi",
+          "name": "Rizvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__zaidi",
+          "name": "Zaidi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__jafri",
+          "name": "Jafri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__ismaili_khoja",
+          "name": "Ismaili Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__ithna_asheri_khoja",
+          "name": "Ithna-Asheri Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__shia",
+          "name": "Shia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__sunni",
+          "name": "Sunni",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
         }
       ],
       "supplementary": true,
@@ -1153,7 +3807,63 @@
       "regions": [
         "Dadra and Nagar Haveli and Daman and Diu"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "parsi_gen__parsi_zoroastrian",
+          "name": "Parsi Zoroastrian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "parsi_gen__daman_parsi",
+          "name": "Daman Parsi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "parsi_gen__udvada_parsi",
+          "name": "Udvada Parsi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "parsi_gen__irani_zoroastrian",
+          "name": "Irani Zoroastrian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "parsi_gen__panthaki",
+          "name": "Panthaki",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "parsi_gen__behdin",
+          "name": "Behdin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "parsi_gen__mobed",
+          "name": "Mobed",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "parsi_gen__dastur",
+          "name": "Dastur",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "parsi_gen__shahenshahi",
+          "name": "Shahenshahi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "parsi_gen__kadmi",
+          "name": "Kadmi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "parsi_gen__irani",
+          "name": "Irani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; verify locally"
     },
@@ -1169,6 +3879,106 @@
         {
           "id": "portuguese_origin_christian_daman_and_diu_gen__goan_catholic",
           "name": "Goan Catholic"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__goan_catholic_daman",
+          "name": "Goan Catholic (Daman)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__portuguese_descendant_catholic_diu",
+          "name": "Portuguese-descendant Catholic (Diu)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__daman_catholic_creoles",
+          "name": "Daman Catholic Creoles",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__diu_catholic_creole",
+          "name": "Diu Catholic Creole",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__luso_indian",
+          "name": "Luso-Indian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__east_indian_catholic",
+          "name": "East Indian Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__portuguese_eurasian",
+          "name": "Portuguese Eurasian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__mangalorean_catholic_settlers",
+          "name": "Mangalorean Catholic settlers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__kunbi_catholic",
+          "name": "Kunbi Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__agri_catholic",
+          "name": "Agri Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__koli_catholic",
+          "name": "Koli Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__kharwa_catholic",
+          "name": "Kharwa Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__bhandari_catholic",
+          "name": "Bhandari Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__mahar_catholic",
+          "name": "Mahar Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__chamar_catholic_christian_chamar",
+          "name": "Chamar Catholic (Christian Chamar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__dhobi_catholic",
+          "name": "Dhobi Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__roman_catholic_latin",
+          "name": "Roman Catholic (Latin)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__protestant_csi",
+          "name": "Protestant (CSI)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__evangelical",
+          "name": "Evangelical",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__pentecostal",
+          "name": "Pentecostal",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1196,6 +4006,51 @@
         {
           "id": "marwari_and_rajasthani_gen__rajput",
           "name": "Rajput"
+        },
+        {
+          "id": "marwari_and_rajasthani_gen__marwari_jain",
+          "name": "Marwari Jain",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_and_rajasthani_gen__marwari_bania",
+          "name": "Marwari Bania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_and_rajasthani_gen__marwari_brahmin",
+          "name": "Marwari Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_and_rajasthani_gen__rajput_rajasthani",
+          "name": "Rajput (Rajasthani)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_and_rajasthani_gen__agarwal",
+          "name": "Agarwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_and_rajasthani_gen__maheshwari",
+          "name": "Maheshwari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_and_rajasthani_gen__khandelwal",
+          "name": "Khandelwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_and_rajasthani_gen__jangid_brahmin",
+          "name": "Jangid Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_and_rajasthani_gen__rajasthani_muslim",
+          "name": "Rajasthani Muslim",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1217,6 +4072,81 @@
         {
           "id": "maratha_and_maharashtrian_settlers_gen__brahmin_deshastha",
           "name": "Brahmin (Deshastha)"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__maratha_96_kuli",
+          "name": "Maratha (96 Kuli)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__kunbi_maratha",
+          "name": "Kunbi Maratha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__maratha_deshmukh",
+          "name": "Maratha Deshmukh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__maratha_patil",
+          "name": "Maratha Patil",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__maratha_gaikwad",
+          "name": "Maratha Gaikwad",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__maratha_jadhav",
+          "name": "Maratha Jadhav",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__maratha_pawar",
+          "name": "Maratha Pawar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__maratha_shinde",
+          "name": "Maratha Shinde",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__maratha_more",
+          "name": "Maratha More",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__maratha_bhosale",
+          "name": "Maratha Bhosale",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__ckp_chandraseniya_kayastha_prabhu",
+          "name": "CKP (Chandraseniya Kayastha Prabhu)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__pathare_prabhu",
+          "name": "Pathare Prabhu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__konkani_maratha",
+          "name": "Konkani Maratha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__marathi_gujar",
+          "name": "Marathi Gujar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__vanjari_maratha",
+          "name": "Vanjari Maratha",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1238,14 +4168,1539 @@
         {
           "id": "hindi_belt_migrant_workers_gen__uttar_pradeshi",
           "name": "Uttar Pradeshi"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__bihari_brahmin",
+          "name": "Bihari Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__up_rajput",
+          "name": "UP Rajput",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__up_brahmin",
+          "name": "UP Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__yadav_up_bihar",
+          "name": "Yadav (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__kurmi_up_bihar",
+          "name": "Kurmi (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__kushwaha_up_bihar",
+          "name": "Kushwaha (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__chamar_up_bihar",
+          "name": "Chamar (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__bhumihar",
+          "name": "Bhumihar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__kayastha_up_bihar",
+          "name": "Kayastha (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__teli_up_bihar",
+          "name": "Teli (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__nai_up_bihar",
+          "name": "Nai (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__lohar_up_bihar",
+          "name": "Lohar (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__dhobi_up_bihar",
+          "name": "Dhobi (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__kumhar_up_bihar",
+          "name": "Kumhar (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__sonar_up_bihar",
+          "name": "Sonar (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__pasi_up_bihar",
+          "name": "Pasi (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__mallah_up_bihar",
+          "name": "Mallah (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__oriya_workers",
+          "name": "Oriya workers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__bengali_workers",
+          "name": "Bengali workers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__jharkhand_tribal_workers_santhal_munda_oraon",
+          "name": "Jharkhand tribal workers (Santhal, Munda, Oraon)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__rajasthani_migrant_bhil_meena",
+          "name": "Rajasthani migrant (Bhil, Meena)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__madhya_pradesh_tribal_workers_bhilala_gond",
+          "name": "Madhya Pradesh tribal workers (Bhilala, Gond)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__maharashtra_tribal_workers_warli_kokna_katkari_thakar_mahade",
+          "name": "Maharashtra tribal workers (Warli, Kokna, Katkari, Thakar, Mahadev Koli)",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "rajput_gen",
+      "name": "Rajput",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "rajput_gen__tomar",
+          "name": "Tomar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__parmar",
+          "name": "Parmar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__panwar",
+          "name": "Panwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chauhan",
+          "name": "Chauhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sisodia",
+          "name": "Sisodia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rathore",
+          "name": "Rathore",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kachhwaha",
+          "name": "Kachhwaha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bundela",
+          "name": "Bundela",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__baghel",
+          "name": "Baghel",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhadauria",
+          "name": "Bhadauria",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sikarwar",
+          "name": "Sikarwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__solanki",
+          "name": "Solanki",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandel",
+          "name": "Chandel",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jadon",
+          "name": "Jadon",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jhala",
+          "name": "Jhala",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__hada",
+          "name": "Hada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rajawat",
+          "name": "Rajawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__shekhawat",
+          "name": "Shekhawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__raghuvanshi",
+          "name": "Raghuvanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sengar",
+          "name": "Sengar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bais",
+          "name": "Bais",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kalchuri",
+          "name": "Kalchuri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gahlot",
+          "name": "Gahlot",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__tanwar",
+          "name": "Tanwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaur_rajput",
+          "name": "Gaur Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kaurav",
+          "name": "Kaurav",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhal",
+          "name": "Bhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaharwar",
+          "name": "Gaharwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__parihar",
+          "name": "Parihar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhati",
+          "name": "Bhati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__deora",
+          "name": "Deora",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__songara",
+          "name": "Songara",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandrawat",
+          "name": "Chandrawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bisen",
+          "name": "Bisen",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__raikwar",
+          "name": "Raikwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kalhans",
+          "name": "Kalhans",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__nikumbh",
+          "name": "Nikumbh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dhakar",
+          "name": "Dhakar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__narwar",
+          "name": "Narwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__janwar",
+          "name": "Janwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gautam_rajput",
+          "name": "Gautam Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sodha",
+          "name": "Sodha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rao_rajput",
+          "name": "Rao Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__mandloi",
+          "name": "Mandloi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandravanshi",
+          "name": "Chandravanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__suryavanshi",
+          "name": "Suryavanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__agnivanshi",
+          "name": "Agnivanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__thakur",
+          "name": "Thakur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhonsle_rajput",
+          "name": "Bhonsle Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dogra",
+          "name": "Dogra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jaiswal_rajput",
+          "name": "Jaiswal Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kushwaha_rajput",
+          "name": "Kushwaha Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaur_thakur",
+          "name": "Gaur Thakur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dikshit_rajput",
+          "name": "Dikshit Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__panwar_rajput",
+          "name": "Panwar Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "kayastha_gen",
+      "name": "Kayastha",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "kayastha_gen__shrivastava",
+          "name": "Shrivastava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__mathur",
+          "name": "Mathur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__saxena",
+          "name": "Saxena",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__gaur_kayastha",
+          "name": "Gaur Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__nigam",
+          "name": "Nigam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__ambastha",
+          "name": "Ambastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__suryadhwaj",
+          "name": "Suryadhwaj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bhatnagar",
+          "name": "Bhatnagar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__karan",
+          "name": "Karan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__kulshreshtha",
+          "name": "Kulshreshtha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__asthana",
+          "name": "Asthana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__srivastava",
+          "name": "Srivastava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__chitragupta_kayastha",
+          "name": "Chitragupta Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__saksena",
+          "name": "Saksena",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__kayastha_prabhu_ckp",
+          "name": "Kayastha Prabhu (CKP)",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bengali_kayastha",
+          "name": "Bengali Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__ghosh",
+          "name": "Ghosh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bose",
+          "name": "Bose",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__mitra",
+          "name": "Mitra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__dutta",
+          "name": "Dutta",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__verma_kayastha",
+          "name": "Verma Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__lal_kayastha",
+          "name": "Lal Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__sinha",
+          "name": "Sinha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "baniya_vaishya_gen",
+      "name": "Baniya (Vaishya)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "baniya_vaishya_gen__agrawal",
+          "name": "Agrawal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__maheshwari",
+          "name": "Maheshwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__oswal",
+          "name": "Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__porwal",
+          "name": "Porwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__khandelwal",
+          "name": "Khandelwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__golapurab",
+          "name": "Golapurab",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__gahoi",
+          "name": "Gahoi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__parwar",
+          "name": "Parwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__jaiswal",
+          "name": "Jaiswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__umre",
+          "name": "Umre",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__barnwal",
+          "name": "Barnwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kasarwani",
+          "name": "Kasarwani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__rastogi",
+          "name": "Rastogi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__ayodhyavasi",
+          "name": "Ayodhyavasi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dhusar",
+          "name": "Dhusar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__lad_vaishya",
+          "name": "Lad Vaishya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__garg",
+          "name": "Garg",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__goyal",
+          "name": "Goyal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bansal",
+          "name": "Bansal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mittal",
+          "name": "Mittal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__singhal",
+          "name": "Singhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__jindal",
+          "name": "Jindal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kansal",
+          "name": "Kansal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__tayal",
+          "name": "Tayal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mangal",
+          "name": "Mangal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__airan",
+          "name": "Airan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bindal",
+          "name": "Bindal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dharan",
+          "name": "Dharan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kuchhal",
+          "name": "Kuchhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__nangal",
+          "name": "Nangal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bhandal",
+          "name": "Bhandal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__nema",
+          "name": "Nema",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dasa_oswal",
+          "name": "Dasa Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bisa_oswal",
+          "name": "Bisa Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__marwari",
+          "name": "Marwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mahajan",
+          "name": "Mahajan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__lohiya",
+          "name": "Lohiya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__ajmera",
+          "name": "Ajmera",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__sarawagi",
+          "name": "Sarawagi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__vaishnav_baniya",
+          "name": "Vaishnav Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__modh_vania",
+          "name": "Modh Vania",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__visa_porwad",
+          "name": "Visa Porwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dasa_porwad",
+          "name": "Dasa Porwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kasaundhan",
+          "name": "Kasaundhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__gulalare",
+          "name": "Gulalare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__agrahari",
+          "name": "Agrahari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__rauniyar",
+          "name": "Rauniyar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__vaish",
+          "name": "Vaish",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__maheshwari_marwari",
+          "name": "Maheshwari Marwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "jain_gen",
+      "name": "Jain",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "jain_gen__digambar",
+          "name": "Digambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__shwetambar",
+          "name": "Shwetambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__sthanakvasi",
+          "name": "Sthanakvasi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__terapanthi",
+          "name": "Terapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__porwal_jain",
+          "name": "Porwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__parwar_jain",
+          "name": "Parwar Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golapurab_jain",
+          "name": "Golapurab Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golalare",
+          "name": "Golalare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__bagherwal",
+          "name": "Bagherwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__humad",
+          "name": "Humad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__khandelwal_jain",
+          "name": "Khandelwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__oswal_jain",
+          "name": "Oswal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__saitwal",
+          "name": "Saitwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__charnagare",
+          "name": "Charnagare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__samaiya",
+          "name": "Samaiya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__asati",
+          "name": "Asati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__agrawal_jain",
+          "name": "Agrawal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__kharatar_gachchha",
+          "name": "Kharatar Gachchha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__tapagachchha",
+          "name": "Tapagachchha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__murtipujak",
+          "name": "Murtipujak",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__bisapanthi",
+          "name": "Bisapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__taranpanthi",
+          "name": "Taranpanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__terapanthi_digambar",
+          "name": "Terapanthi Digambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__padmavati_porwal",
+          "name": "Padmavati Porwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golapurva",
+          "name": "Golapurva",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__chaturth",
+          "name": "Chaturth",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__panchama",
+          "name": "Panchama",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__narsingpura",
+          "name": "Narsingpura",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__nema_jain",
+          "name": "Nema Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__jaiswal_jain",
+          "name": "Jaiswal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__lamechu",
+          "name": "Lamechu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__mewada_jain",
+          "name": "Mewada Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__sarawgi_jain",
+          "name": "Sarawgi Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__paliwal_jain",
+          "name": "Paliwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__shrimal_jain",
+          "name": "Shrimal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__kasar_jain",
+          "name": "Kasar Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "maratha_gen",
+      "name": "Maratha",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "maratha_gen__jadhav",
+          "name": "Jadhav",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__pawar",
+          "name": "Pawar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__bhosale",
+          "name": "Bhosale",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__shinde",
+          "name": "Shinde",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__holkar",
+          "name": "Holkar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__gaikwad",
+          "name": "Gaikwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__more",
+          "name": "More",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__chavan",
+          "name": "Chavan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__deshmukh",
+          "name": "Deshmukh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__patil",
+          "name": "Patil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__ghorpade",
+          "name": "Ghorpade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__nimbalkar",
+          "name": "Nimbalkar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__salunkhe",
+          "name": "Salunkhe",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__mohite",
+          "name": "Mohite",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__sawant",
+          "name": "Sawant",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__jagtap",
+          "name": "Jagtap",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__thorat",
+          "name": "Thorat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__kadam",
+          "name": "Kadam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__mane",
+          "name": "Mane",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__kale",
+          "name": "Kale",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__sarnaik",
+          "name": "Sarnaik",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__dhanawade",
+          "name": "Dhanawade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__bhonsle",
+          "name": "Bhonsle",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__shirke",
+          "name": "Shirke",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__surve",
+          "name": "Surve",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__maratha_kunbi",
+          "name": "Maratha Kunbi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "sindhi_gen",
+      "name": "Sindhi",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "sindhi_gen__lohana",
+          "name": "Lohana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__bhatia",
+          "name": "Bhatia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__amil",
+          "name": "Amil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sahiti",
+          "name": "Sahiti",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__bhaiband",
+          "name": "Bhaiband",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sindhi_hindu",
+          "name": "Sindhi Hindu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sewapanthi",
+          "name": "Sewapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__mirchandani",
+          "name": "Mirchandani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sindhi_sikh",
+          "name": "Sindhi Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "punjabi_sikh_gen",
+      "name": "Punjabi / Sikh",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "punjabi_sikh_gen__khatri",
+          "name": "Khatri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__arora",
+          "name": "Arora",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__sikh_jat",
+          "name": "Sikh Jat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ramgarhia",
+          "name": "Ramgarhia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__sahni",
+          "name": "Sahni",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__chopra",
+          "name": "Chopra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ahluwalia",
+          "name": "Ahluwalia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__kamboj",
+          "name": "Kamboj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__saini",
+          "name": "Saini",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__gill",
+          "name": "Gill",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__jat_sikh",
+          "name": "Jat Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__bhapa",
+          "name": "Bhapa",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__rai_sikh",
+          "name": "Rai Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__lubana",
+          "name": "Lubana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ramgarhia_sikh",
+          "name": "Ramgarhia Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "christian_gen",
+      "name": "Christian",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "christian_gen__catholic",
+          "name": "Catholic",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__protestant",
+          "name": "Protestant",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__roman_catholic",
+          "name": "Roman Catholic",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__anglican",
+          "name": "Anglican",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__methodist",
+          "name": "Methodist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__baptist",
+          "name": "Baptist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__lutheran",
+          "name": "Lutheran",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__presbyterian",
+          "name": "Presbyterian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__pentecostal",
+          "name": "Pentecostal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__orthodox_syrian",
+          "name": "Orthodox Syrian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__anglo_indian",
+          "name": "Anglo-Indian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "buddhist_neo_buddhist_gen",
+      "name": "Buddhist (Neo-Buddhist)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "buddhist_neo_buddhist_gen__mahar_buddhist",
+          "name": "Mahar Buddhist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "buddhist_neo_buddhist_gen__chamar_buddhist",
+          "name": "Chamar Buddhist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "buddhist_neo_buddhist_gen__theravada",
+          "name": "Theravada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "buddhist_neo_buddhist_gen__mahayana",
+          "name": "Mahayana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "bengali_gen",
+      "name": "Bengali",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_gen__bengali_baidya",
+          "name": "Bengali Baidya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "gujarati_gen",
+      "name": "Gujarati",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "gujarati_gen__patel_patidar",
+          "name": "Patel / Patidar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__leuva_patidar",
+          "name": "Leuva Patidar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__kadva_patidar",
+          "name": "Kadva Patidar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__gujarati_baniya",
+          "name": "Gujarati Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__lohana_gujarati",
+          "name": "Lohana Gujarati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__kutchi",
+          "name": "Kutchi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__bhatia_gujarati",
+          "name": "Bhatia Gujarati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "south_indian_gen",
+      "name": "South Indian",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "south_indian_gen__tamil",
+          "name": "Tamil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__telugu",
+          "name": "Telugu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__kannada",
+          "name": "Kannada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__malayali",
+          "name": "Malayali",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__reddy",
+          "name": "Reddy",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__naidu",
+          "name": "Naidu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__nair",
+          "name": "Nair",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__chettiar",
+          "name": "Chettiar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "marwari_gen",
+      "name": "Marwari",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "marwari_gen__marwari_baniya",
+          "name": "Marwari Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "marwari_gen__marwari_brahmin",
+          "name": "Marwari Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "marwari_gen__marwari_jain",
+          "name": "Marwari Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "marwari_gen__marwari_rajput",
+          "name": "Marwari Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
     }
   ],
   "source_notes": {
     "summary": "ST: all 7 communities of the Dadra and Nagar Haveli ST Order, 1962, plus Siddi (Nayaka) from the Daman and Diu ST Order, 1967; Dhodia, Dubla, Naikda and Varli appear in both parts. SC: 4 communities of the Dadra and Nagar Haveli SC Order, 1962 merged with 5 of the Daman and Diu SC Order, 1968 into 5 entries. OBC: all 44 entries of the Central List of OBCs for Daman and Diu and the 10 entries for Dadra and Nagar Haveli, with duplicates (Dhobi, Koli, Kapdi/Kapadi, Nai) merged and cross-referenced in note. DNT/Nomadic: none notified. General: compiled, not an official list. The merged UT (formed 26 January 2020) has Hindi and English as official languages; Gujarati names are reused from the Gujarat file where the English name matches, others need native review.",
-    "needs_native_check": "name_gu was not reviewed by a native speaker."
+    "needs_native_check": "name_gu was not reviewed by a native speaker.",
+    "expanded": "Expanded 2026-12-20: sub-castes added from Gujarat/Maharashtra community sources and state OBC/ST lists (Compiled); official ST/SC/OBC root entries unchanged."
   }
 }

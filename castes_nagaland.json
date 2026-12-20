@@ -6,10 +6,10 @@
     "en"
   ],
   "local_language": null,
-  "local_name_coverage": "0/51",
+  "local_name_coverage": "0/941",
   "last_updated": "2026-12-20",
-  "total_root_castes": 13,
-  "total_entries": 51,
+  "total_root_castes": 48,
+  "total_entries": 941,
   "categories": {
     "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
     "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
@@ -116,6 +116,91 @@
           "name": "Liangmai",
           "group": "Zeliang",
           "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__rongmei",
+          "name": "Rongmei",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__zeliangrong_composite",
+          "name": "Zeliangrong (composite)",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__tenyimi_composite",
+          "name": "Tenyimi (composite)",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__tangkhul",
+          "name": "Tangkhul",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__poumai",
+          "name": "Poumai",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__mao",
+          "name": "Mao",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__maram",
+          "name": "Maram",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__inpui",
+          "name": "Inpui",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__thangal",
+          "name": "Thangal",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__kabui",
+          "name": "Kabui",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__nocte",
+          "name": "Nocte",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__wancho",
+          "name": "Wancho",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__tangsa",
+          "name": "Tangsa",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__tutsa",
+          "name": "Tutsa",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__makury",
+          "name": "Makury",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__para",
+          "name": "Para",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__tikhak",
+          "name": "Tikhak",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
         }
       ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland",
@@ -129,7 +214,163 @@
       "regions": [
         "Nagaland"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kuki_st__thadou",
+          "name": "Thadou",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__vaiphei",
+          "name": "Vaiphei",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__paite",
+          "name": "Paite",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__biate",
+          "name": "Biate",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__zou",
+          "name": "Zou",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__gangte",
+          "name": "Gangte",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__simte",
+          "name": "Simte",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__chongloi",
+          "name": "Chongloi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__hrangkhol",
+          "name": "Hrangkhol",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__kipgen",
+          "name": "Kipgen",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__haokip",
+          "name": "Haokip",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__lhouvum",
+          "name": "Lhouvum",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__mate",
+          "name": "Mate",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__sitlhou",
+          "name": "Sitlhou",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__singson",
+          "name": "Singson",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__doungel",
+          "name": "Doungel",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__guite",
+          "name": "Guite",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__hmar",
+          "name": "Hmar",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__kom",
+          "name": "Kom",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__aimol",
+          "name": "Aimol",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__chothe",
+          "name": "Chothe",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__anal",
+          "name": "Anal",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__lamkang",
+          "name": "Lamkang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__moyon",
+          "name": "Moyon",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__monsang",
+          "name": "Monsang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__purum",
+          "name": "Purum",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__tarao",
+          "name": "Tarao",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__hangshing",
+          "name": "Hangshing",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__kholhou",
+          "name": "Kholhou",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__lhangum",
+          "name": "Lhangum",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kuki_st__misao",
+          "name": "Misao",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland"
     },
     {
@@ -142,7 +383,93 @@
       "regions": [
         "Nagaland"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kachari_st__dimasa",
+          "name": "Dimasa",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__dimasa_kachari",
+          "name": "Dimasa Kachari",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__hasnu",
+          "name": "Hasnu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__dimasa_barman",
+          "name": "Dimasa Barman",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__dimasa_thaosen",
+          "name": "Dimasa Thaosen",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__bodo_kachari",
+          "name": "Bodo Kachari",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__sonowal_kachari",
+          "name": "Sonowal Kachari",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__thengal_kachari",
+          "name": "Thengal Kachari",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__kachari_dimapur",
+          "name": "Kachari Dimapur",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__kachari_karbi_anglong",
+          "name": "Kachari Karbi Anglong",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__sengphong_clans",
+          "name": "Sengphong clans",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__kachari_dimasa_jidung",
+          "name": "Kachari Dimasa Jidung",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__kachari_hojai",
+          "name": "Kachari Hojai",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__kachari_maibang",
+          "name": "Kachari Maibang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__kachari_sarania",
+          "name": "Kachari Sarania",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__kachari_mech",
+          "name": "Kachari Mech",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "kachari_st__kachari_dimasa_dibragede",
+          "name": "Kachari Dimasa Dibragede",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland"
     },
     {
@@ -155,7 +482,93 @@
       "regions": [
         "Nagaland"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mikir_st__ingti",
+          "name": "Ingti",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__terang",
+          "name": "Terang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__teron",
+          "name": "Teron",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__timung",
+          "name": "Timung",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__enghi",
+          "name": "Enghi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__karbi",
+          "name": "Karbi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__mikir_dimapur",
+          "name": "Mikir Dimapur",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__mikir_karbi_anglong",
+          "name": "Mikir Karbi Anglong",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__mikir_rongphar",
+          "name": "Mikir Rongphar",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__mikir_lekthe",
+          "name": "Mikir Lekthe",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__mikir_hanse",
+          "name": "Mikir Hanse",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__mikir_bey",
+          "name": "Mikir Bey",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__mikir_kramsa",
+          "name": "Mikir Kramsa",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__mikir_inghi",
+          "name": "Mikir Inghi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__mikir_ronghang",
+          "name": "Mikir Ronghang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__mikir_amri",
+          "name": "Mikir Amri",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "mikir_st__mikir_kro",
+          "name": "Mikir Kro",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland"
     },
     {
@@ -166,7 +579,98 @@
       "regions": [
         "Nagaland"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "garo_st__achik",
+          "name": "Achik",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__atong",
+          "name": "Atong",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__awe",
+          "name": "Awe",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__chibok",
+          "name": "Chibok",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__marak",
+          "name": "Marak",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__sangma",
+          "name": "Sangma",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__momin",
+          "name": "Momin",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__matchi",
+          "name": "Matchi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__ruga",
+          "name": "Ruga",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__sira",
+          "name": "Sira",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__areng",
+          "name": "Areng",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__nokrek",
+          "name": "Nokrek",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__garo_dimapur",
+          "name": "Garo Dimapur",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__garo_mande",
+          "name": "Garo Mande",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__garo_a_chik",
+          "name": "Garo A·chik",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__garo_garo_hill",
+          "name": "Garo Garo Hill",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__garo_atiagra",
+          "name": "Garo Atiagra",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "garo_st__garo_abeng",
+          "name": "Garo Abeng",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland"
     },
     {
@@ -177,7 +681,68 @@
       "regions": [
         "Nagaland"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "assamese_gen__assamese_brahmin",
+          "name": "Assamese Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__kalita",
+          "name": "Kalita",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__kayastha_assamese",
+          "name": "Kayastha (Assamese)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__ahom",
+          "name": "Ahom",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__chutia",
+          "name": "Chutia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__koch_rajbongshi",
+          "name": "Koch-Rajbongshi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__keot",
+          "name": "Keot",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__moran",
+          "name": "Moran",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__motok",
+          "name": "Motok",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__tea_tribes_assam_migrants",
+          "name": "Tea tribes (Assam migrants)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__assamese_muslim_goria_moria",
+          "name": "Assamese Muslim (Goria, Moria)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__assamese_christian",
+          "name": "Assamese Christian",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
     },
@@ -197,6 +762,96 @@
         {
           "id": "bengali_hindu_gen__kayastha_bengali",
           "name": "Kayastha (Bengali)"
+        },
+        {
+          "id": "bengali_hindu_gen__baidya",
+          "name": "Baidya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__namasudra_bengali",
+          "name": "Namasudra (Bengali)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__sutradhar_bengali",
+          "name": "Sutradhar (Bengali)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__kansari",
+          "name": "Kansari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__teli_bengali",
+          "name": "Teli (Bengali)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__sunri",
+          "name": "Sunri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__jugi",
+          "name": "Jugi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__das",
+          "name": "Das",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__ghosh",
+          "name": "Ghosh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__dutta",
+          "name": "Dutta",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__roy",
+          "name": "Roy",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__sen",
+          "name": "Sen",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__bose",
+          "name": "Bose",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__mitra",
+          "name": "Mitra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__saha",
+          "name": "Saha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__paul",
+          "name": "Paul",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__dey",
+          "name": "Dey",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__pal",
+          "name": "Pal",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -218,6 +873,61 @@
         {
           "id": "bengali_muslim_gen__syed",
           "name": "Syed"
+        },
+        {
+          "id": "bengali_muslim_gen__pathan",
+          "name": "Pathan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__mughal",
+          "name": "Mughal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__chowdhury",
+          "name": "Chowdhury",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__mia",
+          "name": "Mia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__mondal",
+          "name": "Mondal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__biswas",
+          "name": "Biswas",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__sarkar",
+          "name": "Sarkar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__khan",
+          "name": "Khan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__bangladeshi_origin_muslim_settlers",
+          "name": "Bangladeshi-origin Muslim (settlers)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__sylheti_muslim",
+          "name": "Sylheti Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__mymensinghia",
+          "name": "Mymensinghia",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -247,6 +957,61 @@
         {
           "id": "nepali_gorkha_gen__rai",
           "name": "Rai"
+        },
+        {
+          "id": "nepali_gorkha_gen__limbu",
+          "name": "Limbu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__tamang",
+          "name": "Tamang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__magar",
+          "name": "Magar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__newar",
+          "name": "Newar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__sherpa",
+          "name": "Sherpa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__kami",
+          "name": "Kami",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__damai",
+          "name": "Damai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__sarki",
+          "name": "Sarki",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__thapa",
+          "name": "Thapa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__subba",
+          "name": "Subba",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__pradhan",
+          "name": "Pradhan",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -268,6 +1033,76 @@
         {
           "id": "marwari_gen__maheshwari",
           "name": "Maheshwari"
+        },
+        {
+          "id": "marwari_gen__oswal",
+          "name": "Oswal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__khandelwal",
+          "name": "Khandelwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__jain_marwari",
+          "name": "Jain Marwari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__rajasthani_brahmin",
+          "name": "Rajasthani Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__rajasthani_rajput",
+          "name": "Rajasthani Rajput",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__poddar",
+          "name": "Poddar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__bajoria",
+          "name": "Bajoria",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__jhunjhunwala",
+          "name": "Jhunjhunwala",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__goenka",
+          "name": "Goenka",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__saraogi",
+          "name": "Saraogi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__marwari_baniya",
+          "name": "Marwari Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "marwari_gen__marwari_brahmin",
+          "name": "Marwari Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "marwari_gen__marwari_jain",
+          "name": "Marwari Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "marwari_gen__marwari_rajput",
+          "name": "Marwari Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
         }
       ],
       "supplementary": true,
@@ -297,6 +1132,91 @@
         {
           "id": "bihari_and_hindi_belt_settlers_gen__yadav",
           "name": "Yadav"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__kurmi",
+          "name": "Kurmi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__koiri",
+          "name": "Koiri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__teli",
+          "name": "Teli",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__kayastha",
+          "name": "Kayastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__bhumihar",
+          "name": "Bhumihar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__sonar",
+          "name": "Sonar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__kalwar",
+          "name": "Kalwar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__chamar",
+          "name": "Chamar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__dusadh",
+          "name": "Dusadh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__nonia",
+          "name": "Nonia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__halwai",
+          "name": "Halwai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__kumhar",
+          "name": "Kumhar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__barhai",
+          "name": "Barhai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__lohar",
+          "name": "Lohar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__nai",
+          "name": "Nai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__mallah",
+          "name": "Mallah",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__pasi",
+          "name": "Pasi",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -318,6 +1238,41 @@
         {
           "id": "punjabi_and_sikh_gen__khatri",
           "name": "Khatri"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__arora",
+          "name": "Arora",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__ramgarhia",
+          "name": "Ramgarhia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__saini",
+          "name": "Saini",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__ahluwalia",
+          "name": "Ahluwalia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__kamboj",
+          "name": "Kamboj",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__sindhi",
+          "name": "Sindhi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__mazhabi_sikh",
+          "name": "Mazhabi Sikh",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -343,14 +1298,3778 @@
         {
           "id": "south_indian_settlers_gen__telugu",
           "name": "Telugu"
+        },
+        {
+          "id": "south_indian_settlers_gen__kannadiga",
+          "name": "Kannadiga",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__nair",
+          "name": "Nair",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__ezhava",
+          "name": "Ezhava",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__namboodiri",
+          "name": "Namboodiri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__syrian_christian",
+          "name": "Syrian Christian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__latin_catholic",
+          "name": "Latin Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__iyer",
+          "name": "Iyer",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__iyengar",
+          "name": "Iyengar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__reddy",
+          "name": "Reddy",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__naidu",
+          "name": "Naidu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__gounder",
+          "name": "Gounder",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__nadar",
+          "name": "Nadar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__chettiar",
+          "name": "Chettiar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__mudaliar",
+          "name": "Mudaliar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__pillai",
+          "name": "Pillai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__thevar",
+          "name": "Thevar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "south_indian_settlers_gen__kerala_muslim_mappila",
+          "name": "Kerala Muslim (Mappila)",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "angami_sub_tribes_st",
+      "name": "Angami (sub-tribes)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "angami_sub_tribes_st__chakhro_angami",
+          "name": "Chakhro Angami",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "angami_sub_tribes_st__northern_angami",
+          "name": "Northern Angami",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "angami_sub_tribes_st__southern_angami",
+          "name": "Southern Angami",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "angami_sub_tribes_st__western_angami",
+          "name": "Western Angami",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "angami_sub_tribes_st__khonoma",
+          "name": "Khonoma",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "angami_sub_tribes_st__kohima_kewhi",
+          "name": "Kohima (Kewhi)",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "angami_sub_tribes_st__viswema",
+          "name": "Viswema",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "angami_sub_tribes_st__jotsoma",
+          "name": "Jotsoma",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "angami_sub_tribes_st__mima",
+          "name": "Mima",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "angami_sub_tribes_st__dz_leke",
+          "name": "Dzüleke",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "angami_sub_tribes_st__chiechama",
+          "name": "Chiechama",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "angami_sub_tribes_st__tuophema",
+          "name": "Tuophema",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+    },
+    {
+      "id": "angami_clans_surnames_st",
+      "name": "Angami (clans/surnames)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "angami_clans_surnames_st__pieny",
+          "name": "Pienyü",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__rio",
+          "name": "Rio",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__kire",
+          "name": "Kire",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__meyase",
+          "name": "Meyase",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__zhasa",
+          "name": "Zhasa",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__pusa",
+          "name": "Pusa",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__kera",
+          "name": "Kera",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__vizo",
+          "name": "Vizo",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__neikha",
+          "name": "Neikha",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__sakhrie",
+          "name": "Sakhrie",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__chase",
+          "name": "Chase",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__lhousa",
+          "name": "Lhousa",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__nagi",
+          "name": "Nagi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__nienu",
+          "name": "Nienu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__doulo",
+          "name": "Doulo",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__thepa",
+          "name": "Thepa",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__krose",
+          "name": "Krose",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__mere",
+          "name": "Mere",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__solo",
+          "name": "Solo",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__theyo",
+          "name": "Theyo",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__whisu",
+          "name": "Whisu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__zumv",
+          "name": "Zumvü",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__seyie",
+          "name": "Seyie",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__nakhro",
+          "name": "Nakhro",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__metha",
+          "name": "Metha",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__lasuh",
+          "name": "Lasuh",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__kuotsu",
+          "name": "Kuotsu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__ketsiezo",
+          "name": "Ketsiezo",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__dozo",
+          "name": "Dozo",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__medom",
+          "name": "Medom",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__peseyie",
+          "name": "Peseyie",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "angami_clans_surnames_st__ch_s_i",
+          "name": "Chüsüi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
+      "source": "Compiled from public sources (anthropological/community); verify"
+    },
+    {
+      "id": "ao_sub_tribes_dialect_groups_st",
+      "name": "Ao (sub-tribes/dialect groups)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "ao_sub_tribes_dialect_groups_st__chungli_ao_chungliyimti",
+          "name": "Chungli Ao (Chungliyimti)",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "ao_sub_tribes_dialect_groups_st__mongsen_ao_mongsentsungr",
+          "name": "Mongsen Ao (Mongsentsungr)",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "ao_sub_tribes_dialect_groups_st__changki",
+          "name": "Changki",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "ao_sub_tribes_dialect_groups_st__chongli",
+          "name": "Chongli",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "ao_sub_tribes_dialect_groups_st__dordar_yacham",
+          "name": "Dordar (Yacham)",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "ao_sub_tribes_dialect_groups_st__longla",
+          "name": "Longla",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "ao_sub_tribes_dialect_groups_st__ao_chungli",
+          "name": "Ao Chungli",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "ao_sub_tribes_dialect_groups_st__ao_mongsen",
+          "name": "Ao Mongsen",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "ao_sub_tribes_dialect_groups_st__ao_changki",
+          "name": "Ao Changki",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+    },
+    {
+      "id": "ao_clans_surnames_st",
+      "name": "Ao (clans/surnames)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "ao_clans_surnames_st__pongener",
+          "name": "Pongener",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__jamir",
+          "name": "Jamir",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__longkumer",
+          "name": "Longkumer",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__imchen",
+          "name": "Imchen",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__walling",
+          "name": "Walling",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__aier",
+          "name": "Aier",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__longchar",
+          "name": "Longchar",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__longri",
+          "name": "Longri",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__tzudir",
+          "name": "Tzudir",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__lemtur",
+          "name": "Lemtur",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__ozukum",
+          "name": "Ozukum",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__chuba",
+          "name": "Chuba",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__imsong",
+          "name": "Imsong",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__imlong",
+          "name": "Imlong",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__aoyimti",
+          "name": "Aoyimti",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__longk_mer",
+          "name": "Longkümer",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__lkr_ao",
+          "name": "Lkr Ao",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__changkiri",
+          "name": "Changkiri",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__mozhui",
+          "name": "Mozhui",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__tia",
+          "name": "Tia",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__yanger",
+          "name": "Yanger",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__tungoe",
+          "name": "Tungoe",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__mongro",
+          "name": "Mongro",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__walling_ao",
+          "name": "Walling Ao",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__jungti",
+          "name": "Jungti",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "ao_clans_surnames_st__tongpang",
+          "name": "Tongpang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
+      "source": "Compiled from public sources (anthropological/community); verify"
+    },
+    {
+      "id": "chakhesang_sub_groups_st",
+      "name": "Chakhesang (sub-groups)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "chakhesang_sub_groups_st__chokri",
+          "name": "Chokri",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "chakhesang_sub_groups_st__khezha",
+          "name": "Khezha",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "chakhesang_sub_groups_st__sangtam_southern_pochury_historically",
+          "name": "Sangtam (Southern/Pochury historically)",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "chakhesang_sub_groups_st__chakru",
+          "name": "Chakru",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "chakhesang_sub_groups_st__kuzhami",
+          "name": "Kuzhami",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "chakhesang_sub_groups_st__chakhesang_phek",
+          "name": "Chakhesang Phek",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "chakhesang_sub_groups_st__chakhesang_kheza",
+          "name": "Chakhesang Kheza",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "chakhesang_sub_groups_st__chakhesang_chokri",
+          "name": "Chakhesang Chokri",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "chakhesang_sub_groups_st__chakhesang_zhuzhonyi",
+          "name": "Chakhesang Zhuzhonyi",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "chakhesang_sub_groups_st__chakhesang_mezoma",
+          "name": "Chakhesang Mezoma",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "chakhesang_sub_groups_st__chakhesang_chizami",
+          "name": "Chakhesang Chizami",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "chakhesang_sub_groups_st__chakhesang_pfutsero",
+          "name": "Chakhesang Pfutsero",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+    },
+    {
+      "id": "chang_clans_sub_tribes_st",
+      "name": "Chang (clans/sub-tribes)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "chang_clans_sub_tribes_st__mojung",
+          "name": "Mojung",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "chang_clans_sub_tribes_st__mongkoh",
+          "name": "Mongkoh",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "chang_clans_sub_tribes_st__chang_khulu",
+          "name": "Chang Khulu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "chang_clans_sub_tribes_st__chang_longkoh",
+          "name": "Chang Longkoh",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "chang_clans_sub_tribes_st__chang_thangu",
+          "name": "Chang Thangu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "chang_clans_sub_tribes_st__chang_bomshiri",
+          "name": "Chang Bomshiri",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "chang_clans_sub_tribes_st__chang_ongpang",
+          "name": "Chang Ongpang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "chang_clans_sub_tribes_st__chang_songtang",
+          "name": "Chang Songtang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "chang_clans_sub_tribes_st__chang_tuensang",
+          "name": "Chang Tuensang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "chang_clans_sub_tribes_st__chang_hukpang",
+          "name": "Chang Hukpang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "chang_clans_sub_tribes_st__chang_mekang",
+          "name": "Chang Mekang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "chang_clans_sub_tribes_st__chang_yongam",
+          "name": "Chang Yongam",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
+      "source": "Compiled from public sources (anthropological/community); verify"
+    },
+    {
+      "id": "konyak_clans_sub_groups_st",
+      "name": "Konyak (clans/sub-groups)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "konyak_clans_sub_groups_st__thendu",
+          "name": "Thendu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__thenkoh",
+          "name": "Thenkoh",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__tangnyu",
+          "name": "Tangnyu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__chongpho",
+          "name": "Chongpho",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__wangnao",
+          "name": "Wangnao",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__angh_clan_chiefly",
+          "name": "Angh clan (chiefly)",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__wangsa",
+          "name": "Wangsa",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__chongmei",
+          "name": "Chongmei",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__chemloh",
+          "name": "Chemloh",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__chongnyu",
+          "name": "Chongnyu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__phangnon_konyak",
+          "name": "Phangnon Konyak",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__wakching",
+          "name": "Wakching",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__aoleang",
+          "name": "Aoleang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__tangshang",
+          "name": "Tangshang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__mon_ukru",
+          "name": "Mon Ukru",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__konyak_tobu",
+          "name": "Konyak Tobu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__konyak_shangnyu",
+          "name": "Konyak Shangnyu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__konyak_longwa",
+          "name": "Konyak Longwa",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__konyak_chen",
+          "name": "Konyak Chen",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "konyak_clans_sub_groups_st__konyak_wanching",
+          "name": "Konyak Wanching",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
+      "source": "Compiled from public sources (anthropological/community); verify"
+    },
+    {
+      "id": "phom_clans_st",
+      "name": "Phom (clans)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "phom_clans_st__chingnyu",
+          "name": "Chingnyu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "phom_clans_st__phomching",
+          "name": "Phomching",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "phom_clans_st__yingnyu",
+          "name": "Yingnyu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "phom_clans_st__longleng",
+          "name": "Longleng",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "phom_clans_st__phom_shamtor",
+          "name": "Phom Shamtor",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "phom_clans_st__phom_pongching",
+          "name": "Phom Pongching",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "phom_clans_st__phom_ngoching",
+          "name": "Phom Ngoching",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "phom_clans_st__phom_tuensang_phom",
+          "name": "Phom Tuensang Phom",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "phom_clans_st__phom_langa",
+          "name": "Phom Langa",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "phom_clans_st__phom_pangnyu",
+          "name": "Phom Pangnyu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "phom_clans_st__phom_hanchou",
+          "name": "Phom Hanchou",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "phom_clans_st__phom_yongchi",
+          "name": "Phom Yongchi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "phom_clans_st__phom_chingchang",
+          "name": "Phom Chingchang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
+      "source": "Compiled from public sources (anthropological/community); verify"
+    },
+    {
+      "id": "sangtam_sub_groups_st",
+      "name": "Sangtam (sub-groups)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "sangtam_sub_groups_st__kizare",
+          "name": "Kizare",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "sangtam_sub_groups_st__pirr_northern_sangtam",
+          "name": "Pirr (Northern Sangtam)",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "sangtam_sub_groups_st__phelongre",
+          "name": "Phelongre",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "sangtam_sub_groups_st__thukumi_central_sangtam",
+          "name": "Thukumi (Central Sangtam)",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "sangtam_sub_groups_st__photsimi",
+          "name": "Photsimi",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "sangtam_sub_groups_st__purr_southern_sangtam",
+          "name": "Purr (Southern Sangtam)",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "sangtam_sub_groups_st__sangtam_tsukhunbu",
+          "name": "Sangtam Tsukhunbu",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "sangtam_sub_groups_st__sangtam_seyochung",
+          "name": "Sangtam Seyochung",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "sangtam_sub_groups_st__sangtam_thonoknyu",
+          "name": "Sangtam Thonoknyu",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "sangtam_sub_groups_st__sangtam_tsurangkong",
+          "name": "Sangtam Tsurangkong",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+    },
+    {
+      "id": "yimkhiung_yimchunger_sub_groups_st",
+      "name": "Yimkhiung (Yimchunger) (sub-groups)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "yimkhiung_yimchunger_sub_groups_st__yachumi",
+          "name": "Yachumi",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "yimkhiung_yimchunger_sub_groups_st__yimkhiungr",
+          "name": "Yimkhiungrü",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "yimkhiung_yimchunger_sub_groups_st__yimchingric",
+          "name": "Yimchingric",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "yimkhiung_yimchunger_sub_groups_st__yimchunger_tuensang",
+          "name": "Yimchunger Tuensang",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "yimkhiung_yimchunger_sub_groups_st__yimchunger_longleng",
+          "name": "Yimchunger Longleng",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "yimkhiung_yimchunger_sub_groups_st__yimchunger_sitimi",
+          "name": "Yimchunger Sitimi",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "yimkhiung_yimchunger_sub_groups_st__yimchunger_tikhir",
+          "name": "Yimchunger Tikhir",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "yimkhiung_yimchunger_sub_groups_st__yimchunger_makury",
+          "name": "Yimchunger Makury",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "yimkhiung_yimchunger_sub_groups_st__yimchunger_kutur",
+          "name": "Yimchunger Kutur",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "yimkhiung_yimchunger_sub_groups_st__yimchunger_chingmei",
+          "name": "Yimchunger Chingmei",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "yimkhiung_yimchunger_sub_groups_st__yimchunger_langa",
+          "name": "Yimchunger Langa",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+    },
+    {
+      "id": "khiamniungan_st",
+      "name": "Khiamniungan",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "khiamniungan_st__khiamniungan_nokaw_noko",
+          "name": "Khiamniungan Nokaw (Noko)",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "khiamniungan_st__khiamniungan_nokhu",
+          "name": "Khiamniungan Nokhu",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "khiamniungan_st__khiamniungan_kiusam",
+          "name": "Khiamniungan Kiusam",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "khiamniungan_st__khiamniungan_tuensang",
+          "name": "Khiamniungan Tuensang",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "khiamniungan_st__khiamniungan_noklak",
+          "name": "Khiamniungan Noklak",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "khiamniungan_st__khiamniungan_pangsha",
+          "name": "Khiamniungan Pangsha",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "khiamniungan_st__khiamniungan_thonoknyu",
+          "name": "Khiamniungan Thonoknyu",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "khiamniungan_st__makyam_paung_nyuan",
+          "name": "Makyam (Paung Nyuan)",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "khiamniungan_st__khiamniungan_yuisung",
+          "name": "Khiamniungan Yuisung",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "khiamniungan_st__khiamniungan_hukpang",
+          "name": "Khiamniungan Hukpang",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+    },
+    {
+      "id": "lotha_clans_surnames_st",
+      "name": "Lotha (clans/surnames)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "lotha_clans_surnames_st__ovung",
+          "name": "Ovung",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__humtsoe",
+          "name": "Humtsoe",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__kikon",
+          "name": "Kikon",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__patton",
+          "name": "Patton",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__murry",
+          "name": "Murry",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__jami",
+          "name": "Jami",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__ezung",
+          "name": "Ezung",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_ezung",
+          "name": "Lotha Ezung",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__yanthan",
+          "name": "Yanthan",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__tsanglao",
+          "name": "Tsanglao",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__shitiri",
+          "name": "Shitiri",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_ngullie",
+          "name": "Lotha Ngullie",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_odyuo",
+          "name": "Lotha Odyuo",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_h_mtsoe",
+          "name": "Lotha Hümtsoe",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_kithan",
+          "name": "Lotha Kithan",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_mozhui",
+          "name": "Lotha Mozhui",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_pongo",
+          "name": "Lotha Pongo",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_ts_ngs",
+          "name": "Lotha Tsüngsü",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_jamir",
+          "name": "Lotha Jamir",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_yan",
+          "name": "Lotha Yan",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_lonits_ng",
+          "name": "Lotha Lonitsüng",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_ch_ba",
+          "name": "Lotha Chüba",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_mhonshi",
+          "name": "Lotha Mhonshi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_wokha",
+          "name": "Lotha Wokha",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "lotha_clans_surnames_st__lotha_kikon",
+          "name": "Lotha Kikon",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
+      "source": "Compiled from public sources (anthropological/community); verify"
+    },
+    {
+      "id": "sumi_sema_clans_surnames_st",
+      "name": "Sumi (Sema) (clans/surnames)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "sumi_sema_clans_surnames_st__swu",
+          "name": "Swu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__chishi",
+          "name": "Chishi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__yepthomi",
+          "name": "Yepthomi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__zhimomi",
+          "name": "Zhimomi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__kinimi",
+          "name": "Kinimi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__awomi",
+          "name": "Awomi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__achumi",
+          "name": "Achumi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__assumi",
+          "name": "Assumi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_tuku",
+          "name": "Sumi Tuku",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_ahuna",
+          "name": "Sumi Ahuna",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_aoyi",
+          "name": "Sumi Aoyi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_ghokimi",
+          "name": "Sumi Ghokimi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_chophy",
+          "name": "Sumi Chophy",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_wotsa",
+          "name": "Sumi Wotsa",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_kibami",
+          "name": "Sumi Kibami",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_lasuh",
+          "name": "Sumi Lasuh",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_jakhalu",
+          "name": "Sumi Jakhalu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_sema_wotsa",
+          "name": "Sumi Sema Wotsa",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_zhimomi",
+          "name": "Sumi Zhimomi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_ts_khu",
+          "name": "Sumi Tsükhu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_kiba",
+          "name": "Sumi Kiba",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_khalo",
+          "name": "Sumi Khalo",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_sakhai",
+          "name": "Sumi Sakhai",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_hoshi",
+          "name": "Sumi Hoshi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_kuvi",
+          "name": "Sumi Kuvi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_vekhu",
+          "name": "Sumi Vekhu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_shohe",
+          "name": "Sumi Shohe",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_yeptho",
+          "name": "Sumi Yeptho",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "sumi_sema_clans_surnames_st__sumi_lorha",
+          "name": "Sumi Lorha",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
+      "source": "Compiled from public sources (anthropological/community); verify"
+    },
+    {
+      "id": "rengma_sub_groups_st",
+      "name": "Rengma (sub-groups)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "rengma_sub_groups_st__northern_rengma",
+          "name": "Northern Rengma",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "rengma_sub_groups_st__southern_rengma",
+          "name": "Southern Rengma",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "rengma_sub_groups_st__tseminyu_rengma",
+          "name": "Tseminyu (Rengma)",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "rengma_sub_groups_st__rengma_kohima",
+          "name": "Rengma Kohima",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "rengma_sub_groups_st__rengma_chozuba",
+          "name": "Rengma Chozuba",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "rengma_sub_groups_st__rengma_nruba",
+          "name": "Rengma Nruba",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "rengma_sub_groups_st__rengma_chimanyu",
+          "name": "Rengma Chimanyu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "rengma_sub_groups_st__rengma_rengma_vaha",
+          "name": "Rengma Rengma Vaha",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "rengma_sub_groups_st__rengma_tseminyu_kheza",
+          "name": "Rengma Tseminyu Kheza",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "rengma_sub_groups_st__rengma_rengma_mima",
+          "name": "Rengma Rengma Mima",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "rengma_sub_groups_st__rengma_kenyu",
+          "name": "Rengma Kenyu",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "rengma_sub_groups_st__rengma_karbi_rengma",
+          "name": "Rengma Karbi Rengma",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
+      "source": "Compiled from public sources (anthropological/community); verify"
+    },
+    {
+      "id": "pochury_sub_groups_st",
+      "name": "Pochury (sub-groups)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "pochury_sub_groups_st__kupo",
+          "name": "Kupo",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "pochury_sub_groups_st__meluri",
+          "name": "Meluri",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "pochury_sub_groups_st__sapi",
+          "name": "Sapi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "pochury_sub_groups_st__pochury_phek",
+          "name": "Pochury Phek",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "pochury_sub_groups_st__pochury_meluri",
+          "name": "Pochury Meluri",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "pochury_sub_groups_st__pochury_sakhuti_thetsumi",
+          "name": "Pochury Sakhuti (Thetsumi)",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "pochury_sub_groups_st__pochury_kuvo",
+          "name": "Pochury Kuvo",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "pochury_sub_groups_st__pochury_yisi",
+          "name": "Pochury Yisi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "pochury_sub_groups_st__pochury_lephori",
+          "name": "Pochury Lephori",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "pochury_sub_groups_st__pochury_chizami",
+          "name": "Pochury Chizami",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "pochury_sub_groups_st__pochury_phor",
+          "name": "Pochury Phor",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "pochury_sub_groups_st__pochury_ts_thomi",
+          "name": "Pochury Tsüthomi",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "pochury_sub_groups_st__pochury_phek_pochury",
+          "name": "Pochury Phek Pochury",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
+      "source": "Compiled from public sources (anthropological/community); verify"
+    },
+    {
+      "id": "zeliang_sub_groups_st",
+      "name": "Zeliang (sub-groups)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "zeliang_sub_groups_st__zeme",
+          "name": "Zeme",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "zeliang_sub_groups_st__liangmai",
+          "name": "Liangmai",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "zeliang_sub_groups_st__rongmei",
+          "name": "Rongmei",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "zeliang_sub_groups_st__zeliang_peren",
+          "name": "Zeliang Peren",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "zeliang_sub_groups_st__zeliang_zeme",
+          "name": "Zeliang Zeme",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "zeliang_sub_groups_st__zeliang_liangmai",
+          "name": "Zeliang Liangmai",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "zeliang_sub_groups_st__zeliang_dimapur",
+          "name": "Zeliang Dimapur",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "zeliang_sub_groups_st__zeliang_jalukie",
+          "name": "Zeliang Jalukie",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "zeliang_sub_groups_st__zeliang_ahthibung",
+          "name": "Zeliang Ahthibung",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "zeliang_sub_groups_st__zeliang_peducha",
+          "name": "Zeliang Peducha",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "zeliang_sub_groups_st__zeliang_tening",
+          "name": "Zeliang Tening",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        },
+        {
+          "id": "zeliang_sub_groups_st__zeliang_peren_zeme",
+          "name": "Zeliang Peren Zeme",
+          "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Naga ethnic groups / Govt of Nagaland (nagaland.gov.in, People & Culture)"
+    },
+    {
+      "id": "tikhir_st",
+      "name": "Tikhir",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "tikhir_st__tikhir_tuensang",
+          "name": "Tikhir Tuensang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "tikhir_st__tikhir_longleng",
+          "name": "Tikhir Longleng",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "tikhir_st__tikhir_noklak",
+          "name": "Tikhir Noklak",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "tikhir_st__tikhir_kuhlang",
+          "name": "Tikhir Kuhlang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "tikhir_st__tikhir_chimongkong",
+          "name": "Tikhir Chimongkong",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "tikhir_st__tikhir_longkhim",
+          "name": "Tikhir Longkhim",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        },
+        {
+          "id": "tikhir_st__tikhir_mukhang",
+          "name": "Tikhir Mukhang",
+          "source": "Compiled from public sources (anthropological/community); verify"
+        }
+      ],
+      "source": "Compiled from public sources (anthropological/community); verify"
+    },
+    {
+      "id": "christian_denominations_nagaland_gen",
+      "name": "Christian denominations (Nagaland)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "christian_denominations_nagaland_gen__baptist_nbcc",
+          "name": "Baptist (NBCC)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__ao_baptist_church_council",
+          "name": "Ao Baptist Church Council",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__angami_baptist_church_council",
+          "name": "Angami Baptist Church Council",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__lotha_baptist_church_council",
+          "name": "Lotha Baptist Church Council",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__sumi_baptist_church_convention",
+          "name": "Sumi Baptist Church Convention",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__chakhesang_baptist_church_council",
+          "name": "Chakhesang Baptist Church Council",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__rengma_baptist_church_council",
+          "name": "Rengma Baptist Church Council",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__konyak_baptist_church",
+          "name": "Konyak Baptist Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__phom_baptist_church",
+          "name": "Phom Baptist Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__chang_baptist_church",
+          "name": "Chang Baptist Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__sangtam_baptist_church",
+          "name": "Sangtam Baptist Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__yimchunger_baptist_church",
+          "name": "Yimchunger Baptist Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__khiamniungan_baptist_church",
+          "name": "Khiamniungan Baptist Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__pochury_baptist_church",
+          "name": "Pochury Baptist Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__zeliang_baptist_church",
+          "name": "Zeliang Baptist Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__roman_catholic",
+          "name": "Roman Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__revival_church",
+          "name": "Revival Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__assemblies_of_god",
+          "name": "Assemblies of God",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__seventh_day_adventist",
+          "name": "Seventh-day Adventist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__nagaland_christian_revival_church",
+          "name": "Nagaland Christian Revival Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__church_of_north_east_india_cni",
+          "name": "Church of North East India (CNI)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__pentecostal",
+          "name": "Pentecostal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__jehovah_witness",
+          "name": "Jehovah Witness",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__methodist",
+          "name": "Methodist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__lutheran",
+          "name": "Lutheran",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_nagaland_gen__salvation_army",
+          "name": "Salvation Army",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
+    },
+    {
+      "id": "muslim_settler_other_gen",
+      "name": "Muslim (settler, other)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_settler_other_gen__assamese_muslim",
+          "name": "Assamese Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__bihari_muslim",
+          "name": "Bihari Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__bengali_muslim",
+          "name": "Bengali Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__kashmiri_muslim",
+          "name": "Kashmiri Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__rowther",
+          "name": "Rowther",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__pathan",
+          "name": "Pathan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__sheikh",
+          "name": "Sheikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__syed",
+          "name": "Syed",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__mappila",
+          "name": "Mappila",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__hyderabadi_muslim",
+          "name": "Hyderabadi Muslim",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
+    },
+    {
+      "id": "tibetan_buddhist_others_gen",
+      "name": "Tibetan Buddhist / Others",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "tibetan_buddhist_others_gen__tibetan_refugee",
+          "name": "Tibetan refugee",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tibetan_buddhist_others_gen__bhutia",
+          "name": "Bhutia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tibetan_buddhist_others_gen__sherpa",
+          "name": "Sherpa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tibetan_buddhist_others_gen__sikkimese_buddhist",
+          "name": "Sikkimese Buddhist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tibetan_buddhist_others_gen__chakma_buddhist",
+          "name": "Chakma Buddhist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tibetan_buddhist_others_gen__tripuri_buddhist",
+          "name": "Tripuri Buddhist",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
+    },
+    {
+      "id": "brahmin_gen",
+      "name": "Brahmin",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_gen__gaur",
+          "name": "Gaur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sanadhya",
+          "name": "Sanadhya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__saryupareen",
+          "name": "Saryupareen",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kanyakubja",
+          "name": "Kanyakubja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kanaujia",
+          "name": "Kanaujia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__maithil",
+          "name": "Maithil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__audichya",
+          "name": "Audichya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nagar",
+          "name": "Nagar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shrimali",
+          "name": "Shrimali",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__malviya",
+          "name": "Malviya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhargava",
+          "name": "Bhargava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dadhich",
+          "name": "Dadhich",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__paliwal",
+          "name": "Paliwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__saraswat",
+          "name": "Saraswat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pushkarna",
+          "name": "Pushkarna",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__deshastha",
+          "name": "Deshastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__karhade",
+          "name": "Karhade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__chitpavan",
+          "name": "Chitpavan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dakshinatya",
+          "name": "Dakshinatya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujarati_brahmin",
+          "name": "Gujarati Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kashmiri_pandit",
+          "name": "Kashmiri Pandit",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__utkal_brahmin",
+          "name": "Utkal Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bengali_brahmin",
+          "name": "Bengali Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dubey",
+          "name": "Dubey",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tiwari_tripathi",
+          "name": "Tiwari / Tripathi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mishra",
+          "name": "Mishra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shukla",
+          "name": "Shukla",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pandey",
+          "name": "Pandey",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__upadhyay",
+          "name": "Upadhyay",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__chaturvedi",
+          "name": "Chaturvedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dwivedi",
+          "name": "Dwivedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__trivedi",
+          "name": "Trivedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__joshi",
+          "name": "Joshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vyas",
+          "name": "Vyas",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sharma",
+          "name": "Sharma",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pathak",
+          "name": "Pathak",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__awasthi",
+          "name": "Awasthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bajpai",
+          "name": "Bajpai",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dixit",
+          "name": "Dixit",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__ojha",
+          "name": "Ojha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__parashar",
+          "name": "Parashar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhatt",
+          "name": "Bhatt",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gautam",
+          "name": "Gautam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shandilya",
+          "name": "Shandilya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kaushik",
+          "name": "Kaushik",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bharadwaj",
+          "name": "Bharadwaj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vashishtha",
+          "name": "Vashishtha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujar_gaur",
+          "name": "Gujar Gaur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__khedawal",
+          "name": "Khedawal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nandwana",
+          "name": "Nandwana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mevada",
+          "name": "Mevada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__rajgor",
+          "name": "Rajgor",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__modh",
+          "name": "Modh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tapodhan",
+          "name": "Tapodhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhumihar",
+          "name": "Bhumihar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tyagi",
+          "name": "Tyagi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mohyal",
+          "name": "Mohyal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gaud_saraswat",
+          "name": "Gaud Saraswat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kokanastha",
+          "name": "Kokanastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__iyer",
+          "name": "Iyer",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__iyengar",
+          "name": "Iyengar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nambudiri",
+          "name": "Nambudiri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__telugu_brahmin",
+          "name": "Telugu Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vaishnav_brahmin",
+          "name": "Vaishnav Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__ramanuj",
+          "name": "Ramanuj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sarwaria",
+          "name": "Sarwaria",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujarati_audichya",
+          "name": "Gujarati Audichya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__maharashtrian_brahmin",
+          "name": "Maharashtrian Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "rajput_gen",
+      "name": "Rajput",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "rajput_gen__tomar",
+          "name": "Tomar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__parmar",
+          "name": "Parmar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__panwar",
+          "name": "Panwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chauhan",
+          "name": "Chauhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sisodia",
+          "name": "Sisodia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rathore",
+          "name": "Rathore",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kachhwaha",
+          "name": "Kachhwaha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bundela",
+          "name": "Bundela",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__baghel",
+          "name": "Baghel",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhadauria",
+          "name": "Bhadauria",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sikarwar",
+          "name": "Sikarwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__solanki",
+          "name": "Solanki",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandel",
+          "name": "Chandel",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jadon",
+          "name": "Jadon",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jhala",
+          "name": "Jhala",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__hada",
+          "name": "Hada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rajawat",
+          "name": "Rajawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__shekhawat",
+          "name": "Shekhawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__raghuvanshi",
+          "name": "Raghuvanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sengar",
+          "name": "Sengar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bais",
+          "name": "Bais",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kalchuri",
+          "name": "Kalchuri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gahlot",
+          "name": "Gahlot",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__tanwar",
+          "name": "Tanwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaur_rajput",
+          "name": "Gaur Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kaurav",
+          "name": "Kaurav",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhal",
+          "name": "Bhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaharwar",
+          "name": "Gaharwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__parihar",
+          "name": "Parihar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhati",
+          "name": "Bhati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__deora",
+          "name": "Deora",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__songara",
+          "name": "Songara",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandrawat",
+          "name": "Chandrawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bisen",
+          "name": "Bisen",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__raikwar",
+          "name": "Raikwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kalhans",
+          "name": "Kalhans",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__nikumbh",
+          "name": "Nikumbh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dhakar",
+          "name": "Dhakar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__narwar",
+          "name": "Narwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__janwar",
+          "name": "Janwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gautam_rajput",
+          "name": "Gautam Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sodha",
+          "name": "Sodha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rao_rajput",
+          "name": "Rao Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__mandloi",
+          "name": "Mandloi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandravanshi",
+          "name": "Chandravanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__suryavanshi",
+          "name": "Suryavanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__agnivanshi",
+          "name": "Agnivanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__thakur",
+          "name": "Thakur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhonsle_rajput",
+          "name": "Bhonsle Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dogra",
+          "name": "Dogra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jaiswal_rajput",
+          "name": "Jaiswal Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kushwaha_rajput",
+          "name": "Kushwaha Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaur_thakur",
+          "name": "Gaur Thakur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dikshit_rajput",
+          "name": "Dikshit Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__panwar_rajput",
+          "name": "Panwar Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "kayastha_gen",
+      "name": "Kayastha",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "kayastha_gen__shrivastava",
+          "name": "Shrivastava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__mathur",
+          "name": "Mathur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__saxena",
+          "name": "Saxena",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__gaur_kayastha",
+          "name": "Gaur Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__nigam",
+          "name": "Nigam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__ambastha",
+          "name": "Ambastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__suryadhwaj",
+          "name": "Suryadhwaj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bhatnagar",
+          "name": "Bhatnagar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__karan",
+          "name": "Karan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__kulshreshtha",
+          "name": "Kulshreshtha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__asthana",
+          "name": "Asthana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__srivastava",
+          "name": "Srivastava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__chitragupta_kayastha",
+          "name": "Chitragupta Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__saksena",
+          "name": "Saksena",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__kayastha_prabhu_ckp",
+          "name": "Kayastha Prabhu (CKP)",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bengali_kayastha",
+          "name": "Bengali Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__ghosh",
+          "name": "Ghosh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bose",
+          "name": "Bose",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__mitra",
+          "name": "Mitra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__dutta",
+          "name": "Dutta",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__verma_kayastha",
+          "name": "Verma Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__lal_kayastha",
+          "name": "Lal Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__sinha",
+          "name": "Sinha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "baniya_vaishya_gen",
+      "name": "Baniya (Vaishya)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "baniya_vaishya_gen__agrawal",
+          "name": "Agrawal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__maheshwari",
+          "name": "Maheshwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__oswal",
+          "name": "Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__porwal",
+          "name": "Porwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__khandelwal",
+          "name": "Khandelwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__golapurab",
+          "name": "Golapurab",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__gahoi",
+          "name": "Gahoi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__parwar",
+          "name": "Parwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__jaiswal",
+          "name": "Jaiswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__umre",
+          "name": "Umre",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__barnwal",
+          "name": "Barnwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kasarwani",
+          "name": "Kasarwani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__rastogi",
+          "name": "Rastogi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__ayodhyavasi",
+          "name": "Ayodhyavasi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dhusar",
+          "name": "Dhusar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__lad_vaishya",
+          "name": "Lad Vaishya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__garg",
+          "name": "Garg",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__goyal",
+          "name": "Goyal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bansal",
+          "name": "Bansal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mittal",
+          "name": "Mittal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__singhal",
+          "name": "Singhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__jindal",
+          "name": "Jindal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kansal",
+          "name": "Kansal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__tayal",
+          "name": "Tayal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mangal",
+          "name": "Mangal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__airan",
+          "name": "Airan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bindal",
+          "name": "Bindal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dharan",
+          "name": "Dharan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kuchhal",
+          "name": "Kuchhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__nangal",
+          "name": "Nangal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bhandal",
+          "name": "Bhandal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__nema",
+          "name": "Nema",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dasa_oswal",
+          "name": "Dasa Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bisa_oswal",
+          "name": "Bisa Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__marwari",
+          "name": "Marwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mahajan",
+          "name": "Mahajan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__lohiya",
+          "name": "Lohiya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__ajmera",
+          "name": "Ajmera",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__sarawagi",
+          "name": "Sarawagi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__vaishnav_baniya",
+          "name": "Vaishnav Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__modh_vania",
+          "name": "Modh Vania",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__visa_porwad",
+          "name": "Visa Porwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dasa_porwad",
+          "name": "Dasa Porwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kasaundhan",
+          "name": "Kasaundhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__gulalare",
+          "name": "Gulalare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__agrahari",
+          "name": "Agrahari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__rauniyar",
+          "name": "Rauniyar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__vaish",
+          "name": "Vaish",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__maheshwari_marwari",
+          "name": "Maheshwari Marwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "jain_gen",
+      "name": "Jain",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "jain_gen__digambar",
+          "name": "Digambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__shwetambar",
+          "name": "Shwetambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__sthanakvasi",
+          "name": "Sthanakvasi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__terapanthi",
+          "name": "Terapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__porwal_jain",
+          "name": "Porwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__parwar_jain",
+          "name": "Parwar Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golapurab_jain",
+          "name": "Golapurab Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golalare",
+          "name": "Golalare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__bagherwal",
+          "name": "Bagherwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__humad",
+          "name": "Humad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__khandelwal_jain",
+          "name": "Khandelwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__oswal_jain",
+          "name": "Oswal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__saitwal",
+          "name": "Saitwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__charnagare",
+          "name": "Charnagare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__samaiya",
+          "name": "Samaiya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__asati",
+          "name": "Asati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__agrawal_jain",
+          "name": "Agrawal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__kharatar_gachchha",
+          "name": "Kharatar Gachchha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__tapagachchha",
+          "name": "Tapagachchha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__murtipujak",
+          "name": "Murtipujak",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__bisapanthi",
+          "name": "Bisapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__taranpanthi",
+          "name": "Taranpanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__terapanthi_digambar",
+          "name": "Terapanthi Digambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__padmavati_porwal",
+          "name": "Padmavati Porwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golapurva",
+          "name": "Golapurva",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__chaturth",
+          "name": "Chaturth",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__panchama",
+          "name": "Panchama",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__narsingpura",
+          "name": "Narsingpura",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__nema_jain",
+          "name": "Nema Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__jaiswal_jain",
+          "name": "Jaiswal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__lamechu",
+          "name": "Lamechu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__mewada_jain",
+          "name": "Mewada Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__sarawgi_jain",
+          "name": "Sarawgi Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__paliwal_jain",
+          "name": "Paliwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__shrimal_jain",
+          "name": "Shrimal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__kasar_jain",
+          "name": "Kasar Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "maratha_gen",
+      "name": "Maratha",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "maratha_gen__jadhav",
+          "name": "Jadhav",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__pawar",
+          "name": "Pawar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__bhosale",
+          "name": "Bhosale",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__shinde",
+          "name": "Shinde",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__holkar",
+          "name": "Holkar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__gaikwad",
+          "name": "Gaikwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__more",
+          "name": "More",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__chavan",
+          "name": "Chavan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__deshmukh",
+          "name": "Deshmukh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__patil",
+          "name": "Patil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__ghorpade",
+          "name": "Ghorpade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__nimbalkar",
+          "name": "Nimbalkar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__salunkhe",
+          "name": "Salunkhe",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__mohite",
+          "name": "Mohite",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__sawant",
+          "name": "Sawant",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__jagtap",
+          "name": "Jagtap",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__thorat",
+          "name": "Thorat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__kadam",
+          "name": "Kadam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__mane",
+          "name": "Mane",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__kale",
+          "name": "Kale",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__sarnaik",
+          "name": "Sarnaik",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__dhanawade",
+          "name": "Dhanawade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__bhonsle",
+          "name": "Bhonsle",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__shirke",
+          "name": "Shirke",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__surve",
+          "name": "Surve",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__maratha_kunbi",
+          "name": "Maratha Kunbi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "sindhi_gen",
+      "name": "Sindhi",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "sindhi_gen__lohana",
+          "name": "Lohana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__bhatia",
+          "name": "Bhatia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__amil",
+          "name": "Amil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sahiti",
+          "name": "Sahiti",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__bhaiband",
+          "name": "Bhaiband",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sindhi_hindu",
+          "name": "Sindhi Hindu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sewapanthi",
+          "name": "Sewapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__mirchandani",
+          "name": "Mirchandani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sindhi_sikh",
+          "name": "Sindhi Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "punjabi_sikh_gen",
+      "name": "Punjabi / Sikh",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "punjabi_sikh_gen__khatri",
+          "name": "Khatri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__arora",
+          "name": "Arora",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__sikh_jat",
+          "name": "Sikh Jat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ramgarhia",
+          "name": "Ramgarhia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__sahni",
+          "name": "Sahni",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__chopra",
+          "name": "Chopra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ahluwalia",
+          "name": "Ahluwalia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__kamboj",
+          "name": "Kamboj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__saini",
+          "name": "Saini",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__gill",
+          "name": "Gill",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__jat_sikh",
+          "name": "Jat Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__bhapa",
+          "name": "Bhapa",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__rai_sikh",
+          "name": "Rai Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__lubana",
+          "name": "Lubana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ramgarhia_sikh",
+          "name": "Ramgarhia Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "muslim_general_gen",
+      "name": "Muslim (General)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_general_gen__sheikh",
+          "name": "Sheikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__syed",
+          "name": "Syed",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__pathan",
+          "name": "Pathan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__mughal",
+          "name": "Mughal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__bohra",
+          "name": "Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__khoja",
+          "name": "Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__memon",
+          "name": "Memon",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__siddiqui",
+          "name": "Siddiqui",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__qureshi",
+          "name": "Qureshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__mirza",
+          "name": "Mirza",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__baig",
+          "name": "Baig",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__khan",
+          "name": "Khan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__farooqui",
+          "name": "Farooqui",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__usmani",
+          "name": "Usmani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__alvi",
+          "name": "Alvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__naqvi",
+          "name": "Naqvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__rizvi",
+          "name": "Rizvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__zaidi",
+          "name": "Zaidi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__jafri",
+          "name": "Jafri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__dawoodi_bohra",
+          "name": "Dawoodi Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__sulaimani_bohra",
+          "name": "Sulaimani Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__alavi_bohra",
+          "name": "Alavi Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__ismaili_khoja",
+          "name": "Ismaili Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__ithna_asheri_khoja",
+          "name": "Ithna-Asheri Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__shia",
+          "name": "Shia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__sunni",
+          "name": "Sunni",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "christian_gen",
+      "name": "Christian",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "christian_gen__catholic",
+          "name": "Catholic",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__protestant",
+          "name": "Protestant",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__roman_catholic",
+          "name": "Roman Catholic",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__anglican",
+          "name": "Anglican",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__methodist",
+          "name": "Methodist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__baptist",
+          "name": "Baptist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__lutheran",
+          "name": "Lutheran",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__presbyterian",
+          "name": "Presbyterian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__pentecostal",
+          "name": "Pentecostal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__orthodox_syrian",
+          "name": "Orthodox Syrian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__anglo_indian",
+          "name": "Anglo-Indian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "parsi_gen",
+      "name": "Parsi",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "parsi_gen__shahenshahi",
+          "name": "Shahenshahi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "parsi_gen__kadmi",
+          "name": "Kadmi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "parsi_gen__irani",
+          "name": "Irani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "buddhist_neo_buddhist_gen",
+      "name": "Buddhist (Neo-Buddhist)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "buddhist_neo_buddhist_gen__mahar_buddhist",
+          "name": "Mahar Buddhist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "buddhist_neo_buddhist_gen__chamar_buddhist",
+          "name": "Chamar Buddhist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "buddhist_neo_buddhist_gen__theravada",
+          "name": "Theravada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "buddhist_neo_buddhist_gen__mahayana",
+          "name": "Mahayana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "bengali_gen",
+      "name": "Bengali",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_gen__bengali_baidya",
+          "name": "Bengali Baidya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "gujarati_gen",
+      "name": "Gujarati",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "gujarati_gen__patel_patidar",
+          "name": "Patel / Patidar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__leuva_patidar",
+          "name": "Leuva Patidar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__kadva_patidar",
+          "name": "Kadva Patidar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__gujarati_baniya",
+          "name": "Gujarati Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__lohana_gujarati",
+          "name": "Lohana Gujarati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__kutchi",
+          "name": "Kutchi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__bhatia_gujarati",
+          "name": "Bhatia Gujarati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "south_indian_gen",
+      "name": "South Indian",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "south_indian_gen__tamil",
+          "name": "Tamil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__telugu",
+          "name": "Telugu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__kannada",
+          "name": "Kannada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__malayali",
+          "name": "Malayali",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__reddy",
+          "name": "Reddy",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__naidu",
+          "name": "Naidu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__nair",
+          "name": "Nair",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__chettiar",
+          "name": "Chettiar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
     }
   ],
   "source_notes": {
     "summary": "ST: the five notified Scheduled Tribe groups (Naga, Kuki, Kachari, Mikir, Garo); the 15 Naga tribes recognised by the Government of Nagaland are listed under Naga, with the nine Backward Tribes marked in each source field. SC: none - Nagaland has no Scheduled Castes list (Census of India). OBC: none - no entries in the Central List of OBCs. DNT/Nomadic: none. General: compiled non-notified settler communities. English-only: the state's languages (Naga languages, Nagamese) are not among the 13 app languages.",
-    "note_on_ids": "Sub-groups with a group field belong to the tribe named in group."
+    "note_on_ids": "Sub-groups with a group field belong to the tribe named in group.",
+    "expanded": "Expanded 2026-12-20: 17 recognised tribes with sub-tribes (Wikipedia List of Naga ethnic groups; nagaland.gov.in), clans/surnames compiled; Nagaland has no SC/OBC list."
   }
 }

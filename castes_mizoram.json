@@ -6,10 +6,10 @@
     "en"
   ],
   "local_language": null,
-  "local_name_coverage": "0/129",
+  "local_name_coverage": "0/931",
   "last_updated": "2026-12-20",
-  "total_root_castes": 38,
-  "total_entries": 129,
+  "total_root_castes": 65,
+  "total_entries": 931,
   "categories": {
     "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
     "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
@@ -24,7 +24,78 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "chakma_st__anokya",
+          "name": "Anokya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__dhamei",
+          "name": "Dhamei",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__dhurya",
+          "name": "Dhurya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__karwa",
+          "name": "Karwa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__kurkutya",
+          "name": "Kurkutya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__pulya",
+          "name": "Pulya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__lunya",
+          "name": "Lunya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__tengya",
+          "name": "Tengya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__tanchangya",
+          "name": "Tanchangya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__mogh_chakma",
+          "name": "Mogh Chakma",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__bohmong",
+          "name": "Bohmong",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__mong",
+          "name": "Mong",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__sakya",
+          "name": "Sakya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chakma_st__chakma_raja_lineage",
+          "name": "Chakma Raja lineage",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
     },
     {
@@ -35,7 +106,208 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "dimasa_kachari_st__ardaosa",
+          "name": "Ardaosa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__mitherpangsa",
+          "name": "Mitherpangsa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__diphusa",
+          "name": "Diphusa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__hagjersa",
+          "name": "Hagjersa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__thaosensa",
+          "name": "Thaosensa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__phonglosa",
+          "name": "Phonglosa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__sengyungsa",
+          "name": "Sengyungsa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__raijungsa",
+          "name": "Raijungsa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__bader_baiga",
+          "name": "Bader-Baiga",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__daulagajao",
+          "name": "Daulagajao",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__daolagupu",
+          "name": "Daolagupu",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__hojaisa",
+          "name": "Hojaisa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__kemprai",
+          "name": "Kemprai",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__jidungsa",
+          "name": "Jidungsa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__baindosa",
+          "name": "Baindosa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__khersa",
+          "name": "Khersa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__hasnu",
+          "name": "Hasnu",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__haflongbar",
+          "name": "Haflongbar",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__bodosa",
+          "name": "Bodosa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__hapila",
+          "name": "Hapila",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__diruwasa",
+          "name": "Diruwasa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__naidingsa",
+          "name": "Naidingsa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__daodunglangtha",
+          "name": "Daodunglangtha",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__karigapsa",
+          "name": "Karigapsa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__joraisa",
+          "name": "Joraisa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__hasamsa",
+          "name": "Hasamsa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__nabensa",
+          "name": "Nabensa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__dibragede",
+          "name": "Dibragede",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__langthasa",
+          "name": "Langthasa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__girisa",
+          "name": "Girisa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__porbosa",
+          "name": "Porbosa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__maibangsa",
+          "name": "Maibangsa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__johorisa",
+          "name": "Johorisa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__sorongpang",
+          "name": "Sorongpang",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__gorlosa",
+          "name": "Gorlosa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__hakmaosa",
+          "name": "Hakmaosa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__maramsa",
+          "name": "Maramsa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__jarambusa",
+          "name": "Jarambusa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__labtaisa",
+          "name": "Labtaisa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        },
+        {
+          "id": "dimasa_kachari_st__laobangdisa",
+          "name": "Laobangdisa",
+          "source": "Verified: Wikipedia (Dimasa people) — 40 patriarchal clans"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
     },
     {
@@ -46,7 +318,68 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "garo_st__achik",
+          "name": "Achik",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "garo_st__atong",
+          "name": "Atong",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "garo_st__awe",
+          "name": "Awe",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "garo_st__chibok",
+          "name": "Chibok",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "garo_st__marak",
+          "name": "Marak",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "garo_st__sangma",
+          "name": "Sangma",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "garo_st__momin",
+          "name": "Momin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "garo_st__matchi",
+          "name": "Matchi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "garo_st__ruga",
+          "name": "Ruga",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "garo_st__sira",
+          "name": "Sira",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "garo_st__areng",
+          "name": "Areng",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "garo_st__nokrek",
+          "name": "Nokrek",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
     },
     {
@@ -57,7 +390,48 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "hajong_st__hajong_brahmin",
+          "name": "Hajong Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hajong_st__hajong_kshatriya",
+          "name": "Hajong Kshatriya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hajong_st__dhekiya",
+          "name": "Dhekiya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hajong_st__sarkar_hajong",
+          "name": "Sarkar Hajong",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hajong_st__barman_hajong",
+          "name": "Barman Hajong",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hajong_st__roy_hajong",
+          "name": "Roy Hajong",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hajong_st__das_hajong",
+          "name": "Das Hajong",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hajong_st__nandi_hajong",
+          "name": "Nandi Hajong",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
     },
     {
@@ -68,7 +442,148 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "hmar_st__lawitlang",
+          "name": "Lawitlang",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__zote",
+          "name": "Zote",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__ngurte",
+          "name": "Ngurte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__khawbung",
+          "name": "Khawbung",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__biate_biete",
+          "name": "Biate (Biete)",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__thiek",
+          "name": "Thiek",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__pautu",
+          "name": "Pautu",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__punte",
+          "name": "Punte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__darngawn",
+          "name": "Darngawn",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__lungtau",
+          "name": "Lungtau",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__leiri",
+          "name": "Leiri",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__banzang",
+          "name": "Banzang",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__pakhuang_pakhuongte",
+          "name": "Pakhuang (Pakhuongte)",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__hrangkhawl",
+          "name": "Hrangkhawl",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__hmar_lusei",
+          "name": "Hmar-Lusei",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__hualngo",
+          "name": "Hualngo",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__changsan",
+          "name": "Changsan",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__faihriem",
+          "name": "Faihriem",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__rawite",
+          "name": "Rawite",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__hnamte",
+          "name": "Hnamte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__khiangte_hmar",
+          "name": "Khiangte (Hmar)",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__sinate",
+          "name": "Sinate",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__thiak",
+          "name": "Thiak",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__infimate",
+          "name": "Infimate",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__pudaite",
+          "name": "Pudaite",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__royte",
+          "name": "Royte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__keivom",
+          "name": "Keivom",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "hmar_st__lalbiakthang",
+          "name": "Lalbiakthang",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
     },
     {
@@ -95,6 +610,36 @@
         {
           "id": "khasi_and_jaintia_including_khasi_synteng_or_pnar_war_bhoi_o_st__bhoi_or_lyngngam",
           "name": "Bhoi or Lyngngam"
+        },
+        {
+          "id": "khasi_and_jaintia_including_khasi_synteng_or_pnar_war_bhoi_o_st__khynriam",
+          "name": "Khynriam",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khasi_and_jaintia_including_khasi_synteng_or_pnar_war_bhoi_o_st__pnar",
+          "name": "Pnar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khasi_and_jaintia_including_khasi_synteng_or_pnar_war_bhoi_o_st__synteng",
+          "name": "Synteng",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khasi_and_jaintia_including_khasi_synteng_or_pnar_war_bhoi_o_st__bhoi",
+          "name": "Bhoi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khasi_and_jaintia_including_khasi_synteng_or_pnar_war_bhoi_o_st__lyngngam",
+          "name": "Lyngngam",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khasi_and_jaintia_including_khasi_synteng_or_pnar_war_bhoi_o_st__maram",
+          "name": "Maram",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
@@ -268,7 +813,78 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "lakher_st__mara",
+          "name": "Mara",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__zyhno",
+          "name": "Zyhno",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__hawthai",
+          "name": "Hawthai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__lialai",
+          "name": "Lialai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__tlosai",
+          "name": "Tlosai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__sabeu",
+          "name": "Sabeu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__heima",
+          "name": "Heima",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__vytu",
+          "name": "Vytu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__chapi",
+          "name": "Chapi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__tisi",
+          "name": "Tisi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__lakher_maras",
+          "name": "Lakher Maras",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__lai_siaha",
+          "name": "Lai Siaha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__zeuhnang",
+          "name": "Zeuhnang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "lakher_st__hnaihly",
+          "name": "Hnaihly",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)",
       "note": "Also spelt Mara."
     },
@@ -282,7 +898,38 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "man_tai_speaking_st__khamyang",
+          "name": "Khamyang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "man_tai_speaking_st__aiton",
+          "name": "Aiton",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "man_tai_speaking_st__phake",
+          "name": "Phake",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "man_tai_speaking_st__turung",
+          "name": "Turung",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "man_tai_speaking_st__khamti",
+          "name": "Khamti",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "man_tai_speaking_st__nora",
+          "name": "Nora",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
     },
     {
@@ -353,6 +1000,246 @@
           "id": "any_mizo_lushai_tribes_st__zadeng",
           "name": "Zadeng",
           "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__hmar",
+          "name": "Hmar",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__paihte_paite",
+          "name": "Paihte (Paite)",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__pawi_lai",
+          "name": "Pawi (Lai)",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__mara_lakher",
+          "name": "Mara (Lakher)",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__thado",
+          "name": "Thado",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__sukte",
+          "name": "Sukte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__vangchhia",
+          "name": "Vangchhia",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__khawlhring",
+          "name": "Khawlhring",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__vangchhe",
+          "name": "Vangchhe",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__chawhte",
+          "name": "Chawhte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__ngente",
+          "name": "Ngente",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__rawite",
+          "name": "Rawite",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__tlau",
+          "name": "Tlau",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__pang_bawm",
+          "name": "Pang (Bawm)",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__bawm_sunthla",
+          "name": "Bawm (Sunthla)",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__tlanglau",
+          "name": "Tlanglau",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__pangkhua",
+          "name": "Pangkhua",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__falam_pawi",
+          "name": "Falam Pawi",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__faihriem",
+          "name": "Faihriem",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__hauhulh",
+          "name": "Hauhulh",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__lawitlang",
+          "name": "Lawitlang",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__zote",
+          "name": "Zote",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__biate",
+          "name": "Biate",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__thiek",
+          "name": "Thiek",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__pautu",
+          "name": "Pautu",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__punte",
+          "name": "Punte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__darngawn",
+          "name": "Darngawn",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__lungtau",
+          "name": "Lungtau",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__leiri",
+          "name": "Leiri",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__banzang",
+          "name": "Banzang",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__pakhuang",
+          "name": "Pakhuang",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__hrangkhawl",
+          "name": "Hrangkhawl",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__changsan",
+          "name": "Changsan",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__hmarlushei",
+          "name": "Hmarlushei",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__khelte",
+          "name": "Khelte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__siakeng",
+          "name": "Siakeng",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__lalhchhun",
+          "name": "Lalhchhun",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__kawlni",
+          "name": "Kawlni",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__thaute",
+          "name": "Thaute",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__thiazang",
+          "name": "Thiazang",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__loasau",
+          "name": "Loasau",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__phaileng",
+          "name": "Phaileng",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__darbung",
+          "name": "Darbung",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__dim",
+          "name": "Dim",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__dimlo",
+          "name": "Dimlo",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__vangteh",
+          "name": "Vangteh",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__zung",
+          "name": "Zung",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__phunnawm",
+          "name": "Phunnawm",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
         }
       ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)",
@@ -368,7 +1255,38 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mikir_st__ingti",
+          "name": "Ingti",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mikir_st__terang",
+          "name": "Terang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mikir_st__teron",
+          "name": "Teron",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mikir_st__timung",
+          "name": "Timung",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mikir_st__enghi",
+          "name": "Enghi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mikir_st__karbi",
+          "name": "Karbi",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
     },
     {
@@ -379,7 +1297,93 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "any_naga_tribes_st__angami",
+          "name": "Angami",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__ao",
+          "name": "Ao",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__sema",
+          "name": "Sema",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__lotha",
+          "name": "Lotha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__rengma",
+          "name": "Rengma",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__zeme",
+          "name": "Zeme",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__konyak",
+          "name": "Konyak",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__sangtam",
+          "name": "Sangtam",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__chakhesang",
+          "name": "Chakhesang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__pochury",
+          "name": "Pochury",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__rongmei",
+          "name": "Rongmei",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__liangmei",
+          "name": "Liangmei",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__yimchunger",
+          "name": "Yimchunger",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__phom",
+          "name": "Phom",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__khiamniungan",
+          "name": "Khiamniungan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__chang",
+          "name": "Chang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "any_naga_tribes_st__tikhir",
+          "name": "Tikhir",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
     },
     {
@@ -392,7 +1396,83 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "pawi_st__falam_pawi",
+          "name": "Falam Pawi",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__lai",
+          "name": "Lai",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__hlawnmual",
+          "name": "Hlawnmual",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__lalvawng",
+          "name": "Lalvawng",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__chhawnchhek",
+          "name": "Chhawnchhek",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__hlawncheu",
+          "name": "Hlawncheu",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__khawruna",
+          "name": "Khawruna",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__tlaichhun",
+          "name": "Tlaichhun",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__huha",
+          "name": "Huha",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__lai_haka",
+          "name": "Lai Haka",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__lai_thantlang",
+          "name": "Lai Thantlang",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__zotung",
+          "name": "Zotung",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__zahau",
+          "name": "Zahau",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__tlanglau",
+          "name": "Tlanglau",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pawi_st__bawm",
+          "name": "Bawm",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
     },
     {
@@ -403,7 +1483,18 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "synteng_st__pnar",
+          "name": "Pnar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "synteng_st__jaintia",
+          "name": "Jaintia",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
     },
     {
@@ -414,7 +1505,108 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "paite_st__thado",
+          "name": "Thado",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__sukte",
+          "name": "Sukte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__thaute",
+          "name": "Thaute",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__thiazang",
+          "name": "Thiazang",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__loasau",
+          "name": "Loasau",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__phaileng",
+          "name": "Phaileng",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__darbung",
+          "name": "Darbung",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__dim",
+          "name": "Dim",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__dimlo",
+          "name": "Dimlo",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__vangteh",
+          "name": "Vangteh",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__zung",
+          "name": "Zung",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__phunnawm",
+          "name": "Phunnawm",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__zou",
+          "name": "Zou",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__vaiphei",
+          "name": "Vaiphei",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__simte",
+          "name": "Simte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__gangte",
+          "name": "Gangte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__guite",
+          "name": "Guite",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__kipgen",
+          "name": "Kipgen",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__singson",
+          "name": "Singson",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "paite_st__sitlhou",
+          "name": "Sitlhou",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
     },
     {
@@ -425,7 +1617,23 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "bansphor_sc__basphor",
+          "name": "Basphor",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bansphor_sc__bansphor_dom",
+          "name": "Bansphor Dom",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bansphor_sc__bans_phor",
+          "name": "Bans-Phor",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
     },
     {
@@ -490,6 +1698,16 @@
           "id": "dhupi_or_dhobi_sc__dhobi",
           "name": "Dhobi",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "dhupi_or_dhobi_sc__dhoba",
+          "name": "Dhoba",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "dhupi_or_dhobi_sc__rajak",
+          "name": "Rajak",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
@@ -524,7 +1742,18 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "hira_sc__hira_das",
+          "name": "Hira Das",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hira_sc__hari",
+          "name": "Hari",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
     },
     {
@@ -535,7 +1764,13 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "jalkeot_sc__jalkeot_kaibartta",
+          "name": "Jalkeot Kaibartta",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
     },
     {
@@ -583,6 +1818,21 @@
           "id": "kaibartta_or_jaliya_sc__jaliya",
           "name": "Jaliya",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "kaibartta_or_jaliya_sc__jaliya_kaibartta",
+          "name": "Jaliya Kaibartta",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kaibartta_or_jaliya_sc__haliya_kaibartta",
+          "name": "Haliya Kaibartta",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kaibartta_or_jaliya_sc__jalkeot",
+          "name": "Jalkeot",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
@@ -595,7 +1845,13 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "lalbegi_sc__lalbegi_mehtar",
+          "name": "Lalbegi Mehtar",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
     },
     {
@@ -606,7 +1862,13 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mahara_sc__mahar",
+          "name": "Mahar",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
     },
     {
@@ -627,6 +1889,21 @@
           "id": "mehtar_or_bhangi_sc__bhangi",
           "name": "Bhangi",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "mehtar_or_bhangi_sc__balmiki",
+          "name": "Balmiki",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mehtar_or_bhangi_sc__hadi",
+          "name": "Hadi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mehtar_or_bhangi_sc__lalbegi",
+          "name": "Lalbegi",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
@@ -649,6 +1926,21 @@
           "id": "muchi_or_rishi_sc__rishi",
           "name": "Rishi",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "muchi_or_rishi_sc__chamar",
+          "name": "Chamar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muchi_or_rishi_sc__charmakar",
+          "name": "Charmakar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muchi_or_rishi_sc__muchi_das",
+          "name": "Muchi Das",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
@@ -661,7 +1953,23 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "namasudra_sc__chandal",
+          "name": "Chandal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "namasudra_sc__namo",
+          "name": "Namo",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "namasudra_sc__pod",
+          "name": "Pod",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
     },
     {
@@ -672,7 +1980,13 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "patni_sc__patni_das",
+          "name": "Patni Das",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
     },
     {
@@ -683,7 +1997,23 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "sutradhar_sc__sutar",
+          "name": "Sutar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sutradhar_sc__barhai",
+          "name": "Barhai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sutradhar_sc__mistri",
+          "name": "Mistri",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
     },
     {
@@ -706,6 +2036,106 @@
         {
           "id": "bengali_hindu_gen__baidya",
           "name": "Baidya"
+        },
+        {
+          "id": "bengali_hindu_gen__sutradhar_bengali",
+          "name": "Sutradhar (Bengali)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__namasudra_bengali",
+          "name": "Namasudra (Bengali)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__teli_bengali",
+          "name": "Teli (Bengali)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__sunri_saha",
+          "name": "Sunri (Saha)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__kansari",
+          "name": "Kansari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__napit",
+          "name": "Napit",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__kumbhakar",
+          "name": "Kumbhakar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__goala",
+          "name": "Goala",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__jugi",
+          "name": "Jugi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__das",
+          "name": "Das",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__ghosh",
+          "name": "Ghosh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__dutta",
+          "name": "Dutta",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__roy",
+          "name": "Roy",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__sen",
+          "name": "Sen",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__bose",
+          "name": "Bose",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__mitra",
+          "name": "Mitra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__saha",
+          "name": "Saha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__paul",
+          "name": "Paul",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__dey",
+          "name": "Dey",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_hindu_gen__pal",
+          "name": "Pal",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -727,6 +2157,46 @@
         {
           "id": "bengali_muslim_gen__syed",
           "name": "Syed"
+        },
+        {
+          "id": "bengali_muslim_gen__pathan",
+          "name": "Pathan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__mughal",
+          "name": "Mughal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__chowdhury",
+          "name": "Chowdhury",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__mia",
+          "name": "Mia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__mondal",
+          "name": "Mondal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__biswas",
+          "name": "Biswas",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__sarkar",
+          "name": "Sarkar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bengali_muslim_gen__khan",
+          "name": "Khan",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -764,6 +2234,61 @@
         {
           "id": "nepali_gorkha_gen__tamang",
           "name": "Tamang"
+        },
+        {
+          "id": "nepali_gorkha_gen__magar",
+          "name": "Magar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__newar",
+          "name": "Newar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__sherpa",
+          "name": "Sherpa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__kami",
+          "name": "Kami",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__damai",
+          "name": "Damai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__sarki",
+          "name": "Sarki",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__thapa",
+          "name": "Thapa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__subba",
+          "name": "Subba",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__pradhan",
+          "name": "Pradhan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__sunuwar",
+          "name": "Sunuwar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "nepali_gorkha_gen__yakkha",
+          "name": "Yakkha",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -789,6 +2314,66 @@
         {
           "id": "marwari_gen__oswal",
           "name": "Oswal"
+        },
+        {
+          "id": "marwari_gen__agarwal",
+          "name": "Agarwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__khandelwal",
+          "name": "Khandelwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__jain_marwari",
+          "name": "Jain Marwari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__rajasthani_brahmin",
+          "name": "Rajasthani Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__rajasthani_rajput",
+          "name": "Rajasthani Rajput",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__poddar",
+          "name": "Poddar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__bajoria",
+          "name": "Bajoria",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__jhunjhunwala",
+          "name": "Jhunjhunwala",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "marwari_gen__marwari_baniya",
+          "name": "Marwari Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "marwari_gen__marwari_brahmin",
+          "name": "Marwari Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "marwari_gen__marwari_jain",
+          "name": "Marwari Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "marwari_gen__marwari_rajput",
+          "name": "Marwari Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
         }
       ],
       "supplementary": true,
@@ -818,6 +2403,81 @@
         {
           "id": "bihari_and_hindi_belt_settlers_gen__yadav",
           "name": "Yadav"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__kurmi",
+          "name": "Kurmi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__koiri",
+          "name": "Koiri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__teli",
+          "name": "Teli",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__kayastha",
+          "name": "Kayastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__bhumihar",
+          "name": "Bhumihar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__sonar",
+          "name": "Sonar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__kalwar",
+          "name": "Kalwar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__chamar",
+          "name": "Chamar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__dusadh",
+          "name": "Dusadh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__nonia",
+          "name": "Nonia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__halwai",
+          "name": "Halwai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__kumhar",
+          "name": "Kumhar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__barhai",
+          "name": "Barhai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__lohar",
+          "name": "Lohar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__nai",
+          "name": "Nai",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -831,7 +2491,43 @@
       "regions": [
         "Mizoram"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "assamese_gen__assamese_brahmin",
+          "name": "Assamese Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__kalita",
+          "name": "Kalita",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__kayastha_assamese",
+          "name": "Kayastha (Assamese)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__ahom",
+          "name": "Ahom",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__chutia",
+          "name": "Chutia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__koch_rajbongshi",
+          "name": "Koch-Rajbongshi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "assamese_gen__keot",
+          "name": "Keot",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
     },
@@ -855,14 +2551,2558 @@
         {
           "id": "punjabi_and_sikh_gen__arora",
           "name": "Arora"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__ramgarhia",
+          "name": "Ramgarhia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__saini",
+          "name": "Saini",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__ahluwalia",
+          "name": "Ahluwalia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__kamboj",
+          "name": "Kamboj",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__sindhi",
+          "name": "Sindhi",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "lusei_clans_st",
+      "name": "Lusei (clans)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "lusei_clans_st__pachuau",
+          "name": "Pachuau",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lusei_clans_st__chuaunga",
+          "name": "Chuaunga",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lusei_clans_st__chuauhang",
+          "name": "Chuauhang",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lusei_clans_st__chhangte",
+          "name": "Chhangte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lusei_clans_st__chawngte",
+          "name": "Chawngte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lusei_clans_st__hauhnar",
+          "name": "Hauhnar",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lusei_clans_st__hrahsel",
+          "name": "Hrahsel",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lusei_clans_st__tochhawng",
+          "name": "Tochhawng",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lusei_clans_st__vanchhawng",
+          "name": "Vanchhawng",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lusei_clans_st__chhakchhuak",
+          "name": "Chhakchhuak",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+    },
+    {
+      "id": "zahmuaka_dynasties_lusei_chiefly_clans_st",
+      "name": "Zahmuaka dynasties (Lusei chiefly clans)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "zahmuaka_dynasties_lusei_chiefly_clans_st__sailo",
+          "name": "Sailo",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "zahmuaka_dynasties_lusei_chiefly_clans_st__zadeng",
+          "name": "Zadeng",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "zahmuaka_dynasties_lusei_chiefly_clans_st__thangluaha",
+          "name": "Thangluaha",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "zahmuaka_dynasties_lusei_chiefly_clans_st__thangura",
+          "name": "Thangura",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "zahmuaka_dynasties_lusei_chiefly_clans_st__palian_paliana",
+          "name": "Palian (Paliana)",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "zahmuaka_dynasties_lusei_chiefly_clans_st__rivung_rivunga",
+          "name": "Rivung (Rivunga)",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "zahmuaka_dynasties_lusei_chiefly_clans_st__rokhum_rokhuma",
+          "name": "Rokhum (Rokhuma)",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "zahmuaka_dynasties_lusei_chiefly_clans_st__chenkual",
+          "name": "Chenkual",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "zahmuaka_dynasties_lusei_chiefly_clans_st__chawnglul",
+          "name": "Chawnglul",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+    },
+    {
+      "id": "pachuau_sub_clans_st",
+      "name": "Pachuau (sub-clans)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "pachuau_sub_clans_st__lianthung",
+          "name": "Lianthung",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pachuau_sub_clans_st__chhawnthliak",
+          "name": "Chhawnthliak",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pachuau_sub_clans_st__liannghawr",
+          "name": "Liannghawr",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pachuau_sub_clans_st__chuaulak",
+          "name": "Chuaulak",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pachuau_sub_clans_st__lalbawma",
+          "name": "Lalbawma",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pachuau_sub_clans_st__darche",
+          "name": "Darche",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "pachuau_sub_clans_st__cherlal",
+          "name": "Cherlal",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+    },
+    {
+      "id": "vanchhawng_sub_clans_st",
+      "name": "Vanchhawng (sub-clans)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "vanchhawng_sub_clans_st__vanlung",
+          "name": "Vanlung",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "vanchhawng_sub_clans_st__chemhler",
+          "name": "Chemhler",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "vanchhawng_sub_clans_st__sumkhum",
+          "name": "Sumkhum",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "vanchhawng_sub_clans_st__chengrel",
+          "name": "Chengrel",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "vanchhawng_sub_clans_st__kaithum",
+          "name": "Kaithum",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+    },
+    {
+      "id": "ralte_clans_st",
+      "name": "Ralte (clans)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "ralte_clans_st__khelte",
+          "name": "Khelte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "ralte_clans_st__siakeng",
+          "name": "Siakeng",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "ralte_clans_st__lalhchhun",
+          "name": "Lalhchhun",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "ralte_clans_st__kawlni",
+          "name": "Kawlni",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+    },
+    {
+      "id": "khelte_sub_clans_st",
+      "name": "Khelte (sub-clans)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "khelte_sub_clans_st__lutmang",
+          "name": "Lutmang",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "khelte_sub_clans_st__zaucha",
+          "name": "Zaucha",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "khelte_sub_clans_st__chhinghlu",
+          "name": "Chhinghlu",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "khelte_sub_clans_st__vohlu",
+          "name": "Vohlu",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "khelte_sub_clans_st__hmaimawk",
+          "name": "Hmaimawk",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "khelte_sub_clans_st__thatchhing",
+          "name": "Thatchhing",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "khelte_sub_clans_st__vangkeu",
+          "name": "Vangkeu",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "khelte_sub_clans_st__chhiarchuang",
+          "name": "Chhiarchuang",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+    },
+    {
+      "id": "lawitlang_hrangchal_hmar_sub_clans_st",
+      "name": "Lawitlang-Hrangchal (Hmar sub-clans)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "lawitlang_hrangchal_hmar_sub_clans_st__siala_chhung",
+          "name": "Siala Chhung",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lawitlang_hrangchal_hmar_sub_clans_st__dara_chhung",
+          "name": "Dara Chhung",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lawitlang_hrangchal_hmar_sub_clans_st__laia_chhung",
+          "name": "Laia Chhung",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lawitlang_hrangchal_hmar_sub_clans_st__varte",
+          "name": "Varte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lawitlang_hrangchal_hmar_sub_clans_st__tlawmte",
+          "name": "Tlawmte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lawitlang_hrangchal_hmar_sub_clans_st__parte",
+          "name": "Parte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lawitlang_hrangchal_hmar_sub_clans_st__chhungte",
+          "name": "Chhungte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lawitlang_hrangchal_hmar_sub_clans_st__tungte",
+          "name": "Tungte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lawitlang_hrangchal_hmar_sub_clans_st__suamte",
+          "name": "Suamte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lawitlang_hrangchal_hmar_sub_clans_st__tlangte",
+          "name": "Tlangte",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lawitlang_hrangchal_hmar_sub_clans_st__chawnchhim",
+          "name": "Chawnchhim",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        },
+        {
+          "id": "lawitlang_hrangchal_hmar_sub_clans_st__sialhnam",
+          "name": "Sialhnam",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+    },
+    {
+      "id": "zote_hmar_sub_clans_st",
+      "name": "Zote (Hmar sub-clans)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "zote_hmar_sub_clans_st__chawngvawrtu",
+          "name": "Chawngvawrtu",
+          "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+        }
+      ],
+      "source": "Verified: Wikipedia, List of Mizo clans (Nag 1998; Liangkhaia 1938)"
+    },
+    {
+      "id": "bru_reang_mizoram_resident_community_st",
+      "name": "Bru (Reang) — Mizoram resident community",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "bru_reang_mizoram_resident_community_st__reang",
+          "name": "Reang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bru_reang_mizoram_resident_community_st__bru",
+          "name": "Bru",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bru_reang_mizoram_resident_community_st__molsoi",
+          "name": "Molsoi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bru_reang_mizoram_resident_community_st__meska",
+          "name": "Meska",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bru_reang_mizoram_resident_community_st__tuimui",
+          "name": "Tuimui",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "source": "Compiled from public sources; verify",
+      "note": "Bru/Reang are ST in Tripura; in Mizoram they are resident as a notified-community in some districts and as displaced population; verify."
+    },
+    {
+      "id": "christian_denominations_mizoram_gen",
+      "name": "Christian denominations (Mizoram)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "christian_denominations_mizoram_gen__presbyterian",
+          "name": "Presbyterian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__baptist",
+          "name": "Baptist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__roman_catholic",
+          "name": "Roman Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__seventh_day_adventist",
+          "name": "Seventh-day Adventist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__salvation_army",
+          "name": "Salvation Army",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__united_pentecostal_church_upc",
+          "name": "United Pentecostal Church (UPC)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__church_of_north_east_india",
+          "name": "Church of North East India",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__evangelical_church_of_maraland",
+          "name": "Evangelical Church of Maraland",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__lai_baptist_church",
+          "name": "Lai Baptist Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__zoram_baptist",
+          "name": "Zoram Baptist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__isua_krista_kohhran",
+          "name": "Isua Krista Kohhran",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__church_of_god",
+          "name": "Church of God",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__mizoram_presbyterian_church",
+          "name": "Mizoram Presbyterian Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__lairam_isua_krista_baptist_kohhran",
+          "name": "Lairam Isua Krista Baptist Kohhran",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__evangelical_free_church",
+          "name": "Evangelical Free Church",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__anglican",
+          "name": "Anglican",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__assemblies_of_god",
+          "name": "Assemblies of God",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__lutheran",
+          "name": "Lutheran",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_denominations_mizoram_gen__methodist",
+          "name": "Methodist",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
+    },
+    {
+      "id": "buddhist_chakma_tanchangya_mog_gen",
+      "name": "Buddhist (Chakma, Tanchangya, Mog)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "buddhist_chakma_tanchangya_mog_gen__chakma_buddhist",
+          "name": "Chakma Buddhist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "buddhist_chakma_tanchangya_mog_gen__tanchangya",
+          "name": "Tanchangya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "buddhist_chakma_tanchangya_mog_gen__mog_marma",
+          "name": "Mog (Marma)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "buddhist_chakma_tanchangya_mog_gen__theravada",
+          "name": "Theravada",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "buddhist_chakma_tanchangya_mog_gen__barua_buddhist",
+          "name": "Barua Buddhist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "buddhist_chakma_tanchangya_mog_gen__tripura_buddhist",
+          "name": "Tripura Buddhist",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
+    },
+    {
+      "id": "muslim_settler_other_gen",
+      "name": "Muslim (settler, other)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_settler_other_gen__assamese_muslim",
+          "name": "Assamese Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__bihari_muslim",
+          "name": "Bihari Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__bengali_muslim",
+          "name": "Bengali Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__kashmiri_muslim",
+          "name": "Kashmiri Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__rowther",
+          "name": "Rowther",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__pathan",
+          "name": "Pathan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__sheikh",
+          "name": "Sheikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_settler_other_gen__syed",
+          "name": "Syed",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
+    },
+    {
+      "id": "brahmin_gen",
+      "name": "Brahmin",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_gen__gaur",
+          "name": "Gaur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sanadhya",
+          "name": "Sanadhya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__saryupareen",
+          "name": "Saryupareen",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kanyakubja",
+          "name": "Kanyakubja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kanaujia",
+          "name": "Kanaujia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__maithil",
+          "name": "Maithil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__audichya",
+          "name": "Audichya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nagar",
+          "name": "Nagar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shrimali",
+          "name": "Shrimali",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__malviya",
+          "name": "Malviya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhargava",
+          "name": "Bhargava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dadhich",
+          "name": "Dadhich",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__paliwal",
+          "name": "Paliwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__saraswat",
+          "name": "Saraswat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pushkarna",
+          "name": "Pushkarna",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__deshastha",
+          "name": "Deshastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__karhade",
+          "name": "Karhade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__chitpavan",
+          "name": "Chitpavan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dakshinatya",
+          "name": "Dakshinatya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujarati_brahmin",
+          "name": "Gujarati Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kashmiri_pandit",
+          "name": "Kashmiri Pandit",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__utkal_brahmin",
+          "name": "Utkal Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bengali_brahmin",
+          "name": "Bengali Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dubey",
+          "name": "Dubey",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tiwari_tripathi",
+          "name": "Tiwari / Tripathi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mishra",
+          "name": "Mishra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shukla",
+          "name": "Shukla",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pandey",
+          "name": "Pandey",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__upadhyay",
+          "name": "Upadhyay",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__chaturvedi",
+          "name": "Chaturvedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dwivedi",
+          "name": "Dwivedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__trivedi",
+          "name": "Trivedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__joshi",
+          "name": "Joshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vyas",
+          "name": "Vyas",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sharma",
+          "name": "Sharma",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pathak",
+          "name": "Pathak",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__awasthi",
+          "name": "Awasthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bajpai",
+          "name": "Bajpai",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dixit",
+          "name": "Dixit",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__ojha",
+          "name": "Ojha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__parashar",
+          "name": "Parashar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhatt",
+          "name": "Bhatt",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gautam",
+          "name": "Gautam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shandilya",
+          "name": "Shandilya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kaushik",
+          "name": "Kaushik",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bharadwaj",
+          "name": "Bharadwaj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vashishtha",
+          "name": "Vashishtha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujar_gaur",
+          "name": "Gujar Gaur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__khedawal",
+          "name": "Khedawal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nandwana",
+          "name": "Nandwana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mevada",
+          "name": "Mevada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__rajgor",
+          "name": "Rajgor",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__modh",
+          "name": "Modh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tapodhan",
+          "name": "Tapodhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhumihar",
+          "name": "Bhumihar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tyagi",
+          "name": "Tyagi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mohyal",
+          "name": "Mohyal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gaud_saraswat",
+          "name": "Gaud Saraswat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kokanastha",
+          "name": "Kokanastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__iyer",
+          "name": "Iyer",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__iyengar",
+          "name": "Iyengar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nambudiri",
+          "name": "Nambudiri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__telugu_brahmin",
+          "name": "Telugu Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vaishnav_brahmin",
+          "name": "Vaishnav Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__ramanuj",
+          "name": "Ramanuj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sarwaria",
+          "name": "Sarwaria",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujarati_audichya",
+          "name": "Gujarati Audichya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__maharashtrian_brahmin",
+          "name": "Maharashtrian Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "rajput_gen",
+      "name": "Rajput",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "rajput_gen__tomar",
+          "name": "Tomar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__parmar",
+          "name": "Parmar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__panwar",
+          "name": "Panwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chauhan",
+          "name": "Chauhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sisodia",
+          "name": "Sisodia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rathore",
+          "name": "Rathore",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kachhwaha",
+          "name": "Kachhwaha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bundela",
+          "name": "Bundela",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__baghel",
+          "name": "Baghel",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhadauria",
+          "name": "Bhadauria",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sikarwar",
+          "name": "Sikarwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__solanki",
+          "name": "Solanki",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandel",
+          "name": "Chandel",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jadon",
+          "name": "Jadon",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jhala",
+          "name": "Jhala",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__hada",
+          "name": "Hada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rajawat",
+          "name": "Rajawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__shekhawat",
+          "name": "Shekhawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__raghuvanshi",
+          "name": "Raghuvanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sengar",
+          "name": "Sengar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bais",
+          "name": "Bais",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kalchuri",
+          "name": "Kalchuri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gahlot",
+          "name": "Gahlot",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__tanwar",
+          "name": "Tanwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaur_rajput",
+          "name": "Gaur Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kaurav",
+          "name": "Kaurav",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhal",
+          "name": "Bhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaharwar",
+          "name": "Gaharwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__parihar",
+          "name": "Parihar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhati",
+          "name": "Bhati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__deora",
+          "name": "Deora",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__songara",
+          "name": "Songara",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandrawat",
+          "name": "Chandrawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bisen",
+          "name": "Bisen",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__raikwar",
+          "name": "Raikwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kalhans",
+          "name": "Kalhans",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__nikumbh",
+          "name": "Nikumbh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dhakar",
+          "name": "Dhakar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__narwar",
+          "name": "Narwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__janwar",
+          "name": "Janwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gautam_rajput",
+          "name": "Gautam Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sodha",
+          "name": "Sodha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rao_rajput",
+          "name": "Rao Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__mandloi",
+          "name": "Mandloi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandravanshi",
+          "name": "Chandravanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__suryavanshi",
+          "name": "Suryavanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__agnivanshi",
+          "name": "Agnivanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__thakur",
+          "name": "Thakur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhonsle_rajput",
+          "name": "Bhonsle Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dogra",
+          "name": "Dogra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jaiswal_rajput",
+          "name": "Jaiswal Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kushwaha_rajput",
+          "name": "Kushwaha Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaur_thakur",
+          "name": "Gaur Thakur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dikshit_rajput",
+          "name": "Dikshit Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__panwar_rajput",
+          "name": "Panwar Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "kayastha_gen",
+      "name": "Kayastha",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "kayastha_gen__shrivastava",
+          "name": "Shrivastava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__mathur",
+          "name": "Mathur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__saxena",
+          "name": "Saxena",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__gaur_kayastha",
+          "name": "Gaur Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__nigam",
+          "name": "Nigam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__ambastha",
+          "name": "Ambastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__suryadhwaj",
+          "name": "Suryadhwaj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bhatnagar",
+          "name": "Bhatnagar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__karan",
+          "name": "Karan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__kulshreshtha",
+          "name": "Kulshreshtha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__asthana",
+          "name": "Asthana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__srivastava",
+          "name": "Srivastava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__chitragupta_kayastha",
+          "name": "Chitragupta Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__saksena",
+          "name": "Saksena",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__kayastha_prabhu_ckp",
+          "name": "Kayastha Prabhu (CKP)",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bengali_kayastha",
+          "name": "Bengali Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__ghosh",
+          "name": "Ghosh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bose",
+          "name": "Bose",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__mitra",
+          "name": "Mitra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__dutta",
+          "name": "Dutta",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__verma_kayastha",
+          "name": "Verma Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__lal_kayastha",
+          "name": "Lal Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__sinha",
+          "name": "Sinha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "baniya_vaishya_gen",
+      "name": "Baniya (Vaishya)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "baniya_vaishya_gen__agrawal",
+          "name": "Agrawal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__maheshwari",
+          "name": "Maheshwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__oswal",
+          "name": "Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__porwal",
+          "name": "Porwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__khandelwal",
+          "name": "Khandelwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__golapurab",
+          "name": "Golapurab",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__gahoi",
+          "name": "Gahoi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__parwar",
+          "name": "Parwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__jaiswal",
+          "name": "Jaiswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__umre",
+          "name": "Umre",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__barnwal",
+          "name": "Barnwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kasarwani",
+          "name": "Kasarwani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__rastogi",
+          "name": "Rastogi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__ayodhyavasi",
+          "name": "Ayodhyavasi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dhusar",
+          "name": "Dhusar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__lad_vaishya",
+          "name": "Lad Vaishya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__garg",
+          "name": "Garg",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__goyal",
+          "name": "Goyal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bansal",
+          "name": "Bansal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mittal",
+          "name": "Mittal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__singhal",
+          "name": "Singhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__jindal",
+          "name": "Jindal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kansal",
+          "name": "Kansal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__tayal",
+          "name": "Tayal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mangal",
+          "name": "Mangal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__airan",
+          "name": "Airan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bindal",
+          "name": "Bindal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dharan",
+          "name": "Dharan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kuchhal",
+          "name": "Kuchhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__nangal",
+          "name": "Nangal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bhandal",
+          "name": "Bhandal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__nema",
+          "name": "Nema",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dasa_oswal",
+          "name": "Dasa Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bisa_oswal",
+          "name": "Bisa Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__marwari",
+          "name": "Marwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mahajan",
+          "name": "Mahajan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__lohiya",
+          "name": "Lohiya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__ajmera",
+          "name": "Ajmera",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__sarawagi",
+          "name": "Sarawagi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__vaishnav_baniya",
+          "name": "Vaishnav Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__modh_vania",
+          "name": "Modh Vania",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__visa_porwad",
+          "name": "Visa Porwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dasa_porwad",
+          "name": "Dasa Porwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kasaundhan",
+          "name": "Kasaundhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__gulalare",
+          "name": "Gulalare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__agrahari",
+          "name": "Agrahari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__rauniyar",
+          "name": "Rauniyar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__vaish",
+          "name": "Vaish",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__maheshwari_marwari",
+          "name": "Maheshwari Marwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "jain_gen",
+      "name": "Jain",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "jain_gen__digambar",
+          "name": "Digambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__shwetambar",
+          "name": "Shwetambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__sthanakvasi",
+          "name": "Sthanakvasi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__terapanthi",
+          "name": "Terapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__porwal_jain",
+          "name": "Porwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__parwar_jain",
+          "name": "Parwar Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golapurab_jain",
+          "name": "Golapurab Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golalare",
+          "name": "Golalare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__bagherwal",
+          "name": "Bagherwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__humad",
+          "name": "Humad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__khandelwal_jain",
+          "name": "Khandelwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__oswal_jain",
+          "name": "Oswal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__saitwal",
+          "name": "Saitwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__charnagare",
+          "name": "Charnagare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__samaiya",
+          "name": "Samaiya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__asati",
+          "name": "Asati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__agrawal_jain",
+          "name": "Agrawal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__kharatar_gachchha",
+          "name": "Kharatar Gachchha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__tapagachchha",
+          "name": "Tapagachchha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__murtipujak",
+          "name": "Murtipujak",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__bisapanthi",
+          "name": "Bisapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__taranpanthi",
+          "name": "Taranpanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__terapanthi_digambar",
+          "name": "Terapanthi Digambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__padmavati_porwal",
+          "name": "Padmavati Porwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golapurva",
+          "name": "Golapurva",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__chaturth",
+          "name": "Chaturth",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__panchama",
+          "name": "Panchama",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__narsingpura",
+          "name": "Narsingpura",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__nema_jain",
+          "name": "Nema Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__jaiswal_jain",
+          "name": "Jaiswal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__lamechu",
+          "name": "Lamechu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__mewada_jain",
+          "name": "Mewada Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__sarawgi_jain",
+          "name": "Sarawgi Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__paliwal_jain",
+          "name": "Paliwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__shrimal_jain",
+          "name": "Shrimal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__kasar_jain",
+          "name": "Kasar Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "maratha_gen",
+      "name": "Maratha",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "maratha_gen__jadhav",
+          "name": "Jadhav",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__pawar",
+          "name": "Pawar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__bhosale",
+          "name": "Bhosale",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__shinde",
+          "name": "Shinde",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__holkar",
+          "name": "Holkar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__gaikwad",
+          "name": "Gaikwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__more",
+          "name": "More",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__chavan",
+          "name": "Chavan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__deshmukh",
+          "name": "Deshmukh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__patil",
+          "name": "Patil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__ghorpade",
+          "name": "Ghorpade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__nimbalkar",
+          "name": "Nimbalkar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__salunkhe",
+          "name": "Salunkhe",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__mohite",
+          "name": "Mohite",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__sawant",
+          "name": "Sawant",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__jagtap",
+          "name": "Jagtap",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__thorat",
+          "name": "Thorat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__kadam",
+          "name": "Kadam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__mane",
+          "name": "Mane",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__kale",
+          "name": "Kale",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__sarnaik",
+          "name": "Sarnaik",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__dhanawade",
+          "name": "Dhanawade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__bhonsle",
+          "name": "Bhonsle",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__shirke",
+          "name": "Shirke",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__surve",
+          "name": "Surve",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__maratha_kunbi",
+          "name": "Maratha Kunbi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "sindhi_gen",
+      "name": "Sindhi",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "sindhi_gen__lohana",
+          "name": "Lohana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__bhatia",
+          "name": "Bhatia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__amil",
+          "name": "Amil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sahiti",
+          "name": "Sahiti",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__bhaiband",
+          "name": "Bhaiband",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sindhi_hindu",
+          "name": "Sindhi Hindu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sewapanthi",
+          "name": "Sewapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__mirchandani",
+          "name": "Mirchandani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sindhi_sikh",
+          "name": "Sindhi Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "punjabi_sikh_gen",
+      "name": "Punjabi / Sikh",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "punjabi_sikh_gen__khatri",
+          "name": "Khatri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__arora",
+          "name": "Arora",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__sikh_jat",
+          "name": "Sikh Jat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ramgarhia",
+          "name": "Ramgarhia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__sahni",
+          "name": "Sahni",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__chopra",
+          "name": "Chopra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ahluwalia",
+          "name": "Ahluwalia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__kamboj",
+          "name": "Kamboj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__saini",
+          "name": "Saini",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__gill",
+          "name": "Gill",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__jat_sikh",
+          "name": "Jat Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__bhapa",
+          "name": "Bhapa",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__rai_sikh",
+          "name": "Rai Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__lubana",
+          "name": "Lubana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ramgarhia_sikh",
+          "name": "Ramgarhia Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "muslim_general_gen",
+      "name": "Muslim (General)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_general_gen__sheikh",
+          "name": "Sheikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__syed",
+          "name": "Syed",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__pathan",
+          "name": "Pathan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__mughal",
+          "name": "Mughal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__bohra",
+          "name": "Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__khoja",
+          "name": "Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__memon",
+          "name": "Memon",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__siddiqui",
+          "name": "Siddiqui",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__qureshi",
+          "name": "Qureshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__mirza",
+          "name": "Mirza",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__baig",
+          "name": "Baig",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__khan",
+          "name": "Khan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__farooqui",
+          "name": "Farooqui",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__usmani",
+          "name": "Usmani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__alvi",
+          "name": "Alvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__naqvi",
+          "name": "Naqvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__rizvi",
+          "name": "Rizvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__zaidi",
+          "name": "Zaidi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__jafri",
+          "name": "Jafri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__dawoodi_bohra",
+          "name": "Dawoodi Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__sulaimani_bohra",
+          "name": "Sulaimani Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__alavi_bohra",
+          "name": "Alavi Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__ismaili_khoja",
+          "name": "Ismaili Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__ithna_asheri_khoja",
+          "name": "Ithna-Asheri Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__shia",
+          "name": "Shia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__sunni",
+          "name": "Sunni",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "christian_gen",
+      "name": "Christian",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "christian_gen__catholic",
+          "name": "Catholic",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__protestant",
+          "name": "Protestant",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__roman_catholic",
+          "name": "Roman Catholic",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__anglican",
+          "name": "Anglican",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__methodist",
+          "name": "Methodist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__baptist",
+          "name": "Baptist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__lutheran",
+          "name": "Lutheran",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__presbyterian",
+          "name": "Presbyterian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__pentecostal",
+          "name": "Pentecostal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__orthodox_syrian",
+          "name": "Orthodox Syrian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__anglo_indian",
+          "name": "Anglo-Indian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "parsi_gen",
+      "name": "Parsi",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "parsi_gen__shahenshahi",
+          "name": "Shahenshahi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "parsi_gen__kadmi",
+          "name": "Kadmi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "parsi_gen__irani",
+          "name": "Irani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "buddhist_neo_buddhist_gen",
+      "name": "Buddhist (Neo-Buddhist)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "buddhist_neo_buddhist_gen__mahar_buddhist",
+          "name": "Mahar Buddhist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "buddhist_neo_buddhist_gen__chamar_buddhist",
+          "name": "Chamar Buddhist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "buddhist_neo_buddhist_gen__theravada",
+          "name": "Theravada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "buddhist_neo_buddhist_gen__mahayana",
+          "name": "Mahayana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "bengali_gen",
+      "name": "Bengali",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_gen__bengali_baidya",
+          "name": "Bengali Baidya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "gujarati_gen",
+      "name": "Gujarati",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "gujarati_gen__patel_patidar",
+          "name": "Patel / Patidar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__leuva_patidar",
+          "name": "Leuva Patidar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__kadva_patidar",
+          "name": "Kadva Patidar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__gujarati_baniya",
+          "name": "Gujarati Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__lohana_gujarati",
+          "name": "Lohana Gujarati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__kutchi",
+          "name": "Kutchi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__bhatia_gujarati",
+          "name": "Bhatia Gujarati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "south_indian_gen",
+      "name": "South Indian",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "south_indian_gen__tamil",
+          "name": "Tamil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__telugu",
+          "name": "Telugu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__kannada",
+          "name": "Kannada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__malayali",
+          "name": "Malayali",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__reddy",
+          "name": "Reddy",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__naidu",
+          "name": "Naidu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__nair",
+          "name": "Nair",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__chettiar",
+          "name": "Chettiar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
     }
   ],
   "source_notes": {
     "summary": "ST: all 15 entries of Part XVII (Mizoram) of the Constitution (Scheduled Tribes) Order, including the 37 named Kuki sub-tribes. SC: all 16 entries of Part XX (Mizoram) of the Constitution (Scheduled Castes) Order. OBC: none - Mizoram has no entries in the Central List of OBCs. DNT/Nomadic: none notified. General: compiled non-notified settler communities, not an official list. The state's own language (Mizo) is not one of the 13 app languages, so this file is English-only.",
-    "category_note": "Mizoram has no OBC list; ~94% of residents are ST."
+    "category_note": "Mizoram has no OBC list; ~94% of residents are ST.",
+    "expanded": "Expanded 2026-12-20: Mizo clans/sub-clans (Wikipedia, List of Mizo clans), Dimasa 40 clans (Wikipedia), sub-tribes and settler communities compiled; Mizoram has no OBC list."
   }
 }

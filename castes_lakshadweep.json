@@ -11,10 +11,10 @@
     "name": "Malayalam",
     "field": "name_ml"
   },
-  "local_name_coverage": "5/16",
+  "local_name_coverage": "5/521",
   "last_updated": "2026-12-20",
-  "total_root_castes": 4,
-  "total_entries": 16,
+  "total_root_castes": 27,
+  "total_entries": 521,
   "categories": {
     "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
     "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
@@ -49,6 +49,191 @@
           "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__mahl_minicoy",
           "name": "Mahl (Minicoy)",
           "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__koya_landowning_class",
+          "name": "Koya (landowning class)",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__malmi_navigators_boat_captains",
+          "name": "Malmi (navigators, boat-captains)",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__melacheri_tenant_cultivators",
+          "name": "Melacheri (tenant-cultivators)",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__koya_amini",
+          "name": "Koya Amini",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__koya_androth",
+          "name": "Koya Androth",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__koya_kavaratti",
+          "name": "Koya Kavaratti",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__koya_kalpeni",
+          "name": "Koya Kalpeni",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__koya_agatti",
+          "name": "Koya Agatti",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__malmi_minicoy",
+          "name": "Malmi Minicoy",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__malmi_kavaratti",
+          "name": "Malmi Kavaratti",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__melacheri_androth",
+          "name": "Melacheri Androth",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__melacheri_amini",
+          "name": "Melacheri Amini",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__melacheri_kadmat",
+          "name": "Melacheri Kadmat",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__melacheri_kiltan",
+          "name": "Melacheri Kiltan",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__melacheri_chetlat",
+          "name": "Melacheri Chetlat",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__melacheri_bitra",
+          "name": "Melacheri Bitra",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__thakurufan_minicoy_nobility",
+          "name": "Thakurufan (Minicoy nobility)",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__manikfan_minicoy",
+          "name": "Manikfan (Minicoy)",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__beemandu_minicoy",
+          "name": "Beemandu (Minicoy)",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__hakuraa",
+          "name": "Hakuraa",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__gannefar",
+          "name": "Gannefar",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__dweep_bhasha_speakers_jeseri",
+          "name": "Dweep Bhasha speakers (Jeseri)",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__mahl_speakers_minicoy",
+          "name": "Mahl speakers (Minicoy)",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__agatti_islanders",
+          "name": "Agatti islanders",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__amini_islanders",
+          "name": "Amini islanders",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__androth_islanders",
+          "name": "Androth islanders",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__bitra_islanders",
+          "name": "Bitra islanders",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__chetlat_islanders",
+          "name": "Chetlat islanders",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__kadmat_islanders",
+          "name": "Kadmat islanders",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__kalpeni_islanders",
+          "name": "Kalpeni islanders",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__kavaratti_islanders",
+          "name": "Kavaratti islanders",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__kiltan_islanders",
+          "name": "Kiltan islanders",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__minicoy_maliku_islanders",
+          "name": "Minicoy (Maliku) islanders",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__bangaram",
+          "name": "Bangaram",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__suheli",
+          "name": "Suheli",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__thinnakara",
+          "name": "Thinnakara",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__pitti",
+          "name": "Pitti",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
         }
       ],
       "source": "Constitution (Scheduled Tribes) (Union Territories) Order, 1951 (C.O. 33) - Lakshadweep",
@@ -75,6 +260,126 @@
         {
           "id": "mainland_muslim_non_islander_gen__syed",
           "name": "Syed"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__thangal",
+          "name": "Thangal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__pathan",
+          "name": "Pathan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__mughal",
+          "name": "Mughal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__kerala_muslim_ponnani",
+          "name": "Kerala Muslim (Ponnani)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__kerala_muslim_malappuram",
+          "name": "Kerala Muslim (Malappuram)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__kerala_muslim_calicut",
+          "name": "Kerala Muslim (Calicut)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__kerala_muslim_cochin",
+          "name": "Kerala Muslim (Cochin)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__labbai",
+          "name": "Labbai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__rowther",
+          "name": "Rowther",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__marakkayar",
+          "name": "Marakkayar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__dakhni",
+          "name": "Dakhni",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__tamil_muslim",
+          "name": "Tamil Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__memon",
+          "name": "Memon",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__bohra",
+          "name": "Bohra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__khoja",
+          "name": "Khoja",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__sunni_shafi_i",
+          "name": "Sunni (Shafi'i)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__ahl_i_hadith",
+          "name": "Ahl-i-Hadith",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__jamaat_e_islami",
+          "name": "Jamaat-e-Islami",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__mujahid",
+          "name": "Mujahid",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__sufi_order_qadiri",
+          "name": "Sufi order (Qadiri)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__sufi_order_rifai",
+          "name": "Sufi order (Rifai)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__siddiqui",
+          "name": "Siddiqui",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__qureshi",
+          "name": "Qureshi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__ansari",
+          "name": "Ansari",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -102,6 +407,126 @@
         {
           "id": "mainland_hindu_non_islander_gen__namboodiri",
           "name": "Namboodiri"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__menon",
+          "name": "Menon",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__pillai",
+          "name": "Pillai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__nambiar",
+          "name": "Nambiar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__panicker",
+          "name": "Panicker",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__kurup",
+          "name": "Kurup",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__warrier",
+          "name": "Warrier",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__marar",
+          "name": "Marar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__thiyya",
+          "name": "Thiyya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__pothuval",
+          "name": "Pothuval",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__iyer",
+          "name": "Iyer",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__iyengar",
+          "name": "Iyengar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__mukkuvan",
+          "name": "Mukkuvan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__dheevara",
+          "name": "Dheevara",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__vishwakarma_kammalan",
+          "name": "Vishwakarma (Kammalan)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__kerala_brahmin_pattar",
+          "name": "Kerala Brahmin (Pattar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__tamil_brahmin",
+          "name": "Tamil Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__telugu_brahmin",
+          "name": "Telugu Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__gujarati_bania",
+          "name": "Gujarati Bania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__marwari",
+          "name": "Marwari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__sindhi",
+          "name": "Sindhi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__bengali_hindu",
+          "name": "Bengali Hindu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__punjabi_khatri",
+          "name": "Punjabi Khatri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__north_indian_brahmin",
+          "name": "North Indian Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__maharashtrian_brahmin",
+          "name": "Maharashtrian Brahmin",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -124,13 +549,2298 @@
         {
           "id": "mainland_christian_non_islander_gen__syrian_christian",
           "name": "Syrian Christian"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__jacobite",
+          "name": "Jacobite",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__orthodox_syrian",
+          "name": "Orthodox Syrian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__marthoma",
+          "name": "Marthoma",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__knanaya",
+          "name": "Knanaya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__chaldean_syrian",
+          "name": "Chaldean Syrian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__syro_malabar_catholic",
+          "name": "Syro-Malabar Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__syro_malankara_catholic",
+          "name": "Syro-Malankara Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__anglican_csi",
+          "name": "Anglican (CSI)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__pentecostal",
+          "name": "Pentecostal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__brethren",
+          "name": "Brethren",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__salvation_army",
+          "name": "Salvation Army",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__baptist",
+          "name": "Baptist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__lutheran",
+          "name": "Lutheran",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__methodist",
+          "name": "Methodist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__anglo_indian",
+          "name": "Anglo-Indian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__goan_catholic",
+          "name": "Goan Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__latin_catholic_arayan",
+          "name": "Latin Catholic Arayan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__latin_catholic_mukkuvar",
+          "name": "Latin Catholic Mukkuvar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__latin_catholic_pulaya_dalit_christian",
+          "name": "Latin Catholic Pulaya (Dalit Christian)",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "island_communities_agatti_st",
+      "name": "Island communities — Agatti",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "island_communities_agatti_st__agatti_koya",
+          "name": "Agatti Koya",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_agatti_st__agatti_malmi",
+          "name": "Agatti Malmi",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_agatti_st__agatti_melacheri",
+          "name": "Agatti Melacheri",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_agatti_st__agatti_muslim_shafi_i_sunni",
+          "name": "Agatti Muslim (Shafi'i Sunni)",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Compiled from census/anthropological sources (not named in the ST Order); verify",
+      "note": "Island-wise grouping of the single notified ST (all islanders); not separate notified tribes."
+    },
+    {
+      "id": "island_communities_amini_st",
+      "name": "Island communities — Amini",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "island_communities_amini_st__amini_koya",
+          "name": "Amini Koya",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_amini_st__amini_malmi",
+          "name": "Amini Malmi",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_amini_st__amini_melacheri",
+          "name": "Amini Melacheri",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_amini_st__amini_muslim",
+          "name": "Amini Muslim",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Compiled from census/anthropological sources (not named in the ST Order); verify",
+      "note": "Island-wise grouping of the single notified ST (all islanders); not separate notified tribes."
+    },
+    {
+      "id": "island_communities_androth_st",
+      "name": "Island communities — Androth",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "island_communities_androth_st__androth_koya",
+          "name": "Androth Koya",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_androth_st__androth_malmi",
+          "name": "Androth Malmi",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_androth_st__androth_melacheri",
+          "name": "Androth Melacheri",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_androth_st__androth_muslim",
+          "name": "Androth Muslim",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_androth_st__androth_sufi_lineage_ubaidullah",
+          "name": "Androth Sufi lineage (Ubaidullah)",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Compiled from census/anthropological sources (not named in the ST Order); verify",
+      "note": "Island-wise grouping of the single notified ST (all islanders); not separate notified tribes."
+    },
+    {
+      "id": "island_communities_kavaratti_st",
+      "name": "Island communities — Kavaratti",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "island_communities_kavaratti_st__kavaratti_koya",
+          "name": "Kavaratti Koya",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_kavaratti_st__kavaratti_malmi",
+          "name": "Kavaratti Malmi",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_kavaratti_st__kavaratti_melacheri",
+          "name": "Kavaratti Melacheri",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_kavaratti_st__kavaratti_muslim",
+          "name": "Kavaratti Muslim",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Compiled from census/anthropological sources (not named in the ST Order); verify",
+      "note": "Island-wise grouping of the single notified ST (all islanders); not separate notified tribes."
+    },
+    {
+      "id": "island_communities_kalpeni_st",
+      "name": "Island communities — Kalpeni",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "island_communities_kalpeni_st__kalpeni_koya",
+          "name": "Kalpeni Koya",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_kalpeni_st__kalpeni_malmi",
+          "name": "Kalpeni Malmi",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_kalpeni_st__kalpeni_melacheri",
+          "name": "Kalpeni Melacheri",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_kalpeni_st__kalpeni_muslim",
+          "name": "Kalpeni Muslim",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Compiled from census/anthropological sources (not named in the ST Order); verify",
+      "note": "Island-wise grouping of the single notified ST (all islanders); not separate notified tribes."
+    },
+    {
+      "id": "island_communities_kadmat_st",
+      "name": "Island communities — Kadmat",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "island_communities_kadmat_st__kadmat_koya",
+          "name": "Kadmat Koya",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_kadmat_st__kadmat_malmi",
+          "name": "Kadmat Malmi",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_kadmat_st__kadmat_melacheri",
+          "name": "Kadmat Melacheri",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Compiled from census/anthropological sources (not named in the ST Order); verify",
+      "note": "Island-wise grouping of the single notified ST (all islanders); not separate notified tribes."
+    },
+    {
+      "id": "island_communities_kiltan_st",
+      "name": "Island communities — Kiltan",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "island_communities_kiltan_st__kiltan_koya",
+          "name": "Kiltan Koya",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_kiltan_st__kiltan_malmi",
+          "name": "Kiltan Malmi",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_kiltan_st__kiltan_melacheri",
+          "name": "Kiltan Melacheri",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Compiled from census/anthropological sources (not named in the ST Order); verify",
+      "note": "Island-wise grouping of the single notified ST (all islanders); not separate notified tribes."
+    },
+    {
+      "id": "island_communities_chetlat_st",
+      "name": "Island communities — Chetlat",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "island_communities_chetlat_st__chetlat_koya",
+          "name": "Chetlat Koya",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_chetlat_st__chetlat_malmi",
+          "name": "Chetlat Malmi",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_chetlat_st__chetlat_melacheri",
+          "name": "Chetlat Melacheri",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Compiled from census/anthropological sources (not named in the ST Order); verify",
+      "note": "Island-wise grouping of the single notified ST (all islanders); not separate notified tribes."
+    },
+    {
+      "id": "island_communities_bitra_st",
+      "name": "Island communities — Bitra",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "island_communities_bitra_st__bitra_koya",
+          "name": "Bitra Koya",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_bitra_st__bitra_malmi",
+          "name": "Bitra Malmi",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_bitra_st__bitra_melacheri",
+          "name": "Bitra Melacheri",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Compiled from census/anthropological sources (not named in the ST Order); verify",
+      "note": "Island-wise grouping of the single notified ST (all islanders); not separate notified tribes."
+    },
+    {
+      "id": "island_communities_minicoy_st",
+      "name": "Island communities — Minicoy",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "island_communities_minicoy_st__minicoy_thakurufan",
+          "name": "Minicoy Thakurufan",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_minicoy_st__minicoy_manikfan",
+          "name": "Minicoy Manikfan",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_minicoy_st__minicoy_beemandu",
+          "name": "Minicoy Beemandu",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_minicoy_st__minicoy_mahl_islanders",
+          "name": "Minicoy Mahl islanders",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_minicoy_st__minicoy_maliku_dhivehi",
+          "name": "Minicoy Maliku Dhivehi",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "island_communities_minicoy_st__minicoy_hakuraa",
+          "name": "Minicoy Hakuraa",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Compiled from census/anthropological sources (not named in the ST Order); verify",
+      "note": "Island-wise grouping of the single notified ST (all islanders); not separate notified tribes."
+    },
+    {
+      "id": "dhivehi_mahl_minicoy_st",
+      "name": "Dhivehi / Mahl (Minicoy)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "dhivehi_mahl_minicoy_st__mahl",
+          "name": "Mahl",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "dhivehi_mahl_minicoy_st__maliku_dhivehi",
+          "name": "Maliku Dhivehi",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "dhivehi_mahl_minicoy_st__minicoy_thakurufan",
+          "name": "Minicoy Thakurufan",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "dhivehi_mahl_minicoy_st__minicoy_manikfan",
+          "name": "Minicoy Manikfan",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "dhivehi_mahl_minicoy_st__minicoy_beemandu",
+          "name": "Minicoy Beemandu",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "dhivehi_mahl_minicoy_st__minicoy_ravaru",
+          "name": "Minicoy Ravaru",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Compiled from census/anthropological sources (not named in the ST Order); verify",
+      "note": "Minicoy islanders speak Mahl, a dialect of Dhivehi; social classes follow the Maldivian system."
+    },
+    {
+      "id": "government_service_and_settlers_non_islander_gen",
+      "name": "Government service and settlers (non-islander)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "government_service_and_settlers_non_islander_gen__malayali_kerala_origin",
+          "name": "Malayali (Kerala-origin)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "government_service_and_settlers_non_islander_gen__tamil_settlers",
+          "name": "Tamil settlers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "government_service_and_settlers_non_islander_gen__karnataka_mangalorean_settlers",
+          "name": "Karnataka (Mangalorean) settlers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "government_service_and_settlers_non_islander_gen__telugu_settlers",
+          "name": "Telugu settlers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "government_service_and_settlers_non_islander_gen__north_indian_settlers",
+          "name": "North Indian settlers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "government_service_and_settlers_non_islander_gen__bengali_settlers",
+          "name": "Bengali settlers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "government_service_and_settlers_non_islander_gen__bihari_workers",
+          "name": "Bihari workers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "government_service_and_settlers_non_islander_gen__marwari_traders",
+          "name": "Marwari traders",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "government_service_and_settlers_non_islander_gen__punjabi_traders",
+          "name": "Punjabi traders",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "government_service_and_settlers_non_islander_gen__gujarati_traders",
+          "name": "Gujarati traders",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "government_service_and_settlers_non_islander_gen__sikh",
+          "name": "Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "government_service_and_settlers_non_islander_gen__parsi",
+          "name": "Parsi",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
+    },
+    {
+      "id": "brahmin_gen",
+      "name": "Brahmin",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_gen__gaur",
+          "name": "Gaur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sanadhya",
+          "name": "Sanadhya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__saryupareen",
+          "name": "Saryupareen",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kanyakubja",
+          "name": "Kanyakubja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kanaujia",
+          "name": "Kanaujia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__maithil",
+          "name": "Maithil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__audichya",
+          "name": "Audichya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nagar",
+          "name": "Nagar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shrimali",
+          "name": "Shrimali",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__malviya",
+          "name": "Malviya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhargava",
+          "name": "Bhargava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dadhich",
+          "name": "Dadhich",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__paliwal",
+          "name": "Paliwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__saraswat",
+          "name": "Saraswat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pushkarna",
+          "name": "Pushkarna",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__deshastha",
+          "name": "Deshastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__karhade",
+          "name": "Karhade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__chitpavan",
+          "name": "Chitpavan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dakshinatya",
+          "name": "Dakshinatya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujarati_brahmin",
+          "name": "Gujarati Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kashmiri_pandit",
+          "name": "Kashmiri Pandit",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__utkal_brahmin",
+          "name": "Utkal Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bengali_brahmin",
+          "name": "Bengali Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dubey",
+          "name": "Dubey",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tiwari_tripathi",
+          "name": "Tiwari / Tripathi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mishra",
+          "name": "Mishra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shukla",
+          "name": "Shukla",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pandey",
+          "name": "Pandey",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__upadhyay",
+          "name": "Upadhyay",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__chaturvedi",
+          "name": "Chaturvedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dwivedi",
+          "name": "Dwivedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__trivedi",
+          "name": "Trivedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__joshi",
+          "name": "Joshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vyas",
+          "name": "Vyas",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sharma",
+          "name": "Sharma",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pathak",
+          "name": "Pathak",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__awasthi",
+          "name": "Awasthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bajpai",
+          "name": "Bajpai",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dixit",
+          "name": "Dixit",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__ojha",
+          "name": "Ojha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__parashar",
+          "name": "Parashar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhatt",
+          "name": "Bhatt",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gautam",
+          "name": "Gautam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shandilya",
+          "name": "Shandilya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kaushik",
+          "name": "Kaushik",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bharadwaj",
+          "name": "Bharadwaj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vashishtha",
+          "name": "Vashishtha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujar_gaur",
+          "name": "Gujar Gaur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__khedawal",
+          "name": "Khedawal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nandwana",
+          "name": "Nandwana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mevada",
+          "name": "Mevada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__rajgor",
+          "name": "Rajgor",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__modh",
+          "name": "Modh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tapodhan",
+          "name": "Tapodhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhumihar",
+          "name": "Bhumihar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tyagi",
+          "name": "Tyagi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mohyal",
+          "name": "Mohyal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gaud_saraswat",
+          "name": "Gaud Saraswat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kokanastha",
+          "name": "Kokanastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__iyer",
+          "name": "Iyer",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__iyengar",
+          "name": "Iyengar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nambudiri",
+          "name": "Nambudiri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__telugu_brahmin",
+          "name": "Telugu Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vaishnav_brahmin",
+          "name": "Vaishnav Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__ramanuj",
+          "name": "Ramanuj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sarwaria",
+          "name": "Sarwaria",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujarati_audichya",
+          "name": "Gujarati Audichya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__maharashtrian_brahmin",
+          "name": "Maharashtrian Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "rajput_gen",
+      "name": "Rajput",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "rajput_gen__tomar",
+          "name": "Tomar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__parmar",
+          "name": "Parmar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__panwar",
+          "name": "Panwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chauhan",
+          "name": "Chauhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sisodia",
+          "name": "Sisodia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rathore",
+          "name": "Rathore",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kachhwaha",
+          "name": "Kachhwaha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bundela",
+          "name": "Bundela",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__baghel",
+          "name": "Baghel",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhadauria",
+          "name": "Bhadauria",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sikarwar",
+          "name": "Sikarwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__solanki",
+          "name": "Solanki",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandel",
+          "name": "Chandel",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jadon",
+          "name": "Jadon",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jhala",
+          "name": "Jhala",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__hada",
+          "name": "Hada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rajawat",
+          "name": "Rajawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__shekhawat",
+          "name": "Shekhawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__raghuvanshi",
+          "name": "Raghuvanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sengar",
+          "name": "Sengar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bais",
+          "name": "Bais",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kalchuri",
+          "name": "Kalchuri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gahlot",
+          "name": "Gahlot",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__tanwar",
+          "name": "Tanwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaur_rajput",
+          "name": "Gaur Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kaurav",
+          "name": "Kaurav",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhal",
+          "name": "Bhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaharwar",
+          "name": "Gaharwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__parihar",
+          "name": "Parihar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhati",
+          "name": "Bhati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__deora",
+          "name": "Deora",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__songara",
+          "name": "Songara",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandrawat",
+          "name": "Chandrawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bisen",
+          "name": "Bisen",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__raikwar",
+          "name": "Raikwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kalhans",
+          "name": "Kalhans",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__nikumbh",
+          "name": "Nikumbh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dhakar",
+          "name": "Dhakar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__narwar",
+          "name": "Narwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__janwar",
+          "name": "Janwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gautam_rajput",
+          "name": "Gautam Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sodha",
+          "name": "Sodha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rao_rajput",
+          "name": "Rao Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__mandloi",
+          "name": "Mandloi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandravanshi",
+          "name": "Chandravanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__suryavanshi",
+          "name": "Suryavanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__agnivanshi",
+          "name": "Agnivanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__thakur",
+          "name": "Thakur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhonsle_rajput",
+          "name": "Bhonsle Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dogra",
+          "name": "Dogra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jaiswal_rajput",
+          "name": "Jaiswal Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kushwaha_rajput",
+          "name": "Kushwaha Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaur_thakur",
+          "name": "Gaur Thakur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dikshit_rajput",
+          "name": "Dikshit Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__panwar_rajput",
+          "name": "Panwar Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "kayastha_gen",
+      "name": "Kayastha",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "kayastha_gen__shrivastava",
+          "name": "Shrivastava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__mathur",
+          "name": "Mathur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__saxena",
+          "name": "Saxena",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__gaur_kayastha",
+          "name": "Gaur Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__nigam",
+          "name": "Nigam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__ambastha",
+          "name": "Ambastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__suryadhwaj",
+          "name": "Suryadhwaj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bhatnagar",
+          "name": "Bhatnagar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__karan",
+          "name": "Karan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__kulshreshtha",
+          "name": "Kulshreshtha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__asthana",
+          "name": "Asthana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__srivastava",
+          "name": "Srivastava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__chitragupta_kayastha",
+          "name": "Chitragupta Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__saksena",
+          "name": "Saksena",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__kayastha_prabhu_ckp",
+          "name": "Kayastha Prabhu (CKP)",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bengali_kayastha",
+          "name": "Bengali Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__ghosh",
+          "name": "Ghosh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bose",
+          "name": "Bose",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__mitra",
+          "name": "Mitra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__dutta",
+          "name": "Dutta",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__verma_kayastha",
+          "name": "Verma Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__lal_kayastha",
+          "name": "Lal Kayastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__sinha",
+          "name": "Sinha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "baniya_vaishya_gen",
+      "name": "Baniya (Vaishya)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "baniya_vaishya_gen__agrawal",
+          "name": "Agrawal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__maheshwari",
+          "name": "Maheshwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__oswal",
+          "name": "Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__porwal",
+          "name": "Porwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__khandelwal",
+          "name": "Khandelwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__golapurab",
+          "name": "Golapurab",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__gahoi",
+          "name": "Gahoi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__parwar",
+          "name": "Parwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__jaiswal",
+          "name": "Jaiswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__umre",
+          "name": "Umre",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__barnwal",
+          "name": "Barnwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kasarwani",
+          "name": "Kasarwani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__rastogi",
+          "name": "Rastogi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__ayodhyavasi",
+          "name": "Ayodhyavasi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dhusar",
+          "name": "Dhusar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__lad_vaishya",
+          "name": "Lad Vaishya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__garg",
+          "name": "Garg",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__goyal",
+          "name": "Goyal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bansal",
+          "name": "Bansal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mittal",
+          "name": "Mittal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__singhal",
+          "name": "Singhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__jindal",
+          "name": "Jindal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kansal",
+          "name": "Kansal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__tayal",
+          "name": "Tayal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mangal",
+          "name": "Mangal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__airan",
+          "name": "Airan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bindal",
+          "name": "Bindal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dharan",
+          "name": "Dharan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kuchhal",
+          "name": "Kuchhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__nangal",
+          "name": "Nangal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bhandal",
+          "name": "Bhandal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__nema",
+          "name": "Nema",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dasa_oswal",
+          "name": "Dasa Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bisa_oswal",
+          "name": "Bisa Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__marwari",
+          "name": "Marwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mahajan",
+          "name": "Mahajan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__lohiya",
+          "name": "Lohiya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__ajmera",
+          "name": "Ajmera",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__sarawagi",
+          "name": "Sarawagi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__vaishnav_baniya",
+          "name": "Vaishnav Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__modh_vania",
+          "name": "Modh Vania",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__visa_porwad",
+          "name": "Visa Porwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dasa_porwad",
+          "name": "Dasa Porwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kasaundhan",
+          "name": "Kasaundhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__gulalare",
+          "name": "Gulalare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__agrahari",
+          "name": "Agrahari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__rauniyar",
+          "name": "Rauniyar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__vaish",
+          "name": "Vaish",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__maheshwari_marwari",
+          "name": "Maheshwari Marwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "jain_gen",
+      "name": "Jain",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "jain_gen__digambar",
+          "name": "Digambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__shwetambar",
+          "name": "Shwetambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__sthanakvasi",
+          "name": "Sthanakvasi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__terapanthi",
+          "name": "Terapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__porwal_jain",
+          "name": "Porwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__parwar_jain",
+          "name": "Parwar Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golapurab_jain",
+          "name": "Golapurab Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golalare",
+          "name": "Golalare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__bagherwal",
+          "name": "Bagherwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__humad",
+          "name": "Humad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__khandelwal_jain",
+          "name": "Khandelwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__oswal_jain",
+          "name": "Oswal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__saitwal",
+          "name": "Saitwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__charnagare",
+          "name": "Charnagare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__samaiya",
+          "name": "Samaiya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__asati",
+          "name": "Asati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__agrawal_jain",
+          "name": "Agrawal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__kharatar_gachchha",
+          "name": "Kharatar Gachchha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__tapagachchha",
+          "name": "Tapagachchha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__murtipujak",
+          "name": "Murtipujak",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__bisapanthi",
+          "name": "Bisapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__taranpanthi",
+          "name": "Taranpanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__terapanthi_digambar",
+          "name": "Terapanthi Digambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__padmavati_porwal",
+          "name": "Padmavati Porwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golapurva",
+          "name": "Golapurva",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__chaturth",
+          "name": "Chaturth",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__panchama",
+          "name": "Panchama",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__narsingpura",
+          "name": "Narsingpura",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__nema_jain",
+          "name": "Nema Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__jaiswal_jain",
+          "name": "Jaiswal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__lamechu",
+          "name": "Lamechu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__mewada_jain",
+          "name": "Mewada Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__sarawgi_jain",
+          "name": "Sarawgi Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__paliwal_jain",
+          "name": "Paliwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__shrimal_jain",
+          "name": "Shrimal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__kasar_jain",
+          "name": "Kasar Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "maratha_gen",
+      "name": "Maratha",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "maratha_gen__jadhav",
+          "name": "Jadhav",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__pawar",
+          "name": "Pawar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__bhosale",
+          "name": "Bhosale",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__shinde",
+          "name": "Shinde",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__holkar",
+          "name": "Holkar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__gaikwad",
+          "name": "Gaikwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__more",
+          "name": "More",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__chavan",
+          "name": "Chavan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__deshmukh",
+          "name": "Deshmukh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__patil",
+          "name": "Patil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__ghorpade",
+          "name": "Ghorpade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__nimbalkar",
+          "name": "Nimbalkar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__salunkhe",
+          "name": "Salunkhe",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__mohite",
+          "name": "Mohite",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__sawant",
+          "name": "Sawant",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__jagtap",
+          "name": "Jagtap",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__thorat",
+          "name": "Thorat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__kadam",
+          "name": "Kadam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__mane",
+          "name": "Mane",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__kale",
+          "name": "Kale",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__sarnaik",
+          "name": "Sarnaik",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__dhanawade",
+          "name": "Dhanawade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__bhonsle",
+          "name": "Bhonsle",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__shirke",
+          "name": "Shirke",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__surve",
+          "name": "Surve",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__maratha_kunbi",
+          "name": "Maratha Kunbi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "sindhi_gen",
+      "name": "Sindhi",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "sindhi_gen__lohana",
+          "name": "Lohana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__bhatia",
+          "name": "Bhatia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__amil",
+          "name": "Amil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sahiti",
+          "name": "Sahiti",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__bhaiband",
+          "name": "Bhaiband",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sindhi_hindu",
+          "name": "Sindhi Hindu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sewapanthi",
+          "name": "Sewapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__mirchandani",
+          "name": "Mirchandani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sindhi_sikh",
+          "name": "Sindhi Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "punjabi_sikh_gen",
+      "name": "Punjabi / Sikh",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "punjabi_sikh_gen__khatri",
+          "name": "Khatri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__arora",
+          "name": "Arora",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__sikh_jat",
+          "name": "Sikh Jat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ramgarhia",
+          "name": "Ramgarhia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__sahni",
+          "name": "Sahni",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__chopra",
+          "name": "Chopra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ahluwalia",
+          "name": "Ahluwalia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__kamboj",
+          "name": "Kamboj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__saini",
+          "name": "Saini",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__gill",
+          "name": "Gill",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__jat_sikh",
+          "name": "Jat Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__bhapa",
+          "name": "Bhapa",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__rai_sikh",
+          "name": "Rai Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__lubana",
+          "name": "Lubana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ramgarhia_sikh",
+          "name": "Ramgarhia Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "muslim_general_gen",
+      "name": "Muslim (General)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_general_gen__sheikh",
+          "name": "Sheikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__syed",
+          "name": "Syed",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__pathan",
+          "name": "Pathan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__mughal",
+          "name": "Mughal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__bohra",
+          "name": "Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__khoja",
+          "name": "Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__memon",
+          "name": "Memon",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__siddiqui",
+          "name": "Siddiqui",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__qureshi",
+          "name": "Qureshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__mirza",
+          "name": "Mirza",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__baig",
+          "name": "Baig",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__khan",
+          "name": "Khan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__farooqui",
+          "name": "Farooqui",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__usmani",
+          "name": "Usmani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__alvi",
+          "name": "Alvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__naqvi",
+          "name": "Naqvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__rizvi",
+          "name": "Rizvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__zaidi",
+          "name": "Zaidi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__jafri",
+          "name": "Jafri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__dawoodi_bohra",
+          "name": "Dawoodi Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__sulaimani_bohra",
+          "name": "Sulaimani Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__alavi_bohra",
+          "name": "Alavi Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__ismaili_khoja",
+          "name": "Ismaili Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__ithna_asheri_khoja",
+          "name": "Ithna-Asheri Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__shia",
+          "name": "Shia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__sunni",
+          "name": "Sunni",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "christian_gen",
+      "name": "Christian",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "christian_gen__catholic",
+          "name": "Catholic",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__protestant",
+          "name": "Protestant",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__roman_catholic",
+          "name": "Roman Catholic",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__anglican",
+          "name": "Anglican",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__methodist",
+          "name": "Methodist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__baptist",
+          "name": "Baptist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__lutheran",
+          "name": "Lutheran",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__presbyterian",
+          "name": "Presbyterian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__pentecostal",
+          "name": "Pentecostal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__orthodox_syrian",
+          "name": "Orthodox Syrian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__anglo_indian",
+          "name": "Anglo-Indian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "parsi_gen",
+      "name": "Parsi",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "parsi_gen__shahenshahi",
+          "name": "Shahenshahi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "parsi_gen__kadmi",
+          "name": "Kadmi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "parsi_gen__irani",
+          "name": "Irani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
     }
   ],
   "source_notes": {
-    "summary": "ST: the single notified Scheduled Tribe - all islanders (both parents born in the Laccadive, Minicoy and Amindivi Islands). SC: none - no Scheduled Castes are notified for Lakshadweep (Census of India). OBC: none - no entries in the Central List of OBCs for Lakshadweep. DNT/Nomadic: none. General: compiled groups of non-islander residents; not an official list. Malayalam names are reused from the Kerala file where the English name matches; others need native review."
+    "summary": "ST: the single notified Scheduled Tribe - all islanders (both parents born in the Laccadive, Minicoy and Amindivi Islands). SC: none - no Scheduled Castes are notified for Lakshadweep (Census of India). OBC: none - no entries in the Central List of OBCs for Lakshadweep. DNT/Nomadic: none. General: compiled groups of non-islander residents; not an official list. Malayalam names are reused from the Kerala file where the English name matches; others need native review.",
+    "expanded": "Expanded 2026-12-20: island-wise and social-class groupings (Koya, Malmi, Melacheri; Minicoy classes) compiled; General expanded for non-islander residents. Lakshadweep has no SC or OBC list."
   }
 }

@@ -11,10 +11,10 @@
     "name": "Punjabi",
     "field": "name_pa"
   },
-  "local_name_coverage": "273/273",
+  "local_name_coverage": "273/1184",
   "last_updated": "2026-12-20",
-  "total_root_castes": 106,
-  "total_entries": 273,
+  "total_root_castes": 120,
+  "total_entries": 1184,
   "categories": {
     "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
     "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
@@ -30,7 +30,33 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "ad_dharmi_sc__ravidassia_ad_dharmi",
+          "name": "Ravidassia (Ad Dharmi)",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ad_dharmi_sc__ad_dharmi_jatav",
+          "name": "Ad Dharmi Jatav",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ad_dharmi_sc__ad_dharmi_chamar",
+          "name": "Ad Dharmi Chamar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ad_dharmi_sc__ad_dharmi_balmiki",
+          "name": "Ad Dharmi Balmiki",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ad_dharmi_sc__ad_dharmi_mochi",
+          "name": "Ad Dharmi Mochi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
     },
     {
@@ -72,6 +98,21 @@
           "name": "Berar",
           "name_pa": "ਬੇਰਾਰ",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "barar_burar_or_berar_sc__barar_punjabi",
+          "name": "Barar Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "barar_burar_or_berar_sc__barar_sikh",
+          "name": "Barar Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "barar_burar_or_berar_sc__berar_sikh",
+          "name": "Berar Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
@@ -97,6 +138,26 @@
           "name": "Barwala",
           "name_pa": "ਬਰਵਾਲਾ",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "batwal_barwala_sc__batwal_punjabi",
+          "name": "Batwal Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "batwal_barwala_sc__barwala_punjabi",
+          "name": "Barwala Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "batwal_barwala_sc__batwal_sikh",
+          "name": "Batwal Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "batwal_barwala_sc__barwala_hindu",
+          "name": "Barwala Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
@@ -122,6 +183,26 @@
           "name": "Bawaria",
           "name_pa": "ਬਾਵਰੀਆ",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "bauria_or_bawaria_sc__bawaria_sikh",
+          "name": "Bawaria Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bauria_or_bawaria_sc__bawaria_hindu",
+          "name": "Bawaria Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bauria_or_bawaria_sc__bauria_punjabi",
+          "name": "Bauria Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bauria_or_bawaria_sc__bawaria_punjabi",
+          "name": "Bawaria Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
@@ -135,7 +216,33 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "bazigar_sc__bazigar_sikh",
+          "name": "Bazigar Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bazigar_sc__bazigar_hindu",
+          "name": "Bazigar Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bazigar_sc__nat_bazigar",
+          "name": "Nat Bazigar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bazigar_sc__bazigar_punjabi",
+          "name": "Bazigar Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bazigar_sc__bazigar_jat",
+          "name": "Bazigar Jat",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
     },
     {
@@ -165,6 +272,41 @@
           "name": "Bhangi",
           "name_pa": "ਭੰਗੀ",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "balmiki_chura_or_bhangi_sc__valmiki",
+          "name": "Valmiki",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "balmiki_chura_or_bhangi_sc__mazhabi_sikh_balmiki",
+          "name": "Mazhabi Sikh Balmiki",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "balmiki_chura_or_bhangi_sc__lal_begi",
+          "name": "Lal Begi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "balmiki_chura_or_bhangi_sc__mehtar",
+          "name": "Mehtar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "balmiki_chura_or_bhangi_sc__hindu_balmiki",
+          "name": "Hindu Balmiki",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "balmiki_chura_or_bhangi_sc__bhangi_sikh",
+          "name": "Bhangi Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "balmiki_chura_or_bhangi_sc__chuhra",
+          "name": "Chuhra",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
@@ -226,6 +368,61 @@
           "name": "Ravidasi",
           "name_pa": "ਰਵਿਦਾਸੀ",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__ravidassia",
+          "name": "Ravidassia",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__ramdasia",
+          "name": "Ramdasia",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__jatav",
+          "name": "Jatav",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__mochi",
+          "name": "Mochi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__jatia",
+          "name": "Jatia",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__chamar_sikh",
+          "name": "Chamar Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__ravidasi_sikh",
+          "name": "Ravidasi Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__chamarwa",
+          "name": "Chamarwa",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__khatik_chamar",
+          "name": "Khatik Chamar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__julaha_chamar",
+          "name": "Julaha Chamar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__ramdasia_sikh",
+          "name": "Ramdasia Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
@@ -275,7 +472,28 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "dhanak_sc__dhanak_sikh",
+          "name": "Dhanak Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhanak_sc__dhanak_hindu",
+          "name": "Dhanak Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhanak_sc__dhanuk_punjabi",
+          "name": "Dhanuk Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhanak_sc__dhanak_kori",
+          "name": "Dhanak Kori",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
     },
     {
@@ -305,6 +523,16 @@
           "name": "Siggi",
           "name_pa": "ਸਿੱਗੀ",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "dhogri_dhangri_or_siggi_sc__dhogri_punjabi",
+          "name": "Dhogri Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhogri_dhangri_or_siggi_sc__dhangri_sikh",
+          "name": "Dhangri Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
@@ -336,6 +564,21 @@
           "name": "Doom",
           "name_pa": "ਡੂਮ",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "dumna_mahasha_or_doom_sc__dum",
+          "name": "Dum",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dumna_mahasha_or_doom_sc__dumna_punjabi",
+          "name": "Dumna Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dumna_mahasha_or_doom_sc__dumna_himachali",
+          "name": "Dumna Himachali",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
@@ -373,6 +616,26 @@
           "name": "Gandil Gondola",
           "name_pa": "ਗੰਡੀਲ ਗੋਂਡੋਲਾ",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "gandhila_or_gandil_gondola_sc__gandil",
+          "name": "Gandil",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gandhila_or_gandil_gondola_sc__gondola",
+          "name": "Gondola",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gandhila_or_gandil_gondola_sc__gandhila_punjabi",
+          "name": "Gandhila Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gandhila_or_gandil_gondola_sc__gandhila_sikh",
+          "name": "Gandhila Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
@@ -398,6 +661,26 @@
           "name": "Julaha",
           "name_pa": "ਜੁਲਾਹਾ",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "kabirpanthi_or_julaha_sc__julaha_hindu",
+          "name": "Julaha Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kabirpanthi_or_julaha_sc__julaha_sikh",
+          "name": "Julaha Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kabirpanthi_or_julaha_sc__weaver_julaha",
+          "name": "Weaver Julaha",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kabirpanthi_or_julaha_sc__julaha_chamar",
+          "name": "Julaha Chamar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
@@ -411,7 +694,33 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "khatik_sc__khatik_hindu",
+          "name": "Khatik Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "khatik_sc__khatik_sikh",
+          "name": "Khatik Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "khatik_sc__khatik_punjabi",
+          "name": "Khatik Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "khatik_sc__khatik_chamar",
+          "name": "Khatik Chamar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "khatik_sc__khatik_julaha",
+          "name": "Khatik Julaha",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
     },
     {
@@ -435,6 +744,26 @@
           "name": "Koli",
           "name_pa": "ਕੋਲੀ",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "kori_or_koli_sc__koli_punjabi",
+          "name": "Koli Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kori_or_koli_sc__kori_punjabi",
+          "name": "Kori Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kori_or_koli_sc__kori_hindu",
+          "name": "Kori Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kori_or_koli_sc__kori_sikh",
+          "name": "Kori Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
@@ -460,6 +789,21 @@
           "name": "Marecha",
           "name_pa": "ਮਰੇਚਾ",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "marija_or_marecha_sc__marija_punjabi",
+          "name": "Marija Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "marija_or_marecha_sc__marecha_punjabi",
+          "name": "Marecha Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "marija_or_marecha_sc__marecha_sikh",
+          "name": "Marecha Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
@@ -473,7 +817,38 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mazhabi_sc__mazhabi_sikh",
+          "name": "Mazhabi Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "mazhabi_sc__mazhbi",
+          "name": "Mazhbi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "mazhabi_sc__mazhabi_balmiki",
+          "name": "Mazhabi Balmiki",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "mazhabi_sc__rangretta",
+          "name": "Rangretta",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "mazhabi_sc__ranghreta",
+          "name": "Ranghreta",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "mazhabi_sc__mazhabi_chamar",
+          "name": "Mazhabi Chamar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
     },
     {
@@ -485,7 +860,33 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "megh_sc__megh_bhagat",
+          "name": "Megh Bhagat",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "megh_sc__megh_julaha",
+          "name": "Megh Julaha",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "megh_sc__kabirpanthi_megh",
+          "name": "Kabirpanthi Megh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "megh_sc__megh_rishi",
+          "name": "Megh Rishi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "megh_sc__megh_sialkoti",
+          "name": "Megh Sialkoti",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
     },
     {
@@ -497,7 +898,28 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "nat_sc__nat_punjabi",
+          "name": "Nat Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "nat_sc__nat_sikh",
+          "name": "Nat Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "nat_sc__nat_hindu",
+          "name": "Nat Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "nat_sc__nat_bazigar",
+          "name": "Nat Bazigar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
     },
     {
@@ -509,7 +931,28 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "od_sc__od_punjabi",
+          "name": "Od Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "od_sc__odde_punjabi",
+          "name": "Odde Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "od_sc__od_sikh",
+          "name": "Od Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "od_sc__od_hindu",
+          "name": "Od Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
     },
     {
@@ -521,7 +964,28 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "pasi_sc__pasi_punjabi",
+          "name": "Pasi Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "pasi_sc__pasi_sikh",
+          "name": "Pasi Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "pasi_sc__pasi_hindu",
+          "name": "Pasi Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "pasi_sc__pasi_up",
+          "name": "Pasi UP",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
     },
     {
@@ -611,6 +1075,26 @@
           "name": "Manesh",
           "name_pa": "ਮਾਣੇਸ਼",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "sansi_bhedkut_or_manesh_sc__sansi_sikh",
+          "name": "Sansi Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "sansi_bhedkut_or_manesh_sc__sansi_hindu",
+          "name": "Sansi Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "sansi_bhedkut_or_manesh_sc__sansi_jat",
+          "name": "Sansi Jat",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "sansi_bhedkut_or_manesh_sc__sansi_bawaria",
+          "name": "Sansi Bawaria",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
@@ -648,7 +1132,28 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "sikligar_sc__sikligar_sikh",
+          "name": "Sikligar Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "sikligar_sc__sikligar_hindu",
+          "name": "Sikligar Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "sikligar_sc__sikligar_lohar",
+          "name": "Sikligar Lohar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "sikligar_sc__sikligar_punjabi",
+          "name": "Sikligar Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
     },
     {
@@ -764,6 +1269,36 @@
           "name": "Baregi",
           "name_pa": "ਬਰੇਗੀ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bairagi_baragi_baregi_obc__bairagi_sadhu",
+          "name": "Bairagi Sadhu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bairagi_baragi_baregi_obc__bairagi_vaishnav",
+          "name": "Bairagi Vaishnav",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bairagi_baragi_baregi_obc__bairagi_hindu",
+          "name": "Bairagi Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bairagi_baragi_baregi_obc__bairagi_punjabi",
+          "name": "Bairagi Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bairagi_baragi_baregi_obc__bairagi_ramanandi",
+          "name": "Bairagi Ramanandi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bairagi_baragi_baregi_obc__bairagi_nimbarki",
+          "name": "Bairagi Nimbarki",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 3"
@@ -801,6 +1336,21 @@
           "name": "Tarboli",
           "name_pa": "ਤਰਬੋਲੀ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "barai_tamboli_tomboli_tarboli_obc__barai_punjabi",
+          "name": "Barai Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "barai_tamboli_tomboli_tarboli_obc__tamboli_punjabi",
+          "name": "Tamboli Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "barai_tamboli_tomboli_tarboli_obc__barai_hindu",
+          "name": "Barai Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 4"
@@ -968,6 +1518,26 @@
           "name": "Ramiya",
           "name_pa": "ਰਾਮੀਆ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bhat_bhatra_darpi_ramiya_obc__bhat_sikh",
+          "name": "Bhat Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bhat_bhatra_darpi_ramiya_obc__bhat_hindu",
+          "name": "Bhat Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bhat_bhatra_darpi_ramiya_obc__bhat_punjabi",
+          "name": "Bhat Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bhat_bhatra_darpi_ramiya_obc__charan_bhat",
+          "name": "Charan Bhat",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 10"
@@ -1097,6 +1667,56 @@
           "name": "Chiba",
           "name_pa": "ਚੀਬਾ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__chhimba_sikh",
+          "name": "Chhimba Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__chhimba_hindu",
+          "name": "Chhimba Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__chhimba_punjabi",
+          "name": "Chhimba Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__namdev",
+          "name": "Namdev",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__namdev_chhimba",
+          "name": "Namdev Chhimba",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__tank_kshatriya",
+          "name": "Tank Kshatriya",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__darji_punjabi",
+          "name": "Darji Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__darji_sikh",
+          "name": "Darji Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__darji_hindu",
+          "name": "Darji Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__chhipa",
+          "name": "Chhipa",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 14",
@@ -1221,6 +1841,51 @@
           "name": "Kasye Rajputs",
           "name_pa": "ਕਸ਼ਯਪ ਰਾਜਪੂਤ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__kasye_rajput",
+          "name": "Kasye Rajput",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__jhinwar_sikh",
+          "name": "Jhinwar Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__kashyap_rajput",
+          "name": "Kashyap Rajput",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__dhiman",
+          "name": "Dhiman",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__nishad",
+          "name": "Nishad",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__kahar_punjabi",
+          "name": "Kahar Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__machhi",
+          "name": "Machhi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__jhiwar",
+          "name": "Jhiwar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__kashyap",
+          "name": "Kashyap",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 19",
@@ -1235,7 +1900,38 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "dhobi_obc__dhobi_hindu",
+          "name": "Dhobi Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhobi_obc__dhobi_sikh",
+          "name": "Dhobi Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhobi_obc__dhobi_punjabi",
+          "name": "Dhobi Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhobi_obc__dhobi_muslim",
+          "name": "Dhobi Muslim",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhobi_obc__rajak",
+          "name": "Rajak",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "dhobi_obc__dhobi_up",
+          "name": "Dhobi UP",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 20"
     },
     {
@@ -1279,7 +1975,33 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "faquir_obc__faquir_muslim",
+          "name": "Faquir Muslim",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "faquir_obc__fakir_sikh",
+          "name": "Fakir Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "faquir_obc__faquir_punjabi",
+          "name": "Faquir Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "faquir_obc__fakir_sai",
+          "name": "Fakir Sai",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "faquir_obc__fakir_qalandar",
+          "name": "Fakir Qalandar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 22"
     },
     {
@@ -1303,6 +2025,46 @@
           "name": "Gaddaria",
           "name_pa": "ਗੱਡਰੀਆ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "gadaria_gaddaria_obc__gadaria_hindu",
+          "name": "Gadaria Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gadaria_gaddaria_obc__gadaria_punjabi",
+          "name": "Gadaria Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gadaria_gaddaria_obc__gaddi",
+          "name": "Gaddi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gadaria_gaddaria_obc__pal",
+          "name": "Pal",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gadaria_gaddaria_obc__baghel",
+          "name": "Baghel",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gadaria_gaddaria_obc__dhangar",
+          "name": "Dhangar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gadaria_gaddaria_obc__gadaria_haryanvi",
+          "name": "Gadaria Haryanvi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gadaria_gaddaria_obc__gadaria_up",
+          "name": "Gadaria UP",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 23"
@@ -1358,6 +2120,46 @@
           "name": "Ahir",
           "name_pa": "ਅਹੀਰ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__ahir_haryanvi",
+          "name": "Ahir Haryanvi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__yadav_haryanvi",
+          "name": "Yadav Haryanvi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__ahir_rewari",
+          "name": "Ahir Rewari",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__ahir_punjabi",
+          "name": "Ahir Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__yadav_rao",
+          "name": "Yadav Rao",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__ahir_sikh",
+          "name": "Ahir Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__gwala_punjabi",
+          "name": "Gwala Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__kamariya",
+          "name": "Kamariya",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 24"
@@ -1507,6 +2309,41 @@
           "name": "Nais",
           "name_pa": "ਨਾਈਸ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "hajjam_hazam_nai_nais_obc__sain",
+          "name": "Sain",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "hajjam_hazam_nai_nais_obc__nai_sikh",
+          "name": "Nai Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "hajjam_hazam_nai_nais_obc__nai_hindu",
+          "name": "Nai Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "hajjam_hazam_nai_nais_obc__nai_punjabi",
+          "name": "Nai Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "hajjam_hazam_nai_nais_obc__hajjam_muslim",
+          "name": "Hajjam Muslim",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "hajjam_hazam_nai_nais_obc__nai_sen",
+          "name": "Nai Sen",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "hajjam_hazam_nai_nais_obc__sen_nai",
+          "name": "Sen (Nai)",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 28"
@@ -1544,6 +2381,36 @@
           "name": "Khati",
           "name_pa": "ਖਾਤੀ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "jhangra_brahman_jhangara_brahman_jangra_brahman_khati_obc__jangra_brahmin",
+          "name": "Jangra Brahmin",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "jhangra_brahman_jhangara_brahman_jangra_brahman_khati_obc__jhangra_brahman_2",
+          "name": "Jhangra Brahman",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "jhangra_brahman_jhangara_brahman_jangra_brahman_khati_obc__khati_punjabi",
+          "name": "Khati Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "jhangra_brahman_jhangara_brahman_jangra_brahman_khati_obc__jangra_haryanvi",
+          "name": "Jangra Haryanvi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "jhangra_brahman_jhangara_brahman_jangra_brahman_khati_obc__jangid",
+          "name": "Jangid",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "jhangra_brahman_jhangara_brahman_jangra_brahman_khati_obc__dhiman",
+          "name": "Dhiman",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 29"
@@ -1569,6 +2436,46 @@
           "name": "Nath",
           "name_pa": "ਨਾਥ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "jogi_nath_obc__jogi_nath",
+          "name": "Jogi Nath",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "jogi_nath_obc__nath_panthi",
+          "name": "Nath Panthi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "jogi_nath_obc__kanphata",
+          "name": "Kanphata",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "jogi_nath_obc__jogi_sikh",
+          "name": "Jogi Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "jogi_nath_obc__jogi_hindu",
+          "name": "Jogi Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "jogi_nath_obc__jogi_muslim",
+          "name": "Jogi Muslim",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "jogi_nath_obc__jogi_punjabi",
+          "name": "Jogi Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "jogi_nath_obc__jogi_rawal",
+          "name": "Jogi Rawal",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 30"
@@ -1607,7 +2514,43 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kamboj_obc__kamboj_sikh",
+          "name": "Kamboj Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kamboj_obc__kamboj_hindu",
+          "name": "Kamboj Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kamboj_obc__kamboj_punjabi",
+          "name": "Kamboj Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kamboj_obc__kamboj_haryanvi",
+          "name": "Kamboj Haryanvi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kamboj_obc__kamboj_jat",
+          "name": "Kamboj Jat",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kamboj_obc__kamboj_rajput",
+          "name": "Kamboj Rajput",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kamboj_obc__kamboh",
+          "name": "Kamboh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 32"
     },
     {
@@ -1656,6 +2599,41 @@
           "name": "Kumahar",
           "name_pa": "ਕੁਮਹਾਰ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "kumhar_kumahar_obc__prajapati",
+          "name": "Prajapati",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kumhar_kumahar_obc__kumhar_sikh",
+          "name": "Kumhar Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kumhar_kumahar_obc__kumhar_hindu",
+          "name": "Kumhar Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kumhar_kumahar_obc__kumhar_punjabi",
+          "name": "Kumhar Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kumhar_kumahar_obc__kumhar_haryanvi",
+          "name": "Kumhar Haryanvi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kumhar_kumahar_obc__kumbhkar",
+          "name": "Kumbhkar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kumhar_kumahar_obc__kulal",
+          "name": "Kulal",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 34"
@@ -1693,7 +2671,23 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kuchband_obc__kuchband_punjabi",
+          "name": "Kuchband Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kuchband_obc__kuchbandhia",
+          "name": "Kuchbandhia",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "kuchband_obc__kuchband_hindu",
+          "name": "Kuchband Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 37"
     },
     {
@@ -1717,6 +2711,46 @@
           "name": "Vanzara",
           "name_pa": "ਵਣਜਾਰਾ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "labana_vanzara_obc__labana_sikh",
+          "name": "Labana Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "labana_vanzara_obc__labana_hindu",
+          "name": "Labana Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "labana_vanzara_obc__banjara_punjabi",
+          "name": "Banjara (Punjabi)",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "labana_vanzara_obc__labana_punjabi",
+          "name": "Labana Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "labana_vanzara_obc__vanjara",
+          "name": "Vanjara",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "labana_vanzara_obc__lubana",
+          "name": "Lubana",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "labana_vanzara_obc__lubana_sikh",
+          "name": "Lubana Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "labana_vanzara_obc__lubana_hindu",
+          "name": "Lubana Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 38"
@@ -1755,7 +2789,23 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "madari_obc__madari_punjabi",
+          "name": "Madari Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "madari_obc__madari_muslim",
+          "name": "Madari Muslim",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "madari_obc__madari_hindu",
+          "name": "Madari Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 40"
     },
     {
@@ -1779,7 +2829,33 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mirasi_obc__mirasi_punjabi",
+          "name": "Mirasi Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "mirasi_obc__mirasi_muslim",
+          "name": "Mirasi Muslim",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "mirasi_obc__mirasi_hindu",
+          "name": "Mirasi Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "mirasi_obc__doom_mirasi",
+          "name": "Doom Mirasi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "mirasi_obc__mirasi_sikh",
+          "name": "Mirasi Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 42"
     },
     {
@@ -1791,7 +2867,23 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "nalband_obc__nalband_muslim",
+          "name": "Nalband Muslim",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "nalband_obc__nalband_punjabi",
+          "name": "Nalband Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "nalband_obc__nalband_hindu",
+          "name": "Nalband Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 43"
     },
     {
@@ -1839,6 +2931,36 @@
           "name": "Penja",
           "name_pa": "ਪੇਂਜਾ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "pinja_penja_obc__pinja_muslim",
+          "name": "Pinja Muslim",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "pinja_penja_obc__pinja_hindu",
+          "name": "Pinja Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "pinja_penja_obc__dhunia",
+          "name": "Dhunia",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "pinja_penja_obc__penja_punjabi",
+          "name": "Penja Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "pinja_penja_obc__pinjara",
+          "name": "Pinjara",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "pinja_penja_obc__mansoori",
+          "name": "Mansoori",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 46"
@@ -1852,7 +2974,28 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "rai_sikh_obc__rai_sikh_punjabi",
+          "name": "Rai Sikh Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "rai_sikh_obc__rai_sikh_hindu",
+          "name": "Rai Sikh Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "rai_sikh_obc__rai_sikh_muslim",
+          "name": "Rai Sikh Muslim",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "rai_sikh_obc__rai_sikh_sikh",
+          "name": "Rai Sikh Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 47"
     },
     {
@@ -1962,7 +3105,28 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "soi_obc__soi_punjabi",
+          "name": "Soi Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "soi_obc__soi_sikh",
+          "name": "Soi Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "soi_obc__soi_hindu",
+          "name": "Soi Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "soi_obc__soi_khatri",
+          "name": "Soi Khatri",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 52"
     },
     {
@@ -1974,7 +3138,38 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "teli_obc__teli_hindu",
+          "name": "Teli Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "teli_obc__teli_muslim",
+          "name": "Teli Muslim",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "teli_obc__teli_punjabi",
+          "name": "Teli Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "teli_obc__teli_sikh",
+          "name": "Teli Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "teli_obc__sahu_teli",
+          "name": "Sahu Teli",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "teli_obc__ghani_teli",
+          "name": "Ghani Teli",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 53"
     },
     {
@@ -2023,6 +3218,26 @@
           "name": "Rajbhar",
           "name_pa": "ਰਾਜਭਰ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bhar_rajbhar_obc__bhar_punjabi",
+          "name": "Bhar Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bhar_rajbhar_obc__rajbhar_punjabi",
+          "name": "Rajbhar Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bhar_rajbhar_obc__rajbhar_up",
+          "name": "Rajbhar UP",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "bhar_rajbhar_obc__bhar_hindu",
+          "name": "Bhar Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 55"
@@ -2036,7 +3251,63 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "ramgarhia_obc__tarkhan",
+          "name": "Tarkhan",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ramgarhia_obc__lohar_ramgarhia",
+          "name": "Lohar Ramgarhia",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ramgarhia_obc__ramgarhia_sikh",
+          "name": "Ramgarhia Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ramgarhia_obc__ramgarhia_hindu",
+          "name": "Ramgarhia Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ramgarhia_obc__ramgarhia_punjabi",
+          "name": "Ramgarhia Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ramgarhia_obc__ramgarhia_thind",
+          "name": "Ramgarhia Thind",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ramgarhia_obc__ramgarhia_bhogal",
+          "name": "Ramgarhia Bhogal",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ramgarhia_obc__ramgarhia_sandhu",
+          "name": "Ramgarhia Sandhu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ramgarhia_obc__ramgarhia_dhillon",
+          "name": "Ramgarhia Dhillon",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ramgarhia_obc__ramgarhia_rana",
+          "name": "Ramgarhia Rana",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "ramgarhia_obc__mistri_ramgarhia",
+          "name": "Mistri Ramgarhia",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 56"
     },
     {
@@ -2048,7 +3319,53 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "gujjar_obc__gujjar_hindu",
+          "name": "Gujjar Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gujjar_obc__gujjar_sikh",
+          "name": "Gujjar Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gujjar_obc__gujjar_muslim",
+          "name": "Gujjar Muslim",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gujjar_obc__gurjar",
+          "name": "Gurjar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gujjar_obc__gujjar_bakarwal",
+          "name": "Gujjar Bakarwal",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gujjar_obc__gujjar_punjabi",
+          "name": "Gujjar Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gujjar_obc__gujjar_haryanvi",
+          "name": "Gujjar Haryanvi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gujjar_obc__gujjar_rajput",
+          "name": "Gujjar Rajput",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "gujjar_obc__gujjar_nambardar",
+          "name": "Gujjar Nambardar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 57"
     },
     {
@@ -2060,7 +3377,58 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "saini_obc__saini_sikh",
+          "name": "Saini Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "saini_obc__saini_hindu",
+          "name": "Saini Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "saini_obc__mali_saini",
+          "name": "Mali (Saini)",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "saini_obc__saini_punjabi",
+          "name": "Saini Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "saini_obc__saini_haryanvi",
+          "name": "Saini Haryanvi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "saini_obc__saini_rajput",
+          "name": "Saini Rajput",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "saini_obc__bhagirathi_saini",
+          "name": "Bhagirathi Saini",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "saini_obc__saini_kamboj",
+          "name": "Saini Kamboj",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "saini_obc__saini_jat",
+          "name": "Saini Jat",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "saini_obc__phulmali",
+          "name": "Phulmali",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 58"
     },
     {
@@ -2102,6 +3470,36 @@
           "name": "Soni Barderi",
           "name_pa": "ਸੋਨੀ ਬਰਡੇਰੀ",
           "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "sunar_swarnakar_soni_daula_soni_barderi_obc__sunar_punjabi",
+          "name": "Sunar Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "sunar_swarnakar_soni_daula_soni_barderi_obc__sunar_sikh",
+          "name": "Sunar Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "sunar_swarnakar_soni_daula_soni_barderi_obc__sunar_hindu",
+          "name": "Sunar Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "sunar_swarnakar_soni_daula_soni_barderi_obc__soni_punjabi",
+          "name": "Soni Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "sunar_swarnakar_soni_daula_soni_barderi_obc__swarnkar",
+          "name": "Swarnkar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "sunar_swarnakar_soni_daula_soni_barderi_obc__sunar_haryanvi",
+          "name": "Sunar Haryanvi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 59"
@@ -2115,7 +3513,43 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "lohar_obc__lohar_sikh",
+          "name": "Lohar Sikh",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "lohar_obc__lohar_hindu",
+          "name": "Lohar Hindu",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "lohar_obc__lohar_punjabi",
+          "name": "Lohar Punjabi",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "lohar_obc__lohar_muslim",
+          "name": "Lohar Muslim",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "lohar_obc__gadia_lohar",
+          "name": "Gadia Lohar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "lohar_obc__lohar_ramgarhia",
+          "name": "Lohar Ramgarhia",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        },
+        {
+          "id": "lohar_obc__bhubalia_lohar",
+          "name": "Bhubalia Lohar",
+          "source": "Compiled from public sources (Punjab/Haryana community lists, census); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 60",
       "note": "Lohar (Hindu, Muslim, Sikh, Christian) - added by Res. 12015/05/2011-BC II dt 17/02/2014"
     },
@@ -2148,6 +3582,246 @@
           "id": "jat_sikh_gen__dhillon",
           "name": "Dhillon",
           "name_pa": "ਢਿੱਲੋਂ"
+        },
+        {
+          "id": "jat_sikh_gen__brar",
+          "name": "Brar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__randhawa",
+          "name": "Randhawa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__virk",
+          "name": "Virk",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__bajwa",
+          "name": "Bajwa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__cheema",
+          "name": "Cheema",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__grewal",
+          "name": "Grewal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__aulakh",
+          "name": "Aulakh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__sekhon",
+          "name": "Sekhon",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__maan",
+          "name": "Maan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__dhaliwal",
+          "name": "Dhaliwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__bains",
+          "name": "Bains",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__pannu",
+          "name": "Pannu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__johal",
+          "name": "Johal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__hundal",
+          "name": "Hundal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__sahota",
+          "name": "Sahota",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__samra",
+          "name": "Samra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__dosanjh",
+          "name": "Dosanjh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__garcha",
+          "name": "Garcha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__kang",
+          "name": "Kang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__hayer",
+          "name": "Hayer",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__khaira",
+          "name": "Khaira",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__malhi",
+          "name": "Malhi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__mangat",
+          "name": "Mangat",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__nijjar",
+          "name": "Nijjar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__sangha",
+          "name": "Sangha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__sohal",
+          "name": "Sohal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__thind",
+          "name": "Thind",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__toor",
+          "name": "Toor",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__bhullar",
+          "name": "Bhullar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__chahal",
+          "name": "Chahal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__deol",
+          "name": "Deol",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__dhindsa",
+          "name": "Dhindsa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__gosal",
+          "name": "Gosal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__heer",
+          "name": "Heer",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__kahlon",
+          "name": "Kahlon",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__lally",
+          "name": "Lally",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__manes",
+          "name": "Manes",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__rai",
+          "name": "Rai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__sara",
+          "name": "Sara",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__sandhawalia",
+          "name": "Sandhawalia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__atwal",
+          "name": "Atwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__bal",
+          "name": "Bal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__bhangu",
+          "name": "Bhangu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__chhina",
+          "name": "Chhina",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__hans",
+          "name": "Hans",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__jhajj",
+          "name": "Jhajj",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__kler",
+          "name": "Kler",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "jat_sikh_gen__padda",
+          "name": "Padda",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -2182,6 +3856,186 @@
           "id": "khatri_gen__mehra",
           "name": "Mehra",
           "name_pa": "ਮਹਿਰਾ"
+        },
+        {
+          "id": "khatri_gen__bedi",
+          "name": "Bedi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__sodhi",
+          "name": "Sodhi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__sethi",
+          "name": "Sethi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__anand",
+          "name": "Anand",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__bhalla",
+          "name": "Bhalla",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__chopra",
+          "name": "Chopra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__khanna",
+          "name": "Khanna",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__malhotra",
+          "name": "Malhotra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__seth",
+          "name": "Seth",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__tandon",
+          "name": "Tandon",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__trehan",
+          "name": "Trehan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__vohra",
+          "name": "Vohra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__wadhwa",
+          "name": "Wadhwa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__kohli",
+          "name": "Kohli",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__bajaj",
+          "name": "Bajaj",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__dhawan",
+          "name": "Dhawan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__suri",
+          "name": "Suri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__talwar",
+          "name": "Talwar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__tuli",
+          "name": "Tuli",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__uppal",
+          "name": "Uppal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__walia",
+          "name": "Walia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__bhasin",
+          "name": "Bhasin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__chadha",
+          "name": "Chadha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__dhingra",
+          "name": "Dhingra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__gandhi",
+          "name": "Gandhi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__handa",
+          "name": "Handa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__kakkar",
+          "name": "Kakkar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__kumar_khatri",
+          "name": "Kumar Khatri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__mahajan_khatri",
+          "name": "Mahajan Khatri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__puri",
+          "name": "Puri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__sawhney",
+          "name": "Sawhney",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__sahni",
+          "name": "Sahni",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__sabharwal",
+          "name": "Sabharwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__sehgal",
+          "name": "Sehgal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__taneja",
+          "name": "Taneja",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "khatri_gen__vig",
+          "name": "Vig",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -2211,6 +4065,421 @@
           "id": "brahmin_gen__sharma",
           "name": "Sharma",
           "name_pa": "ਸ਼ਰਮਾ"
+        },
+        {
+          "id": "brahmin_gen__saraswat_brahmin",
+          "name": "Saraswat Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__gaur_brahmin",
+          "name": "Gaur Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__sarsut_brahmin",
+          "name": "Sarsut Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__mohyal",
+          "name": "Mohyal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__bali",
+          "name": "Bali",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__bhimwal",
+          "name": "Bhimwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__chhibber",
+          "name": "Chhibber",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__datt",
+          "name": "Datt",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__lau",
+          "name": "Lau",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__mohan",
+          "name": "Mohan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__vaid",
+          "name": "Vaid",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__pandit",
+          "name": "Pandit",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__sanadhya",
+          "name": "Sanadhya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__kashmiri_pandit",
+          "name": "Kashmiri Pandit",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__dogra_brahmin",
+          "name": "Dogra Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__himachali_brahmin",
+          "name": "Himachali Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__gautam",
+          "name": "Gautam",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__bhardwaj",
+          "name": "Bhardwaj",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__kaushik",
+          "name": "Kaushik",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__vashistha",
+          "name": "Vashistha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__shandilya",
+          "name": "Shandilya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__bhargava",
+          "name": "Bhargava",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__parashar",
+          "name": "Parashar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__kashyap",
+          "name": "Kashyap",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__atri",
+          "name": "Atri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__joshi",
+          "name": "Joshi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__dixit",
+          "name": "Dixit",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__tiwari",
+          "name": "Tiwari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__mishra",
+          "name": "Mishra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__pathak",
+          "name": "Pathak",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__upadhyay",
+          "name": "Upadhyay",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__dubey",
+          "name": "Dubey",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__chaturvedi",
+          "name": "Chaturvedi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__trivedi",
+          "name": "Trivedi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__bajpai",
+          "name": "Bajpai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__shukla",
+          "name": "Shukla",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__saryupareen",
+          "name": "Saryupareen",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kanyakubja",
+          "name": "Kanyakubja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kanaujia",
+          "name": "Kanaujia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__maithil",
+          "name": "Maithil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__audichya",
+          "name": "Audichya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nagar",
+          "name": "Nagar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__shrimali",
+          "name": "Shrimali",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__malviya",
+          "name": "Malviya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dadhich",
+          "name": "Dadhich",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__paliwal",
+          "name": "Paliwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pushkarna",
+          "name": "Pushkarna",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__deshastha",
+          "name": "Deshastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__karhade",
+          "name": "Karhade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__chitpavan",
+          "name": "Chitpavan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dakshinatya",
+          "name": "Dakshinatya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujarati_brahmin",
+          "name": "Gujarati Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__utkal_brahmin",
+          "name": "Utkal Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bengali_brahmin",
+          "name": "Bengali Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tiwari_tripathi",
+          "name": "Tiwari / Tripathi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__pandey",
+          "name": "Pandey",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__dwivedi",
+          "name": "Dwivedi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vyas",
+          "name": "Vyas",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__awasthi",
+          "name": "Awasthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__ojha",
+          "name": "Ojha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhatt",
+          "name": "Bhatt",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bharadwaj",
+          "name": "Bharadwaj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vashishtha",
+          "name": "Vashishtha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujar_gaur",
+          "name": "Gujar Gaur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__khedawal",
+          "name": "Khedawal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nandwana",
+          "name": "Nandwana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__mevada",
+          "name": "Mevada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__rajgor",
+          "name": "Rajgor",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__modh",
+          "name": "Modh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tapodhan",
+          "name": "Tapodhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__bhumihar",
+          "name": "Bhumihar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__tyagi",
+          "name": "Tyagi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gaud_saraswat",
+          "name": "Gaud Saraswat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__kokanastha",
+          "name": "Kokanastha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__iyer",
+          "name": "Iyer",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__iyengar",
+          "name": "Iyengar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__nambudiri",
+          "name": "Nambudiri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__telugu_brahmin",
+          "name": "Telugu Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__vaishnav_brahmin",
+          "name": "Vaishnav Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__ramanuj",
+          "name": "Ramanuj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__sarwaria",
+          "name": "Sarwaria",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__gujarati_audichya",
+          "name": "Gujarati Audichya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "brahmin_gen__maharashtrian_brahmin",
+          "name": "Maharashtrian Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
         }
       ],
       "supplementary": true,
@@ -2235,6 +4504,161 @@
           "id": "bania_gen__jain",
           "name": "Jain",
           "name_pa": "ਜੈਨ"
+        },
+        {
+          "id": "bania_gen__oswal",
+          "name": "Oswal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__mahajan",
+          "name": "Mahajan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__bania_gupta",
+          "name": "Bania Gupta",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__goyal",
+          "name": "Goyal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__garg",
+          "name": "Garg",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__singhal",
+          "name": "Singhal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__bansal",
+          "name": "Bansal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__mittal",
+          "name": "Mittal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__jindal",
+          "name": "Jindal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__mangal",
+          "name": "Mangal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__kansal",
+          "name": "Kansal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__tayal",
+          "name": "Tayal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__airan",
+          "name": "Airan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__bindal",
+          "name": "Bindal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__dharan",
+          "name": "Dharan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__nangal",
+          "name": "Nangal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__gupta",
+          "name": "Gupta",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__bhatia",
+          "name": "Bhatia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__aggarwal_punjabi",
+          "name": "Aggarwal Punjabi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__khandelwal",
+          "name": "Khandelwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__maheshwari",
+          "name": "Maheshwari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__rastogi",
+          "name": "Rastogi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__varshney",
+          "name": "Varshney",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__vaish",
+          "name": "Vaish",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__gahoi",
+          "name": "Gahoi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__lala",
+          "name": "Lala",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__seth",
+          "name": "Seth",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__jain_digambar",
+          "name": "Jain Digambar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__jain_shwetambar",
+          "name": "Jain Shwetambar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__jain_sthanakvasi",
+          "name": "Jain Sthanakvasi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "bania_gen__jain_terapanthi",
+          "name": "Jain Terapanthi",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -2249,7 +4673,393 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "rajput_gen__dogra",
+          "name": "Dogra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__rathore",
+          "name": "Rathore",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__chauhan",
+          "name": "Chauhan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__parmar",
+          "name": "Parmar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__pathania",
+          "name": "Pathania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__jamwal",
+          "name": "Jamwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__katoch",
+          "name": "Katoch",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__jaswal",
+          "name": "Jaswal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__guleria",
+          "name": "Guleria",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__manhas",
+          "name": "Manhas",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__slathia",
+          "name": "Slathia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__jasrotia",
+          "name": "Jasrotia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__bhadwal",
+          "name": "Bhadwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__charak",
+          "name": "Charak",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__chib",
+          "name": "Chib",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__sambyal",
+          "name": "Sambyal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__thakur_rajput",
+          "name": "Thakur Rajput",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__minhas",
+          "name": "Minhas",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__bhati",
+          "name": "Bhati",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__sisodia",
+          "name": "Sisodia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__tanwar",
+          "name": "Tanwar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__solanki",
+          "name": "Solanki",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__kachwaha",
+          "name": "Kachwaha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__rana_rajput",
+          "name": "Rana Rajput",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__chandel",
+          "name": "Chandel",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__bundela",
+          "name": "Bundela",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__janjua_rajput_muslim",
+          "name": "Janjua Rajput (Muslim)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__pathan_rajput",
+          "name": "Pathan Rajput",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__naru_rajput",
+          "name": "Naru Rajput",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__bhatti",
+          "name": "Bhatti",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__jaryal",
+          "name": "Jaryal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__rathi",
+          "name": "Rathi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "rajput_gen__tomar",
+          "name": "Tomar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__panwar",
+          "name": "Panwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kachhwaha",
+          "name": "Kachhwaha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__baghel",
+          "name": "Baghel",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhadauria",
+          "name": "Bhadauria",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sikarwar",
+          "name": "Sikarwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jadon",
+          "name": "Jadon",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jhala",
+          "name": "Jhala",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__hada",
+          "name": "Hada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rajawat",
+          "name": "Rajawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__shekhawat",
+          "name": "Shekhawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__raghuvanshi",
+          "name": "Raghuvanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sengar",
+          "name": "Sengar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bais",
+          "name": "Bais",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kalchuri",
+          "name": "Kalchuri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gahlot",
+          "name": "Gahlot",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaur_rajput",
+          "name": "Gaur Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kaurav",
+          "name": "Kaurav",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhal",
+          "name": "Bhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaharwar",
+          "name": "Gaharwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__parihar",
+          "name": "Parihar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__deora",
+          "name": "Deora",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__songara",
+          "name": "Songara",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandrawat",
+          "name": "Chandrawat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bisen",
+          "name": "Bisen",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__raikwar",
+          "name": "Raikwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kalhans",
+          "name": "Kalhans",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__nikumbh",
+          "name": "Nikumbh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dhakar",
+          "name": "Dhakar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__narwar",
+          "name": "Narwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__janwar",
+          "name": "Janwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gautam_rajput",
+          "name": "Gautam Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__sodha",
+          "name": "Sodha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__rao_rajput",
+          "name": "Rao Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__mandloi",
+          "name": "Mandloi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__chandravanshi",
+          "name": "Chandravanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__suryavanshi",
+          "name": "Suryavanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__agnivanshi",
+          "name": "Agnivanshi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__thakur",
+          "name": "Thakur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__bhonsle_rajput",
+          "name": "Bhonsle Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__jaiswal_rajput",
+          "name": "Jaiswal Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__kushwaha_rajput",
+          "name": "Kushwaha Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__gaur_thakur",
+          "name": "Gaur Thakur",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__dikshit_rajput",
+          "name": "Dikshit Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "rajput_gen__panwar_rajput",
+          "name": "Panwar Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; verify locally"
     },
@@ -2262,7 +5072,143 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kayastha_gen__mathur",
+          "name": "Mathur",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__saxena",
+          "name": "Saxena",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__srivastava",
+          "name": "Srivastava",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__bhatnagar",
+          "name": "Bhatnagar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__nigam",
+          "name": "Nigam",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__gaur_kayastha",
+          "name": "Gaur Kayastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__ambastha",
+          "name": "Ambastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__kulshreshtha",
+          "name": "Kulshreshtha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__asthana",
+          "name": "Asthana",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__surajdhwaj",
+          "name": "Surajdhwaj",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__karan",
+          "name": "Karan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__verma_kayastha",
+          "name": "Verma Kayastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__sinha_kayastha",
+          "name": "Sinha Kayastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__lal_kayastha",
+          "name": "Lal Kayastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__das_kayastha",
+          "name": "Das Kayastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__chitragupta_kayastha",
+          "name": "Chitragupta Kayastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__sen_kayastha",
+          "name": "Sen Kayastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__bengali_kayastha",
+          "name": "Bengali Kayastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kayastha_gen__shrivastava",
+          "name": "Shrivastava",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__suryadhwaj",
+          "name": "Suryadhwaj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__saksena",
+          "name": "Saksena",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__kayastha_prabhu_ckp",
+          "name": "Kayastha Prabhu (CKP)",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__ghosh",
+          "name": "Ghosh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__bose",
+          "name": "Bose",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__mitra",
+          "name": "Mitra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__dutta",
+          "name": "Dutta",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "kayastha_gen__sinha",
+          "name": "Sinha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; verify locally"
     },
@@ -2290,6 +5236,166 @@
           "id": "muslim_general_gen__pathan",
           "name": "Pathan",
           "name_pa": "ਪਠਾਣ"
+        },
+        {
+          "id": "muslim_general_gen__mughal",
+          "name": "Mughal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__malerkotla_pathan",
+          "name": "Malerkotla Pathan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__siddiqui",
+          "name": "Siddiqui",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__qureshi",
+          "name": "Qureshi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__ansari",
+          "name": "Ansari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__mirza",
+          "name": "Mirza",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__baig",
+          "name": "Baig",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__khan",
+          "name": "Khan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__rizvi",
+          "name": "Rizvi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__usmani",
+          "name": "Usmani",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__farooqui",
+          "name": "Farooqui",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__naqvi",
+          "name": "Naqvi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__jafri",
+          "name": "Jafri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__memon",
+          "name": "Memon",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__bohra",
+          "name": "Bohra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__khoja",
+          "name": "Khoja",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__sunni",
+          "name": "Sunni",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__shia",
+          "name": "Shia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__ahmadiya",
+          "name": "Ahmadiya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__gujjar_muslim",
+          "name": "Gujjar Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__meo",
+          "name": "Meo",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__rangar",
+          "name": "Rangar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__rajput_muslim",
+          "name": "Rajput Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__kashmiri_muslim",
+          "name": "Kashmiri Muslim",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__mewati",
+          "name": "Mewati",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__alvi",
+          "name": "Alvi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__zaidi",
+          "name": "Zaidi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__dawoodi_bohra",
+          "name": "Dawoodi Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__sulaimani_bohra",
+          "name": "Sulaimani Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__alavi_bohra",
+          "name": "Alavi Bohra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__ismaili_khoja",
+          "name": "Ismaili Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "muslim_general_gen__ithna_asheri_khoja",
+          "name": "Ithna-Asheri Khoja",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
         }
       ],
       "supplementary": true,
@@ -2304,7 +5410,183 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "haryanvi_jat_gen__malik",
+          "name": "Malik",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__dahiya",
+          "name": "Dahiya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__ahlawat",
+          "name": "Ahlawat",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__rathee",
+          "name": "Rathee",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__dalal",
+          "name": "Dalal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__sehrawat",
+          "name": "Sehrawat",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__kadian",
+          "name": "Kadian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__hooda",
+          "name": "Hooda",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__sangwan",
+          "name": "Sangwan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__deswal",
+          "name": "Deswal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__gulia",
+          "name": "Gulia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__khatri_jat",
+          "name": "Khatri Jat",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__mann_jat",
+          "name": "Mann Jat",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__dhull",
+          "name": "Dhull",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__nain",
+          "name": "Nain",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__phogat",
+          "name": "Phogat",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__punia",
+          "name": "Punia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__sheoran",
+          "name": "Sheoran",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__tokas",
+          "name": "Tokas",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__tomar_jat",
+          "name": "Tomar Jat",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__antil",
+          "name": "Antil",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__chhillar",
+          "name": "Chhillar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__dabas",
+          "name": "Dabas",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__dagar",
+          "name": "Dagar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__godara",
+          "name": "Godara",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__khokhar",
+          "name": "Khokhar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__lather",
+          "name": "Lather",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__malhotra_jat",
+          "name": "Malhotra Jat",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__nandal",
+          "name": "Nandal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__pannu_jat",
+          "name": "Pannu Jat",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__sihag",
+          "name": "Sihag",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__singhal_jat",
+          "name": "Singhal Jat",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__siwach",
+          "name": "Siwach",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__tyagi_jat",
+          "name": "Tyagi Jat",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "haryanvi_jat_gen__rana_jat",
+          "name": "Rana Jat",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; verify locally"
     },
@@ -2327,6 +5609,131 @@
           "id": "hindi_belt_settlers_gen__uttar_pradeshi",
           "name": "Uttar Pradeshi",
           "name_pa": "ਉੱਤਰ ਪ੍ਰਦੇਸ਼ੀ"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__bihari_brahmin",
+          "name": "Bihari Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__up_brahmin",
+          "name": "UP Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__up_rajput",
+          "name": "UP Rajput",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__bihari_rajput",
+          "name": "Bihari Rajput",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__yadav_up_bihar",
+          "name": "Yadav (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__kurmi_up_bihar",
+          "name": "Kurmi (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__kushwaha_up_bihar",
+          "name": "Kushwaha (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__chamar_up_bihar",
+          "name": "Chamar (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__pasi_up_bihar",
+          "name": "Pasi (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__kayastha_up_bihar",
+          "name": "Kayastha (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__bania_up_bihar",
+          "name": "Bania (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__teli_up_bihar",
+          "name": "Teli (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__nai_up_bihar",
+          "name": "Nai (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__lohar_up_bihar",
+          "name": "Lohar (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__dhobi_up_bihar",
+          "name": "Dhobi (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__kumhar_up_bihar",
+          "name": "Kumhar (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__mallah_up_bihar",
+          "name": "Mallah (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__muslim_up_bihar",
+          "name": "Muslim (UP/Bihar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__bengali_settlers",
+          "name": "Bengali settlers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__uttarakhandi_garhwali_kumaoni",
+          "name": "Uttarakhandi (Garhwali, Kumaoni)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__himachali_pahari",
+          "name": "Himachali (Pahari)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__nepali_workers",
+          "name": "Nepali workers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__rajasthani_marwari",
+          "name": "Rajasthani (Marwari)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__maharashtrian_settlers",
+          "name": "Maharashtrian settlers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__south_indian_settlers_tamil_malayali_telugu",
+          "name": "South Indian settlers (Tamil, Malayali, Telugu)",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -2341,13 +5748,1302 @@
       "regions": [
         "Chandigarh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "christian_non_obc_gen__roman_catholic",
+          "name": "Roman Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__protestant",
+          "name": "Protestant",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__church_of_north_india",
+          "name": "Church of North India",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__anglo_indian",
+          "name": "Anglo-Indian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__punjabi_christian_masih",
+          "name": "Punjabi Christian (Masih)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__pentecostal",
+          "name": "Pentecostal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__baptist",
+          "name": "Baptist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__methodist",
+          "name": "Methodist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__presbyterian",
+          "name": "Presbyterian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__salvation_army",
+          "name": "Salvation Army",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "sindhi_gen",
+      "name": "Sindhi",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "sindhi_gen__lohana_sindhi",
+          "name": "Lohana Sindhi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sindhi_gen__amil",
+          "name": "Amil",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sindhi_gen__bhaiband",
+          "name": "Bhaiband",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sindhi_gen__sindhi_hindu",
+          "name": "Sindhi Hindu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sindhi_gen__sindhi_sikh",
+          "name": "Sindhi Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sindhi_gen__sahiti",
+          "name": "Sahiti",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sindhi_gen__sindhi_sewapanthi",
+          "name": "Sindhi Sewapanthi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sindhi_gen__hyderabadi_sindhi",
+          "name": "Hyderabadi Sindhi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sindhi_gen__shikarpuri",
+          "name": "Shikarpuri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sindhi_gen__sukkur_sindhi",
+          "name": "Sukkur Sindhi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sindhi_gen__larkana_sindhi",
+          "name": "Larkana Sindhi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sindhi_gen__sindhi_bania",
+          "name": "Sindhi Bania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sindhi_gen__lohana",
+          "name": "Lohana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__bhatia",
+          "name": "Bhatia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__sewapanthi",
+          "name": "Sewapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "sindhi_gen__mirchandani",
+          "name": "Mirchandani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
+    },
+    {
+      "id": "gurkha_nepali_chandigarh_settlers_gen",
+      "name": "Gurkha / Nepali (Chandigarh settlers)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__gurung",
+          "name": "Gurung",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__thapa",
+          "name": "Thapa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__rai",
+          "name": "Rai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__limbu",
+          "name": "Limbu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__magar",
+          "name": "Magar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__chhetri",
+          "name": "Chhetri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__bahun",
+          "name": "Bahun",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__tamang",
+          "name": "Tamang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__newar",
+          "name": "Newar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__sherpa",
+          "name": "Sherpa",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__kami",
+          "name": "Kami",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__damai",
+          "name": "Damai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gurkha_nepali_chandigarh_settlers_gen__sarki",
+          "name": "Sarki",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
+    },
+    {
+      "id": "sikh_chandigarh_other_communities_gen",
+      "name": "Sikh (Chandigarh other communities)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "sikh_chandigarh_other_communities_gen__khatri_sikh",
+          "name": "Khatri Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__arora_sikh",
+          "name": "Arora Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__ramgarhia_sikh",
+          "name": "Ramgarhia Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__ahluwalia",
+          "name": "Ahluwalia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__lubana_sikh",
+          "name": "Lubana Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__kamboj_sikh",
+          "name": "Kamboj Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__saini_sikh",
+          "name": "Saini Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__jat_sikh",
+          "name": "Jat Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__rai_sikh",
+          "name": "Rai Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__sikligar_sikh",
+          "name": "Sikligar Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__mazhabi_sikh",
+          "name": "Mazhabi Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__ravidassia_sikh",
+          "name": "Ravidassia Sikh",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__namdhari",
+          "name": "Namdhari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__nirankari",
+          "name": "Nirankari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__radha_soami",
+          "name": "Radha Soami",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__udasi",
+          "name": "Udasi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__nihang",
+          "name": "Nihang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "sikh_chandigarh_other_communities_gen__bhatra_sikh",
+          "name": "Bhatra Sikh",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
+    },
+    {
+      "id": "baniya_vaishya_gen",
+      "name": "Baniya (Vaishya)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "baniya_vaishya_gen__agrawal",
+          "name": "Agrawal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__maheshwari",
+          "name": "Maheshwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__oswal",
+          "name": "Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__porwal",
+          "name": "Porwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__khandelwal",
+          "name": "Khandelwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__golapurab",
+          "name": "Golapurab",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__gahoi",
+          "name": "Gahoi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__parwar",
+          "name": "Parwar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__jaiswal",
+          "name": "Jaiswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__umre",
+          "name": "Umre",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__barnwal",
+          "name": "Barnwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kasarwani",
+          "name": "Kasarwani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__rastogi",
+          "name": "Rastogi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__ayodhyavasi",
+          "name": "Ayodhyavasi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dhusar",
+          "name": "Dhusar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__lad_vaishya",
+          "name": "Lad Vaishya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__garg",
+          "name": "Garg",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__goyal",
+          "name": "Goyal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bansal",
+          "name": "Bansal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mittal",
+          "name": "Mittal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__singhal",
+          "name": "Singhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__jindal",
+          "name": "Jindal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kansal",
+          "name": "Kansal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__tayal",
+          "name": "Tayal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mangal",
+          "name": "Mangal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__airan",
+          "name": "Airan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bindal",
+          "name": "Bindal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dharan",
+          "name": "Dharan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kuchhal",
+          "name": "Kuchhal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__nangal",
+          "name": "Nangal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bhandal",
+          "name": "Bhandal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__nema",
+          "name": "Nema",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dasa_oswal",
+          "name": "Dasa Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__bisa_oswal",
+          "name": "Bisa Oswal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__marwari",
+          "name": "Marwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__mahajan",
+          "name": "Mahajan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__lohiya",
+          "name": "Lohiya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__ajmera",
+          "name": "Ajmera",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__sarawagi",
+          "name": "Sarawagi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__vaishnav_baniya",
+          "name": "Vaishnav Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__modh_vania",
+          "name": "Modh Vania",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__visa_porwad",
+          "name": "Visa Porwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__dasa_porwad",
+          "name": "Dasa Porwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__kasaundhan",
+          "name": "Kasaundhan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__gulalare",
+          "name": "Gulalare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__agrahari",
+          "name": "Agrahari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__rauniyar",
+          "name": "Rauniyar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__vaish",
+          "name": "Vaish",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "baniya_vaishya_gen__maheshwari_marwari",
+          "name": "Maheshwari Marwari",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "jain_gen",
+      "name": "Jain",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "jain_gen__digambar",
+          "name": "Digambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__shwetambar",
+          "name": "Shwetambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__sthanakvasi",
+          "name": "Sthanakvasi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__terapanthi",
+          "name": "Terapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__porwal_jain",
+          "name": "Porwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__parwar_jain",
+          "name": "Parwar Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golapurab_jain",
+          "name": "Golapurab Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golalare",
+          "name": "Golalare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__bagherwal",
+          "name": "Bagherwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__humad",
+          "name": "Humad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__khandelwal_jain",
+          "name": "Khandelwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__oswal_jain",
+          "name": "Oswal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__saitwal",
+          "name": "Saitwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__charnagare",
+          "name": "Charnagare",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__samaiya",
+          "name": "Samaiya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__asati",
+          "name": "Asati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__agrawal_jain",
+          "name": "Agrawal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__kharatar_gachchha",
+          "name": "Kharatar Gachchha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__tapagachchha",
+          "name": "Tapagachchha",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__murtipujak",
+          "name": "Murtipujak",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__bisapanthi",
+          "name": "Bisapanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__taranpanthi",
+          "name": "Taranpanthi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__terapanthi_digambar",
+          "name": "Terapanthi Digambar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__padmavati_porwal",
+          "name": "Padmavati Porwal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__golapurva",
+          "name": "Golapurva",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__chaturth",
+          "name": "Chaturth",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__panchama",
+          "name": "Panchama",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__narsingpura",
+          "name": "Narsingpura",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__nema_jain",
+          "name": "Nema Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__jaiswal_jain",
+          "name": "Jaiswal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__lamechu",
+          "name": "Lamechu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__mewada_jain",
+          "name": "Mewada Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__sarawgi_jain",
+          "name": "Sarawgi Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__paliwal_jain",
+          "name": "Paliwal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__shrimal_jain",
+          "name": "Shrimal Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "jain_gen__kasar_jain",
+          "name": "Kasar Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "maratha_gen",
+      "name": "Maratha",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "maratha_gen__jadhav",
+          "name": "Jadhav",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__pawar",
+          "name": "Pawar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__bhosale",
+          "name": "Bhosale",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__shinde",
+          "name": "Shinde",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__holkar",
+          "name": "Holkar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__gaikwad",
+          "name": "Gaikwad",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__more",
+          "name": "More",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__chavan",
+          "name": "Chavan",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__deshmukh",
+          "name": "Deshmukh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__patil",
+          "name": "Patil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__ghorpade",
+          "name": "Ghorpade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__nimbalkar",
+          "name": "Nimbalkar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__salunkhe",
+          "name": "Salunkhe",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__mohite",
+          "name": "Mohite",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__sawant",
+          "name": "Sawant",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__jagtap",
+          "name": "Jagtap",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__thorat",
+          "name": "Thorat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__kadam",
+          "name": "Kadam",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__mane",
+          "name": "Mane",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__kale",
+          "name": "Kale",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__sarnaik",
+          "name": "Sarnaik",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__dhanawade",
+          "name": "Dhanawade",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__bhonsle",
+          "name": "Bhonsle",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__shirke",
+          "name": "Shirke",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__surve",
+          "name": "Surve",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "maratha_gen__maratha_kunbi",
+          "name": "Maratha Kunbi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "punjabi_sikh_gen",
+      "name": "Punjabi / Sikh",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "punjabi_sikh_gen__khatri",
+          "name": "Khatri",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__arora",
+          "name": "Arora",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__sikh_jat",
+          "name": "Sikh Jat",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ramgarhia",
+          "name": "Ramgarhia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__sahni",
+          "name": "Sahni",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__chopra",
+          "name": "Chopra",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ahluwalia",
+          "name": "Ahluwalia",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__kamboj",
+          "name": "Kamboj",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__saini",
+          "name": "Saini",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__gill",
+          "name": "Gill",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__jat_sikh",
+          "name": "Jat Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__bhapa",
+          "name": "Bhapa",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__rai_sikh",
+          "name": "Rai Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__lubana",
+          "name": "Lubana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "punjabi_sikh_gen__ramgarhia_sikh",
+          "name": "Ramgarhia Sikh",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "christian_gen",
+      "name": "Christian",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "christian_gen__catholic",
+          "name": "Catholic",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__protestant",
+          "name": "Protestant",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__roman_catholic",
+          "name": "Roman Catholic",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__anglican",
+          "name": "Anglican",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__methodist",
+          "name": "Methodist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__baptist",
+          "name": "Baptist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__lutheran",
+          "name": "Lutheran",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__presbyterian",
+          "name": "Presbyterian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__pentecostal",
+          "name": "Pentecostal",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__orthodox_syrian",
+          "name": "Orthodox Syrian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "christian_gen__anglo_indian",
+          "name": "Anglo-Indian",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "parsi_gen",
+      "name": "Parsi",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "parsi_gen__shahenshahi",
+          "name": "Shahenshahi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "parsi_gen__kadmi",
+          "name": "Kadmi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "parsi_gen__irani",
+          "name": "Irani",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "buddhist_neo_buddhist_gen",
+      "name": "Buddhist (Neo-Buddhist)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "buddhist_neo_buddhist_gen__mahar_buddhist",
+          "name": "Mahar Buddhist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "buddhist_neo_buddhist_gen__chamar_buddhist",
+          "name": "Chamar Buddhist",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "buddhist_neo_buddhist_gen__theravada",
+          "name": "Theravada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "buddhist_neo_buddhist_gen__mahayana",
+          "name": "Mahayana",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "bengali_gen",
+      "name": "Bengali",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_gen__bengali_baidya",
+          "name": "Bengali Baidya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "gujarati_gen",
+      "name": "Gujarati",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "gujarati_gen__patel_patidar",
+          "name": "Patel / Patidar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__leuva_patidar",
+          "name": "Leuva Patidar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__kadva_patidar",
+          "name": "Kadva Patidar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__gujarati_baniya",
+          "name": "Gujarati Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__lohana_gujarati",
+          "name": "Lohana Gujarati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__kutchi",
+          "name": "Kutchi",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "gujarati_gen__bhatia_gujarati",
+          "name": "Bhatia Gujarati",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "south_indian_gen",
+      "name": "South Indian",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "south_indian_gen__tamil",
+          "name": "Tamil",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__telugu",
+          "name": "Telugu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__kannada",
+          "name": "Kannada",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__malayali",
+          "name": "Malayali",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__reddy",
+          "name": "Reddy",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__naidu",
+          "name": "Naidu",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__nair",
+          "name": "Nair",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "south_indian_gen__chettiar",
+          "name": "Chettiar",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+    },
+    {
+      "id": "marwari_gen",
+      "name": "Marwari",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "marwari_gen__marwari_baniya",
+          "name": "Marwari Baniya",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "marwari_gen__marwari_brahmin",
+          "name": "Marwari Brahmin",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "marwari_gen__marwari_jain",
+          "name": "Marwari Jain",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        },
+        {
+          "id": "marwari_gen__marwari_rajput",
+          "name": "Marwari Rajput",
+          "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled national General-category list (community/gotra/clan names); verify locally"
     }
   ],
   "source_notes": {
     "summary": "SC: all 36 communities of Part II (Chandigarh) of the Constitution (Scheduled Castes) (Union Territories) Order, 1951 as amended. OBC: the Central List of OBCs for Chandigarh (59 entries plus entry 60, Lohar, added in 2014; synonym spellings follow the NCBC list). ST: none - no Scheduled Tribes are notified for Chandigarh (Census of India). DNT/Nomadic: none. General: compiled, not an official list. Punjabi names are reused from the Punjab file where the English name matches; others were written for this file and need native review.",
-    "needs_native_check": "name_pa was not reviewed by a native speaker."
+    "needs_native_check": "name_pa was not reviewed by a native speaker.",
+    "expanded": "Expanded 2026-12-20: sub-communities from Punjab/Haryana/Himachal sources compiled; the 36 SC communities and 60 central OBC entries are official and unchanged."
   }
 }

@@ -11,10 +11,10 @@
     "name": "Tamil",
     "field": "name_ta"
   },
-  "local_name_coverage": "215/215",
+  "local_name_coverage": "215/790",
   "last_updated": "2026-12-20",
-  "total_root_castes": 84,
-  "total_entries": 215,
+  "total_root_castes": 116,
+  "total_entries": 795,
   "categories": {
     "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
     "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
@@ -30,7 +30,18 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "adi_andhra_sc__mala_andhra",
+          "name": "Mala Andhra",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "adi_andhra_sc__madiga_andhra",
+          "name": "Madiga Andhra",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -42,7 +53,63 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "adi_dravida_sc__paraiyar",
+          "name": "Paraiyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "adi_dravida_sc__parayan",
+          "name": "Parayan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "adi_dravida_sc__thandan",
+          "name": "Thandan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "adi_dravida_sc__valluvar",
+          "name": "Valluvar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "adi_dravida_sc__adi_dravidar",
+          "name": "Adi Dravidar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "adi_dravida_sc__sambavar",
+          "name": "Sambavar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "adi_dravida_sc__pariah",
+          "name": "Pariah",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "adi_dravida_sc__thottiyar",
+          "name": "Thottiyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "adi_dravida_sc__vettuvan",
+          "name": "Vettuvan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "adi_dravida_sc__samban_adi_dravida",
+          "name": "Samban Adi Dravida",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "adi_dravida_sc__chakkiliyar_adi_dravida",
+          "name": "Chakkiliyar Adi Dravida",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -54,7 +121,48 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "chakkiliyan_sc__arunthathiyar",
+          "name": "Arunthathiyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chakkiliyan_sc__madari",
+          "name": "Madari",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chakkiliyan_sc__madiga",
+          "name": "Madiga",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chakkiliyan_sc__sakkiliyar",
+          "name": "Sakkiliyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chakkiliyan_sc__chakkiliar",
+          "name": "Chakkiliar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chakkiliyan_sc__matangi",
+          "name": "Matangi",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chakkiliyan_sc__thoppil_chakkiliyar",
+          "name": "Thoppil Chakkiliyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chakkiliyan_sc__maadhari",
+          "name": "Maadhari",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -66,7 +174,23 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "jambuvulu_sc__jambava",
+          "name": "Jambava",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "jambuvulu_sc__jambuwa",
+          "name": "Jambuwa",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "jambuvulu_sc__jambuvulu_madiga",
+          "name": "Jambuvulu Madiga",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -78,7 +202,23 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "kuravan_sc__kuravar",
+          "name": "Kuravar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kuravan_sc__kurava",
+          "name": "Kurava",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kuravan_sc__kuruvikaran",
+          "name": "Kuruvikaran",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -90,7 +230,38 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "madiga_sc__madiga_dasu",
+          "name": "Madiga Dasu",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "madiga_sc__madiga_jambava",
+          "name": "Madiga Jambava",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "madiga_sc__dakkal",
+          "name": "Dakkal",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "madiga_sc__dandasi",
+          "name": "Dandasi",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "madiga_sc__madigaru",
+          "name": "Madigaru",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "madiga_sc__chindu_madiga",
+          "name": "Chindu Madiga",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -114,6 +285,36 @@
           "name": "Mala Masti",
           "name_ta": "மாலா மஸ்தி",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "mala_mala_masti_sc__mala_dasu",
+          "name": "Mala Dasu",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mala_mala_masti_sc__mala_hannai",
+          "name": "Mala Hannai",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mala_mala_masti_sc__mala_jangam",
+          "name": "Mala Jangam",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mala_mala_masti_sc__madasi_kuruva",
+          "name": "Madasi Kuruva",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mala_mala_masti_sc__pambala",
+          "name": "Pambala",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mala_mala_masti_sc__dhaarmala",
+          "name": "Dhaarmala",
+          "source": "Compiled from public sources (community/anthropological); verify"
         }
       ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
@@ -127,7 +328,18 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "paky_sc__pakki",
+          "name": "Pakki",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "paky_sc__pakkiri",
+          "name": "Pakkiri",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -139,7 +351,58 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "pallan_sc__devendrakula_vellalar",
+          "name": "Devendrakula Vellalar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pallan_sc__kudumban",
+          "name": "Kudumban",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pallan_sc__pannadi",
+          "name": "Pannadi",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pallan_sc__kadaiyan",
+          "name": "Kadaiyan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pallan_sc__mooppan",
+          "name": "Mooppan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pallan_sc__devendra_kula_velalar",
+          "name": "Devendra Kula Velalar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pallan_sc__pallar",
+          "name": "Pallar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pallan_sc__kaladi",
+          "name": "Kaladi",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pallan_sc__vathiriyar",
+          "name": "Vathiriyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pallan_sc__mallan",
+          "name": "Mallan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -163,6 +426,26 @@
           "name": "Sambavar",
           "name_ta": "சம்பவர்",
           "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "parayan_sambavar_sc__paraiyar",
+          "name": "Paraiyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "parayan_sambavar_sc__thambiran",
+          "name": "Thambiran",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "parayan_sambavar_sc__valluvar",
+          "name": "Valluvar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "parayan_sambavar_sc__parayar",
+          "name": "Parayar",
+          "source": "Compiled from public sources (community/anthropological); verify"
         }
       ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
@@ -176,7 +459,18 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "samban_sc__sambavar",
+          "name": "Sambavar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "samban_sc__sambar",
+          "name": "Sambar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -188,7 +482,23 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "thotty_sc__thotti",
+          "name": "Thotti",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "thotty_sc__thottiyan",
+          "name": "Thottiyan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "thotty_sc__thottiar",
+          "name": "Thottiar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -200,7 +510,23 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "valluvan_sc__valluvar",
+          "name": "Valluvar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "valluvan_sc__valluvan_pandaram",
+          "name": "Valluvan Pandaram",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "valluvan_sc__valluva_pandaram",
+          "name": "Valluva Pandaram",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -212,7 +538,18 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "vetan_sc__vetuvan",
+          "name": "Vetuvan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vetan_sc__vettan",
+          "name": "Vettan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -224,7 +561,23 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "vettiyan_sc__vettuvan",
+          "name": "Vettuvan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vettiyan_sc__vettiyar",
+          "name": "Vettiyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vettiyan_sc__veddan",
+          "name": "Veddan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -236,7 +589,18 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "puthirai_vannan_sc__puthirai_vannar",
+          "name": "Puthirai Vannar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "puthirai_vannan_sc__vannan_sc",
+          "name": "Vannan (SC)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
     },
     {
@@ -1131,6 +1495,26 @@
           "name": "Muthu Raja",
           "name_ta": "முத்து ராஜா",
           "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "bhat_raju_muthu_raja_obc__muthuraja",
+          "name": "Muthuraja",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "bhat_raju_muthu_raja_obc__mutharaiyar",
+          "name": "Mutharaiyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "bhat_raju_muthu_raja_obc__raju_bhatraju",
+          "name": "Raju (Bhatraju)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "bhat_raju_muthu_raja_obc__nokkar_mutharaiyar",
+          "name": "Nokkar (Mutharaiyar)",
+          "source": "Compiled from public sources (community/anthropological); verify"
         }
       ],
       "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 33"
@@ -1390,7 +1774,38 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "latin_catholics_obc__roman_catholic_latin_rite",
+          "name": "Roman Catholic (Latin Rite)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "latin_catholics_obc__anglo_indian_catholic",
+          "name": "Anglo-Indian Catholic",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "latin_catholics_obc__goan_catholic",
+          "name": "Goan Catholic",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "latin_catholics_obc__latin_catholic_pattanavar",
+          "name": "Latin Catholic Pattanavar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "latin_catholics_obc__latin_catholic_nadar",
+          "name": "Latin Catholic Nadar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "latin_catholics_obc__latin_catholic_parava",
+          "name": "Latin Catholic Parava",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
       "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 50 (Res. 12015/15/2008-BCC dt 16.06.2011)"
     },
     {
@@ -1605,6 +2020,146 @@
           "id": "brahmin_gen__madhva",
           "name": "Madhva",
           "name_ta": "மத்வர்"
+        },
+        {
+          "id": "brahmin_gen__iyer_smartha",
+          "name": "Iyer (Smartha)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__vadama",
+          "name": "Vadama",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__brihacharanam",
+          "name": "Brihacharanam",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__vathima",
+          "name": "Vathima",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__ashtasahasram",
+          "name": "Ashtasahasram",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__iyengar_sri_vaishnava",
+          "name": "Iyengar (Sri Vaishnava)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__vadakalai_iyengar",
+          "name": "Vadakalai Iyengar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__thenkalai_iyengar",
+          "name": "Thenkalai Iyengar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__madhva_brahmin",
+          "name": "Madhva Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__telugu_brahmin_niyogi",
+          "name": "Telugu Brahmin (Niyogi)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__telugu_brahmin_vaidiki",
+          "name": "Telugu Brahmin (Vaidiki)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__namboodiri_mahe",
+          "name": "Namboodiri (Mahe)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__pottis",
+          "name": "Pottis",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__embrandiri",
+          "name": "Embrandiri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__gurukkal",
+          "name": "Gurukkal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__dikshitar",
+          "name": "Dikshitar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__kerala_iyer",
+          "name": "Kerala Iyer",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__kannada_brahmin_smartha",
+          "name": "Kannada Brahmin (Smartha)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__pondicherry_aiyar",
+          "name": "Pondicherry Aiyar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__sankethi",
+          "name": "Sankethi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__shivalli_madhva",
+          "name": "Shivalli (Madhva)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__havyaka",
+          "name": "Havyaka",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__deshastha",
+          "name": "Deshastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__karhade",
+          "name": "Karhade",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__gaud_saraswat_brahmin",
+          "name": "Gaud Saraswat Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__gujarati_brahmin",
+          "name": "Gujarati Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__bengali_brahmin",
+          "name": "Bengali Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "brahmin_gen__marathi_brahmin",
+          "name": "Marathi Brahmin",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1624,6 +2179,61 @@
           "id": "mudaliar_gen__thondaimandala_mudaliar",
           "name": "Thondaimandala Mudaliar",
           "name_ta": "தொண்டைமண்டல முதலியார்"
+        },
+        {
+          "id": "mudaliar_gen__sengunthar_mudaliar",
+          "name": "Sengunthar Mudaliar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mudaliar_gen__saiva_mudaliar",
+          "name": "Saiva Mudaliar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mudaliar_gen__arcot_mudaliar",
+          "name": "Arcot Mudaliar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mudaliar_gen__kondaikatti_vellalar",
+          "name": "Kondaikatti Vellalar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mudaliar_gen__kaikola_mudaliar",
+          "name": "Kaikola Mudaliar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mudaliar_gen__mudaliar_karaikal",
+          "name": "Mudaliar (Karaikal)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mudaliar_gen__thuluva_vellalar",
+          "name": "Thuluva Vellalar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mudaliar_gen__agamudaiyar_mudaliar",
+          "name": "Agamudaiyar Mudaliar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mudaliar_gen__vellalar_mudaliar",
+          "name": "Vellalar Mudaliar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mudaliar_gen__kondaikatti_mudaliar",
+          "name": "Kondaikatti Mudaliar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "mudaliar_gen__thondaimandala_vellalar",
+          "name": "Thondaimandala Vellalar",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1643,6 +2253,66 @@
           "id": "pillai_gen__vellalar_pillai",
           "name": "Vellalar Pillai",
           "name_ta": "வேளாளர் பிள்ளை"
+        },
+        {
+          "id": "pillai_gen__saiva_pillai",
+          "name": "Saiva Pillai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "pillai_gen__nanjil_nadu_vellalar",
+          "name": "Nanjil Nadu Vellalar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "pillai_gen__kottai_pillai",
+          "name": "Kottai Pillai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "pillai_gen__karkathar_karkatha_vellalar",
+          "name": "Karkathar (Karkatha Vellalar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "pillai_gen__vellala_pillai",
+          "name": "Vellala Pillai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "pillai_gen__chozhia_vellalar",
+          "name": "Chozhia Vellalar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "pillai_gen__pandya_vellalar",
+          "name": "Pandya Vellalar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "pillai_gen__kodikkal_pillai",
+          "name": "Kodikkal Pillai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "pillai_gen__isai_vellalar_pillai",
+          "name": "Isai Vellalar Pillai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "pillai_gen__mudaliar_pillai",
+          "name": "Mudaliar Pillai",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "pillai_gen__pillai_karaikal",
+          "name": "Pillai (Karaikal)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "pillai_gen__kongu_vellalar",
+          "name": "Kongu Vellalar",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1657,7 +2327,58 @@
       "regions": [
         "Puducherry"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "reddiar_gen__panta_reddy",
+          "name": "Panta Reddy",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "reddiar_gen__pakanati_reddy",
+          "name": "Pakanati Reddy",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "reddiar_gen__motati_reddy",
+          "name": "Motati Reddy",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "reddiar_gen__gone_reddy",
+          "name": "Gone Reddy",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "reddiar_gen__kapu_reddy",
+          "name": "Kapu Reddy",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "reddiar_gen__dasari_reddy",
+          "name": "Dasari Reddy",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "reddiar_gen__reddi_telugu_settlers",
+          "name": "Reddi (Telugu settlers)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "reddiar_gen__reddiar_tamil",
+          "name": "Reddiar (Tamil)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "reddiar_gen__sri_reddy",
+          "name": "Sri Reddy",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "reddiar_gen__reddiar_pondicherry",
+          "name": "Reddiar (Pondicherry)",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; verify locally"
     },
@@ -1680,6 +2401,76 @@
           "id": "chettiar_gen__komati_chetty",
           "name": "Komati Chetty",
           "name_ta": "கோமுட்டி செட்டி"
+        },
+        {
+          "id": "chettiar_gen__nattukottai_chettiar_nagarathar",
+          "name": "Nattukottai Chettiar (Nagarathar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__devanga_chettiar",
+          "name": "Devanga Chettiar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__beri_chettiar",
+          "name": "Beri Chettiar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__komati_arya_vaishya",
+          "name": "Komati (Arya Vaishya)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__vaniya_chettiar",
+          "name": "Vaniya Chettiar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__kasukara_chettiar",
+          "name": "Kasukara Chettiar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__sadhu_chettiar",
+          "name": "Sadhu Chettiar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__telugu_chettiar",
+          "name": "Telugu Chettiar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__saliya_chettiar",
+          "name": "Saliya Chettiar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__pattu_chettiar",
+          "name": "Pattu Chettiar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__veera_saiva_chettiar",
+          "name": "Veera Saiva Chettiar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__gandhabanigar",
+          "name": "Gandhabanigar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__nagarathar_nagaram",
+          "name": "Nagarathar (Nagaram)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "chettiar_gen__vellan_chettiar",
+          "name": "Vellan Chettiar",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1719,6 +2510,111 @@
           "id": "telugu_communities_of_yanam_gen__telugu_brahmin",
           "name": "Telugu Brahmin",
           "name_ta": "தெலுங்கு பிராமணர்"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__telaga",
+          "name": "Telaga",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__velama",
+          "name": "Velama",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__raju_kshatriya",
+          "name": "Raju (Kshatriya)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__vysya_arya_vysya",
+          "name": "Vysya (Arya Vysya)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__brahmin_niyogi_vaidiki",
+          "name": "Brahmin (Niyogi, Vaidiki)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__brahmin_deshastha",
+          "name": "Brahmin (Deshastha)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__mala_sc",
+          "name": "Mala (SC)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__madiga_sc",
+          "name": "Madiga (SC)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__settibalija",
+          "name": "Settibalija",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__mudiraj",
+          "name": "Mudiraj",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__yadava_golla",
+          "name": "Yadava (Golla)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__padmasali",
+          "name": "Padmasali",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__kummari",
+          "name": "Kummari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__chakali",
+          "name": "Chakali",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__mangali",
+          "name": "Mangali",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__vaddera",
+          "name": "Vaddera",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__gouda_yanam",
+          "name": "Gouda (Yanam)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__mutrasi",
+          "name": "Mutrasi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__perika",
+          "name": "Perika",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__valmiki",
+          "name": "Valmiki",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__kshatriya_bhatraju",
+          "name": "Kshatriya (Bhatraju)",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1748,6 +2644,91 @@
           "id": "malayali_communities_of_mahe_gen__namboodiri",
           "name": "Namboodiri",
           "name_ta": "நம்பூதிரி"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__thiyya",
+          "name": "Thiyya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__mappila_muslim",
+          "name": "Mappila (Muslim)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__pothuval",
+          "name": "Pothuval",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__panicker",
+          "name": "Panicker",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__kurup",
+          "name": "Kurup",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__warrier",
+          "name": "Warrier",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__marar",
+          "name": "Marar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__unni",
+          "name": "Unni",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__nambiar",
+          "name": "Nambiar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__mukkuvan",
+          "name": "Mukkuvan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__mogaveera",
+          "name": "Mogaveera",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__brahmin_mahe",
+          "name": "Brahmin (Mahe)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__christian_latin_catholic_mahe",
+          "name": "Christian (Latin Catholic, Mahe)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__kammalan_vishwakarma_mahe",
+          "name": "Kammalan (Vishwakarma, Mahe)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__dheevara",
+          "name": "Dheevara",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__chaliyan_weavers",
+          "name": "Chaliyan (weavers)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__harijan_sc",
+          "name": "Harijan (SC)",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1777,6 +2758,71 @@
           "id": "muslim_general_gen__pathan",
           "name": "Pathan",
           "name_ta": "பதான்"
+        },
+        {
+          "id": "muslim_general_gen__mughal",
+          "name": "Mughal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__rowther_general",
+          "name": "Rowther (General)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__labbai_general",
+          "name": "Labbai (General)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__marakkayar_general",
+          "name": "Marakkayar (General)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__dakhni_general",
+          "name": "Dakhni (General)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__qureshi",
+          "name": "Qureshi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__ansari",
+          "name": "Ansari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__sunni",
+          "name": "Sunni",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__shia",
+          "name": "Shia",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__memon",
+          "name": "Memon",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__bohra",
+          "name": "Bohra",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__khoja",
+          "name": "Khoja",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "muslim_general_gen__mapillai",
+          "name": "Mapillai",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1801,6 +2847,81 @@
           "id": "christian_non_obc_gen__anglo_indian",
           "name": "Anglo-Indian",
           "name_ta": "ஆங்கிலோ-இந்தியர்"
+        },
+        {
+          "id": "christian_non_obc_gen__roman_catholic_latin",
+          "name": "Roman Catholic (Latin)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__protestant_csi",
+          "name": "Protestant (CSI)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__anglican",
+          "name": "Anglican",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__lutheran",
+          "name": "Lutheran",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__pentecostal",
+          "name": "Pentecostal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__methodist",
+          "name": "Methodist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__baptist",
+          "name": "Baptist",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__syrian_christian",
+          "name": "Syrian Christian",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__goan_catholic",
+          "name": "Goan Catholic",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__french_origin_creoles",
+          "name": "French-origin Creoles",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__eurasians",
+          "name": "Eurasians",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__franco_indians_renoncants",
+          "name": "Franco-Indians (Renoncants)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__pondicherry_creoles",
+          "name": "Pondicherry Creoles",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__indo_french",
+          "name": "Indo-French",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "christian_non_obc_gen__armenian_descended_historical",
+          "name": "Armenian-descended (historical)",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
@@ -1835,14 +2956,2041 @@
           "id": "gujarati_marwari_sindhi_and_jain_gen__jain",
           "name": "Jain",
           "name_ta": "ஜெயின்"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__gujarati_bania",
+          "name": "Gujarati Bania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__gujarati_jain",
+          "name": "Gujarati Jain",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__gujarati_patel",
+          "name": "Gujarati Patel",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__gujarati_brahmin",
+          "name": "Gujarati Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__marwari_jain",
+          "name": "Marwari Jain",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__marwari_bania",
+          "name": "Marwari Bania",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__marwari_brahmin",
+          "name": "Marwari Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__rajasthani_rajput",
+          "name": "Rajasthani Rajput",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__sindhi_lohana",
+          "name": "Sindhi Lohana",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__sindhi_amil",
+          "name": "Sindhi Amil",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__sindhi_bhaiband",
+          "name": "Sindhi Bhaiband",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__oswal_jain",
+          "name": "Oswal Jain",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__agarwal",
+          "name": "Agarwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__maheshwari",
+          "name": "Maheshwari",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__khandelwal",
+          "name": "Khandelwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__porwal",
+          "name": "Porwal",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__digambar_jain",
+          "name": "Digambar Jain",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__shwetambar_jain",
+          "name": "Shwetambar Jain",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__sthanakvasi_jain",
+          "name": "Sthanakvasi Jain",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__terapanthi_jain",
+          "name": "Terapanthi Jain",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__murtipujak_jain",
+          "name": "Murtipujak Jain",
+          "source": "Compiled from public sources; verify"
         }
       ],
       "supplementary": true,
       "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "vanniyar_vanniakula_kshatriya_obc",
+      "name": "Vanniyar (Vanniakula Kshatriya)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__padayachi",
+          "name": "Padayachi",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__gounder_vanniya",
+          "name": "Gounder (Vanniya)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__naicker_vanniya",
+          "name": "Naicker (Vanniya)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__kandar",
+          "name": "Kandar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__pallava_rayar",
+          "name": "Pallava Rayar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__palli",
+          "name": "Palli",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__agnikula_kshatriya",
+          "name": "Agnikula Kshatriya",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__nainar_vanniyar",
+          "name": "Nainar (Vanniyar)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__samanthan",
+          "name": "Samanthan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__udayar_vanniyar",
+          "name": "Udayar (Vanniyar)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__reddiyar_vanniyar",
+          "name": "Reddiyar (Vanniyar)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__vannia_gounder",
+          "name": "Vannia Gounder",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vanniyar_vanniakula_kshatriya_obc__vanniar",
+          "name": "Vanniar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette",
+      "note": "Largest MBC community in Puducherry; the central list entry is \"Vanniakula Kshatriya\"."
+    },
+    {
+      "id": "meenavar_fishermen_extreme_backward_class_obc",
+      "name": "Meenavar (Fishermen) — Extreme Backward Class",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__pattinavar",
+          "name": "Pattinavar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__paravar",
+          "name": "Paravar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__mukkuvar",
+          "name": "Mukkuvar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__sembadavar",
+          "name": "Sembadavar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__pattanavan",
+          "name": "Pattanavan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__valaiyar",
+          "name": "Valaiyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__mukkuvan",
+          "name": "Mukkuvan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__parvatharajakulam",
+          "name": "Parvatharajakulam",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__nulayar",
+          "name": "Nulayar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__karaiyar",
+          "name": "Karaiyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__meenavar_ambalakarar",
+          "name": "Meenavar Ambalakarar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__sembadavan",
+          "name": "Sembadavan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__kadalodi",
+          "name": "Kadalodi",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "meenavar_fishermen_extreme_backward_class_obc__agni_kula_kshatriya_meenavar",
+          "name": "Agni Kula Kshatriya (Meenavar)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Verified: G.O. Ms. No. 9/2010-Wel/SW-V dated 28-08-2010 (Extreme Backward Class — Meenavar); compiled sub-communities",
+      "note": "EBC (2% reservation) per G.O. 9/2010."
+    },
+    {
+      "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc",
+      "name": "Labbai, Rowther, Marakkayar, Dakhni — Backward Class Muslims",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__labbai",
+          "name": "Labbai",
+          "source": "Verified: G.O. Ms. No. 8/2010-Wel/SW-V dated 28-08-2010 (Backward Class Muslims), as quoted in CAT Madras OA 229/2013 (23-02-2023)"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__rowther",
+          "name": "Rowther",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__marakkayar",
+          "name": "Marakkayar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__dakhni",
+          "name": "Dakhni",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__dakhani",
+          "name": "Dakhani",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__mappila",
+          "name": "Mappila",
+          "source": "Verified: G.O. Ms. No. 8/2010-Wel/SW-V dated 28-08-2010 (Backward Class Muslims), as quoted in CAT Madras OA 229/2013 (23-02-2023)"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__marikar",
+          "name": "Marikar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__kayalar",
+          "name": "Kayalar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__sheikh_bcm",
+          "name": "Sheikh (BCM)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__ravuthar",
+          "name": "Ravuthar",
+          "source": "Verified: G.O. Ms. No. 8/2010-Wel/SW-V dated 28-08-2010 (Backward Class Muslims), as quoted in CAT Madras OA 229/2013 (23-02-2023)"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__marakkar",
+          "name": "Marakkar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__kaayalar",
+          "name": "Kaayalar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__lebbai",
+          "name": "Lebbai",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__dudekula",
+          "name": "Dudekula",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__pinjari",
+          "name": "Pinjari",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__noor_basha",
+          "name": "Noor Basha",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__kasbati",
+          "name": "Kasbati",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__kasai",
+          "name": "Kasai",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__kutty",
+          "name": "Kutty",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__dekkani_muslims_puducherry_karaikal_yana",
+          "name": "Dekkani Muslims (Puducherry, Karaikal, Yanam only)",
+          "source": "Verified: G.O. Ms. No. 8/2010-Wel/SW-V dated 28-08-2010 (Backward Class Muslims), as quoted in CAT Madras OA 229/2013 (23-02-2023)"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__maricar",
+          "name": "Maricar",
+          "source": "Verified: G.O. Ms. No. 8/2010-Wel/SW-V dated 28-08-2010 (Backward Class Muslims), as quoted in CAT Madras OA 229/2013 (23-02-2023)"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__saibu",
+          "name": "Saibu",
+          "source": "Verified: G.O. Ms. No. 8/2010-Wel/SW-V dated 28-08-2010 (Backward Class Muslims), as quoted in CAT Madras OA 229/2013 (23-02-2023)"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__shaik",
+          "name": "Shaik",
+          "source": "Verified: G.O. Ms. No. 8/2010-Wel/SW-V dated 28-08-2010 (Backward Class Muslims), as quoted in CAT Madras OA 229/2013 (23-02-2023)"
+        },
+        {
+          "id": "labbai_rowther_marakkayar_dakhni_backward_class_muslims_obc__syed",
+          "name": "Syed",
+          "source": "Verified: G.O. Ms. No. 8/2010-Wel/SW-V dated 28-08-2010 (Backward Class Muslims), as quoted in CAT Madras OA 229/2013 (23-02-2023)"
+        }
+      ],
+      "source": "Verified: G.O. Ms. No. 8/2010-Wel/SW-V dated 28-08-2010 (Backward Class Muslims), as quoted in CAT Madras OA 229/2013 (23-02-2023)",
+      "note": "Backward Class Muslims (BCM), 2% reservation carved out of the 13% OBC quota. Official members: Dekkani Muslims (Puducherry, Karaikal, Yanam only), Mappila, Labbai including Maricar, Ravuthar, Saibu, Shaik, Syed. Current reservation split: BT 1%, SC 16%, MBC 18%, EBC 2%, OBC 11%, BCM 2%."
+    },
+    {
+      "id": "backward_tribes_state_category_obc",
+      "name": "Backward Tribes (state category)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "backward_tribes_state_category_obc__irular",
+          "name": "Irular",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__narikuravar",
+          "name": "Narikuravar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__yerukula",
+          "name": "Yerukula",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__kattunaicker",
+          "name": "Kattunaicker",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__kuravan_bt",
+          "name": "Kuravan (BT)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__vettaikarar",
+          "name": "Vettaikarar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__nokkar",
+          "name": "Nokkar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__medara",
+          "name": "Medara",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__valayal",
+          "name": "Valayal",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__kurumba",
+          "name": "Kurumba",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__sholaga",
+          "name": "Sholaga",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__kotas",
+          "name": "Kotas",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__paniyan",
+          "name": "Paniyan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__thottiyan",
+          "name": "Thottiyan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__odde",
+          "name": "Odde",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "backward_tribes_state_category_obc__gamalla",
+          "name": "Gamalla",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette",
+      "note": "State \"Backward Tribes\" category (1% reservation) per G.O. 5/2009-Wel; these are not Scheduled Tribes."
+    },
+    {
+      "id": "nadar_gramani_sanar_obc",
+      "name": "Nadar (Gramani, Sanar)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "nadar_gramani_sanar_obc__nadar",
+          "name": "Nadar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "nadar_gramani_sanar_obc__nadan",
+          "name": "Nadan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "nadar_gramani_sanar_obc__gramani",
+          "name": "Gramani",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "nadar_gramani_sanar_obc__sanar",
+          "name": "Sanar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "nadar_gramani_sanar_obc__shanar",
+          "name": "Shanar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "nadar_gramani_sanar_obc__nadar_christian",
+          "name": "Nadar (Christian)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "nadar_gramani_sanar_obc__nadar_hindu",
+          "name": "Nadar (Hindu)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "nadar_gramani_sanar_obc__nadar_udayar",
+          "name": "Nadar Udayar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "nadar_gramani_sanar_obc__kodikkal_nadar",
+          "name": "Kodikkal Nadar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "nadar_gramani_sanar_obc__telunga_nadar",
+          "name": "Telunga Nadar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "nadar_gramani_sanar_obc__perumal_nadar",
+          "name": "Perumal Nadar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "mukkulathor_devar_thevar_obc",
+      "name": "Mukkulathor (Devar, Thevar)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "mukkulathor_devar_thevar_obc__kallar",
+          "name": "Kallar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mukkulathor_devar_thevar_obc__maravar",
+          "name": "Maravar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mukkulathor_devar_thevar_obc__agamudayar",
+          "name": "Agamudayar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mukkulathor_devar_thevar_obc__thevar",
+          "name": "Thevar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mukkulathor_devar_thevar_obc__servai",
+          "name": "Servai",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mukkulathor_devar_thevar_obc__ambalakarar",
+          "name": "Ambalakarar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mukkulathor_devar_thevar_obc__muthuraja",
+          "name": "Muthuraja",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mukkulathor_devar_thevar_obc__kallan",
+          "name": "Kallan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mukkulathor_devar_thevar_obc__maravan",
+          "name": "Maravan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mukkulathor_devar_thevar_obc__agamudaiyar_mukkulathor",
+          "name": "Agamudaiyar (Mukkulathor)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "vishwakarma_kammalar_obc",
+      "name": "Vishwakarma (Kammalar)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "vishwakarma_kammalar_obc__thattar_goldsmith",
+          "name": "Thattar (Goldsmith)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vishwakarma_kammalar_obc__kollan_blacksmith",
+          "name": "Kollan (Blacksmith)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vishwakarma_kammalar_obc__tachar_carpenter",
+          "name": "Tachar (Carpenter)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vishwakarma_kammalar_obc__kal_tachar_stone_mason",
+          "name": "Kal Tachar (Stone mason)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vishwakarma_kammalar_obc__kannar_brass_worker",
+          "name": "Kannar (Brass worker)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vishwakarma_kammalar_obc__panchalar",
+          "name": "Panchalar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vishwakarma_kammalar_obc__kammalan",
+          "name": "Kammalan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vishwakarma_kammalar_obc__asari",
+          "name": "Asari",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vishwakarma_kammalar_obc__aachari",
+          "name": "Aachari",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vishwakarma_kammalar_obc__pathar",
+          "name": "Pathar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vishwakarma_kammalar_obc__karumar",
+          "name": "Karumar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vishwakarma_kammalar_obc__kamsala",
+          "name": "Kamsala",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "idaiyar_yadava_konar_obc",
+      "name": "Idaiyar (Yadava, Konar)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "idaiyar_yadava_konar_obc__konar",
+          "name": "Konar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "idaiyar_yadava_konar_obc__pillai_idaiyar",
+          "name": "Pillai (Idaiyar)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "idaiyar_yadava_konar_obc__kone",
+          "name": "Kone",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "idaiyar_yadava_konar_obc__gollar",
+          "name": "Gollar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "idaiyar_yadava_konar_obc__golla",
+          "name": "Golla",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "idaiyar_yadava_konar_obc__idayan",
+          "name": "Idayan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "idaiyar_yadava_konar_obc__yadava_naidu",
+          "name": "Yadava Naidu",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "idaiyar_yadava_konar_obc__karaiyalar",
+          "name": "Karaiyalar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "idaiyar_yadava_konar_obc__gopalar",
+          "name": "Gopalar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "idaiyar_yadava_konar_obc__ayar",
+          "name": "Ayar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "isai_vellalar_mela_karar_obc",
+      "name": "Isai Vellalar (Mela Karar)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "isai_vellalar_mela_karar_obc__nadaswaram_players",
+          "name": "Nadaswaram players",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "isai_vellalar_mela_karar_obc__thavil_players",
+          "name": "Thavil players",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "isai_vellalar_mela_karar_obc__melakkarar",
+          "name": "Melakkarar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "isai_vellalar_mela_karar_obc__devadasi_lineage_isai_vellalar",
+          "name": "Devadasi lineage (Isai Vellalar)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "isai_vellalar_mela_karar_obc__periya_melam",
+          "name": "Periya Melam",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "sengunthar_kaikolar_obc_2",
+      "name": "Sengunthar (Kaikolar)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "sengunthar_kaikolar_obc_2__kaikolar",
+          "name": "Kaikolar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "sengunthar_kaikolar_obc_2__sengunthar_mudaliar",
+          "name": "Sengunthar Mudaliar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "sengunthar_kaikolar_obc_2__sengunthar_kaikolar",
+          "name": "Sengunthar Kaikolar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "sengunthar_kaikolar_obc_2__mudaliar_kaikola",
+          "name": "Mudaliar (Kaikola)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "sengunthar_kaikolar_obc_2__sengunthar_weaver",
+          "name": "Sengunthar Weaver",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "sengunthar_kaikolar_obc_2__kaikola_mudaliar",
+          "name": "Kaikola Mudaliar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "devanga_kannada_telugu_obc",
+      "name": "Devanga (Kannada, Telugu)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "devanga_kannada_telugu_obc__devangar",
+          "name": "Devangar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "devanga_kannada_telugu_obc__jedara",
+          "name": "Jedara",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "devanga_kannada_telugu_obc__seliyar",
+          "name": "Seliyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "devanga_kannada_telugu_obc__kaikola_devanga",
+          "name": "Kaikola Devanga",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "devanga_kannada_telugu_obc__telugu_devanga",
+          "name": "Telugu Devanga",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "devanga_kannada_telugu_obc__kannada_devanga",
+          "name": "Kannada Devanga",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "devanga_kannada_telugu_obc__devanga_chettiar",
+          "name": "Devanga Chettiar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "devanga_kannada_telugu_obc__jada_devanga",
+          "name": "Jada (Devanga)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "saurashtra_patnulkarar_obc",
+      "name": "Saurashtra (Patnulkarar)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "saurashtra_patnulkarar_obc__patnulkarar",
+          "name": "Patnulkarar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "saurashtra_patnulkarar_obc__sourashtra",
+          "name": "Sourashtra",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "saurashtra_patnulkarar_obc__saurashtra",
+          "name": "Saurashtra",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "saurashtra_patnulkarar_obc__sowrashtra_brahmin",
+          "name": "Sowrashtra Brahmin",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "saurashtra_patnulkarar_obc__khatri_sourashtra",
+          "name": "Khatri (Sourashtra)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "saurashtra_patnulkarar_obc__soorashtra_chettiar",
+          "name": "Soorashtra Chettiar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "valayar_obc",
+      "name": "Valayar",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "valayar_obc__valaiyar",
+          "name": "Valaiyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "valayar_obc__valayan",
+          "name": "Valayan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "valayar_obc__muthuraja_valaiyar",
+          "name": "Muthuraja Valaiyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "valayar_obc__mutharaiyar",
+          "name": "Mutharaiyar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "valayar_obc__valaiyakaran",
+          "name": "Valaiyakaran",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "odde_oddar_obc",
+      "name": "Odde (Oddar)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "odde_oddar_obc__oddar",
+          "name": "Oddar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "odde_oddar_obc__vaddar",
+          "name": "Vaddar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "odde_oddar_obc__vaddera",
+          "name": "Vaddera",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "odde_oddar_obc__boya",
+          "name": "Boya",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "odde_oddar_obc__mannu_vaddar",
+          "name": "Mannu Vaddar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "odde_oddar_obc__kal_vaddar",
+          "name": "Kal Vaddar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "odde_oddar_obc__uppu_vaddar",
+          "name": "Uppu Vaddar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "kuyavar_kulalar_kumbarar_obc",
+      "name": "Kuyavar (Kulalar, Kumbarar)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "kuyavar_kulalar_kumbarar_obc__kulalar",
+          "name": "Kulalar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_obc__kumbarar",
+          "name": "Kumbarar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_obc__kummari",
+          "name": "Kummari",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_obc__mannudayar",
+          "name": "Mannudayar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_obc__vellar",
+          "name": "Vellar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_obc__poonul_kuyavar",
+          "name": "Poonul Kuyavar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_obc__kulala",
+          "name": "Kulala",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_obc__kulalar_pillai",
+          "name": "Kulalar Pillai",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_obc__kuyavan",
+          "name": "Kuyavan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_obc__velaan",
+          "name": "Velaan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "maruthuvar_navidhar_obc",
+      "name": "Maruthuvar, Navidhar",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "maruthuvar_navidhar_obc__ambattar",
+          "name": "Ambattar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "maruthuvar_navidhar_obc__navithar",
+          "name": "Navithar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "maruthuvar_navidhar_obc__nayee_brahmin",
+          "name": "Nayee Brahmin",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "maruthuvar_navidhar_obc__mangali",
+          "name": "Mangali",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "maruthuvar_navidhar_obc__pariyari",
+          "name": "Pariyari",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "maruthuvar_navidhar_obc__maruthuvar_mudaliar",
+          "name": "Maruthuvar Mudaliar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "maruthuvar_navidhar_obc__maruttuvar",
+          "name": "Maruttuvar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "maruthuvar_navidhar_obc__vaidyar_barber",
+          "name": "Vaidyar (Barber)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "maruthuvar_navidhar_obc__nai_naayee",
+          "name": "Nai (Naayee)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "vannan_rajaka_dhobi_obc",
+      "name": "Vannan (Rajaka, Dhobi)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "vannan_rajaka_dhobi_obc__vannar",
+          "name": "Vannar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vannan_rajaka_dhobi_obc__rajaka",
+          "name": "Rajaka",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vannan_rajaka_dhobi_obc__ekali",
+          "name": "Ekali",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vannan_rajaka_dhobi_obc__mannan",
+          "name": "Mannan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vannan_rajaka_dhobi_obc__chakkali",
+          "name": "Chakkali",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vannan_rajaka_dhobi_obc__agasa",
+          "name": "Agasa",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vannan_rajaka_dhobi_obc__madivala",
+          "name": "Madivala",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vannan_rajaka_dhobi_obc__veluthedan",
+          "name": "Veluthedan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vannan_rajaka_dhobi_obc__vannan_pillai",
+          "name": "Vannan Pillai",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vannan_rajaka_dhobi_obc__dhobi_puducherry",
+          "name": "Dhobi (Puducherry)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "vannan_rajaka_dhobi_obc__thurumbar",
+          "name": "Thurumbar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "reddy_reddiar_obc_yanam_obc",
+      "name": "Reddy (Reddiar) — OBC/Yanam",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "reddy_reddiar_obc_yanam_obc__kapu_reddy",
+          "name": "Kapu Reddy",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "reddy_reddiar_obc_yanam_obc__pakanati",
+          "name": "Pakanati",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "reddy_reddiar_obc_yanam_obc__motati",
+          "name": "Motati",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "reddy_reddiar_obc_yanam_obc__panta",
+          "name": "Panta",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "reddy_reddiar_obc_yanam_obc__gone",
+          "name": "Gone",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "reddy_reddiar_obc_yanam_obc__reddi_yanam",
+          "name": "Reddi (Yanam)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "kapu_telaga_balija_yanam_obc",
+      "name": "Kapu, Telaga, Balija (Yanam)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "kapu_telaga_balija_yanam_obc__kapu",
+          "name": "Kapu",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kapu_telaga_balija_yanam_obc__telaga",
+          "name": "Telaga",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kapu_telaga_balija_yanam_obc__balija",
+          "name": "Balija",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kapu_telaga_balija_yanam_obc__ontari",
+          "name": "Ontari",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kapu_telaga_balija_yanam_obc__turpu_kapu",
+          "name": "Turpu Kapu",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kapu_telaga_balija_yanam_obc__settibalija",
+          "name": "Settibalija",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kapu_telaga_balija_yanam_obc__kapu_naidu",
+          "name": "Kapu Naidu",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kapu_telaga_balija_yanam_obc__munnuru_kapu",
+          "name": "Munnuru Kapu",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "kapu_telaga_balija_yanam_obc__gajula_balija",
+          "name": "Gajula Balija",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "gouda_yanam_ediga_srisayana_obc",
+      "name": "Gouda (Yanam): Ediga, Srisayana",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "gouda_yanam_ediga_srisayana_obc__gouda",
+          "name": "Gouda",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "gouda_yanam_ediga_srisayana_obc__ediga",
+          "name": "Ediga",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "gouda_yanam_ediga_srisayana_obc__srisayana",
+          "name": "Srisayana",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "gouda_yanam_ediga_srisayana_obc__gamalla",
+          "name": "Gamalla",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "gouda_yanam_ediga_srisayana_obc__idiga",
+          "name": "Idiga",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "gouda_yanam_ediga_srisayana_obc__seegolla",
+          "name": "Seegolla",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "gouda_yanam_ediga_srisayana_obc__yata",
+          "name": "Yata",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "gouda_yanam_ediga_srisayana_obc__gouda_setty",
+          "name": "Gouda Setty",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "mogaveera_mukkuvan_mahe_obc",
+      "name": "Mogaveera & Mukkuvan (Mahe)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "mogaveera_mukkuvan_mahe_obc__mukkuvan",
+          "name": "Mukkuvan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mogaveera_mukkuvan_mahe_obc__mogaveera",
+          "name": "Mogaveera",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mogaveera_mukkuvan_mahe_obc__mukkuva",
+          "name": "Mukkuva",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mogaveera_mukkuvan_mahe_obc__dheevar",
+          "name": "Dheevar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mogaveera_mukkuvan_mahe_obc__mukkuvar_mahe",
+          "name": "Mukkuvar (Mahe)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mogaveera_mukkuvan_mahe_obc__arayan_mahe",
+          "name": "Arayan (Mahe)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mogaveera_mukkuvan_mahe_obc__dheevara",
+          "name": "Dheevara",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mogaveera_mukkuvan_mahe_obc__arayan",
+          "name": "Arayan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "thiyya_mahe_obc",
+      "name": "Thiyya (Mahe)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "thiyya_mahe_obc__thiyyan",
+          "name": "Thiyyan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "thiyya_mahe_obc__thiyya",
+          "name": "Thiyya",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "thiyya_mahe_obc__illam_thiyya",
+          "name": "Illam Thiyya",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "thiyya_mahe_obc__chovva_thiyya",
+          "name": "Chovva (Thiyya)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "thiyya_mahe_obc__ezhava_mahe",
+          "name": "Ezhava (Mahe)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "thiyya_mahe_obc__thiyya_kshatriya",
+          "name": "Thiyya Kshatriya",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "thiyya_mahe_obc__chekavar",
+          "name": "Chekavar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "thiyya_mahe_obc__panikkar_thiyya",
+          "name": "Panikkar (Thiyya)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "mappila_mahe_karaikal_obc",
+      "name": "Mappila (Mahe, Karaikal)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "mappila_mahe_karaikal_obc__mappila_muslim",
+          "name": "Mappila Muslim",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mappila_mahe_karaikal_obc__mappila_muslim_thangal",
+          "name": "Mappila Muslim Thangal",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mappila_mahe_karaikal_obc__ponnani_mappila",
+          "name": "Ponnani Mappila",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mappila_mahe_karaikal_obc__kayalar",
+          "name": "Kayalar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mappila_mahe_karaikal_obc__moplah",
+          "name": "Moplah",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "mappila_mahe_karaikal_obc__thangal",
+          "name": "Thangal",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "chettiar_telugu_sadhu_manai_obc",
+      "name": "Chettiar (Telugu, Sadhu, Manai)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__sadhu_chetty",
+          "name": "Sadhu Chetty",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__manai_telugu_chettiar",
+          "name": "Manai Telugu Chettiar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__telugu_patty_chettiar",
+          "name": "Telugu Patty Chettiar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__24_manai_telugu_chettiar",
+          "name": "24 Manai Telugu Chettiar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__beri_chetty",
+          "name": "Beri Chetty",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__komati_chetty",
+          "name": "Komati Chetty",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__vaniya_chettiar",
+          "name": "Vaniya Chettiar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__gavara_chetty",
+          "name": "Gavara Chetty",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__kasukkara_chetty",
+          "name": "Kasukkara Chetty",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__ranga_chetty",
+          "name": "Ranga Chetty",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__arya_vysya",
+          "name": "Arya Vysya",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__nattukottai_chettiar",
+          "name": "Nattukottai Chettiar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "chettiar_telugu_sadhu_manai_obc__pattu_chettiar",
+          "name": "Pattu Chettiar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "converts_to_christianity_sc_bc_obc",
+      "name": "Converts to Christianity (SC/BC)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "converts_to_christianity_sc_bc_obc__dalit_christians",
+          "name": "Dalit Christians",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "converts_to_christianity_sc_bc_obc__backward_class_christians",
+          "name": "Backward-class Christians",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "converts_to_christianity_sc_bc_obc__roman_catholic_backward",
+          "name": "Roman Catholic (Backward)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "converts_to_christianity_sc_bc_obc__protestant_sc",
+          "name": "Protestant (SC)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "converts_to_christianity_sc_bc_obc__church_of_south_india_converts",
+          "name": "Church of South India (converts)",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "yerukula_erukala_korava_obc",
+      "name": "Yerukula (Erukala, Korava)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "yerukula_erukala_korava_obc__erukala",
+          "name": "Erukala",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "yerukula_erukala_korava_obc__koravar",
+          "name": "Koravar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "yerukula_erukala_korava_obc__kurava",
+          "name": "Kurava",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "yerukula_erukala_korava_obc__korama",
+          "name": "Korama",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "yerukula_erukala_korava_obc__korcha",
+          "name": "Korcha",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "yerukula_erukala_korava_obc__kula_korava",
+          "name": "Kula Korava",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "yerukula_erukala_korava_obc__kaikadi",
+          "name": "Kaikadi",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "ezhuthachan_obc",
+      "name": "Ezhuthachan",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "ezhuthachan_obc__eluthachan",
+          "name": "Eluthachan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "ezhuthachan_obc__ezhuthachchan",
+          "name": "Ezhuthachchan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "ezhuthachan_obc__kadupattan",
+          "name": "Kadupattan",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "ezhuthachan_obc__kalari_panicker",
+          "name": "Kalari Panicker",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "valayal_naidu_cavara_naidu_obc",
+      "name": "Valayal Naidu, Cavara Naidu",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "valayal_naidu_cavara_naidu_obc__cavara_naidu",
+          "name": "Cavara Naidu",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "valayal_naidu_cavara_naidu_obc__gavaralu",
+          "name": "Gavaralu",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "valayal_naidu_cavara_naidu_obc__valayal_naidu",
+          "name": "Valayal Naidu",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "valayal_naidu_cavara_naidu_obc__gavara_naidu",
+          "name": "Gavara Naidu",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "valayal_naidu_cavara_naidu_obc__valaiyal_chettiar",
+          "name": "Valaiyal Chettiar",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "valayal_naidu_cavara_naidu_obc__kavara",
+          "name": "Kavara",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "pandaram_obc",
+      "name": "Pandaram",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "pandaram_obc__andi_pandaram",
+          "name": "Andi Pandaram",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pandaram_obc__yogiswarar_pandaram",
+          "name": "Yogiswarar Pandaram",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pandaram_obc__veerasaiva_pandaram",
+          "name": "Veerasaiva Pandaram",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pandaram_obc__saiva_pandaram",
+          "name": "Saiva Pandaram",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        },
+        {
+          "id": "pandaram_obc__matadipathi_pandaram",
+          "name": "Matadipathi Pandaram",
+          "source": "Compiled from public sources (community/anthropological); verify"
+        }
+      ],
+      "source": "Puducherry State OBC/MBC list (G.O. 9/2001-Wel and later) — compiled; verify against latest gazette"
+    },
+    {
+      "id": "gounder_naicker_naidu_non_obc_gen",
+      "name": "Gounder / Naicker / Naidu (non-OBC)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__kongu_vellalar_gounder",
+          "name": "Kongu Vellalar Gounder",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__vettuva_gounder",
+          "name": "Vettuva Gounder",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__kamma_naidu",
+          "name": "Kamma Naidu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__balija_naidu",
+          "name": "Balija Naidu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__velama_naidu",
+          "name": "Velama Naidu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__raju_kshatriya_raju",
+          "name": "Raju (Kshatriya Raju)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__kapu",
+          "name": "Kapu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__telaga_naidu",
+          "name": "Telaga Naidu",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__vanniya_gounder",
+          "name": "Vanniya Gounder",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__kamma",
+          "name": "Kamma",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__velama",
+          "name": "Velama",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__kshatriya_raju",
+          "name": "Kshatriya Raju",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__naicker_vijayanagar",
+          "name": "Naicker (Vijayanagar)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__rajus_of_yanam",
+          "name": "Rajus of Yanam",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "gounder_naicker_naidu_non_obc_gen__nattukottai_naidu",
+          "name": "Nattukottai Naidu",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
+    },
+    {
+      "id": "kshatriya_rajput_gen",
+      "name": "Kshatriya / Rajput",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "kshatriya_rajput_gen__rajput_rajasthani",
+          "name": "Rajput (Rajasthani)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kshatriya_rajput_gen__maratha",
+          "name": "Maratha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kshatriya_rajput_gen__thakur",
+          "name": "Thakur",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kshatriya_rajput_gen__raju_kshatriya",
+          "name": "Raju (Kshatriya)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kshatriya_rajput_gen__naidu_kshatriya",
+          "name": "Naidu Kshatriya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kshatriya_rajput_gen__chauhan",
+          "name": "Chauhan",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kshatriya_rajput_gen__parmar",
+          "name": "Parmar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kshatriya_rajput_gen__rathore",
+          "name": "Rathore",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "kshatriya_rajput_gen__sisodia",
+          "name": "Sisodia",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
+    },
+    {
+      "id": "tamil_hindu_other_general_communities_gen",
+      "name": "Tamil Hindu (other General communities)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "tamil_hindu_other_general_communities_gen__saiva_vellalar",
+          "name": "Saiva Vellalar",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__kaikolar_general",
+          "name": "Kaikolar (General)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__devanga_general",
+          "name": "Devanga (General)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__veerasaiva_lingayat",
+          "name": "Veerasaiva (Lingayat)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__jangam",
+          "name": "Jangam",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__pandaram",
+          "name": "Pandaram",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__tamil_kshatriya",
+          "name": "Tamil Kshatriya",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__mudaliar_saivam",
+          "name": "Mudaliar Saivam",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__sourashtra_general",
+          "name": "Sourashtra (General)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__kannadiga_settlers",
+          "name": "Kannadiga settlers",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__marathi_deshastha_maharashtrian",
+          "name": "Marathi (Deshastha, Maharashtrian)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__telugu_brahmin",
+          "name": "Telugu Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__kerala_nair_karaikal",
+          "name": "Kerala Nair (Karaikal)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__punjabi_khatri",
+          "name": "Punjabi Khatri",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__sikh_jat",
+          "name": "Sikh Jat",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__bengali_hindu_aurobindo_ashram_community",
+          "name": "Bengali Hindu (Aurobindo Ashram community)",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__bengali_kayastha",
+          "name": "Bengali Kayastha",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__bengali_brahmin",
+          "name": "Bengali Brahmin",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__parsi",
+          "name": "Parsi",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "tamil_hindu_other_general_communities_gen__armenian_historical",
+          "name": "Armenian (historical)",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled from public sources; verify"
     }
   ],
   "source_notes": {
     "summary": "SC: all 16 communities of the Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended). OBC: the Central List of OBCs for Puducherry, entries 1-59 (entry 48 is blank). ST: none - Puducherry has no notified Scheduled Tribes (Census of India). DNT/Nomadic: none notified. The Puducherry government also keeps state OBC/MBC sub-lists (74 communities notified by the State Level Commission for Backward Classes); those are not included here. General: compiled, not an official list. Tamil names are transliterations/translations written for this file and need native review.",
-    "needs_native_check": "name_ta was written without a native-speaker review."
+    "needs_native_check": "name_ta was written without a native-speaker review.",
+    "expanded": "Expanded 2026-12-20: state OBC/MBC/EBC/BCM/BT groupings added as OBC roots (source field says Compiled); sub-communities from community sources; General greatly expanded. Official central OBC list entries (1-59) and the 16 SC communities are unchanged."
   }
 }
