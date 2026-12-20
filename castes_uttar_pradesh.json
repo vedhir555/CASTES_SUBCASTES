@@ -1,0 +1,4586 @@
+{
+  "version": "1.0",
+  "state": "Uttar Pradesh",
+  "state_hi": "उत्तर प्रदेश",
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "local_language": {
+    "code": "hi",
+    "name": "Hindi",
+    "field": "name_hi"
+  },
+  "local_name_coverage": "521/521",
+  "last_updated": "2026-12-20",
+  "total_root_castes": 213,
+  "total_entries": 521,
+  "categories": {
+    "ST": "Scheduled Tribe (Constitution (Uttar Pradesh) Scheduled Tribes Order 1967 and Order 1950, as amended)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh)",
+    "OBC": "Other Backward Classes (Central List for Uttar Pradesh, 76 entries)",
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+  },
+  "castes": [
+    {
+      "id": "bhotia_st",
+      "name": "Bhotia",
+      "name_hi": "भोटिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003"
+    },
+    {
+      "id": "buksa_st",
+      "name": "Buksa",
+      "name_hi": "बुक्सा",
+      "category": "ST",
+      "also_known_as": [
+        "Bhoksa"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "buksa_st__bhoksa",
+          "name": "Bhoksa",
+          "name_hi": "भोक्सा",
+          "synonym": true
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003"
+    },
+    {
+      "id": "jaunsari_st",
+      "name": "Jaunsari",
+      "name_hi": "जौनसारी",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003"
+    },
+    {
+      "id": "raji_st",
+      "name": "Raji",
+      "name_hi": "राजी",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003"
+    },
+    {
+      "id": "tharu_st",
+      "name": "Tharu",
+      "name_hi": "थारू",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "tharu_st__rana_tharu",
+          "name": "Rana Tharu",
+          "name_hi": "राणा थारू"
+        },
+        {
+          "id": "tharu_st__kathariya_tharu",
+          "name": "Kathariya Tharu",
+          "name_hi": "कठरिया थारू"
+        },
+        {
+          "id": "tharu_st__dangaura_tharu",
+          "name": "Dangaura Tharu",
+          "name_hi": "दंगौरा थारू"
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003"
+    },
+    {
+      "id": "gond_st",
+      "name": "Gond",
+      "name_hi": "गोंड",
+      "category": "ST",
+      "also_known_as": [
+        "Dhuria",
+        "Nayak",
+        "Ojha",
+        "Pathari",
+        "Raj Gond"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "gond_st__raj_gond",
+          "name": "Raj Gond",
+          "name_hi": "राजगोंड"
+        },
+        {
+          "id": "gond_st__dhuria",
+          "name": "Dhuria",
+          "name_hi": "धुरिया"
+        },
+        {
+          "id": "gond_st__pathari",
+          "name": "Pathari",
+          "name_hi": "पठारी"
+        },
+        {
+          "id": "gond_st__nayak_gond",
+          "name": "Nayak Gond",
+          "name_hi": "नायक गोंड"
+        },
+        {
+          "id": "gond_st__ojha",
+          "name": "Ojha",
+          "name_hi": "ओझा"
+        },
+        {
+          "id": "gond_st__nayak",
+          "name": "Nayak",
+          "name_hi": "नायक",
+          "synonym": true
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003",
+      "note": "Only in Mahrajganj, Siddharthnagar, Basti, Gorakhpur, Deoria, Mau, Azamgarh, Jaunpur, Ballia, Ghazipur, Varanasi, Mirzapur and Sonbhadra districts (2022 amendment adds Sant Kabir Nagar, Kushinagar, Chandauli, Bhadohi)"
+    },
+    {
+      "id": "kharwar_st",
+      "name": "Kharwar",
+      "name_hi": "खरवार",
+      "category": "ST",
+      "also_known_as": [
+        "Khairwar"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kharwar_st__khairwar",
+          "name": "Khairwar",
+          "name_hi": "खैरवार",
+          "synonym": true
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003",
+      "note": "Only in Deoria, Ballia, Ghazipur, Varanasi and Sonbhadra districts"
+    },
+    {
+      "id": "saharya_st",
+      "name": "Saharya",
+      "name_hi": "सहरिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003",
+      "note": "Only in Lalitpur district"
+    },
+    {
+      "id": "parahiya_st",
+      "name": "Parahiya",
+      "name_hi": "परहिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003",
+      "note": "Only in Sonbhadra district"
+    },
+    {
+      "id": "baiga_st",
+      "name": "Baiga",
+      "name_hi": "बैगा",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003",
+      "note": "Only in Sonbhadra district"
+    },
+    {
+      "id": "pankha_st",
+      "name": "Pankha",
+      "name_hi": "पंखा",
+      "category": "ST",
+      "also_known_as": [
+        "Panika"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "pankha_st__panika",
+          "name": "Panika",
+          "name_hi": "पनिका",
+          "synonym": true
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003",
+      "note": "Only in Sonbhadra and Mirzapur districts"
+    },
+    {
+      "id": "agariya_st",
+      "name": "Agariya",
+      "name_hi": "अगरिया",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003",
+      "note": "Only in Sonbhadra district"
+    },
+    {
+      "id": "patari_st",
+      "name": "Patari",
+      "name_hi": "पटारी",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003",
+      "note": "Only in Sonbhadra district"
+    },
+    {
+      "id": "chero_st",
+      "name": "Chero",
+      "name_hi": "चेरो",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003",
+      "note": "Only in Sonbhadra and Varanasi districts"
+    },
+    {
+      "id": "bhuiya_st",
+      "name": "Bhuiya",
+      "name_hi": "भुइया",
+      "category": "ST",
+      "also_known_as": [
+        "Bhuinya"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "bhuiya_st__bhuinya",
+          "name": "Bhuinya",
+          "name_hi": "भुइंया",
+          "synonym": true
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order 1950 / Constitution (Uttar Pradesh) Scheduled Tribes Order 1967, as amended by Act 10 of 2003",
+      "note": "Only in Sonbhadra district"
+    },
+    {
+      "id": "agariya_sc",
+      "name": "Agariya",
+      "name_hi": "अगरिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh",
+      "note": "Scheduled Caste excluding Sonbhadra district"
+    },
+    {
+      "id": "badhik_sc",
+      "name": "Badhik",
+      "name_hi": "बधिक",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "badi_sc",
+      "name": "Badi",
+      "name_hi": "बादी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "baheliya_sc",
+      "name": "Baheliya",
+      "name_hi": "बहेलिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "baiga_sc",
+      "name": "Baiga",
+      "name_hi": "बैगा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh",
+      "note": "Scheduled Caste excluding Sonbhadra district"
+    },
+    {
+      "id": "baiswar_sc",
+      "name": "Baiswar",
+      "name_hi": "बैसवार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "bajaniya_sc",
+      "name": "Bajaniya",
+      "name_hi": "बजनिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "bajgi_sc",
+      "name": "Bajgi",
+      "name_hi": "बाजगी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "balahar_sc",
+      "name": "Balahar",
+      "name_hi": "बलहार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "balai_sc",
+      "name": "Balai",
+      "name_hi": "बलाई",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "balmiki_sc",
+      "name": "Balmiki",
+      "name_hi": "वाल्मीकि",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "balmiki_sc__lalbegi",
+          "name": "Lalbegi",
+          "name_hi": "लालबेगी"
+        },
+        {
+          "id": "balmiki_sc__chuhra",
+          "name": "Chuhra",
+          "name_hi": "चूहड़ा"
+        },
+        {
+          "id": "balmiki_sc__bhangi",
+          "name": "Bhangi",
+          "name_hi": "भंगी"
+        },
+        {
+          "id": "balmiki_sc__mehtar",
+          "name": "Mehtar",
+          "name_hi": "मेहतर"
+        },
+        {
+          "id": "balmiki_sc__dharival",
+          "name": "Dharival",
+          "name_hi": "धारीवाल"
+        },
+        {
+          "id": "balmiki_sc__kandabari",
+          "name": "Kandabari",
+          "name_hi": "कंडाबारी"
+        },
+        {
+          "id": "balmiki_sc__sahotra",
+          "name": "Sahotra",
+          "name_hi": "सहोत्रा"
+        },
+        {
+          "id": "balmiki_sc__untwal",
+          "name": "Untwal",
+          "name_hi": "ऊंटवाल"
+        },
+        {
+          "id": "balmiki_sc__ladhar",
+          "name": "Ladhar",
+          "name_hi": "लाढ़र"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "bangali_sc",
+      "name": "Bangali",
+      "name_hi": "बंगाली",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "banmanus_sc",
+      "name": "Banmanus",
+      "name_hi": "बनमानुस",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "bansphor_sc",
+      "name": "Bansphor",
+      "name_hi": "बांसफोर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "barwar_sc",
+      "name": "Barwar",
+      "name_hi": "बरवार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "basor_sc",
+      "name": "Basor",
+      "name_hi": "बसोर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "bawariya_sc",
+      "name": "Bawariya",
+      "name_hi": "बावरिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "beldar_sc",
+      "name": "Beldar",
+      "name_hi": "बेलदार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "beriya_sc",
+      "name": "Beriya",
+      "name_hi": "बेड़िया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "bhantu_sc",
+      "name": "Bhantu",
+      "name_hi": "भांतू",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "bhuiya_sc",
+      "name": "Bhuiya",
+      "name_hi": "भुइया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh",
+      "note": "Scheduled Caste excluding Sonbhadra district"
+    },
+    {
+      "id": "bhuiyar_sc",
+      "name": "Bhuiyar",
+      "name_hi": "भुइयार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "boria_sc",
+      "name": "Boria",
+      "name_hi": "बोरिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "chamar_sc",
+      "name": "Chamar",
+      "name_hi": "चमार",
+      "category": "SC",
+      "also_known_as": [
+        "Dhusia",
+        "Jhusia",
+        "Jatav"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "chamar_sc__jatav",
+          "name": "Jatav",
+          "name_hi": "जाटव"
+        },
+        {
+          "id": "chamar_sc__jhusia",
+          "name": "Jhusia",
+          "name_hi": "झूसिया"
+        },
+        {
+          "id": "chamar_sc__dhusia",
+          "name": "Dhusia",
+          "name_hi": "धूसिया"
+        },
+        {
+          "id": "chamar_sc__ahirwar",
+          "name": "Ahirwar",
+          "name_hi": "अहिरवार"
+        },
+        {
+          "id": "chamar_sc__kureel",
+          "name": "Kureel",
+          "name_hi": "कुरील"
+        },
+        {
+          "id": "chamar_sc__katariya",
+          "name": "Katariya",
+          "name_hi": "कटारिया"
+        },
+        {
+          "id": "chamar_sc__satnami",
+          "name": "Satnami",
+          "name_hi": "सतनामी"
+        },
+        {
+          "id": "chamar_sc__ravidassia",
+          "name": "Ravidassia",
+          "name_hi": "रविदासिया"
+        },
+        {
+          "id": "chamar_sc__ramdasia",
+          "name": "Ramdasia",
+          "name_hi": "रामदासिया"
+        },
+        {
+          "id": "chamar_sc__raidas",
+          "name": "Raidas",
+          "name_hi": "रैदास"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "chero_sc",
+      "name": "Chero",
+      "name_hi": "चेरो",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh",
+      "note": "Scheduled Caste excluding Sonbhadra and Varanasi districts"
+    },
+    {
+      "id": "dabgar_sc",
+      "name": "Dabgar",
+      "name_hi": "दबगर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "dhangar_sc",
+      "name": "Dhangar",
+      "name_hi": "धांगर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "dhanuk_sc",
+      "name": "Dhanuk",
+      "name_hi": "धानुक",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "dharkar_sc",
+      "name": "Dharkar",
+      "name_hi": "धरकार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "dhobi_sc",
+      "name": "Dhobi",
+      "name_hi": "धोबी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "dhobi_sc__kannaujia",
+          "name": "Kannaujia",
+          "name_hi": "कन्नौजिया"
+        },
+        {
+          "id": "dhobi_sc__diwakar",
+          "name": "Diwakar",
+          "name_hi": "दिवाकर"
+        },
+        {
+          "id": "dhobi_sc__baretha",
+          "name": "Baretha",
+          "name_hi": "बरेठा"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "dom_sc",
+      "name": "Dom",
+      "name_hi": "डोम",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "domar_sc",
+      "name": "Domar",
+      "name_hi": "डोमार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "dusadh_sc",
+      "name": "Dusadh",
+      "name_hi": "दुसाध",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "gharami_sc",
+      "name": "Gharami",
+      "name_hi": "घरामी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "ghasiya_sc",
+      "name": "Ghasiya",
+      "name_hi": "घसिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "gond_sc",
+      "name": "Gond",
+      "name_hi": "गोंड",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh",
+      "note": "Scheduled Caste excluding Mahrajganj, Siddharthnagar, Basti, Gorakhpur, Deoria, Mau, Azamgarh, Jaunpur, Ballia, Ghazipur, Varanasi, Mirzapur and Sonbhadra districts"
+    },
+    {
+      "id": "gual_sc",
+      "name": "Gual",
+      "name_hi": "गुआल",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "habura_sc",
+      "name": "Habura",
+      "name_hi": "हबूड़ा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "hari_sc",
+      "name": "Hari",
+      "name_hi": "हरी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "hela_sc",
+      "name": "Hela",
+      "name_hi": "हेला",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "kalabaz_sc",
+      "name": "Kalabaz",
+      "name_hi": "कलाबाज",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "kanjar_sc",
+      "name": "Kanjar",
+      "name_hi": "कंजर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "kapariya_sc",
+      "name": "Kapariya",
+      "name_hi": "कपड़िया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "karwal_sc",
+      "name": "Karwal",
+      "name_hi": "करवाल",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "khairaha_sc",
+      "name": "Khairaha",
+      "name_hi": "खैरहा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "kharwar_sc",
+      "name": "Kharwar",
+      "name_hi": "खरवार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh",
+      "note": "Scheduled Caste excluding Benbansi; excluding Deoria, Ballia, Ghazipur, Varanasi and Sonbhadra districts"
+    },
+    {
+      "id": "khatik_sc",
+      "name": "Khatik",
+      "name_hi": "खटिक",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "khatik_sc__suryavanshi",
+          "name": "Suryavanshi",
+          "name_hi": "सूर्यवंशी"
+        },
+        {
+          "id": "khatik_sc__sonkar",
+          "name": "Sonkar",
+          "name_hi": "सोनकर"
+        },
+        {
+          "id": "khatik_sc__ayodhyabasi",
+          "name": "Ayodhyabasi",
+          "name_hi": "अयोध्याबासी"
+        },
+        {
+          "id": "khatik_sc__chak",
+          "name": "Chak",
+          "name_hi": "चक"
+        },
+        {
+          "id": "khatik_sc__mewafarosh",
+          "name": "Mewafarosh",
+          "name_hi": "मेवाफरोश"
+        },
+        {
+          "id": "khatik_sc__rangiya",
+          "name": "Rangiya",
+          "name_hi": "रंगिया"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "khorot_sc",
+      "name": "Khorot",
+      "name_hi": "खोरोट",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "kol_sc",
+      "name": "Kol",
+      "name_hi": "कोल",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "kori_sc",
+      "name": "Kori",
+      "name_hi": "कोरी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kori_sc__kabirpanthi",
+          "name": "Kabirpanthi",
+          "name_hi": "कबीरपंथी"
+        },
+        {
+          "id": "kori_sc__mahour",
+          "name": "Mahour",
+          "name_hi": "महौर"
+        },
+        {
+          "id": "kori_sc__anuragi",
+          "name": "Anuragi",
+          "name_hi": "अनुरागी"
+        },
+        {
+          "id": "kori_sc__banodha",
+          "name": "Banodha",
+          "name_hi": "बनोधा"
+        },
+        {
+          "id": "kori_sc__shankhwar",
+          "name": "Shankhwar",
+          "name_hi": "शंखवार"
+        },
+        {
+          "id": "kori_sc__kamalvansi",
+          "name": "Kamalvansi",
+          "name_hi": "कमलवंशी"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "korwa_sc",
+      "name": "Korwa",
+      "name_hi": "कोरवा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "lalbegi_sc",
+      "name": "Lalbegi",
+      "name_hi": "लालबेगी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "majhwar_sc",
+      "name": "Majhwar",
+      "name_hi": "मझवार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "mazhabi_sc",
+      "name": "Mazhabi",
+      "name_hi": "मज़हबी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "musahar_sc",
+      "name": "Musahar",
+      "name_hi": "मुसहर",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "nat_sc",
+      "name": "Nat",
+      "name_hi": "नट",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "pankha_sc",
+      "name": "Pankha",
+      "name_hi": "पंखा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh",
+      "note": "Scheduled Caste excluding Mirzapur and Sonbhadra districts"
+    },
+    {
+      "id": "parahiya_sc",
+      "name": "Parahiya",
+      "name_hi": "परहिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh",
+      "note": "Scheduled Caste excluding Sonbhadra district"
+    },
+    {
+      "id": "pasi_sc",
+      "name": "Pasi",
+      "name_hi": "पासी",
+      "category": "SC",
+      "also_known_as": [
+        "Tarmali"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "pasi_sc__rajpasi",
+          "name": "Rajpasi",
+          "name_hi": "राजपासी"
+        },
+        {
+          "id": "pasi_sc__baurasi",
+          "name": "Baurasi",
+          "name_hi": "बौरासी"
+        },
+        {
+          "id": "pasi_sc__kaithwas",
+          "name": "Kaithwas",
+          "name_hi": "कैथवास"
+        },
+        {
+          "id": "pasi_sc__paswan",
+          "name": "Paswan",
+          "name_hi": "पासवान"
+        },
+        {
+          "id": "pasi_sc__turuk_pasi",
+          "name": "Turuk Pasi",
+          "name_hi": "तुरुक पासी"
+        },
+        {
+          "id": "pasi_sc__tarmali",
+          "name": "Tarmali",
+          "name_hi": "तरमाली",
+          "synonym": true
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "patari_sc",
+      "name": "Patari",
+      "name_hi": "पटारी",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh",
+      "note": "Scheduled Caste excluding Sonbhadra district"
+    },
+    {
+      "id": "rawat_sc",
+      "name": "Rawat",
+      "name_hi": "रावत",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "saharya_sc",
+      "name": "Saharya",
+      "name_hi": "सहरिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh",
+      "note": "Scheduled Caste excluding Lalitpur district"
+    },
+    {
+      "id": "sanaurhiya_sc",
+      "name": "Sanaurhiya",
+      "name_hi": "सनौरिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "sansiya_sc",
+      "name": "Sansiya",
+      "name_hi": "सांसिया",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "shilpkar_sc",
+      "name": "Shilpkar",
+      "name_hi": "शिल्पकार",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "turaiha_sc",
+      "name": "Turaiha",
+      "name_hi": "तुरैहा",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order 1950, Part XVIII Uttar Pradesh"
+    },
+    {
+      "id": "ahir_obc",
+      "name": "Ahir",
+      "name_hi": "अहीर",
+      "category": "OBC",
+      "also_known_as": [
+        "Yadav"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "ahir_obc__nandvanshi",
+          "name": "Nandvanshi",
+          "name_hi": "नंदवंशी"
+        },
+        {
+          "id": "ahir_obc__gwalvanshi",
+          "name": "Gwalvanshi",
+          "name_hi": "ग्वालवंशी"
+        },
+        {
+          "id": "ahir_obc__yaduvanshi",
+          "name": "Yaduvanshi",
+          "name_hi": "यदुवंशी"
+        },
+        {
+          "id": "ahir_obc__kamaria",
+          "name": "Kamaria",
+          "name_hi": "कमरिया"
+        },
+        {
+          "id": "ahir_obc__ghosi",
+          "name": "Ghosi",
+          "name_hi": "घोसी"
+        },
+        {
+          "id": "ahir_obc__kishnaut",
+          "name": "Kishnaut",
+          "name_hi": "कृष्णौत"
+        },
+        {
+          "id": "ahir_obc__majhraut",
+          "name": "Majhraut",
+          "name_hi": "मझरौत"
+        },
+        {
+          "id": "ahir_obc__kanaujia",
+          "name": "Kanaujia",
+          "name_hi": "कनौजिया"
+        },
+        {
+          "id": "ahir_obc__goria",
+          "name": "Goria",
+          "name_hi": "गोरिया"
+        },
+        {
+          "id": "ahir_obc__dhadhor",
+          "name": "Dhadhor",
+          "name_hi": "धढोर"
+        },
+        {
+          "id": "ahir_obc__dauwa",
+          "name": "Dauwa",
+          "name_hi": "दौवा"
+        },
+        {
+          "id": "ahir_obc__yadav",
+          "name": "Yadav",
+          "name_hi": "यादव",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 1",
+      "central_list": true
+    },
+    {
+      "id": "arakh_obc",
+      "name": "Arakh",
+      "name_hi": "अराख",
+      "category": "OBC",
+      "also_known_as": [
+        "Arakvanshiya"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "arakh_obc__arakvanshiya",
+          "name": "Arakvanshiya",
+          "name_hi": "अरकवंशीय",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 2",
+      "central_list": true
+    },
+    {
+      "id": "kachhi_obc",
+      "name": "Kachhi",
+      "name_hi": "काछी",
+      "category": "OBC",
+      "also_known_as": [
+        "Kachhi-Kushwaha",
+        "Shakya"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kachhi_obc__kachhi_kushwaha",
+          "name": "Kachhi-Kushwaha",
+          "name_hi": "काछी-कुशवाहा"
+        },
+        {
+          "id": "kachhi_obc__shakya",
+          "name": "Shakya",
+          "name_hi": "शाक्य"
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 3",
+      "central_list": true
+    },
+    {
+      "id": "kahar_obc",
+      "name": "Kahar",
+      "name_hi": "कहार",
+      "category": "OBC",
+      "also_known_as": [
+        "Tanwar",
+        "Singhariya"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kahar_obc__kashyap",
+          "name": "Kashyap",
+          "name_hi": "कश्यप"
+        },
+        {
+          "id": "kahar_obc__raikwar",
+          "name": "Raikwar",
+          "name_hi": "रायकवार"
+        },
+        {
+          "id": "kahar_obc__dhuriya",
+          "name": "Dhuriya",
+          "name_hi": "धुरिया"
+        },
+        {
+          "id": "kahar_obc__gaud",
+          "name": "Gaud",
+          "name_hi": "गौड़"
+        },
+        {
+          "id": "kahar_obc__tanwar",
+          "name": "Tanwar",
+          "name_hi": "तंवर",
+          "synonym": true
+        },
+        {
+          "id": "kahar_obc__singhariya",
+          "name": "Singhariya",
+          "name_hi": "सिंघाड़िया",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 4",
+      "central_list": true
+    },
+    {
+      "id": "kewat_obc",
+      "name": "Kewat",
+      "name_hi": "केवट",
+      "category": "OBC",
+      "also_known_as": [
+        "Mallah"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kewat_obc__nishad",
+          "name": "Nishad",
+          "name_hi": "निषाद"
+        },
+        {
+          "id": "kewat_obc__mallah",
+          "name": "Mallah",
+          "name_hi": "मल्लाह"
+        },
+        {
+          "id": "kewat_obc__machhua",
+          "name": "Machhua",
+          "name_hi": "मछुआ"
+        },
+        {
+          "id": "kewat_obc__majhi",
+          "name": "Majhi",
+          "name_hi": "माझी"
+        },
+        {
+          "id": "kewat_obc__dhimar",
+          "name": "Dhimar",
+          "name_hi": "धीमर"
+        },
+        {
+          "id": "kewat_obc__bind",
+          "name": "Bind",
+          "name_hi": "बिंद"
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 5",
+      "note": "Listed as \"Kewat or Mallah\"",
+      "central_list": true
+    },
+    {
+      "id": "kisan_obc",
+      "name": "Kisan",
+      "name_hi": "किसान",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 6",
+      "central_list": true
+    },
+    {
+      "id": "koeri_obc",
+      "name": "Koeri",
+      "name_hi": "कोइरी",
+      "category": "OBC",
+      "also_known_as": [
+        "Koiri"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "koeri_obc__kushwaha",
+          "name": "Kushwaha",
+          "name_hi": "कुशवाहा"
+        },
+        {
+          "id": "koeri_obc__maurya",
+          "name": "Maurya",
+          "name_hi": "मौर्य"
+        },
+        {
+          "id": "koeri_obc__kachhwaha",
+          "name": "Kachhwaha",
+          "name_hi": "काछवाहा"
+        },
+        {
+          "id": "koeri_obc__koiri",
+          "name": "Koiri",
+          "name_hi": "कोइरी",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 7",
+      "central_list": true
+    },
+    {
+      "id": "kumhar_obc",
+      "name": "Kumhar",
+      "name_hi": "कुम्हार",
+      "category": "OBC",
+      "also_known_as": [
+        "Prajapati"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kumhar_obc__prajapati",
+          "name": "Prajapati",
+          "name_hi": "प्रजापति"
+        },
+        {
+          "id": "kumhar_obc__gola",
+          "name": "Gola",
+          "name_hi": "गोला"
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 8",
+      "central_list": true
+    },
+    {
+      "id": "kurmi_obc",
+      "name": "Kurmi",
+      "name_hi": "कुर्मी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kurmi_obc__kurmi_sainthwar",
+          "name": "Kurmi-Sainthwar",
+          "name_hi": "कुर्मी-सैंथवार"
+        },
+        {
+          "id": "kurmi_obc__kurmi_mall",
+          "name": "Kurmi-Mall",
+          "name_hi": "कुर्मी-मल्ल"
+        },
+        {
+          "id": "kurmi_obc__kurmi_patanwar",
+          "name": "Kurmi-Patanwar",
+          "name_hi": "कुर्मी-पटनवार"
+        },
+        {
+          "id": "kurmi_obc__patel",
+          "name": "Patel",
+          "name_hi": "पटेल"
+        },
+        {
+          "id": "kurmi_obc__katiyar",
+          "name": "Katiyar",
+          "name_hi": "कटियार"
+        },
+        {
+          "id": "kurmi_obc__gangwar",
+          "name": "Gangwar",
+          "name_hi": "गंगवार"
+        },
+        {
+          "id": "kurmi_obc__sachan",
+          "name": "Sachan",
+          "name_hi": "सचान"
+        },
+        {
+          "id": "kurmi_obc__verma",
+          "name": "Verma",
+          "name_hi": "वर्मा"
+        },
+        {
+          "id": "kurmi_obc__chaudhary",
+          "name": "Chaudhary",
+          "name_hi": "चौधरी"
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 9",
+      "central_list": true
+    },
+    {
+      "id": "kasgar_obc",
+      "name": "Kasgar",
+      "name_hi": "कसगर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 10",
+      "central_list": true
+    },
+    {
+      "id": "kunjra_obc",
+      "name": "Kunjra",
+      "name_hi": "कुंजड़ा",
+      "category": "OBC",
+      "also_known_as": [
+        "Rayeen"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kunjra_obc__rayeen",
+          "name": "Rayeen",
+          "name_hi": "राईन",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 11",
+      "note": "Listed as \"Kunjra or Rayeen\"",
+      "central_list": true
+    },
+    {
+      "id": "gosain_obc",
+      "name": "Gosain",
+      "name_hi": "गोसाईं",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 12",
+      "central_list": true
+    },
+    {
+      "id": "gujar_obc",
+      "name": "Gujar",
+      "name_hi": "गूजर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 13",
+      "central_list": true
+    },
+    {
+      "id": "gaderia_obc",
+      "name": "Gaderia",
+      "name_hi": "गड़रिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 14",
+      "central_list": true
+    },
+    {
+      "id": "gaddi_obc",
+      "name": "Gaddi",
+      "name_hi": "गद्दी",
+      "category": "OBC",
+      "also_known_as": [
+        "Ghosi"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "gaddi_obc__ghosi",
+          "name": "Ghosi",
+          "name_hi": "घोसी",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 15",
+      "central_list": true
+    },
+    {
+      "id": "giri_obc",
+      "name": "Giri",
+      "name_hi": "गिरि",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 16",
+      "central_list": true
+    },
+    {
+      "id": "chikwa_obc",
+      "name": "Chikwa",
+      "name_hi": "चिकवा",
+      "category": "OBC",
+      "also_known_as": [
+        "Qassab (Qureshi)",
+        "Kasai",
+        "Qassai",
+        "Chak"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "chikwa_obc__qassab",
+          "name": "Qassab (Qureshi)",
+          "name_hi": "कस्साब (कुरैशी)",
+          "synonym": true
+        },
+        {
+          "id": "chikwa_obc__kasai",
+          "name": "Kasai",
+          "name_hi": "कसाई",
+          "synonym": true
+        },
+        {
+          "id": "chikwa_obc__qassai",
+          "name": "Qassai",
+          "name_hi": "कस्साई",
+          "synonym": true
+        },
+        {
+          "id": "chikwa_obc__chak",
+          "name": "Chak",
+          "name_hi": "चक",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 17",
+      "central_list": true
+    },
+    {
+      "id": "chhipi_obc",
+      "name": "Chhipi",
+      "name_hi": "छीपी",
+      "category": "OBC",
+      "also_known_as": [
+        "Chhipe"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "chhipi_obc__chhipe",
+          "name": "Chhipe",
+          "name_hi": "छीपे",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 18",
+      "central_list": true
+    },
+    {
+      "id": "jogi_obc",
+      "name": "Jogi",
+      "name_hi": "जोगी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 19",
+      "central_list": true
+    },
+    {
+      "id": "jhoja_obc",
+      "name": "Jhoja",
+      "name_hi": "झोजा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 20",
+      "central_list": true
+    },
+    {
+      "id": "dafali_obc",
+      "name": "Dafali",
+      "name_hi": "दफाली",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 21",
+      "central_list": true
+    },
+    {
+      "id": "tamoli_obc",
+      "name": "Tamoli",
+      "name_hi": "तमोली",
+      "category": "OBC",
+      "also_known_as": [
+        "Barai",
+        "Chaurasia"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "tamoli_obc__barai",
+          "name": "Barai",
+          "name_hi": "बरई",
+          "synonym": true
+        },
+        {
+          "id": "tamoli_obc__chaurasia",
+          "name": "Chaurasia",
+          "name_hi": "चौरसिया",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 22",
+      "central_list": true
+    },
+    {
+      "id": "teli_obc",
+      "name": "Teli",
+      "name_hi": "तेली",
+      "category": "OBC",
+      "also_known_as": [
+        "Samani",
+        "Rogangar"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "teli_obc__teli_malik",
+          "name": "Teli Malik (Muslim)",
+          "name_hi": "तेली मलिक (मुस्लिम)"
+        },
+        {
+          "id": "teli_obc__teli_sahu",
+          "name": "Teli Sahu",
+          "name_hi": "तेली साहू"
+        },
+        {
+          "id": "teli_obc__teli_rathore",
+          "name": "Teli Rathore",
+          "name_hi": "तेली राठौर"
+        },
+        {
+          "id": "teli_obc__samani",
+          "name": "Samani",
+          "name_hi": "सामानी",
+          "synonym": true
+        },
+        {
+          "id": "teli_obc__rogangar",
+          "name": "Rogangar",
+          "name_hi": "रोगनगर",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 23",
+      "central_list": true
+    },
+    {
+      "id": "darzi_obc",
+      "name": "Darzi",
+      "name_hi": "दर्ज़ी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 24",
+      "central_list": true
+    },
+    {
+      "id": "dhivar_obc",
+      "name": "Dhivar",
+      "name_hi": "धीवर",
+      "category": "OBC",
+      "also_known_as": [
+        "Dhiver"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "dhivar_obc__dhiver",
+          "name": "Dhiver",
+          "name_hi": "धीवर",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 25",
+      "central_list": true
+    },
+    {
+      "id": "naqqal_obc",
+      "name": "Naqqal",
+      "name_hi": "नक़्क़ाल",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 26",
+      "central_list": true
+    },
+    {
+      "id": "nat_obc",
+      "name": "Nat",
+      "name_hi": "नट",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 27",
+      "note": "OBC entry excludes those included in the Scheduled Castes",
+      "central_list": true
+    },
+    {
+      "id": "nayak_obc",
+      "name": "Nayak",
+      "name_hi": "नायक",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 28",
+      "central_list": true
+    },
+    {
+      "id": "faqir_obc",
+      "name": "Faqir",
+      "name_hi": "फ़क़ीर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 29",
+      "central_list": true
+    },
+    {
+      "id": "banjara_obc",
+      "name": "Banjara",
+      "name_hi": "बंजारा",
+      "category": "OBC",
+      "also_known_as": [
+        "Mukeri",
+        "Ranki",
+        "Mekrani"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "banjara_obc__mukeri",
+          "name": "Mukeri",
+          "name_hi": "मुकेरी",
+          "synonym": true
+        },
+        {
+          "id": "banjara_obc__ranki",
+          "name": "Ranki",
+          "name_hi": "रंकी",
+          "synonym": true
+        },
+        {
+          "id": "banjara_obc__mekrani",
+          "name": "Mekrani",
+          "name_hi": "मेकरानी",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 30",
+      "central_list": true
+    },
+    {
+      "id": "barhai_obc",
+      "name": "Barhai",
+      "name_hi": "बढ़ई",
+      "category": "OBC",
+      "also_known_as": [
+        "Badhai",
+        "Viswakarma",
+        "Ramgarhia"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "barhai_obc__viswakarma",
+          "name": "Viswakarma",
+          "name_hi": "विश्वकर्मा"
+        },
+        {
+          "id": "barhai_obc__ramgarhia",
+          "name": "Ramgarhia",
+          "name_hi": "रामगढ़िया"
+        },
+        {
+          "id": "barhai_obc__panchal",
+          "name": "Panchal",
+          "name_hi": "पांचाल"
+        },
+        {
+          "id": "barhai_obc__badhai",
+          "name": "Badhai",
+          "name_hi": "बढ़ई",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 31",
+      "central_list": true
+    },
+    {
+      "id": "bari_obc",
+      "name": "Bari",
+      "name_hi": "बारी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 32",
+      "central_list": true
+    },
+    {
+      "id": "bairagi_obc",
+      "name": "Bairagi",
+      "name_hi": "बैरागी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 33",
+      "central_list": true
+    },
+    {
+      "id": "bind_obc",
+      "name": "Bind",
+      "name_hi": "बिंद",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 34",
+      "central_list": true
+    },
+    {
+      "id": "biyar_obc",
+      "name": "Biyar",
+      "name_hi": "बियार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 35",
+      "central_list": true
+    },
+    {
+      "id": "bhar_obc",
+      "name": "Bhar",
+      "name_hi": "भर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 36",
+      "central_list": true
+    },
+    {
+      "id": "bhurji_obc",
+      "name": "Bhurji",
+      "name_hi": "भुर्जी",
+      "category": "OBC",
+      "also_known_as": [
+        "Bharbhuja",
+        "Bharbhunja",
+        "Bhooj",
+        "Kandu"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "bhurji_obc__bharbhuja",
+          "name": "Bharbhuja",
+          "name_hi": "भड़भूजा",
+          "synonym": true
+        },
+        {
+          "id": "bhurji_obc__bharbhunja",
+          "name": "Bharbhunja",
+          "name_hi": "भड़भूँजा",
+          "synonym": true
+        },
+        {
+          "id": "bhurji_obc__bhooj",
+          "name": "Bhooj",
+          "name_hi": "भूँज",
+          "synonym": true
+        },
+        {
+          "id": "bhurji_obc__kandu",
+          "name": "Kandu",
+          "name_hi": "कांदू",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 37",
+      "central_list": true
+    },
+    {
+      "id": "bhathiara_obc",
+      "name": "Bhathiara",
+      "name_hi": "भटियारा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 38",
+      "central_list": true
+    },
+    {
+      "id": "mali_obc",
+      "name": "Mali",
+      "name_hi": "माली",
+      "category": "OBC",
+      "also_known_as": [
+        "Saini",
+        "Baghban"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "mali_obc__saini",
+          "name": "Saini",
+          "name_hi": "सैनी",
+          "synonym": true
+        },
+        {
+          "id": "mali_obc__baghban",
+          "name": "Baghban",
+          "name_hi": "बागबान",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 39",
+      "central_list": true
+    },
+    {
+      "id": "manihar_obc",
+      "name": "Manihar",
+      "name_hi": "मनिहार",
+      "category": "OBC",
+      "also_known_as": [
+        "Kacher",
+        "Lakher",
+        "Lakhera",
+        "Churihar"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "manihar_obc__kacher",
+          "name": "Kacher",
+          "name_hi": "कचेर",
+          "synonym": true
+        },
+        {
+          "id": "manihar_obc__lakher",
+          "name": "Lakher",
+          "name_hi": "लखेर",
+          "synonym": true
+        },
+        {
+          "id": "manihar_obc__lakhera",
+          "name": "Lakhera",
+          "name_hi": "लखेरा",
+          "synonym": true
+        },
+        {
+          "id": "manihar_obc__churihar",
+          "name": "Churihar",
+          "name_hi": "चूड़ीहार",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 40",
+      "note": "Excludes Lakhera sub-caste of Brahmans in Tehri Garhwal region",
+      "central_list": true
+    },
+    {
+      "id": "murao_obc",
+      "name": "Murao",
+      "name_hi": "मुराव",
+      "category": "OBC",
+      "also_known_as": [
+        "Murai",
+        "Maurya"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "murao_obc__murai",
+          "name": "Murai",
+          "name_hi": "मुराई",
+          "synonym": true
+        },
+        {
+          "id": "murao_obc__maurya",
+          "name": "Maurya",
+          "name_hi": "मौर्य",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 41",
+      "central_list": true
+    },
+    {
+      "id": "momin_obc",
+      "name": "Momin",
+      "name_hi": "मोमिन",
+      "category": "OBC",
+      "also_known_as": [
+        "Ansar",
+        "Ansari",
+        "Julah"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "momin_obc__ansar",
+          "name": "Ansar",
+          "name_hi": "अंसार",
+          "synonym": true
+        },
+        {
+          "id": "momin_obc__ansari",
+          "name": "Ansari",
+          "name_hi": "अंसारी",
+          "synonym": true
+        },
+        {
+          "id": "momin_obc__julah",
+          "name": "Julah",
+          "name_hi": "जुलाहा",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 42",
+      "central_list": true
+    },
+    {
+      "id": "mirasi_obc",
+      "name": "Mirasi",
+      "name_hi": "मिरासी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 43",
+      "central_list": true
+    },
+    {
+      "id": "muslim_kayastha_obc",
+      "name": "Muslim Kayastha",
+      "name_hi": "मुस्लिम कायस्थ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 44",
+      "central_list": true
+    },
+    {
+      "id": "naddaf_obc",
+      "name": "Naddaf",
+      "name_hi": "नद्दाफ",
+      "category": "OBC",
+      "also_known_as": [
+        "Dhunia",
+        "Mansoori",
+        "Behna",
+        "Kandere",
+        "Kadere",
+        "Pinjara"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "naddaf_obc__dhunia",
+          "name": "Dhunia",
+          "name_hi": "धुनिया",
+          "synonym": true
+        },
+        {
+          "id": "naddaf_obc__mansoori",
+          "name": "Mansoori",
+          "name_hi": "मंसूरी",
+          "synonym": true
+        },
+        {
+          "id": "naddaf_obc__behna",
+          "name": "Behna",
+          "name_hi": "बेहना",
+          "synonym": true
+        },
+        {
+          "id": "naddaf_obc__kandere",
+          "name": "Kandere",
+          "name_hi": "कंडेरे",
+          "synonym": true
+        },
+        {
+          "id": "naddaf_obc__kadere",
+          "name": "Kadere",
+          "name_hi": "कडेरे",
+          "synonym": true
+        },
+        {
+          "id": "naddaf_obc__pinjara",
+          "name": "Pinjara",
+          "name_hi": "पिंजारा",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 45",
+      "central_list": true
+    },
+    {
+      "id": "marchha_obc",
+      "name": "Marchha",
+      "name_hi": "मरछा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 46",
+      "central_list": true
+    },
+    {
+      "id": "rangrez_obc",
+      "name": "Rangrez",
+      "name_hi": "रंगरेज़",
+      "category": "OBC",
+      "also_known_as": [
+        "Rangwa"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "rangrez_obc__rangwa",
+          "name": "Rangwa",
+          "name_hi": "रंगवा",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 47",
+      "central_list": true
+    },
+    {
+      "id": "lodh_obc",
+      "name": "Lodh",
+      "name_hi": "लोध",
+      "category": "OBC",
+      "also_known_as": [
+        "Lodha",
+        "Lodhi",
+        "Lodhi-Rajput"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "lodh_obc__lodha",
+          "name": "Lodha",
+          "name_hi": "लोधा"
+        },
+        {
+          "id": "lodh_obc__lodhi",
+          "name": "Lodhi",
+          "name_hi": "लोधी"
+        },
+        {
+          "id": "lodh_obc__lodhi_rajput",
+          "name": "Lodhi-Rajput",
+          "name_hi": "लोधी-राजपूत"
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 48",
+      "central_list": true
+    },
+    {
+      "id": "lohar_obc",
+      "name": "Lohar",
+      "name_hi": "लोहार",
+      "category": "OBC",
+      "also_known_as": [
+        "Luhar",
+        "Saifi"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "lohar_obc__luhar",
+          "name": "Luhar",
+          "name_hi": "लुहार",
+          "synonym": true
+        },
+        {
+          "id": "lohar_obc__saifi",
+          "name": "Saifi",
+          "name_hi": "सैफी",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 49",
+      "central_list": true
+    },
+    {
+      "id": "lonia_obc",
+      "name": "Lonia",
+      "name_hi": "लोनिया",
+      "category": "OBC",
+      "also_known_as": [
+        "Noniya",
+        "Luniya",
+        "Gole Thakur",
+        "Nunere"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "lonia_obc__noniya",
+          "name": "Noniya",
+          "name_hi": "नोनिया",
+          "synonym": true
+        },
+        {
+          "id": "lonia_obc__luniya",
+          "name": "Luniya",
+          "name_hi": "लुनिया",
+          "synonym": true
+        },
+        {
+          "id": "lonia_obc__gole_thakur",
+          "name": "Gole Thakur",
+          "name_hi": "गोले ठाकुर",
+          "synonym": true
+        },
+        {
+          "id": "lonia_obc__nunere",
+          "name": "Nunere",
+          "name_hi": "नुनेरे",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 50",
+      "central_list": true
+    },
+    {
+      "id": "sonar_obc",
+      "name": "Sonar",
+      "name_hi": "सोनार",
+      "category": "OBC",
+      "also_known_as": [
+        "Sunar"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "sonar_obc__sunar",
+          "name": "Sunar",
+          "name_hi": "सुनार",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 51",
+      "central_list": true
+    },
+    {
+      "id": "halwai_obc",
+      "name": "Halwai",
+      "name_hi": "हलवाई",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 52",
+      "central_list": true
+    },
+    {
+      "id": "hajjam_obc",
+      "name": "Hajjam",
+      "name_hi": "हज्जाम",
+      "category": "OBC",
+      "also_known_as": [
+        "Nai",
+        "Salmani",
+        "Sain (Nai)"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "hajjam_obc__nai",
+          "name": "Nai",
+          "name_hi": "नाई",
+          "synonym": true
+        },
+        {
+          "id": "hajjam_obc__salmani",
+          "name": "Salmani",
+          "name_hi": "सलमानी",
+          "synonym": true
+        },
+        {
+          "id": "hajjam_obc__sain",
+          "name": "Sain (Nai)",
+          "name_hi": "सैन (नाई)",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 53",
+      "central_list": true
+    },
+    {
+      "id": "halalkhor_obc",
+      "name": "Halalkhor",
+      "name_hi": "हलालखोर",
+      "category": "OBC",
+      "also_known_as": [
+        "Hela",
+        "Lalbegi"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "halalkhor_obc__hela",
+          "name": "Hela",
+          "name_hi": "हेला",
+          "synonym": true
+        },
+        {
+          "id": "halalkhor_obc__lalbegi",
+          "name": "Lalbegi",
+          "name_hi": "लालबेगी",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 54",
+      "note": "Other than those in the Scheduled Castes list",
+      "central_list": true
+    },
+    {
+      "id": "dhobi_obc",
+      "name": "Dhobi",
+      "name_hi": "धोबी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 55",
+      "note": "Other than those already in the Scheduled Castes list for UP",
+      "central_list": true
+    },
+    {
+      "id": "mewati_obc",
+      "name": "Mewati",
+      "name_hi": "मेवाती",
+      "category": "OBC",
+      "also_known_as": [
+        "Meo"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "mewati_obc__meo",
+          "name": "Meo",
+          "name_hi": "मेव",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 56",
+      "central_list": true
+    },
+    {
+      "id": "saqqa_bhisti_obc",
+      "name": "Saqqa-Bhisti",
+      "name_hi": "सक्का-भिश्ती",
+      "category": "OBC",
+      "also_known_as": [
+        "Bhisti-Abbassi"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "saqqa_bhisti_obc__bhisti_abbassi",
+          "name": "Bhisti-Abbassi",
+          "name_hi": "भिश्ती-अब्बासी",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 57",
+      "central_list": true
+    },
+    {
+      "id": "koshta_obc",
+      "name": "Koshta",
+      "name_hi": "कोष्टा",
+      "category": "OBC",
+      "also_known_as": [
+        "Koshti"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "koshta_obc__koshti",
+          "name": "Koshti",
+          "name_hi": "कोष्टी",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 58",
+      "central_list": true
+    },
+    {
+      "id": "khumra_obc",
+      "name": "Khumra",
+      "name_hi": "खुमरा",
+      "category": "OBC",
+      "also_known_as": [
+        "Sangtarash",
+        "Hansiri"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "khumra_obc__sangtarash",
+          "name": "Sangtarash",
+          "name_hi": "संगतराश",
+          "synonym": true
+        },
+        {
+          "id": "khumra_obc__hansiri",
+          "name": "Hansiri",
+          "name_hi": "हंसीरी",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 59",
+      "central_list": true
+    },
+    {
+      "id": "patwa_obc",
+      "name": "Patwa",
+      "name_hi": "पटवा",
+      "category": "OBC",
+      "also_known_as": [
+        "Patua",
+        "Pathar",
+        "Tatwa"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "patwa_obc__patua",
+          "name": "Patua",
+          "name_hi": "पटुआ",
+          "synonym": true
+        },
+        {
+          "id": "patwa_obc__pathar",
+          "name": "Pathar",
+          "name_hi": "पठार",
+          "synonym": true
+        },
+        {
+          "id": "patwa_obc__tatwa",
+          "name": "Tatwa",
+          "name_hi": "तंतवा",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 60",
+      "note": "Excludes Agarwala, Deobansi, Kharewal/Khandelwal (Baniya sub-castes) and Kharwar who claim Rajput rank",
+      "central_list": true
+    },
+    {
+      "id": "atishbaz_obc",
+      "name": "Atishbaz",
+      "name_hi": "आतिशबाज़",
+      "category": "OBC",
+      "also_known_as": [
+        "Darugar"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "atishbaz_obc__darugar",
+          "name": "Darugar",
+          "name_hi": "दारूगर",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 61",
+      "central_list": true
+    },
+    {
+      "id": "madari_obc",
+      "name": "Madari",
+      "name_hi": "मदारी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 62",
+      "central_list": true
+    },
+    {
+      "id": "nalband_obc",
+      "name": "Nalband",
+      "name_hi": "नालबंद",
+      "category": "OBC",
+      "also_known_as": [
+        "Sais"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "nalband_obc__sais",
+          "name": "Sais",
+          "name_hi": "साईस",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 63",
+      "central_list": true
+    },
+    {
+      "id": "bhand_obc",
+      "name": "Bhand",
+      "name_hi": "भांड",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 64",
+      "central_list": true
+    },
+    {
+      "id": "mochi_obc",
+      "name": "Mochi",
+      "name_hi": "मोची",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 65",
+      "note": "Excluding those in the Scheduled Castes list of UP",
+      "central_list": true
+    },
+    {
+      "id": "raj_obc",
+      "name": "Raj",
+      "name_hi": "राज",
+      "category": "OBC",
+      "also_known_as": [
+        "Memar"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "raj_obc__memar",
+          "name": "Memar",
+          "name_hi": "मेमार",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 66",
+      "central_list": true
+    },
+    {
+      "id": "sheikh_sarvari_obc",
+      "name": "Sheikh Sarvari",
+      "name_hi": "शेख़ सरवरी",
+      "category": "OBC",
+      "also_known_as": [
+        "Pirai",
+        "Peerahi"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "sheikh_sarvari_obc__pirai",
+          "name": "Pirai",
+          "name_hi": "पिराई",
+          "synonym": true
+        },
+        {
+          "id": "sheikh_sarvari_obc__peerahi",
+          "name": "Peerahi",
+          "name_hi": "पीराही",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 67",
+      "central_list": true
+    },
+    {
+      "id": "aheria_obc",
+      "name": "Aheria",
+      "name_hi": "अहेरिया",
+      "category": "OBC",
+      "also_known_as": [
+        "Aheriya"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "aheria_obc__aheriya",
+          "name": "Aheriya",
+          "name_hi": "अहेरिया",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 68",
+      "central_list": true
+    },
+    {
+      "id": "bot_obc",
+      "name": "Bot",
+      "name_hi": "बोट",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 69",
+      "note": "Does not include Bhotia, who are in the ST list",
+      "central_list": true
+    },
+    {
+      "id": "kuthaliya_bora_obc",
+      "name": "Kuthaliya Bora",
+      "name_hi": "कुथलिया बोरा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 70",
+      "note": "Almora, Pithoragarh, Bageshwar and Nainital districts (now Uttarakhand)",
+      "central_list": true
+    },
+    {
+      "id": "kalal_obc",
+      "name": "Kalal",
+      "name_hi": "कलाल",
+      "category": "OBC",
+      "also_known_as": [
+        "Kalwar",
+        "Kalar"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kalal_obc__kalwar",
+          "name": "Kalwar",
+          "name_hi": "कलवार",
+          "synonym": true
+        },
+        {
+          "id": "kalal_obc__kalar",
+          "name": "Kalar",
+          "name_hi": "कलार",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 71",
+      "central_list": true
+    },
+    {
+      "id": "dohar_obc",
+      "name": "Dohar",
+      "name_hi": "दोहर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 72",
+      "central_list": true
+    },
+    {
+      "id": "kasera_obc",
+      "name": "Kasera",
+      "name_hi": "कसेरा",
+      "category": "OBC",
+      "also_known_as": [
+        "Thathera",
+        "Tamrakar",
+        "Kalaikar"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kasera_obc__thathera",
+          "name": "Thathera",
+          "name_hi": "ठठेरा",
+          "synonym": true
+        },
+        {
+          "id": "kasera_obc__tamrakar",
+          "name": "Tamrakar",
+          "name_hi": "ताम्रकार",
+          "synonym": true
+        },
+        {
+          "id": "kasera_obc__kalaikar",
+          "name": "Kalaikar",
+          "name_hi": "कलईकर",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 73",
+      "central_list": true
+    },
+    {
+      "id": "rai_sikh_obc",
+      "name": "Rai Sikh",
+      "name_hi": "राय सिख",
+      "category": "OBC",
+      "also_known_as": [
+        "Mahatam"
+      ],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "rai_sikh_obc__mahatam",
+          "name": "Mahatam",
+          "name_hi": "महतम",
+          "synonym": true
+        }
+      ],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 74",
+      "central_list": true
+    },
+    {
+      "id": "unai_sahu_obc",
+      "name": "Unai Sahu",
+      "name_hi": "उनाई साहू",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 75",
+      "central_list": true
+    },
+    {
+      "id": "gada_obc",
+      "name": "Gada",
+      "name_hi": "गडा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs for Uttar Pradesh (NCBC), entry 76",
+      "central_list": true
+    },
+    {
+      "id": "arrak_obc",
+      "name": "Arrak (State OBC)",
+      "name_hi": "अर्राक",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "idrisi_obc",
+      "name": "Idrisi (State OBC)",
+      "name_hi": "इदरीसी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "katua_obc",
+      "name": "Katua (State OBC)",
+      "name_hi": "कतुआ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "kamboj_obc",
+      "name": "Kamboj (State OBC)",
+      "name_hi": "कम्बोज",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "karan_obc",
+      "name": "Karan (State OBC)",
+      "name_hi": "करण (कर्ण)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "kashyap_obc",
+      "name": "Kashyap (State OBC)",
+      "name_hi": "कश्यप",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "kasaundhan_obc",
+      "name": "Kasaundhan (State OBC)",
+      "name_hi": "कसौंधन",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "kakustha_obc",
+      "name": "Kakustha (State OBC)",
+      "name_hi": "काकुस्थ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "kodri_obc",
+      "name": "Kodri (State OBC)",
+      "name_hi": "कोड़री",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "gandhi_obc",
+      "name": "Gandhi (State OBC)",
+      "name_hi": "गन्धी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "chanau_obc",
+      "name": "Chanau (State OBC)",
+      "name_hi": "चनऊ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "jagid_obc",
+      "name": "Jagid (State OBC)",
+      "name_hi": "जागीड़",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "jat_obc",
+      "name": "Jat (State OBC)",
+      "name_hi": "जाट",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "joriya_obc",
+      "name": "Joriya (State OBC)",
+      "name_hi": "जोरिया",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "devvanshi_obc",
+      "name": "Devvanshi (State OBC)",
+      "name_hi": "देववंशी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "dangi_obc",
+      "name": "Dangi (State OBC)",
+      "name_hi": "दांगी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "dhakad_obc",
+      "name": "Dhakad (State OBC)",
+      "name_hi": "धाकड़",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "dhiman_obc",
+      "name": "Dhiman (State OBC)",
+      "name_hi": "धीमान",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "nanbai_obc",
+      "name": "Nanbai (State OBC)",
+      "name_hi": "नानबाई",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "nishad_obc",
+      "name": "Nishad (State OBC)",
+      "name_hi": "निषाद",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "nishad_obc__mallah",
+          "name": "Mallah",
+          "name_hi": "मल्लाह"
+        },
+        {
+          "id": "nishad_obc__kewat",
+          "name": "Kewat",
+          "name_hi": "केवट"
+        },
+        {
+          "id": "nishad_obc__bind",
+          "name": "Bind",
+          "name_hi": "बिंद"
+        },
+        {
+          "id": "nishad_obc__dhivar",
+          "name": "Dhivar",
+          "name_hi": "धीवर"
+        },
+        {
+          "id": "nishad_obc__dhimar",
+          "name": "Dhimar",
+          "name_hi": "धीमर"
+        },
+        {
+          "id": "nishad_obc__manjhi",
+          "name": "Manjhi",
+          "name_hi": "माझी"
+        },
+        {
+          "id": "nishad_obc__machhua",
+          "name": "Machhua",
+          "name_hi": "मछुआ"
+        },
+        {
+          "id": "nishad_obc__batham",
+          "name": "Batham",
+          "name_hi": "बाथम"
+        },
+        {
+          "id": "nishad_obc__turha",
+          "name": "Turha",
+          "name_hi": "तुरहा"
+        },
+        {
+          "id": "nishad_obc__godia",
+          "name": "Godia",
+          "name_hi": "गोडिया"
+        },
+        {
+          "id": "nishad_obc__kashyap",
+          "name": "Kashyap",
+          "name_hi": "कश्यप"
+        }
+      ],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "patel_obc",
+      "name": "Patel (State OBC)",
+      "name_hi": "पटेल",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "patehra_obc",
+      "name": "Patehra (State OBC)",
+      "name_hi": "पटेहरा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "pathara_obc",
+      "name": "Pathara (State OBC)",
+      "name_hi": "पटहारा",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "pal_obc",
+      "name": "Pal (State OBC)",
+      "name_hi": "पाल",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "baghel_obc",
+      "name": "Baghel (State OBC)",
+      "name_hi": "बघेल",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "mukerani_obc",
+      "name": "Mukerani (State OBC)",
+      "name_hi": "मुकैरानी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "mahigir_obc",
+      "name": "Mahigir (State OBC)",
+      "name_hi": "माहीगीर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "mirshikar_obc",
+      "name": "Mirshikar (State OBC)",
+      "name_hi": "मीरशिकार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "modanwal_obc",
+      "name": "Modanwal (State OBC)",
+      "name_hi": "मोदनवाल",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "rajbhar_obc",
+      "name": "Rajbhar (State OBC)",
+      "name_hi": "राजभर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "rod_obc",
+      "name": "Rod (State OBC)",
+      "name_hi": "रोड़",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "rauniyar_obc",
+      "name": "Rauniyar (State OBC)",
+      "name_hi": "रौनियार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "lot_obc",
+      "name": "Lot (State OBC)",
+      "name_hi": "लोट",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "shrivas_obc",
+      "name": "Shrivas (State OBC)",
+      "name_hi": "श्रीवास",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "savita_obc",
+      "name": "Savita (State OBC)",
+      "name_hi": "सविता",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "bhat_obc",
+      "name": "Bhat (State OBC)",
+      "name_hi": "भाट",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "UP State OBC list (reproduced from secondary sources; not in Central list) - verify with UP Backward Classes Welfare Dept",
+      "central_list": false
+    },
+    {
+      "id": "brahmin_gen",
+      "name": "Brahmin",
+      "name_hi": "ब्राह्मण",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_gen__kanyakubja",
+          "name": "Kanyakubja",
+          "name_hi": "कान्यकुब्ज"
+        },
+        {
+          "id": "brahmin_gen__saryupareen",
+          "name": "Saryupareen",
+          "name_hi": "सरयूपारीण"
+        },
+        {
+          "id": "brahmin_gen__gaur",
+          "name": "Gaur",
+          "name_hi": "गौड़"
+        },
+        {
+          "id": "brahmin_gen__sanadhya",
+          "name": "Sanadhya",
+          "name_hi": "सनाढ्य"
+        },
+        {
+          "id": "brahmin_gen__maithil",
+          "name": "Maithil",
+          "name_hi": "मैथिल"
+        },
+        {
+          "id": "brahmin_gen__saraswat",
+          "name": "Saraswat",
+          "name_hi": "सारस्वत"
+        },
+        {
+          "id": "brahmin_gen__jijhotia",
+          "name": "Jijhotia",
+          "name_hi": "जिझौतिया"
+        },
+        {
+          "id": "brahmin_gen__bhumihar_brahmin",
+          "name": "Bhumihar Brahmin",
+          "name_hi": "भूमिहार ब्राह्मण"
+        },
+        {
+          "id": "brahmin_gen__gujarati_brahmin",
+          "name": "Gujarati Brahmin",
+          "name_hi": "गुजराती ब्राह्मण"
+        },
+        {
+          "id": "brahmin_gen__sakaldwipi",
+          "name": "Sakaldwipi",
+          "name_hi": "शाकद्वीपी"
+        },
+        {
+          "id": "brahmin_gen__audichya",
+          "name": "Audichya",
+          "name_hi": "औदीच्य"
+        },
+        {
+          "id": "brahmin_gen__mohyal",
+          "name": "Mohyal",
+          "name_hi": "मोहयाल"
+        },
+        {
+          "id": "brahmin_gen__dasa",
+          "name": "Dasa",
+          "name_hi": "दशा"
+        },
+        {
+          "id": "brahmin_gen__tyagi",
+          "name": "Tyagi",
+          "name_hi": "त्यागी"
+        },
+        {
+          "id": "brahmin_gen__pahadi_brahmin",
+          "name": "Pahadi Brahmin",
+          "name_hi": "पहाड़ी ब्राह्मण"
+        },
+        {
+          "id": "brahmin_gen__tiwari",
+          "name": "Tiwari",
+          "name_hi": "तिवारी"
+        },
+        {
+          "id": "brahmin_gen__tripathi",
+          "name": "Tripathi",
+          "name_hi": "त्रिपाठी"
+        },
+        {
+          "id": "brahmin_gen__pandey",
+          "name": "Pandey",
+          "name_hi": "पांडेय"
+        },
+        {
+          "id": "brahmin_gen__mishra",
+          "name": "Mishra",
+          "name_hi": "मिश्र"
+        },
+        {
+          "id": "brahmin_gen__shukla",
+          "name": "Shukla",
+          "name_hi": "शुक्ल"
+        },
+        {
+          "id": "brahmin_gen__dubey",
+          "name": "Dubey",
+          "name_hi": "दुबे"
+        },
+        {
+          "id": "brahmin_gen__upadhyay",
+          "name": "Upadhyay",
+          "name_hi": "उपाध्याय"
+        },
+        {
+          "id": "brahmin_gen__chaturvedi",
+          "name": "Chaturvedi",
+          "name_hi": "चतुर्वेदी"
+        },
+        {
+          "id": "brahmin_gen__dixit",
+          "name": "Dixit",
+          "name_hi": "दीक्षित"
+        },
+        {
+          "id": "brahmin_gen__awasthi",
+          "name": "Awasthi",
+          "name_hi": "अवस्थी"
+        },
+        {
+          "id": "brahmin_gen__bajpai",
+          "name": "Bajpai",
+          "name_hi": "वाजपेयी"
+        },
+        {
+          "id": "brahmin_gen__agnihotri",
+          "name": "Agnihotri",
+          "name_hi": "अग्निहोत्री"
+        },
+        {
+          "id": "brahmin_gen__pathak",
+          "name": "Pathak",
+          "name_hi": "पाठक"
+        },
+        {
+          "id": "brahmin_gen__trivedi",
+          "name": "Trivedi",
+          "name_hi": "त्रिवेदी"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "rajput_gen",
+      "name": "Rajput",
+      "name_hi": "राजपूत",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "rajput_gen__chauhan",
+          "name": "Chauhan",
+          "name_hi": "चौहान"
+        },
+        {
+          "id": "rajput_gen__rathore",
+          "name": "Rathore",
+          "name_hi": "राठौर"
+        },
+        {
+          "id": "rajput_gen__sengar",
+          "name": "Sengar",
+          "name_hi": "सेंगर"
+        },
+        {
+          "id": "rajput_gen__bais",
+          "name": "Bais",
+          "name_hi": "बैस"
+        },
+        {
+          "id": "rajput_gen__gaharwar",
+          "name": "Gaharwar",
+          "name_hi": "गहरवार"
+        },
+        {
+          "id": "rajput_gen__kachhwaha",
+          "name": "Kachhwaha",
+          "name_hi": "कछवाहा"
+        },
+        {
+          "id": "rajput_gen__parmar",
+          "name": "Parmar",
+          "name_hi": "परमार"
+        },
+        {
+          "id": "rajput_gen__tomar",
+          "name": "Tomar",
+          "name_hi": "तोमर"
+        },
+        {
+          "id": "rajput_gen__bhadauria",
+          "name": "Bhadauria",
+          "name_hi": "भदौरिया"
+        },
+        {
+          "id": "rajput_gen__bundela",
+          "name": "Bundela",
+          "name_hi": "बुंदेला"
+        },
+        {
+          "id": "rajput_gen__raghuvanshi",
+          "name": "Raghuvanshi",
+          "name_hi": "रघुवंशी"
+        },
+        {
+          "id": "rajput_gen__surajvanshi",
+          "name": "Surajvanshi",
+          "name_hi": "सूर्यवंशी"
+        },
+        {
+          "id": "rajput_gen__chandel",
+          "name": "Chandel",
+          "name_hi": "चंदेल"
+        },
+        {
+          "id": "rajput_gen__solanki",
+          "name": "Solanki",
+          "name_hi": "सोलंकी"
+        },
+        {
+          "id": "rajput_gen__gaur_rajput",
+          "name": "Gaur Rajput",
+          "name_hi": "गौर राजपूत"
+        },
+        {
+          "id": "rajput_gen__bisen",
+          "name": "Bisen",
+          "name_hi": "बिसेन"
+        },
+        {
+          "id": "rajput_gen__bandhalgoti",
+          "name": "Bandhalgoti",
+          "name_hi": "बंधलगोती"
+        },
+        {
+          "id": "rajput_gen__bargujar",
+          "name": "Bargujar",
+          "name_hi": "बड़गूजर"
+        },
+        {
+          "id": "rajput_gen__bhati",
+          "name": "Bhati",
+          "name_hi": "भाटी"
+        },
+        {
+          "id": "rajput_gen__dor",
+          "name": "Dor",
+          "name_hi": "डोर"
+        },
+        {
+          "id": "rajput_gen__gautam",
+          "name": "Gautam",
+          "name_hi": "गौतम"
+        },
+        {
+          "id": "rajput_gen__gehlot",
+          "name": "Gehlot",
+          "name_hi": "गहलोत"
+        },
+        {
+          "id": "rajput_gen__jadaun",
+          "name": "Jadaun",
+          "name_hi": "जादौन"
+        },
+        {
+          "id": "rajput_gen__nanwag",
+          "name": "Nanwag",
+          "name_hi": "नानवाग"
+        },
+        {
+          "id": "rajput_gen__parihar",
+          "name": "Parihar",
+          "name_hi": "परिहार"
+        },
+        {
+          "id": "rajput_gen__pundir",
+          "name": "Pundir",
+          "name_hi": "पुंडीर"
+        },
+        {
+          "id": "rajput_gen__sisodia",
+          "name": "Sisodia",
+          "name_hi": "सिसोदिया"
+        },
+        {
+          "id": "rajput_gen__baruwar",
+          "name": "Baruwar",
+          "name_hi": "बरुवार"
+        },
+        {
+          "id": "rajput_gen__bahrelia",
+          "name": "Bahrelia",
+          "name_hi": "बहरेलिया"
+        },
+        {
+          "id": "rajput_gen__dikhit",
+          "name": "Dikhit",
+          "name_hi": "दिक्षित"
+        },
+        {
+          "id": "rajput_gen__vishen",
+          "name": "Vishen",
+          "name_hi": "विसेन"
+        },
+        {
+          "id": "rajput_gen__rawa",
+          "name": "Rawa",
+          "name_hi": "रावा"
+        },
+        {
+          "id": "rajput_gen__srinet",
+          "name": "Srinet",
+          "name_hi": "श्रीनेत"
+        },
+        {
+          "id": "rajput_gen__paliwar",
+          "name": "Paliwar",
+          "name_hi": "पालीवार"
+        },
+        {
+          "id": "rajput_gen__dhakrey",
+          "name": "Dhakrey",
+          "name_hi": "धाकरे"
+        },
+        {
+          "id": "rajput_gen__kalachuri",
+          "name": "Kalachuri",
+          "name_hi": "कलचुरी"
+        },
+        {
+          "id": "rajput_gen__naagvanshi",
+          "name": "Naagvanshi",
+          "name_hi": "नागवंशी"
+        },
+        {
+          "id": "rajput_gen__sikarwar",
+          "name": "Sikarwar",
+          "name_hi": "सिकरवार"
+        },
+        {
+          "id": "rajput_gen__kaushik",
+          "name": "Kaushik",
+          "name_hi": "कौशिक"
+        },
+        {
+          "id": "rajput_gen__jhala",
+          "name": "Jhala",
+          "name_hi": "झाला"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "kayastha_gen",
+      "name": "Kayastha",
+      "name_hi": "कायस्थ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kayastha_gen__srivastava",
+          "name": "Srivastava",
+          "name_hi": "श्रीवास्तव"
+        },
+        {
+          "id": "kayastha_gen__mathur",
+          "name": "Mathur",
+          "name_hi": "माथुर"
+        },
+        {
+          "id": "kayastha_gen__saxena",
+          "name": "Saxena",
+          "name_hi": "सक्सेना"
+        },
+        {
+          "id": "kayastha_gen__bhatnagar",
+          "name": "Bhatnagar",
+          "name_hi": "भटनागर"
+        },
+        {
+          "id": "kayastha_gen__nigam",
+          "name": "Nigam",
+          "name_hi": "निगम"
+        },
+        {
+          "id": "kayastha_gen__ambashtha",
+          "name": "Ambashtha",
+          "name_hi": "अम्बष्ठ"
+        },
+        {
+          "id": "kayastha_gen__kulshreshtha",
+          "name": "Kulshreshtha",
+          "name_hi": "कुलश्रेष्ठ"
+        },
+        {
+          "id": "kayastha_gen__gaur_kayastha",
+          "name": "Gaur Kayastha",
+          "name_hi": "गौड़ कायस्थ"
+        },
+        {
+          "id": "kayastha_gen__suryadhwaj",
+          "name": "Suryadhwaj",
+          "name_hi": "सूर्यध्वज"
+        },
+        {
+          "id": "kayastha_gen__asthana",
+          "name": "Asthana",
+          "name_hi": "अस्थाना"
+        },
+        {
+          "id": "kayastha_gen__karan",
+          "name": "Karan",
+          "name_hi": "करण"
+        },
+        {
+          "id": "kayastha_gen__chitraguptavanshi",
+          "name": "Chitraguptavanshi",
+          "name_hi": "चित्रगुप्तवंशी"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "baniya_gen",
+      "name": "Baniya",
+      "name_hi": "बनिया",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "baniya_gen__agrawal",
+          "name": "Agrawal",
+          "name_hi": "अग्रवाल"
+        },
+        {
+          "id": "baniya_gen__gupta",
+          "name": "Gupta",
+          "name_hi": "गुप्ता"
+        },
+        {
+          "id": "baniya_gen__khandelwal",
+          "name": "Khandelwal",
+          "name_hi": "खंडेलवाल"
+        },
+        {
+          "id": "baniya_gen__maheshwari",
+          "name": "Maheshwari",
+          "name_hi": "माहेश्वरी"
+        },
+        {
+          "id": "baniya_gen__rastogi",
+          "name": "Rastogi",
+          "name_hi": "रस्तोगी"
+        },
+        {
+          "id": "baniya_gen__umar",
+          "name": "Umar",
+          "name_hi": "उमर"
+        },
+        {
+          "id": "baniya_gen__kasaundhan",
+          "name": "Kasaundhan",
+          "name_hi": "कसौंधन"
+        },
+        {
+          "id": "baniya_gen__jaiswal",
+          "name": "Jaiswal",
+          "name_hi": "जायसवाल"
+        },
+        {
+          "id": "baniya_gen__gahoi",
+          "name": "Gahoi",
+          "name_hi": "गहोई"
+        },
+        {
+          "id": "baniya_gen__agrahari",
+          "name": "Agrahari",
+          "name_hi": "अग्रहरि"
+        },
+        {
+          "id": "baniya_gen__barnwal",
+          "name": "Barnwal",
+          "name_hi": "बर्नवाल"
+        },
+        {
+          "id": "baniya_gen__ayodhyavasi_vaishya",
+          "name": "Ayodhyavasi Vaishya",
+          "name_hi": "अयोध्यावासी वैश्य"
+        },
+        {
+          "id": "baniya_gen__oswal",
+          "name": "Oswal",
+          "name_hi": "ओसवाल"
+        },
+        {
+          "id": "baniya_gen__ajudhyabansi",
+          "name": "Ajudhyabansi",
+          "name_hi": "अजुध्याबंसी"
+        },
+        {
+          "id": "baniya_gen__dhusar",
+          "name": "Dhusar",
+          "name_hi": "ढूसर"
+        },
+        {
+          "id": "baniya_gen__golapurab",
+          "name": "Golapurab",
+          "name_hi": "गोलापूरब"
+        },
+        {
+          "id": "baniya_gen__kasarwani",
+          "name": "Kasarwani",
+          "name_hi": "कसारवानी"
+        },
+        {
+          "id": "baniya_gen__varshney",
+          "name": "Varshney",
+          "name_hi": "वार्ष्णेय"
+        },
+        {
+          "id": "baniya_gen__rauniyar",
+          "name": "Rauniyar",
+          "name_hi": "रौनियार"
+        },
+        {
+          "id": "baniya_gen__mahawar",
+          "name": "Mahawar",
+          "name_hi": "महावर"
+        },
+        {
+          "id": "baniya_gen__porwal",
+          "name": "Porwal",
+          "name_hi": "पोरवाल"
+        },
+        {
+          "id": "baniya_gen__kasar",
+          "name": "Kasar",
+          "name_hi": "कसार"
+        },
+        {
+          "id": "baniya_gen__dhoomer",
+          "name": "Dhoomer",
+          "name_hi": "ढोमर"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "bhumihar_gen",
+      "name": "Bhumihar",
+      "name_hi": "भूमिहार",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "khatri_gen",
+      "name": "Khatri",
+      "name_hi": "खत्री",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "khatri_gen__kapoor",
+          "name": "Kapoor",
+          "name_hi": "कपूर"
+        },
+        {
+          "id": "khatri_gen__khanna",
+          "name": "Khanna",
+          "name_hi": "खन्ना"
+        },
+        {
+          "id": "khatri_gen__mehra",
+          "name": "Mehra",
+          "name_hi": "मेहरा"
+        },
+        {
+          "id": "khatri_gen__seth",
+          "name": "Seth",
+          "name_hi": "सेठ"
+        },
+        {
+          "id": "khatri_gen__tandon",
+          "name": "Tandon",
+          "name_hi": "टंडन"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "punjabi_gen",
+      "name": "Punjabi",
+      "name_hi": "पंजाबी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "punjabi_gen__arora",
+          "name": "Arora",
+          "name_hi": "अरोड़ा"
+        },
+        {
+          "id": "punjabi_gen__khatri_punjabi",
+          "name": "Khatri Punjabi",
+          "name_hi": "खत्री पंजाबी"
+        },
+        {
+          "id": "punjabi_gen__sindhi",
+          "name": "Sindhi",
+          "name_hi": "सिंधी"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "tyagi_gen",
+      "name": "Tyagi",
+      "name_hi": "त्यागी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "marwari_gen",
+      "name": "Marwari",
+      "name_hi": "मारवाड़ी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "sayyid_gen",
+      "name": "Sayyid",
+      "name_hi": "सैयद",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "sheikh_gen",
+      "name": "Sheikh",
+      "name_hi": "शेख़",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "sheikh_gen__siddiqui",
+          "name": "Siddiqui",
+          "name_hi": "सिद्दीकी"
+        },
+        {
+          "id": "sheikh_gen__usmani",
+          "name": "Usmani",
+          "name_hi": "उस्मानी"
+        },
+        {
+          "id": "sheikh_gen__faruqi",
+          "name": "Faruqi",
+          "name_hi": "फ़ारूक़ी"
+        },
+        {
+          "id": "sheikh_gen__abbasi",
+          "name": "Abbasi",
+          "name_hi": "अब्बासी"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "pathan_gen",
+      "name": "Pathan",
+      "name_hi": "पठान",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "pathan_gen__yusufzai",
+          "name": "Yusufzai",
+          "name_hi": "यूसुफ़ज़ई"
+        },
+        {
+          "id": "pathan_gen__afridi",
+          "name": "Afridi",
+          "name_hi": "अफ़रीदी"
+        },
+        {
+          "id": "pathan_gen__lodi_pathan",
+          "name": "Lodi Pathan",
+          "name_hi": "लोदी पठान"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "mughal_gen",
+      "name": "Mughal",
+      "name_hi": "मुग़ल",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "sikh_gen",
+      "name": "Sikh",
+      "name_hi": "सिख",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "jain_gen",
+      "name": "Jain",
+      "name_hi": "जैन",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "jain_gen__digambar",
+          "name": "Digambar",
+          "name_hi": "दिगंबर"
+        },
+        {
+          "id": "jain_gen__shwetambar",
+          "name": "Shwetambar",
+          "name_hi": "श्वेतांबर"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "christian_gen",
+      "name": "Christian",
+      "name_hi": "ईसाई",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "buddhist_gen",
+      "name": "Buddhist",
+      "name_hi": "बौद्ध",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "parsi_gen",
+      "name": "Parsi",
+      "name_hi": "पारसी",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "muslim_rajput_gen",
+      "name": "Muslim Rajput",
+      "name_hi": "मुस्लिम राजपूत",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_rajput_gen__rangad",
+          "name": "Rangad",
+          "name_hi": "रंघड़"
+        },
+        {
+          "id": "muslim_rajput_gen__ranghar",
+          "name": "Ranghar",
+          "name_hi": "रांघड़"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "taga_muslim_gen",
+      "name": "Taga Muslim",
+      "name_hi": "त्यागी मुस्लिम",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Uttar Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    }
+  ],
+  "source_notes": {
+    "summary": "ST: 15 entries; the first five (Bhotia, Buksa, Jaunsari, Raji, Tharu) are state-wide, the other ten (Gond, Kharwar, Saharya, Parahiya, Baiga, Pankha, Agariya, Patari, Chero, Bhuiya) apply only in the districts noted (added 2003; Gond/Kharwar district sets widened by the 2022 amendment). SC: list of Part XVIII Uttar Pradesh as published in the Constitution (Scheduled Castes) Order 1950 with district exclusions noted. OBC: NCBC Central List for UP, entries 1-76. State OBC additions (central_list:false) come from a secondary-source reproduction of the UP BC list (the official PDF at obc.uphq.in could not be fetched), so verify them; the state sub-grouping is not encoded. Extra subcastes under Ahir, Kurmi, Koeri, Kewat, Kahar, Kumhar, Barhai and Chamar are compiled from community and encyclopaedic sources, not gazetted; the same applies to subcastes under Pasi, Dhobi, Khatik, Kori, Balmiki, Tharu, Gond, Nishad, Brahmin (including surname lineages), Rajput (clans), Baniya and Muslim Rajput, which come from encyclopaedic and census-based sources; synonyms from the central list are kept in also_known_as and named sub-groups as subcastes. General is compiled from community sources, not official. Entries flagged synonym:true are official synonyms/alternate names from the gazette list; their Hindi names are standard spellings. Hindi names are standard spellings; native review is recommended for subcastes.",
+    "counts": {
+      "ST": 15,
+      "SC": 66,
+      "OBC": 112,
+      "General": 20
+    }
+  }
+}

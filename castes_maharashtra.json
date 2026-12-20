@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "state": "Maharashtra",
   "state_hi": "महाराष्ट्र",
   "state_mr": "महाराष्ट्र",
@@ -298,6 +298,22 @@
         {
           "id": "bhambi_11_sc__surjyaramnami",
           "name": "Surjyaramnami"
+        },
+        {
+          "id": "bhambi_11_sc__chambhar_maharashtra",
+          "name": "Chambhar (Maharashtra)"
+        },
+        {
+          "id": "bhambi_11_sc__dhor_chambhar",
+          "name": "Dhor Chambhar"
+        },
+        {
+          "id": "bhambi_11_sc__nalle_chambhar",
+          "name": "Nalle Chambhar"
+        },
+        {
+          "id": "bhambi_11_sc__kakkaya",
+          "name": "Kakkaya"
         }
       ],
       "entry_no": 11,
@@ -798,6 +814,34 @@
         {
           "id": "mahar_37_sc__dhegu_megu",
           "name": "Dhegu Megu"
+        },
+        {
+          "id": "mahar_37_sc__somvanshi",
+          "name": "Somvanshi"
+        },
+        {
+          "id": "mahar_37_sc__bavane",
+          "name": "Bavane"
+        },
+        {
+          "id": "mahar_37_sc__ladwan",
+          "name": "Ladwan"
+        },
+        {
+          "id": "mahar_37_sc__andhwan",
+          "name": "Andhwan"
+        },
+        {
+          "id": "mahar_37_sc__kosti",
+          "name": "Kosti"
+        },
+        {
+          "id": "mahar_37_sc__mahar_buddhist",
+          "name": "Mahar (Buddhist)"
+        },
+        {
+          "id": "mahar_37_sc__mahar_hindu",
+          "name": "Mahar (Hindu)"
         }
       ],
       "entry_no": 37,
@@ -962,6 +1006,30 @@
         {
           "id": "mang_46_sc__radhe_mang",
           "name": "Radhe Mang"
+        },
+        {
+          "id": "mang_46_sc__mang_garudi",
+          "name": "Mang Garudi"
+        },
+        {
+          "id": "mang_46_sc__dakhni_mang",
+          "name": "Dakhni Mang"
+        },
+        {
+          "id": "mang_46_sc__matang_mahar_mang",
+          "name": "Matang (Mahar Mang)"
+        },
+        {
+          "id": "mang_46_sc__madig_mang",
+          "name": "Madig Mang"
+        },
+        {
+          "id": "mang_46_sc__raste_mang",
+          "name": "Raste Mang"
+        },
+        {
+          "id": "mang_46_sc__hola_mang",
+          "name": "Hola Mang"
         }
       ],
       "entry_no": 46,
@@ -3217,6 +3285,38 @@
         {
           "id": "kunbi_83_obc__kunbi_maratha",
           "name": "Kunbi Maratha"
+        },
+        {
+          "id": "kunbi_83_obc__tirole_kunbi",
+          "name": "Tirole Kunbi"
+        },
+        {
+          "id": "kunbi_83_obc__dhonoje_kunbi",
+          "name": "Dhonoje Kunbi"
+        },
+        {
+          "id": "kunbi_83_obc__khaire_kunbi",
+          "name": "Khaire Kunbi"
+        },
+        {
+          "id": "kunbi_83_obc__konkan_kunbi",
+          "name": "Konkan Kunbi"
+        },
+        {
+          "id": "kunbi_83_obc__khandesh_kunbi",
+          "name": "Khandesh Kunbi"
+        },
+        {
+          "id": "kunbi_83_obc__marathwada_kunbi",
+          "name": "Marathwada Kunbi"
+        },
+        {
+          "id": "kunbi_83_obc__vidarbha_kunbi",
+          "name": "Vidarbha Kunbi"
+        },
+        {
+          "id": "kunbi_83_obc__lewa_kunbi",
+          "name": "Lewa Kunbi"
         }
       ],
       "entry_no": 83,
@@ -9064,6 +9164,206 @@
         {
           "id": "maratha_gen__96_kuli_maratha",
           "name": "96 Kuli Maratha"
+        },
+        {
+          "id": "maratha_gen__bhosale",
+          "name": "Bhosale"
+        },
+        {
+          "id": "maratha_gen__shinde",
+          "name": "Shinde"
+        },
+        {
+          "id": "maratha_gen__pawar",
+          "name": "Pawar"
+        },
+        {
+          "id": "maratha_gen__jadhav",
+          "name": "Jadhav"
+        },
+        {
+          "id": "maratha_gen__chavan",
+          "name": "Chavan"
+        },
+        {
+          "id": "maratha_gen__more",
+          "name": "More"
+        },
+        {
+          "id": "maratha_gen__salunkhe",
+          "name": "Salunkhe"
+        },
+        {
+          "id": "maratha_gen__shirke",
+          "name": "Shirke"
+        },
+        {
+          "id": "maratha_gen__ghatge",
+          "name": "Ghatge"
+        },
+        {
+          "id": "maratha_gen__mohite",
+          "name": "Mohite"
+        },
+        {
+          "id": "maratha_gen__nimbalkar",
+          "name": "Nimbalkar"
+        },
+        {
+          "id": "maratha_gen__thorat",
+          "name": "Thorat"
+        },
+        {
+          "id": "maratha_gen__gaikwad",
+          "name": "Gaikwad"
+        },
+        {
+          "id": "maratha_gen__kadam",
+          "name": "Kadam"
+        },
+        {
+          "id": "maratha_gen__dalvi",
+          "name": "Dalvi"
+        },
+        {
+          "id": "maratha_gen__sawant",
+          "name": "Sawant"
+        },
+        {
+          "id": "maratha_gen__desai",
+          "name": "Desai"
+        },
+        {
+          "id": "maratha_gen__deshmukh",
+          "name": "Deshmukh"
+        },
+        {
+          "id": "maratha_gen__patil",
+          "name": "Patil"
+        },
+        {
+          "id": "maratha_gen__ghorpade",
+          "name": "Ghorpade"
+        },
+        {
+          "id": "maratha_gen__mane",
+          "name": "Mane"
+        },
+        {
+          "id": "maratha_gen__mahadik",
+          "name": "Mahadik"
+        },
+        {
+          "id": "maratha_gen__jagtap",
+          "name": "Jagtap"
+        },
+        {
+          "id": "maratha_gen__ghadge",
+          "name": "Ghadge"
+        },
+        {
+          "id": "maratha_gen__khandagale",
+          "name": "Khandagale"
+        },
+        {
+          "id": "maratha_gen__bandal",
+          "name": "Bandal"
+        },
+        {
+          "id": "maratha_gen__kharat",
+          "name": "Kharat"
+        },
+        {
+          "id": "maratha_gen__shelke",
+          "name": "Shelke"
+        },
+        {
+          "id": "maratha_gen__mhaske",
+          "name": "Mhaske"
+        },
+        {
+          "id": "maratha_gen__bhoite",
+          "name": "Bhoite"
+        },
+        {
+          "id": "maratha_gen__waghmare",
+          "name": "Waghmare"
+        },
+        {
+          "id": "maratha_gen__sarnaik",
+          "name": "Sarnaik"
+        },
+        {
+          "id": "maratha_gen__dhumal",
+          "name": "Dhumal"
+        },
+        {
+          "id": "maratha_gen__pisal",
+          "name": "Pisal"
+        },
+        {
+          "id": "maratha_gen__kale",
+          "name": "Kale"
+        },
+        {
+          "id": "maratha_gen__londhe",
+          "name": "Londhe"
+        },
+        {
+          "id": "maratha_gen__surve",
+          "name": "Surve"
+        },
+        {
+          "id": "maratha_gen__phalke",
+          "name": "Phalke"
+        },
+        {
+          "id": "maratha_gen__rane",
+          "name": "Rane"
+        },
+        {
+          "id": "maratha_gen__sankpal",
+          "name": "Sankpal"
+        },
+        {
+          "id": "maratha_gen__yadav_maratha",
+          "name": "Yadav (Maratha)"
+        },
+        {
+          "id": "maratha_gen__dhaygude",
+          "name": "Dhaygude"
+        },
+        {
+          "id": "maratha_gen__bhapkar",
+          "name": "Bhapkar"
+        },
+        {
+          "id": "maratha_gen__pawale",
+          "name": "Pawale"
+        },
+        {
+          "id": "maratha_gen__mohite_patil",
+          "name": "Mohite-Patil"
+        },
+        {
+          "id": "maratha_gen__gharge",
+          "name": "Gharge"
+        },
+        {
+          "id": "maratha_gen__jagdale",
+          "name": "Jagdale"
+        },
+        {
+          "id": "maratha_gen__kokate",
+          "name": "Kokate"
+        },
+        {
+          "id": "maratha_gen__garad",
+          "name": "Garad"
+        },
+        {
+          "id": "maratha_gen__vichare",
+          "name": "Vichare"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally",
@@ -9134,6 +9434,66 @@
         {
           "id": "brahmin_gen__vaidiki",
           "name": "Vaidiki"
+        },
+        {
+          "id": "brahmin_gen__konkanastha_chitpavan",
+          "name": "Konkanastha (Chitpavan)"
+        },
+        {
+          "id": "brahmin_gen__madhyandin_shukla_yajurvedi",
+          "name": "Madhyandin (Shukla Yajurvedi)"
+        },
+        {
+          "id": "brahmin_gen__rigvedi",
+          "name": "Rigvedi"
+        },
+        {
+          "id": "brahmin_gen__krishna_yajurvedi_taittiriya",
+          "name": "Krishna Yajurvedi (Taittiriya)"
+        },
+        {
+          "id": "brahmin_gen__kanva",
+          "name": "Kanva"
+        },
+        {
+          "id": "brahmin_gen__iyer",
+          "name": "Iyer"
+        },
+        {
+          "id": "brahmin_gen__iyengar",
+          "name": "Iyengar"
+        },
+        {
+          "id": "brahmin_gen__telugu_brahmin",
+          "name": "Telugu Brahmin"
+        },
+        {
+          "id": "brahmin_gen__kannada_madhva",
+          "name": "Kannada Madhva"
+        },
+        {
+          "id": "brahmin_gen__gujarati_brahmin",
+          "name": "Gujarati Brahmin"
+        },
+        {
+          "id": "brahmin_gen__audichya",
+          "name": "Audichya"
+        },
+        {
+          "id": "brahmin_gen__nagar",
+          "name": "Nagar"
+        },
+        {
+          "id": "brahmin_gen__maithil",
+          "name": "Maithil"
+        },
+        {
+          "id": "brahmin_gen__gaur",
+          "name": "Gaur"
+        },
+        {
+          "id": "brahmin_gen__saraswat_pushkarna",
+          "name": "Saraswat (Pushkarna)"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally"
@@ -9163,6 +9523,10 @@
         {
           "id": "prabhu_gen__dhruv_prabhu",
           "name": "Dhruv Prabhu"
+        },
+        {
+          "id": "prabhu_gen__daivadnya_prabhu",
+          "name": "Daivadnya Prabhu"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally"
@@ -9200,6 +9564,70 @@
         {
           "id": "lingayat_veerashaiva_gen__jangam",
           "name": "Jangam"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__gurav_lingayat",
+          "name": "Gurav (Lingayat)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__teli_lingayat",
+          "name": "Teli (Lingayat)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__mali_lingayat",
+          "name": "Mali (Lingayat)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__nhavi_hadapad_lingayat",
+          "name": "Nhavi (Hadapad, Lingayat)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__dhobi_madiwala_lingayat",
+          "name": "Dhobi (Madiwala, Lingayat)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__phulari_lingayat",
+          "name": "Phulari (Lingayat)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__sutar_lingayat",
+          "name": "Sutar (Lingayat)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__kumbhar_lingayat",
+          "name": "Kumbhar (Lingayat)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__shimpi_lingayat",
+          "name": "Shimpi (Lingayat)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__gowli_lingayat",
+          "name": "Gowli (Lingayat)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__kuruba_lingayat",
+          "name": "Kuruba (Lingayat)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__hatkar_lingayat",
+          "name": "Hatkar (Lingayat)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__jangam_veerashaiva",
+          "name": "Jangam (Veerashaiva)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__banajiga_veerashaiva",
+          "name": "Banajiga (Veerashaiva)"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__dikshit_lingayat",
+          "name": "Dikshit Lingayat"
+        },
+        {
+          "id": "lingayat_veerashaiva_gen__aradhya",
+          "name": "Aradhya"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally"
@@ -9237,6 +9665,54 @@
         {
           "id": "jain_gen__agarwal_jain",
           "name": "Agarwal Jain"
+        },
+        {
+          "id": "jain_gen__chaturth",
+          "name": "Chaturth"
+        },
+        {
+          "id": "jain_gen__panchama",
+          "name": "Panchama"
+        },
+        {
+          "id": "jain_gen__bogara",
+          "name": "Bogara"
+        },
+        {
+          "id": "jain_gen__kasar_jain",
+          "name": "Kasar (Jain)"
+        },
+        {
+          "id": "jain_gen__upadhye",
+          "name": "Upadhye"
+        },
+        {
+          "id": "jain_gen__saitwal_shetwal_jain",
+          "name": "Saitwal (Shetwal) Jain"
+        },
+        {
+          "id": "jain_gen__sthanakwasi",
+          "name": "Sthanakwasi"
+        },
+        {
+          "id": "jain_gen__terapanthi",
+          "name": "Terapanthi"
+        },
+        {
+          "id": "jain_gen__murtipujak",
+          "name": "Murtipujak"
+        },
+        {
+          "id": "jain_gen__digambar_bisa",
+          "name": "Digambar Bisa"
+        },
+        {
+          "id": "jain_gen__khandelwal",
+          "name": "Khandelwal"
+        },
+        {
+          "id": "jain_gen__jaiswal",
+          "name": "Jaiswal"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally"
@@ -9270,6 +9746,30 @@
         {
           "id": "marwari_gen__jain_marwari",
           "name": "Jain Marwari"
+        },
+        {
+          "id": "marwari_gen__khandelwal",
+          "name": "Khandelwal"
+        },
+        {
+          "id": "marwari_gen__porwal",
+          "name": "Porwal"
+        },
+        {
+          "id": "marwari_gen__jaiswal",
+          "name": "Jaiswal"
+        },
+        {
+          "id": "marwari_gen__agrawal",
+          "name": "Agrawal"
+        },
+        {
+          "id": "marwari_gen__brahmin_marwari",
+          "name": "Brahmin Marwari"
+        },
+        {
+          "id": "marwari_gen__kayastha_marwari",
+          "name": "Kayastha Marwari"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally"
@@ -9311,6 +9811,54 @@
         {
           "id": "gujarati_gen__bohra",
           "name": "Bohra"
+        },
+        {
+          "id": "gujarati_gen__kutchi",
+          "name": "Kutchi"
+        },
+        {
+          "id": "gujarati_gen__kathiawadi",
+          "name": "Kathiawadi"
+        },
+        {
+          "id": "gujarati_gen__surati",
+          "name": "Surati"
+        },
+        {
+          "id": "gujarati_gen__vadnagara_nagar",
+          "name": "Vadnagara Nagar"
+        },
+        {
+          "id": "gujarati_gen__modh_vania",
+          "name": "Modh Vania"
+        },
+        {
+          "id": "gujarati_gen__lad_vania",
+          "name": "Lad Vania"
+        },
+        {
+          "id": "gujarati_gen__dasha_porwal",
+          "name": "Dasha Porwal"
+        },
+        {
+          "id": "gujarati_gen__kapol_vania",
+          "name": "Kapol Vania"
+        },
+        {
+          "id": "gujarati_gen__kadwa_patidar",
+          "name": "Kadwa Patidar"
+        },
+        {
+          "id": "gujarati_gen__leva_patidar",
+          "name": "Leva Patidar"
+        },
+        {
+          "id": "gujarati_gen__visa_oswal",
+          "name": "Visa Oswal"
+        },
+        {
+          "id": "gujarati_gen__dasha_oswal",
+          "name": "Dasha Oswal"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally"
@@ -9332,6 +9880,18 @@
         {
           "id": "sindhi_gen__bhaiband",
           "name": "Bhaiband"
+        },
+        {
+          "id": "sindhi_gen__lohana",
+          "name": "Lohana"
+        },
+        {
+          "id": "sindhi_gen__arora",
+          "name": "Arora"
+        },
+        {
+          "id": "sindhi_gen__sahiti",
+          "name": "Sahiti"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally"
@@ -9349,6 +9909,26 @@
         {
           "id": "parsi_gen__irani",
           "name": "Irani"
+        },
+        {
+          "id": "parsi_gen__zoroastrian_parsi",
+          "name": "Zoroastrian Parsi"
+        },
+        {
+          "id": "parsi_gen__irani_zoroastrian",
+          "name": "Irani (Zoroastrian)"
+        },
+        {
+          "id": "parsi_gen__bhagarsath",
+          "name": "Bhagarsath"
+        },
+        {
+          "id": "parsi_gen__sanjana",
+          "name": "Sanjana"
+        },
+        {
+          "id": "parsi_gen__khandania",
+          "name": "Khandania"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally"
@@ -9382,6 +9962,46 @@
         {
           "id": "christian_marathi_gen__marathi_protestant",
           "name": "Marathi Protestant"
+        },
+        {
+          "id": "christian_marathi_gen__bandra_east_indian",
+          "name": "Bandra East Indian"
+        },
+        {
+          "id": "christian_marathi_gen__vasai_bassein_christian",
+          "name": "Vasai (Bassein) Christian"
+        },
+        {
+          "id": "christian_marathi_gen__konkani_catholic",
+          "name": "Konkani Catholic"
+        },
+        {
+          "id": "christian_marathi_gen__syrian_christian",
+          "name": "Syrian Christian"
+        },
+        {
+          "id": "christian_marathi_gen__anglo_indian",
+          "name": "Anglo-Indian"
+        },
+        {
+          "id": "christian_marathi_gen__marathi_protestant_american_marathi_mission",
+          "name": "Marathi Protestant (American Marathi Mission)"
+        },
+        {
+          "id": "christian_marathi_gen__methodist",
+          "name": "Methodist"
+        },
+        {
+          "id": "christian_marathi_gen__presbyterian",
+          "name": "Presbyterian"
+        },
+        {
+          "id": "christian_marathi_gen__salvation_army",
+          "name": "Salvation Army"
+        },
+        {
+          "id": "christian_marathi_gen__pentecostal",
+          "name": "Pentecostal"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally"
@@ -9407,6 +10027,26 @@
         {
           "id": "sikh_gen__saini",
           "name": "Saini"
+        },
+        {
+          "id": "sikh_gen__khatri_sikh",
+          "name": "Khatri Sikh"
+        },
+        {
+          "id": "sikh_gen__arora_sikh",
+          "name": "Arora Sikh"
+        },
+        {
+          "id": "sikh_gen__mazhabi_sikh",
+          "name": "Mazhabi Sikh"
+        },
+        {
+          "id": "sikh_gen__sindhi_sikh",
+          "name": "Sindhi Sikh"
+        },
+        {
+          "id": "sikh_gen__sikligar_sikh",
+          "name": "Sikligar Sikh"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally"
@@ -9456,6 +10096,142 @@
         {
           "id": "muslim_general_gen__memon_muslim",
           "name": "Memon Muslim"
+        },
+        {
+          "id": "muslim_general_gen__sunni",
+          "name": "Sunni"
+        },
+        {
+          "id": "muslim_general_gen__shia",
+          "name": "Shia"
+        },
+        {
+          "id": "muslim_general_gen__ithna_ashari_khoja",
+          "name": "Ithna Ashari Khoja"
+        },
+        {
+          "id": "muslim_general_gen__ismaili_khoja",
+          "name": "Ismaili Khoja"
+        },
+        {
+          "id": "muslim_general_gen__dawoodi_bohra",
+          "name": "Dawoodi Bohra"
+        },
+        {
+          "id": "muslim_general_gen__sulaimani_bohra",
+          "name": "Sulaimani Bohra"
+        },
+        {
+          "id": "muslim_general_gen__alavi_bohra",
+          "name": "Alavi Bohra"
+        },
+        {
+          "id": "muslim_general_gen__halai_memon",
+          "name": "Halai Memon"
+        },
+        {
+          "id": "muslim_general_gen__kutchi_memon",
+          "name": "Kutchi Memon"
+        },
+        {
+          "id": "muslim_general_gen__navayat",
+          "name": "Navayat"
+        },
+        {
+          "id": "muslim_general_gen__dakhni_deccani",
+          "name": "Dakhni (Deccani)"
+        },
+        {
+          "id": "muslim_general_gen__konkani",
+          "name": "Konkani"
+        },
+        {
+          "id": "muslim_general_gen__attar",
+          "name": "Attar"
+        },
+        {
+          "id": "muslim_general_gen__bagwan",
+          "name": "Bagwan"
+        },
+        {
+          "id": "muslim_general_gen__mansuri",
+          "name": "Mansuri"
+        },
+        {
+          "id": "muslim_general_gen__qureshi",
+          "name": "Qureshi"
+        },
+        {
+          "id": "muslim_general_gen__ansari",
+          "name": "Ansari"
+        },
+        {
+          "id": "muslim_general_gen__sayyed_husaini",
+          "name": "Sayyed Husaini"
+        },
+        {
+          "id": "muslim_general_gen__maniyar",
+          "name": "Maniyar"
+        },
+        {
+          "id": "muslim_general_gen__nalband",
+          "name": "Nalband"
+        },
+        {
+          "id": "muslim_general_gen__rangrez",
+          "name": "Rangrez"
+        },
+        {
+          "id": "muslim_general_gen__pinjari",
+          "name": "Pinjari"
+        },
+        {
+          "id": "muslim_general_gen__tamboli",
+          "name": "Tamboli"
+        },
+        {
+          "id": "muslim_general_gen__mujavar",
+          "name": "Mujavar"
+        },
+        {
+          "id": "muslim_general_gen__mulani",
+          "name": "Mulani"
+        },
+        {
+          "id": "muslim_general_gen__bhisti",
+          "name": "Bhisti"
+        },
+        {
+          "id": "muslim_general_gen__fakir",
+          "name": "Fakir"
+        },
+        {
+          "id": "muslim_general_gen__madari",
+          "name": "Madari"
+        },
+        {
+          "id": "muslim_general_gen__bandarwala",
+          "name": "Bandarwala"
+        },
+        {
+          "id": "muslim_general_gen__chhapparband",
+          "name": "Chhapparband"
+        },
+        {
+          "id": "muslim_general_gen__dhobi_muslim",
+          "name": "Dhobi (Muslim)"
+        },
+        {
+          "id": "muslim_general_gen__hajam_muslim",
+          "name": "Hajam (Muslim)"
+        },
+        {
+          "id": "muslim_general_gen__kasai",
+          "name": "Kasai"
+        },
+        {
+          "id": "muslim_general_gen__khatik_muslim",
+          "name": "Khatik (Muslim)"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally"
@@ -9481,14 +10257,283 @@
         {
           "id": "neo_buddhist_navayana_gen__chambhar_buddhist",
           "name": "Chambhar Buddhist"
+        },
+        {
+          "id": "neo_buddhist_navayana_gen__somvanshi_mahar_buddhist",
+          "name": "Somvanshi Mahar Buddhist"
+        },
+        {
+          "id": "neo_buddhist_navayana_gen__dhor_buddhist",
+          "name": "Dhor Buddhist"
+        },
+        {
+          "id": "neo_buddhist_navayana_gen__khatik_buddhist",
+          "name": "Khatik Buddhist"
+        },
+        {
+          "id": "neo_buddhist_navayana_gen__kolhati_buddhist",
+          "name": "Kolhati Buddhist"
+        },
+        {
+          "id": "neo_buddhist_navayana_gen__ramoshi_buddhist",
+          "name": "Ramoshi Buddhist"
+        },
+        {
+          "id": "neo_buddhist_navayana_gen__vadar_buddhist",
+          "name": "Vadar Buddhist"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally",
       "note": "Neo-Buddhists from Scheduled Castes keep SC status in Maharashtra (see SC list)"
+    },
+    {
+      "id": "lodh_obc2",
+      "name": "Lodh",
+      "name_mr": "लोध",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [
+        {
+          "id": "lodh_obc2__lodha",
+          "name": "Lodha"
+        },
+        {
+          "id": "lodh_obc2__lodhi",
+          "name": "Lodhi"
+        },
+        {
+          "id": "lodh_obc2__lodh_rajput",
+          "name": "Lodh Rajput"
+        }
+      ],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
+    },
+    {
+      "id": "veerashaiva_lingayat_gurav_obc2",
+      "name": "Veerashaiva Lingayat Gurav",
+      "name_mr": "वीरशैव लिंगायत गुरव",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [
+        {
+          "id": "veerashaiva_lingayat_gurav_obc2__lingayat_gurav",
+          "name": "Lingayat Gurav"
+        }
+      ],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
+    },
+    {
+      "id": "pendhari_lingayat_obc2",
+      "name": "Pendhari (Lingayat)",
+      "name_mr": "पेंढारी (लिंगायत)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [
+        {
+          "id": "pendhari_lingayat_obc2__pendhari",
+          "name": "Pendhari"
+        }
+      ],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
+    },
+    {
+      "id": "lingayat_jangam_obc2",
+      "name": "Lingayat Jangam",
+      "name_mr": "लिंगायत जंगम",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [
+        {
+          "id": "lingayat_jangam_obc2__jangam_veerashaiva",
+          "name": "Jangam (Veerashaiva)"
+        }
+      ],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
+    },
+    {
+      "id": "lingayat_nhavi_obc2",
+      "name": "Lingayat Nhavi",
+      "name_mr": "लिंगायत न्हावी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [
+        {
+          "id": "lingayat_nhavi_obc2__hadapad",
+          "name": "Hadapad"
+        }
+      ],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
+    },
+    {
+      "id": "lingayat_teli_obc2",
+      "name": "Lingayat Teli",
+      "name_mr": "लिंगायत तेली",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
+    },
+    {
+      "id": "lingayat_mali_obc2",
+      "name": "Lingayat Mali",
+      "name_mr": "लिंगायत माळी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
+    },
+    {
+      "id": "lingayat_dhobi_obc2",
+      "name": "Lingayat Dhobi",
+      "name_mr": "लिंगायत धोबी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [
+        {
+          "id": "lingayat_dhobi_obc2__madiwala",
+          "name": "Madiwala"
+        }
+      ],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
+    },
+    {
+      "id": "lingayat_phulari_obc2",
+      "name": "Lingayat Phulari",
+      "name_mr": "लिंगायत फुलारी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
+    },
+    {
+      "id": "lingayat_sutari_obc2",
+      "name": "Lingayat Sutari",
+      "name_mr": "लिंगायत सुतारी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
+    },
+    {
+      "id": "badgujar_obc2",
+      "name": "Badgujar",
+      "name_mr": "बडगुजर",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [
+        {
+          "id": "badgujar_obc2__suryavanshi_gujar",
+          "name": "Suryavanshi Gujar"
+        },
+        {
+          "id": "badgujar_obc2__leve_gujar",
+          "name": "Leve Gujar"
+        },
+        {
+          "id": "badgujar_obc2__reve_gujar",
+          "name": "Reve Gujar"
+        },
+        {
+          "id": "badgujar_obc2__reva_gujar",
+          "name": "Reva Gujar"
+        }
+      ],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
+    },
+    {
+      "id": "kapewar_obc2",
+      "name": "Kapewar",
+      "name_mr": "कापेवार",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [
+        {
+          "id": "kapewar_obc2__munnar_kapewar",
+          "name": "Munnar Kapewar"
+        },
+        {
+          "id": "kapewar_obc2__munnar_kapu",
+          "name": "Munnar Kapu"
+        },
+        {
+          "id": "kapewar_obc2__telanga",
+          "name": "Telanga"
+        },
+        {
+          "id": "kapewar_obc2__telangi",
+          "name": "Telangi"
+        },
+        {
+          "id": "kapewar_obc2__pentar_reddy",
+          "name": "Pentar Reddy"
+        }
+      ],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
+    },
+    {
+      "id": "rukekari_obc2",
+      "name": "Rukekari",
+      "name_mr": "रुकेकरी",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Maharashtra"
+      ],
+      "subcastes": [],
+      "source": "Maharashtra OBC additions / recommendations 2024-25 (news reports, not yet a consolidated official list)",
+      "note": "Added/recommended for the OBC list in 2024-25 (State Backward Class Commission / NCBC central list). Status of each entry should be verified against the latest GR / NCBC notification."
     }
   ],
-  "total_root_castes": 468,
-  "total_entries": 1262,
+  "total_root_castes": 481,
+  "total_entries": 1492,
   "source_notes": {
     "summary": "SC 59, ST 47 (Constitution Orders as amended), OBC state list of 346 entries (status 31 Mar 2006, with June 2008 additions/deletions; entries marked Deleted are omitted), SBC, VJ-A (14), NT-B (37 entries), NT-C Dhangar, NT-D Vanjari from the Maharashtra Social Justice Dept lists as republished by public sources. Not re-checked against the newest GRs: later additions or deletions after 2008, and the Maratha SEBC quota, may not be reflected. General roots are compiled and not an official list.",
     "note_on_ids": "IDs are <english-slug>_<official-entry-no>_<category>; subcaste IDs are <caste_id>__<slug>."
