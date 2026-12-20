@@ -1,14 +1,14 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "state": "Goa",
   "languages": [
     "en"
   ],
   "local_language": null,
-  "local_name_coverage": "0/56",
+  "local_name_coverage": "0/77",
   "last_updated": "2026-12-20",
-  "total_root_castes": 47,
-  "total_entries": 56,
+  "total_root_castes": 60,
+  "total_entries": 77,
   "categories": {
     "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order 1950, Goa)",
     "SC": "Scheduled Caste (Constitution (Goa, Daman and Diu) Scheduled Castes Order 1968)",
@@ -175,12 +175,17 @@
       "id": "dhangar_obc",
       "name": "Dhangar",
       "category": "OBC",
-      "also_known_as": [],
+      "also_known_as": [
+        "Gauli",
+        "Gavli",
+        "Gouly"
+      ],
       "regions": [
         "Goa"
       ],
       "subcastes": [],
       "source": "Central List of OBCs for Goa (NCBC), entry 3; Goa State OBC list",
+      "note": "Pastoral community; NOT an ST in Goa",
       "central_list": true
     },
     {
@@ -457,20 +462,101 @@
       ],
       "subcastes": [
         {
-          "id": "saraswat_brahmin_gen__bardezkar",
-          "name": "Bardezkar"
+          "id": "saraswat_brahmin_gen__bardeshkar",
+          "name": "Bardeshkar"
         },
         {
-          "id": "saraswat_brahmin_gen__salcete",
-          "name": "Salcete"
+          "id": "saraswat_brahmin_gen__bhalawalikar",
+          "name": "Bhalawalikar"
+        },
+        {
+          "id": "saraswat_brahmin_gen__kudaldeshkar",
+          "name": "Kudaldeshkar"
+        },
+        {
+          "id": "saraswat_brahmin_gen__lotlikar",
+          "name": "Lotlikar"
         },
         {
           "id": "saraswat_brahmin_gen__pednekar",
           "name": "Pednekar"
+        },
+        {
+          "id": "saraswat_brahmin_gen__sashtikar",
+          "name": "Sashtikar"
+        },
+        {
+          "id": "saraswat_brahmin_gen__shenvi_paiki",
+          "name": "Shenvi-paiki"
         }
       ],
       "source": "Compiled - no official General list exists; verify locally",
-      "note": "Goan Hindu",
+      "note": "Goan Hindu Brahmin; sub-castes per Shenvi/GSB literature",
+      "supplementary": true
+    },
+    {
+      "id": "kudaldeshkar_gaud_brahmin_gen",
+      "name": "Kudaldeshkar Gaud Brahmin",
+      "category": "General",
+      "also_known_as": [
+        "Kudaldeshkar Adya Gaud Brahmin"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "chitrapur_saraswat_brahmin_gen",
+      "name": "Chitrapur Saraswat Brahmin",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "rajapur_saraswat_brahmin_gen",
+      "name": "Rajapur Saraswat Brahmin",
+      "category": "General",
+      "also_known_as": [
+        "Bhalavalikar Saraswat Brahmin"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "pancha_gowda_brahmin_gen",
+      "name": "Pancha Gowda Brahmin",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "note": "Gazetteer of India: Goa, Daman and Diu (1979) lists Pancha Gowda and Pancha Dravida Brahmins",
+      "supplementary": true
+    },
+    {
+      "id": "pancha_dravida_brahmin_gen",
+      "name": "Pancha Dravida Brahmin",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
       "supplementary": true
     },
     {
@@ -478,6 +564,7 @@
       "name": "Daivadnya Brahmin",
       "category": "General",
       "also_known_as": [
+        "Daivajna",
         "Daivadnya",
         "Sonar"
       ],
@@ -492,6 +579,20 @@
       "id": "padye_gen",
       "name": "Padye",
       "category": "General",
+      "also_known_as": [
+        "Padye Brahmin"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "bhatt_prabhu_gen",
+      "name": "Bhatt Prabhu",
+      "category": "General",
       "also_known_as": [],
       "regions": [
         "Goa"
@@ -504,7 +605,9 @@
       "id": "karhade_brahmin_gen",
       "name": "Karhade Brahmin",
       "category": "General",
-      "also_known_as": [],
+      "also_known_as": [
+        "Karhade"
+      ],
       "regions": [
         "Goa"
       ],
@@ -516,12 +619,80 @@
       "id": "chitpavan_brahmin_gen",
       "name": "Chitpavan Brahmin",
       "category": "General",
+      "also_known_as": [
+        "Konkanastha"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "kramavanta_joshi_gen",
+      "name": "Kramavanta Joshi",
+      "category": "General",
+      "also_known_as": [
+        "Kriyavant Joshi"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "note": "Priests of Hindu funeral rites",
+      "supplementary": true
+    },
+    {
+      "id": "shenvi_gen",
+      "name": "Shenvi",
+      "category": "General",
       "also_known_as": [],
       "regions": [
         "Goa"
       ],
       "subcastes": [],
       "source": "Compiled - no official General list exists; verify locally",
+      "note": "Synonym of Gaud Saraswat Brahmin in some sources",
+      "supplementary": true
+    },
+    {
+      "id": "maratha_gen",
+      "name": "Maratha",
+      "category": "General",
+      "also_known_as": [
+        "Kshatriya Maratha",
+        "96 Kuli Maratha"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [
+        {
+          "id": "maratha_gen__69_kuli_maratha",
+          "name": "69 Kuli Maratha"
+        },
+        {
+          "id": "maratha_gen__gomantak_maratha_samaj",
+          "name": "Gomantak Maratha Samaj"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "note": "Common surnames: Dessai, Rane, Prabhu, Gaonkar, Sawant, Parab, Shetgaonkar, Dalvi",
+      "supplementary": true
+    },
+    {
+      "id": "kalavant_gen",
+      "name": "Kalavant",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "note": "Temple-serving community, now generally merged into Gomantak Maratha identity",
       "supplementary": true
     },
     {
@@ -540,8 +711,8 @@
       "supplementary": true
     },
     {
-      "id": "shenvi_gen",
-      "name": "Shenvi",
+      "id": "bhandari_gen",
+      "name": "Bhandari",
       "category": "General",
       "also_known_as": [],
       "regions": [
@@ -549,20 +720,44 @@
       ],
       "subcastes": [],
       "source": "Compiled - no official General list exists; verify locally",
+      "note": "Bhandari community is classified OBC (see Bhandari Naik); listed here only if not covered by the OBC entry",
       "supplementary": true
     },
     {
-      "id": "maratha_gen",
-      "name": "Maratha",
+      "id": "vishwakarma_brahmin_gen",
+      "name": "Vishwakarma Brahmin",
       "category": "General",
       "also_known_as": [
-        "Kshatriya Maratha"
+        "Manu Maya Brahmin"
       ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [
+        {
+          "id": "vishwakarma_brahmin_gen__twashta_kansar",
+          "name": "Twashta Kansar"
+        },
+        {
+          "id": "vishwakarma_brahmin_gen__kakankar",
+          "name": "Kakankar"
+        }
+      ],
+      "source": "Compiled - no official General list exists; verify locally",
+      "note": "Artisan groups; Vishwakarma/Chari/Mesta is OBC",
+      "supplementary": true
+    },
+    {
+      "id": "kulvadi_gen",
+      "name": "Kulvadi",
+      "category": "General",
+      "also_known_as": [],
       "regions": [
         "Goa"
       ],
       "subcastes": [],
       "source": "Compiled - no official General list exists; verify locally",
+      "note": "Agricultural community; related to Kunbi/Gawda/Velip by some authors",
       "supplementary": true
     },
     {
@@ -570,7 +765,8 @@
       "name": "Chardo",
       "category": "General",
       "also_known_as": [
-        "Catholic Kshatriya"
+        "Catholic Kshatriya",
+        "Roman Catholic Kshatriya"
       ],
       "regions": [
         "Goa"
@@ -585,27 +781,45 @@
       "name": "Bamon",
       "category": "General",
       "also_known_as": [
-        "Catholic Brahmin"
+        "Catholic Brahmin",
+        "Bamonn"
       ],
       "regions": [
         "Goa"
       ],
       "subcastes": [],
       "source": "Compiled - no official General list exists; verify locally",
-      "note": "Goan Catholic",
+      "note": "Goan Catholic; merged Saraswat, Padye and Daivadnya converts",
       "supplementary": true
     },
     {
       "id": "sudir_gen",
       "name": "Sudir",
       "category": "General",
-      "also_known_as": [],
+      "also_known_as": [
+        "Sudirs"
+      ],
       "regions": [
         "Goa"
       ],
       "subcastes": [],
       "source": "Compiled - no official General list exists; verify locally",
-      "note": "Goan Catholic",
+      "note": "Goan Catholic; converts from lower castes grouped as Sudir",
+      "supplementary": true
+    },
+    {
+      "id": "gauddo_gen",
+      "name": "Gauddo",
+      "category": "General",
+      "also_known_as": [
+        "Catholic Gauda"
+      ],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "note": "Goan Catholic counterpart of Gawda",
       "supplementary": true
     },
     {
@@ -670,6 +884,18 @@
       "subcastes": [],
       "source": "Compiled - no official General list exists; verify locally",
       "supplementary": true
+    },
+    {
+      "id": "buddhist_gen",
+      "name": "Buddhist",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Goa"
+      ],
+      "subcastes": [],
+      "source": "Compiled - no official General list exists; verify locally",
+      "supplementary": true
     }
   ],
   "source_notes": {
@@ -678,7 +904,7 @@
       "ST": 8,
       "SC": 5,
       "OBC": 18,
-      "General": 16
+      "General": 29
     }
   }
 }
