@@ -1,0 +1,430 @@
+{
+  "version": "1.0",
+  "state": "Ladakh",
+  "state_hi": "लद्दाख",
+  "languages": [
+    "en"
+  ],
+  "local_language": null,
+  "local_name_coverage": "0/45",
+  "last_updated": "2026-12-20",
+  "total_root_castes": 30,
+  "total_entries": 45,
+  "categories": {
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
+  },
+  "castes": [
+    {
+      "id": "bakarwal_st",
+      "name": "Bakarwal",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended by the J&K Scheduled Tribes Order (Amendment) Act, 2024 - Part II, Union territory of Ladakh"
+    },
+    {
+      "id": "balti_st",
+      "name": "Balti",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended by the J&K Scheduled Tribes Order (Amendment) Act, 2024 - Part II, Union territory of Ladakh"
+    },
+    {
+      "id": "beda_st",
+      "name": "Beda",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended by the J&K Scheduled Tribes Order (Amendment) Act, 2024 - Part II, Union territory of Ladakh"
+    },
+    {
+      "id": "bot_boto_st",
+      "name": "Bot, Boto",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [
+        {
+          "id": "bot_boto_st__bot",
+          "name": "Bot",
+          "source": "Synonym in the ST Order entry"
+        },
+        {
+          "id": "bot_boto_st__boto",
+          "name": "Boto",
+          "source": "Synonym in the ST Order entry"
+        }
+      ],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended by the J&K Scheduled Tribes Order (Amendment) Act, 2024 - Part II, Union territory of Ladakh"
+    },
+    {
+      "id": "brokpa_drokpa_dard_shin_st",
+      "name": "Brokpa, Drokpa, Dard, Shin",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [
+        {
+          "id": "brokpa_drokpa_dard_shin_st__brokpa",
+          "name": "Brokpa",
+          "source": "Synonym in the ST Order entry"
+        },
+        {
+          "id": "brokpa_drokpa_dard_shin_st__drokpa",
+          "name": "Drokpa",
+          "source": "Synonym in the ST Order entry"
+        },
+        {
+          "id": "brokpa_drokpa_dard_shin_st__dard",
+          "name": "Dard",
+          "source": "Synonym in the ST Order entry"
+        },
+        {
+          "id": "brokpa_drokpa_dard_shin_st__shin",
+          "name": "Shin",
+          "source": "Synonym in the ST Order entry"
+        }
+      ],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended by the J&K Scheduled Tribes Order (Amendment) Act, 2024 - Part II, Union territory of Ladakh"
+    },
+    {
+      "id": "changpa_st",
+      "name": "Changpa",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended by the J&K Scheduled Tribes Order (Amendment) Act, 2024 - Part II, Union territory of Ladakh"
+    },
+    {
+      "id": "gaddi_st",
+      "name": "Gaddi",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended by the J&K Scheduled Tribes Order (Amendment) Act, 2024 - Part II, Union territory of Ladakh"
+    },
+    {
+      "id": "garra_st",
+      "name": "Garra",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended by the J&K Scheduled Tribes Order (Amendment) Act, 2024 - Part II, Union territory of Ladakh"
+    },
+    {
+      "id": "gujjar_st",
+      "name": "Gujjar",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended by the J&K Scheduled Tribes Order (Amendment) Act, 2024 - Part II, Union territory of Ladakh"
+    },
+    {
+      "id": "mon_st",
+      "name": "Mon",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended by the J&K Scheduled Tribes Order (Amendment) Act, 2024 - Part II, Union territory of Ladakh"
+    },
+    {
+      "id": "purigpa_st",
+      "name": "Purigpa",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended by the J&K Scheduled Tribes Order (Amendment) Act, 2024 - Part II, Union territory of Ladakh"
+    },
+    {
+      "id": "sippi_st",
+      "name": "Sippi",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended by the J&K Scheduled Tribes Order (Amendment) Act, 2024 - Part II, Union territory of Ladakh"
+    },
+    {
+      "id": "barwala_sc",
+      "name": "Barwala",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "basith_sc",
+      "name": "Basith",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "batwal_sc",
+      "name": "Batwal",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "chamar_sc",
+      "name": "Chamar",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "balmiki_sc",
+      "name": "Balmiki",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "dhyar_sc",
+      "name": "Dhyar",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "doom_sc",
+      "name": "Doom",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "gardi_sc",
+      "name": "Gardi",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "jolaha_sc",
+      "name": "Jolaha",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "megh_sc",
+      "name": "Megh",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "ratal_sc",
+      "name": "Ratal",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "saryara_sc",
+      "name": "Saryara",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "watal_sc",
+      "name": "Watal",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956 (made applicable to Ladakh)"
+    },
+    {
+      "id": "kashmiri_muslim_gen",
+      "name": "Kashmiri Muslim",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [
+        {
+          "id": "kashmiri_muslim_gen__sheikh",
+          "name": "Sheikh"
+        },
+        {
+          "id": "kashmiri_muslim_gen__syed",
+          "name": "Syed"
+        },
+        {
+          "id": "kashmiri_muslim_gen__pathan",
+          "name": "Pathan"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "kashmiri_pandit_gen",
+      "name": "Kashmiri Pandit",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "dogra_rajput_gen",
+      "name": "Dogra Rajput",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "punjabi_and_sikh_gen",
+      "name": "Punjabi and Sikh",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [
+        {
+          "id": "punjabi_and_sikh_gen__jat_sikh",
+          "name": "Jat Sikh"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__khatri",
+          "name": "Khatri"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__arora",
+          "name": "Arora"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "hindi_belt_settlers_gen",
+      "name": "Hindi-belt settlers",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Ladakh"
+      ],
+      "subcastes": [
+        {
+          "id": "hindi_belt_settlers_gen__brahmin",
+          "name": "Brahmin"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__rajput",
+          "name": "Rajput"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__bania",
+          "name": "Bania"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    }
+  ],
+  "source_notes": {
+    "summary": "ST: the 12 communities in Part II (Union territory of Ladakh) of the Constitution (Jammu and Kashmir) Scheduled Tribes Order, 1989 as amended in 2024; Brokpa, Drokpa, Dard and Shin and Bot, Boto are single entries with synonyms. SC: the 13 entries of the Constitution (Jammu and Kashmir) Scheduled Castes Order, 1956, which applies to Ladakh. OBC: not included - the Ladakh Reservation (Amendment) Rules, 2025 mention OBC reservation but no separate Ladakh OBC list could be found; verify before adding. DNT/Nomadic: none. General: compiled. English-only: Ladakhi/Bhoti and Balti are not among the 13 app languages.",
+    "note_on_scs": "No public source gives sub-castes for Ladakh SC or ST entries."
+  }
+}

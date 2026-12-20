@@ -1,0 +1,1848 @@
+{
+  "version": "1.0",
+  "state": "Puducherry",
+  "state_hi": "पुदुच्चेरी",
+  "languages": [
+    "en",
+    "ta"
+  ],
+  "local_language": {
+    "code": "ta",
+    "name": "Tamil",
+    "field": "name_ta"
+  },
+  "local_name_coverage": "215/215",
+  "last_updated": "2026-12-20",
+  "total_root_castes": 84,
+  "total_entries": 215,
+  "categories": {
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)"
+  },
+  "castes": [
+    {
+      "id": "adi_andhra_sc",
+      "name": "Adi Andhra",
+      "name_ta": "ஆதி ஆந்திரர்",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "adi_dravida_sc",
+      "name": "Adi Dravida",
+      "name_ta": "ஆதி திராவிடர்",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "chakkiliyan_sc",
+      "name": "Chakkiliyan",
+      "name_ta": "சக்கிலியன்",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "jambuvulu_sc",
+      "name": "Jambuvulu",
+      "name_ta": "ஜம்புவுலு",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "kuravan_sc",
+      "name": "Kuravan",
+      "name_ta": "குறவன்",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "madiga_sc",
+      "name": "Madiga",
+      "name_ta": "மாதிகா",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "mala_mala_masti_sc",
+      "name": "Mala, Mala Masti",
+      "name_ta": "மாலா, மாலா மஸ்தி",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "mala_mala_masti_sc__mala",
+          "name": "Mala",
+          "name_ta": "மாலா",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "mala_mala_masti_sc__mala_masti",
+          "name": "Mala Masti",
+          "name_ta": "மாலா மஸ்தி",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "paky_sc",
+      "name": "Paky",
+      "name_ta": "பாக்கி",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "pallan_sc",
+      "name": "Pallan",
+      "name_ta": "பள்ளன்",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "parayan_sambavar_sc",
+      "name": "Parayan, Sambavar",
+      "name_ta": "பறையன், சம்பவர்",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "parayan_sambavar_sc__parayan",
+          "name": "Parayan",
+          "name_ta": "பறையன்",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "parayan_sambavar_sc__sambavar",
+          "name": "Sambavar",
+          "name_ta": "சம்பவர்",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "samban_sc",
+      "name": "Samban",
+      "name_ta": "சாம்பன்",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "thotty_sc",
+      "name": "Thotty",
+      "name_ta": "தொட்டி",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "valluvan_sc",
+      "name": "Valluvan",
+      "name_ta": "வள்ளுவன்",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "vetan_sc",
+      "name": "Vetan",
+      "name_ta": "வேடன்",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "vettiyan_sc",
+      "name": "Vettiyan",
+      "name_ta": "வெட்டியான்",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "puthirai_vannan_sc",
+      "name": "Puthirai Vannan",
+      "name_ta": "புதிரை வண்ணான்",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended 2000/2002; 16 communities)"
+    },
+    {
+      "id": "agamudiyas_including_thuluva_vellalas_obc",
+      "name": "Agamudiyas (Including Thuluva Vellalas)",
+      "name_ta": "அகமுடையார் (துளுவ வேளாளர் உட்பட)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "agamudiyas_including_thuluva_vellalas_obc__thuluva_vellalas",
+          "name": "Thuluva Vellalas",
+          "name_ta": "துளுவ வேளாளர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 1"
+    },
+    {
+      "id": "ayeeravaisiar_confined_to_acharapakkam_beri_manjapudoor_and__obc",
+      "name": "Ayeeravaisiar (confined to Acharapakkam, Beri, Manjapudoor and Vadambar Chettiar)",
+      "name_ta": "ஆயிரவைசியர் (ஆச்சரப்பாக்கம், பேரி, மஞ்சப்பூடூர், வடம்பர் செட்டியார் மட்டும்)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "ayeeravaisiar_confined_to_acharapakkam_beri_manjapudoor_and__obc__acharapakkam_chettiar",
+          "name": "Acharapakkam Chettiar",
+          "name_ta": "ஆச்சரப்பாக்கம் செட்டியார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "ayeeravaisiar_confined_to_acharapakkam_beri_manjapudoor_and__obc__beri_chettiar",
+          "name": "Beri Chettiar",
+          "name_ta": "பேரி செட்டியார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "ayeeravaisiar_confined_to_acharapakkam_beri_manjapudoor_and__obc__manjapudoor_chettiar",
+          "name": "Manjapudoor Chettiar",
+          "name_ta": "மஞ்சப்பூடூர் செட்டியார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "ayeeravaisiar_confined_to_acharapakkam_beri_manjapudoor_and__obc__vadambar_chettiar",
+          "name": "Vadambar Chettiar",
+          "name_ta": "வடம்பர் செட்டியார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 2"
+    },
+    {
+      "id": "converts_to_christianity_from_any_hindu_backward_classes_com_obc",
+      "name": "Converts to Christianity from any Hindu Backward Classes Community",
+      "name_ta": "இந்து பிற்படுத்தப்பட்ட சமூகத்திலிருந்து கிறிஸ்தவத்திற்கு மாறியவர்கள்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 3"
+    },
+    {
+      "id": "converts_to_christianity_from_scheduled_castes_obc",
+      "name": "Converts to Christianity from Scheduled Castes",
+      "name_ta": "பட்டியல் சாதியிலிருந்து கிறிஸ்தவத்திற்கு மாறியவர்கள்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 4"
+    },
+    {
+      "id": "gramani_sanar_nadar_ezhava_tiyya_obc",
+      "name": "Gramani, Sanar, Nadar, Ezhava, Tiyya",
+      "name_ta": "கிராமணி, சாணார், நாடார், ஈழவர், தியா",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "gramani_sanar_nadar_ezhava_tiyya_obc__gramani",
+          "name": "Gramani",
+          "name_ta": "கிராமணி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "gramani_sanar_nadar_ezhava_tiyya_obc__sanar",
+          "name": "Sanar",
+          "name_ta": "சாணார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "gramani_sanar_nadar_ezhava_tiyya_obc__nadar",
+          "name": "Nadar",
+          "name_ta": "நாடார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "gramani_sanar_nadar_ezhava_tiyya_obc__ezhava",
+          "name": "Ezhava",
+          "name_ta": "ஈழவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "gramani_sanar_nadar_ezhava_tiyya_obc__tiyya",
+          "name": "Tiyya",
+          "name_ta": "தியா",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 5"
+    },
+    {
+      "id": "irular_vettaikarar_kattunaicker_obc",
+      "name": "Irular, Vettaikarar, Kattunaicker",
+      "name_ta": "இருளர், வேட்டைக்காரர், காட்டுநாயக்கர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "irular_vettaikarar_kattunaicker_obc__irular",
+          "name": "Irular",
+          "name_ta": "இருளர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "irular_vettaikarar_kattunaicker_obc__vettaikarar",
+          "name": "Vettaikarar",
+          "name_ta": "வேட்டைக்காரர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "irular_vettaikarar_kattunaicker_obc__kattunaicker",
+          "name": "Kattunaicker",
+          "name_ta": "காட்டுநாயக்கர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 6"
+    },
+    {
+      "id": "isai_vellalar_obc",
+      "name": "Isai Vellalar",
+      "name_ta": "இசை வேளாளர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 7"
+    },
+    {
+      "id": "jangam_obc",
+      "name": "Jangam",
+      "name_ta": "ஜங்கம்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 8"
+    },
+    {
+      "id": "kalavanthula_obc",
+      "name": "Kalavanthula",
+      "name_ta": "களவந்துலு",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 9"
+    },
+    {
+      "id": "kamsali_obc",
+      "name": "Kamsali",
+      "name_ta": "கம்சாலி",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 10"
+    },
+    {
+      "id": "kannada_devanga_telugu_devanga_obc",
+      "name": "Kannada Devanga, Telugu Devanga",
+      "name_ta": "கன்னட தேவாங்கர், தெலுங்கு தேவாங்கர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "kannada_devanga_telugu_devanga_obc__kannada_devanga",
+          "name": "Kannada Devanga",
+          "name_ta": "கன்னட தேவாங்கர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "kannada_devanga_telugu_devanga_obc__telugu_devanga",
+          "name": "Telugu Devanga",
+          "name_ta": "தெலுங்கு தேவாங்கர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 11"
+    },
+    {
+      "id": "kuyavar_kulalar_kumbarar_kummari_mannudayar_pathar_poonul_ku_obc",
+      "name": "Kuyavar, Kulalar, Kumbarar, Kummari, Mannudayar, Pathar, Poonul Kuyavar, Vellar",
+      "name_ta": "குயவர், குலாலர், கும்பாரர், கும்மரி, மண்ணுடையார், பத்தர், பூணூல் குயவர், வேளார்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "kuyavar_kulalar_kumbarar_kummari_mannudayar_pathar_poonul_ku_obc__kuyavar",
+          "name": "Kuyavar",
+          "name_ta": "குயவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_kummari_mannudayar_pathar_poonul_ku_obc__kulalar",
+          "name": "Kulalar",
+          "name_ta": "குலாலர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_kummari_mannudayar_pathar_poonul_ku_obc__kumbarar",
+          "name": "Kumbarar",
+          "name_ta": "கும்பாரர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_kummari_mannudayar_pathar_poonul_ku_obc__kummari",
+          "name": "Kummari",
+          "name_ta": "கும்மரி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_kummari_mannudayar_pathar_poonul_ku_obc__mannudayar",
+          "name": "Mannudayar",
+          "name_ta": "மண்ணுடையார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_kummari_mannudayar_pathar_poonul_ku_obc__pathar",
+          "name": "Pathar",
+          "name_ta": "பத்தர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_kummari_mannudayar_pathar_poonul_ku_obc__poonul_kuyavar",
+          "name": "Poonul Kuyavar",
+          "name_ta": "பூணூல் குயவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "kuyavar_kulalar_kumbarar_kummari_mannudayar_pathar_poonul_ku_obc__vellar",
+          "name": "Vellar",
+          "name_ta": "வேளார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 12"
+    },
+    {
+      "id": "mappila_obc",
+      "name": "Mappila",
+      "name_ta": "மாப்பிள்ளை",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 13"
+    },
+    {
+      "id": "namdev_maratha_mahratta_non_brahmin_including_khatik_obc",
+      "name": "Namdev Maratha, Mahratta (non-Brahmin) including Khatik",
+      "name_ta": "நாம்தேவ் மராத்தா, மகாராட்டா (பிராமணரல்லாத), கடிக் உட்பட",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "namdev_maratha_mahratta_non_brahmin_including_khatik_obc__namdev_maratha",
+          "name": "Namdev Maratha",
+          "name_ta": "நாம்தேவ் மராத்தா",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "namdev_maratha_mahratta_non_brahmin_including_khatik_obc__mahratta_non_brahmin_including_khatik",
+          "name": "Mahratta (non-Brahmin) including Khatik",
+          "name_ta": "மகாராட்டா (பிராமணரல்லாத), கடிக் உட்பட",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 14"
+    },
+    {
+      "id": "maruthuvar_nayee_brahmin_mangali_obc",
+      "name": "Maruthuvar, Nayee Brahmin, Mangali",
+      "name_ta": "மருத்துவர், நாயி பிராமணர், மங்களி",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "maruthuvar_nayee_brahmin_mangali_obc__maruthuvar",
+          "name": "Maruthuvar",
+          "name_ta": "மருத்துவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "maruthuvar_nayee_brahmin_mangali_obc__nayee_brahmin",
+          "name": "Nayee Brahmin",
+          "name_ta": "நாயி பிராமணர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "maruthuvar_nayee_brahmin_mangali_obc__mangali",
+          "name": "Mangali",
+          "name_ta": "மங்களி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "maruthuvar_nayee_brahmin_mangali_obc__ambattan",
+          "name": "Ambattan",
+          "name_ta": "அம்பட்டன்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "maruthuvar_nayee_brahmin_mangali_obc__navithar",
+          "name": "Navithar",
+          "name_ta": "நாவிதர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "maruthuvar_nayee_brahmin_mangali_obc__pandithar",
+          "name": "Pandithar",
+          "name_ta": "பண்டிதர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "maruthuvar_nayee_brahmin_mangali_obc__pronopakari",
+          "name": "Pronopakari",
+          "name_ta": "பிரோனோபகாரி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 15"
+    },
+    {
+      "id": "meenavar_agnikulakshatriya_mukkuvan_obc",
+      "name": "Meenavar, Agnikulakshatriya, Mukkuvan",
+      "name_ta": "மீனவர், அக்னிகுல க்ஷத்திரியர், முக்குவன்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "meenavar_agnikulakshatriya_mukkuvan_obc__meenavar",
+          "name": "Meenavar",
+          "name_ta": "மீனவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "meenavar_agnikulakshatriya_mukkuvan_obc__agnikulakshatriya",
+          "name": "Agnikulakshatriya",
+          "name_ta": "அக்னிகுல க்ஷத்திரியர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "meenavar_agnikulakshatriya_mukkuvan_obc__mukkuvan",
+          "name": "Mukkuvan",
+          "name_ta": "முக்குவன்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "meenavar_agnikulakshatriya_mukkuvan_obc__chinna_pattinavar",
+          "name": "Chinna Pattinavar",
+          "name_ta": "சின்ன பட்டினவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "meenavar_agnikulakshatriya_mukkuvan_obc__paravar",
+          "name": "Paravar",
+          "name_ta": "பரவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "meenavar_agnikulakshatriya_mukkuvan_obc__parvatharajakulam",
+          "name": "Parvatharajakulam",
+          "name_ta": "பர்வதராஜகுலம்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "meenavar_agnikulakshatriya_mukkuvan_obc__pattinavar",
+          "name": "Pattinavar",
+          "name_ta": "பட்டினவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "meenavar_agnikulakshatriya_mukkuvan_obc__periya_pattinavar",
+          "name": "Periya Pattinavar",
+          "name_ta": "பெரிய பட்டினவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "meenavar_agnikulakshatriya_mukkuvan_obc__sembadavar",
+          "name": "Sembadavar",
+          "name_ta": "செம்படவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 16"
+    },
+    {
+      "id": "lubbai_including_ravuthar_obc",
+      "name": "Lubbai including Ravuthar",
+      "name_ta": "லெப்பை (ராவுத்தர் உட்பட)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 17"
+    },
+    {
+      "id": "mukkulathor_devar_obc",
+      "name": "Mukkulathor, Devar",
+      "name_ta": "முக்குலத்தோர், தேவர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "mukkulathor_devar_obc__mukkulathor",
+          "name": "Mukkulathor",
+          "name_ta": "முக்குலத்தோர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "mukkulathor_devar_obc__devar",
+          "name": "Devar",
+          "name_ta": "தேவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "mukkulathor_devar_obc__agamudaya_devar",
+          "name": "Agamudaya Devar",
+          "name_ta": "அகமுடைய தேவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "mukkulathor_devar_obc__kallar",
+          "name": "Kallar",
+          "name_ta": "கள்ளர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "mukkulathor_devar_obc__maravar",
+          "name": "Maravar",
+          "name_ta": "மறவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 18"
+    },
+    {
+      "id": "nainar_obc",
+      "name": "Nainar",
+      "name_ta": "நைனார்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 19"
+    },
+    {
+      "id": "kulela_obc",
+      "name": "Kulela",
+      "name_ta": "குலேலா",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 20"
+    },
+    {
+      "id": "padmasaliar_padmasali_salian_obc",
+      "name": "Padmasaliar, Padmasali, Salian",
+      "name_ta": "பத்மசாலியர், பத்மசாலி, சாலியன்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "padmasaliar_padmasali_salian_obc__padmasaliar",
+          "name": "Padmasaliar",
+          "name_ta": "பத்மசாலியர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "padmasaliar_padmasali_salian_obc__padmasali",
+          "name": "Padmasali",
+          "name_ta": "பத்மசாலி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "padmasaliar_padmasali_salian_obc__salian",
+          "name": "Salian",
+          "name_ta": "சாலியன்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 21"
+    },
+    {
+      "id": "parkavakulam_obc",
+      "name": "Parkavakulam",
+      "name_ta": "பார்க்கவகுலம்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "parkavakulam_obc__malayaman",
+          "name": "Malayaman",
+          "name_ta": "மலையமான்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "parkavakulam_obc__nathaman",
+          "name": "Nathaman",
+          "name_ta": "நத்தமான்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "parkavakulam_obc__suruthiman",
+          "name": "Suruthiman",
+          "name_ta": "சுருதிமான்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 22"
+    },
+    {
+      "id": "sadhu_chetty_manai_telegu_chetty_telegupatty_chetty_obc",
+      "name": "Sadhu Chetty, Manai Telegu Chetty, Telegupatty Chetty",
+      "name_ta": "சாது செட்டி, மனை தெலுங்கு செட்டி, தெலுங்குபட்டி செட்டி",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "sadhu_chetty_manai_telegu_chetty_telegupatty_chetty_obc__sadhu_chetty",
+          "name": "Sadhu Chetty",
+          "name_ta": "சாது செட்டி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "sadhu_chetty_manai_telegu_chetty_telegupatty_chetty_obc__manai_telegu_chetty",
+          "name": "Manai Telegu Chetty",
+          "name_ta": "மனை தெலுங்கு செட்டி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "sadhu_chetty_manai_telegu_chetty_telegupatty_chetty_obc__telegupatty_chetty",
+          "name": "Telegupatty Chetty",
+          "name_ta": "தெலுங்குபட்டி செட்டி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 23"
+    },
+    {
+      "id": "sengunthar_kaikolar_obc",
+      "name": "Sengunthar, Kaikolar",
+      "name_ta": "செங்குந்தர், கைக்கோளர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "sengunthar_kaikolar_obc__sengunthar",
+          "name": "Sengunthar",
+          "name_ta": "செங்குந்தர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "sengunthar_kaikolar_obc__kaikolar",
+          "name": "Kaikolar",
+          "name_ta": "கைக்கோளர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 24"
+    },
+    {
+      "id": "settibalija_obc",
+      "name": "Settibalija",
+      "name_ta": "செட்டிபலிஜா",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 25"
+    },
+    {
+      "id": "vaniar_obc",
+      "name": "Vaniar",
+      "name_ta": "வாணியர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 26"
+    },
+    {
+      "id": "vannan_vannar_rajaka_chakkali_obc",
+      "name": "Vannan, Vannar, Rajaka, Chakkali",
+      "name_ta": "வண்ணான், வண்ணார், ராஜகா, சக்காலி",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "vannan_vannar_rajaka_chakkali_obc__vannan",
+          "name": "Vannan",
+          "name_ta": "வண்ணான்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "vannan_vannar_rajaka_chakkali_obc__vannar",
+          "name": "Vannar",
+          "name_ta": "வண்ணார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "vannan_vannar_rajaka_chakkali_obc__rajaka",
+          "name": "Rajaka",
+          "name_ta": "ராஜகா",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "vannan_vannar_rajaka_chakkali_obc__chakkali",
+          "name": "Chakkali",
+          "name_ta": "சக்காலி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 27",
+      "note": "Appears in the Central List twice: entry 27 and entry 56 (with extra synonyms Ekali, Mannan)."
+    },
+    {
+      "id": "vanniakula_kshatriya_obc",
+      "name": "Vanniakula Kshatriya",
+      "name_ta": "வன்னியகுல க்ஷத்திரியர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "vanniakula_kshatriya_obc__naicker",
+          "name": "Naicker",
+          "name_ta": "நாயக்கர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "vanniakula_kshatriya_obc__padayatchi",
+          "name": "Padayatchi",
+          "name_ta": "படையாட்சி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "vanniakula_kshatriya_obc__palli",
+          "name": "Palli",
+          "name_ta": "பள்ளி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "vanniakula_kshatriya_obc__vanniar",
+          "name": "Vanniar",
+          "name_ta": "வன்னியர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 28"
+    },
+    {
+      "id": "viswakarma_kammalar_thatchar_porkollar_karumar_kalthatchar_t_obc",
+      "name": "Viswakarma, Kammalar, Thatchar, Porkollar, Karumar, Kalthatchar, Thattar, Vishwakarmala",
+      "name_ta": "விஸ்வகர்மா, கம்மாளர், தச்சர், பொற்கொல்லர், கருமார், கல்தச்சர், தட்டார், விஸ்வகர்மலா",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "viswakarma_kammalar_thatchar_porkollar_karumar_kalthatchar_t_obc__viswakarma",
+          "name": "Viswakarma",
+          "name_ta": "விஸ்வகர்மா",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "viswakarma_kammalar_thatchar_porkollar_karumar_kalthatchar_t_obc__kammalar",
+          "name": "Kammalar",
+          "name_ta": "கம்மாளர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "viswakarma_kammalar_thatchar_porkollar_karumar_kalthatchar_t_obc__thatchar",
+          "name": "Thatchar",
+          "name_ta": "தச்சர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "viswakarma_kammalar_thatchar_porkollar_karumar_kalthatchar_t_obc__porkollar",
+          "name": "Porkollar",
+          "name_ta": "பொற்கொல்லர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "viswakarma_kammalar_thatchar_porkollar_karumar_kalthatchar_t_obc__karumar",
+          "name": "Karumar",
+          "name_ta": "கருமார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "viswakarma_kammalar_thatchar_porkollar_karumar_kalthatchar_t_obc__kalthatchar",
+          "name": "Kalthatchar",
+          "name_ta": "கல்தச்சர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "viswakarma_kammalar_thatchar_porkollar_karumar_kalthatchar_t_obc__thattar",
+          "name": "Thattar",
+          "name_ta": "தட்டார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "viswakarma_kammalar_thatchar_porkollar_karumar_kalthatchar_t_obc__vishwakarmala",
+          "name": "Vishwakarmala",
+          "name_ta": "விஸ்வகர்மலா",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 29"
+    },
+    {
+      "id": "yadava_obc",
+      "name": "Yadava",
+      "name_ta": "யாதவர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "yadava_obc__idayar",
+          "name": "Idayar",
+          "name_ta": "இடையர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "yadava_obc__konar",
+          "name": "Konar",
+          "name_ta": "கோனார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "yadava_obc__sambar_yadava",
+          "name": "Sambar Yadava",
+          "name_ta": "சம்பர் யாதவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "yadava_obc__yadava_pillai",
+          "name": "Yadava Pillai",
+          "name_ta": "யாதவ பிள்ளை",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "yadava_obc__gollalu",
+          "name": "Gollalu",
+          "name_ta": "கொல்லாளு",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 30"
+    },
+    {
+      "id": "yadava_naidu_obc",
+      "name": "Yadava Naidu",
+      "name_ta": "யாதவ நாயுடு",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 31"
+    },
+    {
+      "id": "yerukula_obc",
+      "name": "Yerukula",
+      "name_ta": "எருகுலா",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 32"
+    },
+    {
+      "id": "bhat_raju_muthu_raja_obc",
+      "name": "Bhat Raju, Muthu Raja",
+      "name_ta": "பாட் ராஜு, முத்து ராஜா",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "bhat_raju_muthu_raja_obc__bhat_raju",
+          "name": "Bhat Raju",
+          "name_ta": "பாட் ராஜு",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "bhat_raju_muthu_raja_obc__muthu_raja",
+          "name": "Muthu Raja",
+          "name_ta": "முத்து ராஜா",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 33"
+    },
+    {
+      "id": "bondili_obc",
+      "name": "Bondili",
+      "name_ta": "பொண்டிலி",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 34"
+    },
+    {
+      "id": "nokkar_nokkan_obc",
+      "name": "Nokkar, Nokkan",
+      "name_ta": "நொக்கர், நொக்கன்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "nokkar_nokkan_obc__nokkar",
+          "name": "Nokkar",
+          "name_ta": "நொக்கர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "nokkar_nokkan_obc__nokkan",
+          "name": "Nokkan",
+          "name_ta": "நொக்கன்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 35"
+    },
+    {
+      "id": "muthirayar_obc",
+      "name": "Muthirayar",
+      "name_ta": "முத்துராயர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 36"
+    },
+    {
+      "id": "nagaram_nagarathar_obc",
+      "name": "Nagaram, Nagarathar",
+      "name_ta": "நகரம், நகரத்தார்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "nagaram_nagarathar_obc__nagaram",
+          "name": "Nagaram",
+          "name_ta": "நகரம்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "nagaram_nagarathar_obc__nagarathar",
+          "name": "Nagarathar",
+          "name_ta": "நகரத்தார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 37"
+    },
+    {
+      "id": "veerakodi_vellala_obc",
+      "name": "Veerakodi Vellala",
+      "name_ta": "வீரகொடி வேளாளர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 38"
+    },
+    {
+      "id": "chattadi_chattada_or_srivaishnava_obc",
+      "name": "Chattadi (Chattada or Srivaishnava)",
+      "name_ta": "சாத்தாதி, சாத்தாத ஸ்ரீவைஷ்ணவர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "chattadi_chattada_or_srivaishnava_obc__chattadi",
+          "name": "Chattadi",
+          "name_ta": "சாத்தாதி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "chattadi_chattada_or_srivaishnava_obc__chattada_or_srivaishnava",
+          "name": "Chattada or Srivaishnava",
+          "name_ta": "சாத்தாத ஸ்ரீவைஷ்ணவர்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 39"
+    },
+    {
+      "id": "narikuravar_obc",
+      "name": "Narikuravar",
+      "name_ta": "நரிக்குறவர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 40"
+    },
+    {
+      "id": "gamalla_obc",
+      "name": "Gamalla",
+      "name_ta": "கமல்லா",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 41"
+    },
+    {
+      "id": "odde_obc",
+      "name": "Odde",
+      "name_ta": "ஒட்டே",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 42"
+    },
+    {
+      "id": "kurumba_obc",
+      "name": "Kurumba",
+      "name_ta": "குறும்பர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 43"
+    },
+    {
+      "id": "kavuthiya_kavuthiyan_obc",
+      "name": "Kavuthiya, Kavuthiyan",
+      "name_ta": "கவுதியா, கவுதியன்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "kavuthiya_kavuthiyan_obc__kavuthiya",
+          "name": "Kavuthiya",
+          "name_ta": "கவுதியா",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "kavuthiya_kavuthiyan_obc__kavuthiyan",
+          "name": "Kavuthiyan",
+          "name_ta": "கவுதியன்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 44"
+    },
+    {
+      "id": "medara_of_yanam_obc",
+      "name": "Medara of Yanam",
+      "name_ta": "யானம் மேதரா",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 45"
+    },
+    {
+      "id": "andipandaram_obc",
+      "name": "Andipandaram",
+      "name_ta": "ஆண்டிப்பண்டாரம்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 46"
+    },
+    {
+      "id": "kanisan_kaniyan_obc",
+      "name": "Kanisan, Kaniyan",
+      "name_ta": "கணிசன், கணியன்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "kanisan_kaniyan_obc__kanisan",
+          "name": "Kanisan",
+          "name_ta": "கணிசன்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "kanisan_kaniyan_obc__kaniyan",
+          "name": "Kaniyan",
+          "name_ta": "கணியன்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 47",
+      "note": "Entry 48 of the Central List is blank (deleted)."
+    },
+    {
+      "id": "khatriyas_obc",
+      "name": "Khatriyas",
+      "name_ta": "க்ஷத்திரியர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 49 (Res. 12015/15/2008-BCC dt 16.06.2011)"
+    },
+    {
+      "id": "latin_catholics_obc",
+      "name": "Latin Catholics",
+      "name_ta": "லத்தீன் கத்தோலிக்கர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 50 (Res. 12015/15/2008-BCC dt 16.06.2011)"
+    },
+    {
+      "id": "valayal_naidu_cavara_naidu_gavaralu_obc",
+      "name": "Valayal Naidu, Cavara Naidu, Gavaralu",
+      "name_ta": "வளையல் நாயுடு, சவரா நாயுடு, கவராலு",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "valayal_naidu_cavara_naidu_gavaralu_obc__valayal_naidu",
+          "name": "Valayal Naidu",
+          "name_ta": "வளையல் நாயுடு",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "valayal_naidu_cavara_naidu_gavaralu_obc__cavara_naidu",
+          "name": "Cavara Naidu",
+          "name_ta": "சவரா நாயுடு",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "valayal_naidu_cavara_naidu_gavaralu_obc__gavaralu",
+          "name": "Gavaralu",
+          "name_ta": "கவராலு",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 51 (Res. 12015/15/2008-BCC dt 16.06.2011)"
+    },
+    {
+      "id": "pattu_chettiar_obc",
+      "name": "Pattu Chettiar",
+      "name_ta": "பட்டு செட்டியார்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 52 (Res. 12015/15/2008-BCC dt 16.06.2011)"
+    },
+    {
+      "id": "salia_chettiar_obc",
+      "name": "Salia Chettiar",
+      "name_ta": "சாலிய செட்டியார்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 53 (Res. 12015/15/2008-BCC dt 16.06.2011)"
+    },
+    {
+      "id": "vadamalai_chettiar_obc",
+      "name": "Vadamalai Chettiar",
+      "name_ta": "வடமலை செட்டியார்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 54 (Res. 12015/15/2008-BCC dt 16.06.2011)"
+    },
+    {
+      "id": "ottar_obc",
+      "name": "Ottar",
+      "name_ta": "ஒட்டர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 55 (Res. 12015/15/2008-BCC dt 16.06.2011)"
+    },
+    {
+      "id": "vannan_vannar_ekali_mannan_rajaka_chakkali_obc",
+      "name": "Vannan, Vannar, Ekali, Mannan, Rajaka, Chakkali",
+      "name_ta": "வண்ணான், வண்ணார், எகாலி, மன்னான், ராஜகா, சக்காலி",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "vannan_vannar_ekali_mannan_rajaka_chakkali_obc__vannan",
+          "name": "Vannan",
+          "name_ta": "வண்ணான்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "vannan_vannar_ekali_mannan_rajaka_chakkali_obc__vannar",
+          "name": "Vannar",
+          "name_ta": "வண்ணார்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "vannan_vannar_ekali_mannan_rajaka_chakkali_obc__ekali",
+          "name": "Ekali",
+          "name_ta": "எகாலி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "vannan_vannar_ekali_mannan_rajaka_chakkali_obc__mannan",
+          "name": "Mannan",
+          "name_ta": "மன்னான்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "vannan_vannar_ekali_mannan_rajaka_chakkali_obc__rajaka",
+          "name": "Rajaka",
+          "name_ta": "ராஜகா",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "vannan_vannar_ekali_mannan_rajaka_chakkali_obc__chakkali",
+          "name": "Chakkali",
+          "name_ta": "சக்காலி",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 56 (Res. 12015/15/2008-BCC dt 16.06.2011)",
+      "note": "Appears in the Central List twice: entry 27 and entry 56 (with extra synonyms Ekali, Mannan)."
+    },
+    {
+      "id": "vadugan_obc",
+      "name": "Vadugan",
+      "name_ta": "வடுகன்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 57 (Res. 12015/15/2008-BCC dt 16.06.2011)"
+    },
+    {
+      "id": "ezhuthachan_ezhuthachans_obc",
+      "name": "Ezhuthachan, Ezhuthachans",
+      "name_ta": "எழுத்தச்சன், எழுத்தச்சன்கள்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "ezhuthachan_ezhuthachans_obc__ezhuthachan",
+          "name": "Ezhuthachan",
+          "name_ta": "எழுத்தச்சன்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        },
+        {
+          "id": "ezhuthachan_ezhuthachans_obc__ezhuthachans",
+          "name": "Ezhuthachans",
+          "name_ta": "எழுத்தச்சன்கள்",
+          "source": "Synonym or sub-group in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 58 (Res. 12015/15/2008-BCC dt 16.06.2011)"
+    },
+    {
+      "id": "senai_thalaivar_obc",
+      "name": "Senai Thalaivar",
+      "name_ta": "சேனைத் தலைவர்",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Puducherry (NCBC) - entry 59 (Res. 12015/13/2010-BC.II)"
+    },
+    {
+      "id": "brahmin_gen",
+      "name": "Brahmin",
+      "name_ta": "பிராமணர்",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_gen__iyer",
+          "name": "Iyer",
+          "name_ta": "ஐயர்"
+        },
+        {
+          "id": "brahmin_gen__iyengar",
+          "name": "Iyengar",
+          "name_ta": "ஐயங்கார்"
+        },
+        {
+          "id": "brahmin_gen__telugu_brahmin",
+          "name": "Telugu Brahmin",
+          "name_ta": "தெலுங்கு பிராமணர்"
+        },
+        {
+          "id": "brahmin_gen__smartha",
+          "name": "Smartha",
+          "name_ta": "ஸ்மார்த்தர்"
+        },
+        {
+          "id": "brahmin_gen__madhva",
+          "name": "Madhva",
+          "name_ta": "மத்வர்"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "mudaliar_gen",
+      "name": "Mudaliar",
+      "name_ta": "முதலியார்",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "mudaliar_gen__thondaimandala_mudaliar",
+          "name": "Thondaimandala Mudaliar",
+          "name_ta": "தொண்டைமண்டல முதலியார்"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "pillai_gen",
+      "name": "Pillai",
+      "name_ta": "பிள்ளை",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "pillai_gen__vellalar_pillai",
+          "name": "Vellalar Pillai",
+          "name_ta": "வேளாளர் பிள்ளை"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "reddiar_gen",
+      "name": "Reddiar",
+      "name_ta": "ரெட்டியார்",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "chettiar_gen",
+      "name": "Chettiar",
+      "name_ta": "செட்டியார்",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "chettiar_gen__nattukottai_chettiar",
+          "name": "Nattukottai Chettiar",
+          "name_ta": "நாட்டுக்கோட்டை செட்டியார்"
+        },
+        {
+          "id": "chettiar_gen__komati_chetty",
+          "name": "Komati Chetty",
+          "name_ta": "கோமுட்டி செட்டி"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "telugu_communities_of_yanam_gen",
+      "name": "Telugu communities of Yanam",
+      "name_ta": "யானம் தெலுங்கு சமூகங்கள்",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "telugu_communities_of_yanam_gen__kapu",
+          "name": "Kapu",
+          "name_ta": "காப்பு"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__reddy",
+          "name": "Reddy",
+          "name_ta": "ரெட்டி"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__kamma",
+          "name": "Kamma",
+          "name_ta": "கம்மா"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__raju",
+          "name": "Raju",
+          "name_ta": "ராஜு"
+        },
+        {
+          "id": "telugu_communities_of_yanam_gen__telugu_brahmin",
+          "name": "Telugu Brahmin",
+          "name_ta": "தெலுங்கு பிராமணர்"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "malayali_communities_of_mahe_gen",
+      "name": "Malayali communities of Mahe",
+      "name_ta": "மாஹே மலையாளி சமூகங்கள்",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "malayali_communities_of_mahe_gen__nair",
+          "name": "Nair",
+          "name_ta": "நாயர்"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__menon",
+          "name": "Menon",
+          "name_ta": "மேனன்"
+        },
+        {
+          "id": "malayali_communities_of_mahe_gen__namboodiri",
+          "name": "Namboodiri",
+          "name_ta": "நம்பூதிரி"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "muslim_general_gen",
+      "name": "Muslim (General)",
+      "name_ta": "முஸ்லிம் (பொது)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_general_gen__sheikh",
+          "name": "Sheikh",
+          "name_ta": "ஷேக்"
+        },
+        {
+          "id": "muslim_general_gen__syed",
+          "name": "Syed",
+          "name_ta": "சையத்"
+        },
+        {
+          "id": "muslim_general_gen__pathan",
+          "name": "Pathan",
+          "name_ta": "பதான்"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "christian_non_obc_gen",
+      "name": "Christian (non-OBC)",
+      "name_ta": "கிறிஸ்தவர் (பிற்படுத்தப்படாத)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "christian_non_obc_gen__franco_indian_creole",
+          "name": "Franco-Indian (Creole)",
+          "name_ta": "பிரெஞ்சு-இந்தியர் (கிரியோல்)"
+        },
+        {
+          "id": "christian_non_obc_gen__anglo_indian",
+          "name": "Anglo-Indian",
+          "name_ta": "ஆங்கிலோ-இந்தியர்"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "gujarati_marwari_sindhi_and_jain_gen",
+      "name": "Gujarati, Marwari, Sindhi and Jain",
+      "name_ta": "குஜராத்தி, மார்வாரி, சிந்தி மற்றும் ஜெயின்",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Puducherry"
+      ],
+      "subcastes": [
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__gujarati",
+          "name": "Gujarati",
+          "name_ta": "குஜராத்தி"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__marwari",
+          "name": "Marwari",
+          "name_ta": "மார்வாரி"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__sindhi",
+          "name": "Sindhi",
+          "name_ta": "சிந்தி"
+        },
+        {
+          "id": "gujarati_marwari_sindhi_and_jain_gen__jain",
+          "name": "Jain",
+          "name_ta": "ஜெயின்"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    }
+  ],
+  "source_notes": {
+    "summary": "SC: all 16 communities of the Constitution (Pondicherry) Scheduled Castes Order, 1964 (as amended). OBC: the Central List of OBCs for Puducherry, entries 1-59 (entry 48 is blank). ST: none - Puducherry has no notified Scheduled Tribes (Census of India). DNT/Nomadic: none notified. The Puducherry government also keeps state OBC/MBC sub-lists (74 communities notified by the State Level Commission for Backward Classes); those are not included here. General: compiled, not an official list. Tamil names are transliterations/translations written for this file and need native review.",
+    "needs_native_check": "name_ta was written without a native-speaker review."
+  }
+}

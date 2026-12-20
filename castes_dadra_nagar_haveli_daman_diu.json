@@ -1,0 +1,1251 @@
+{
+  "version": "1.0",
+  "state": "Dadra and Nagar Haveli and Daman and Diu",
+  "state_hi": "दादरा और नगर हवेली और दमन और दीव",
+  "languages": [
+    "en",
+    "gu"
+  ],
+  "local_language": {
+    "code": "gu",
+    "name": "Gujarati",
+    "field": "name_gu"
+  },
+  "local_name_coverage": "39/141",
+  "last_updated": "2026-12-20",
+  "total_root_castes": 73,
+  "total_entries": 141,
+  "categories": {
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
+  },
+  "castes": [
+    {
+      "id": "dhodia_st",
+      "name": "Dhodia",
+      "name_gu": "ધોડિયા",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Constitution (ST) Orders - DNH and DD",
+      "note": "Notified in both Dadra and Nagar Haveli and Daman and Diu."
+    },
+    {
+      "id": "dubla_including_halpati_st",
+      "name": "Dubla including Halpati",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "dubla_including_halpati_st__halpati",
+          "name": "Halpati",
+          "source": "Synonym in the ST Order entry"
+        },
+        {
+          "id": "dubla_including_halpati_st__talavia",
+          "name": "Talavia",
+          "source": "Synonym in the ST Order entry"
+        }
+      ],
+      "source": "Constitution (ST) Orders - DNH and DD",
+      "note": "Dadra and Nagar Haveli: 'Dubla including Halpati'; Daman and Diu: 'Dubla (Halpati)'."
+    },
+    {
+      "id": "kathodi_st",
+      "name": "Kathodi",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Dadra and Nagar Haveli) Scheduled Tribes Order, 1962 - Part I Dadra and Nagar Haveli",
+      "note": "Dadra and Nagar Haveli only."
+    },
+    {
+      "id": "kokna_st",
+      "name": "Kokna",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Dadra and Nagar Haveli) Scheduled Tribes Order, 1962 - Part I Dadra and Nagar Haveli",
+      "note": "Dadra and Nagar Haveli only."
+    },
+    {
+      "id": "koli_dhor_including_kolgha_st",
+      "name": "Koli Dhor including Kolgha",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "koli_dhor_including_kolgha_st__kolgha",
+          "name": "Kolgha",
+          "source": "Synonym in the ST Order entry"
+        }
+      ],
+      "source": "Constitution (Dadra and Nagar Haveli) Scheduled Tribes Order, 1962 - Part I Dadra and Nagar Haveli",
+      "note": "Dadra and Nagar Haveli only."
+    },
+    {
+      "id": "naikda_or_nayaka_st",
+      "name": "Naikda or Nayaka",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "naikda_or_nayaka_st__nayaka",
+          "name": "Nayaka",
+          "source": "Synonym in the ST Order entry"
+        },
+        {
+          "id": "naikda_or_nayaka_st__naikda_talavia",
+          "name": "Naikda (Talavia)",
+          "source": "Synonym in the ST Order entry"
+        }
+      ],
+      "source": "Constitution (ST) Orders - DNH and DD",
+      "note": "Dadra and Nagar Haveli: 'Naikda or Nayaka'; Daman and Diu: 'Naikda (Talavia)'."
+    },
+    {
+      "id": "varli_st",
+      "name": "Varli",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Constitution (ST) Orders - DNH and DD",
+      "note": "Notified in both parts."
+    },
+    {
+      "id": "siddi_nayaka_st",
+      "name": "Siddi (Nayaka)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Goa, Daman and Diu) Scheduled Tribes Order, 1967 - Part II Daman and Diu",
+      "note": "Daman and Diu only."
+    },
+    {
+      "id": "bhangi_hadi_sc",
+      "name": "Bhangi (Hadi)",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "bhangi_hadi_sc__hadi",
+          "name": "Hadi",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Dadra and Nagar Haveli) Scheduled Castes Order, 1962 and Constitution (Goa, Daman and Diu) Scheduled Castes Order, 1968",
+      "note": "Both parts; 'Hadi' is the Daman and Diu form."
+    },
+    {
+      "id": "chamar_rohit_sc",
+      "name": "Chamar, Rohit",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "chamar_rohit_sc__chamar",
+          "name": "Chamar",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "chamar_rohit_sc__rohit",
+          "name": "Rohit",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "chamar_rohit_sc__chambhar",
+          "name": "Chambhar",
+          "source": "Daman and Diu form"
+        },
+        {
+          "id": "chamar_rohit_sc__mochi",
+          "name": "Mochi",
+          "name_gu": "મોચી",
+          "source": "Daman and Diu form"
+        }
+      ],
+      "source": "Constitution (Dadra and Nagar Haveli) Scheduled Castes Order, 1962 and Constitution (Goa, Daman and Diu) Scheduled Castes Order, 1968",
+      "note": "Dadra and Nagar Haveli: Chamar (Rohit); Daman and Diu lists the same group as Chambhar, Mochi."
+    },
+    {
+      "id": "mahar_sc",
+      "name": "Mahar",
+      "name_gu": "મહાર",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Dadra and Nagar Haveli) Scheduled Castes Order, 1962 and Constitution (Goa, Daman and Diu) Scheduled Castes Order, 1968",
+      "note": "Both parts."
+    },
+    {
+      "id": "mahyavanshi_vankar_dhed_sc",
+      "name": "Mahyavanshi (Vankar, Dhed)",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "mahyavanshi_vankar_dhed_sc__vankar",
+          "name": "Vankar",
+          "name_gu": "વણકર",
+          "source": "Synonym in the SC Order entries"
+        },
+        {
+          "id": "mahyavanshi_vankar_dhed_sc__dhed",
+          "name": "Dhed",
+          "source": "Synonym in the SC Order entries"
+        }
+      ],
+      "source": "Constitution (Dadra and Nagar Haveli) Scheduled Castes Order, 1962 and Constitution (Goa, Daman and Diu) Scheduled Castes Order, 1968",
+      "note": "Both parts; Dhed is listed for Dadra and Nagar Haveli, Vankar for Daman and Diu."
+    },
+    {
+      "id": "mang_sc",
+      "name": "Mang",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Dadra and Nagar Haveli) Scheduled Castes Order, 1962 and Constitution (Goa, Daman and Diu) Scheduled Castes Order, 1968",
+      "note": "Daman and Diu only."
+    },
+    {
+      "id": "banjara_lambadi_lamani_sugali_obc",
+      "name": "Banjara, Lambadi, Lamani, Sugali",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "banjara_lambadi_lamani_sugali_obc__banjara",
+          "name": "Banjara",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "banjara_lambadi_lamani_sugali_obc__lambadi",
+          "name": "Lambadi",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "banjara_lambadi_lamani_sugali_obc__lamani",
+          "name": "Lamani",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "banjara_lambadi_lamani_sugali_obc__sugali",
+          "name": "Sugali",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 1"
+    },
+    {
+      "id": "bhandari_obc",
+      "name": "Bhandari",
+      "name_gu": "ભંડારી",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 2"
+    },
+    {
+      "id": "christian_chamar_obc",
+      "name": "Christian Chamar",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 3"
+    },
+    {
+      "id": "christian_mahar_obc",
+      "name": "Christian Mahar",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 4"
+    },
+    {
+      "id": "dhangar_obc",
+      "name": "Dhangar",
+      "name_gu": "ધણગર",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 5"
+    },
+    {
+      "id": "dhobi_obc",
+      "name": "Dhobi",
+      "name_gu": "ધોબી",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 6",
+      "note": "Also in the Dadra and Nagar Haveli list as entry 4 (Dhobi)."
+    },
+    {
+      "id": "dhor_obc",
+      "name": "Dhor",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 7"
+    },
+    {
+      "id": "gauda_obc",
+      "name": "Gauda",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 8"
+    },
+    {
+      "id": "goggi_obc",
+      "name": "Goggi",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 9"
+    },
+    {
+      "id": "gosavi_obc",
+      "name": "Gosavi",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 10"
+    },
+    {
+      "id": "kasar_obc",
+      "name": "Kasar",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 11"
+    },
+    {
+      "id": "koli_koli_patel_koli_machhi_koli_kadia_obc",
+      "name": "Koli, Koli Patel, Koli Machhi, Koli Kadia",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__koli",
+          "name": "Koli",
+          "name_gu": "કોળી",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__koli_patel",
+          "name": "Koli Patel",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__koli_machhi",
+          "name": "Koli Machhi",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "koli_koli_patel_koli_machhi_koli_kadia_obc__koli_kadia",
+          "name": "Koli Kadia",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 12",
+      "note": "Also in the Dadra and Nagar Haveli list as entry 8 (Koli)."
+    },
+    {
+      "id": "kunbi_obc",
+      "name": "Kunbi",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 13"
+    },
+    {
+      "id": "mitna_obc",
+      "name": "Mitna",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 14"
+    },
+    {
+      "id": "naidu_obc",
+      "name": "Naidu",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 15"
+    },
+    {
+      "id": "nath_jogi_obc",
+      "name": "Nath, Jogi",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "nath_jogi_obc__nath",
+          "name": "Nath",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "nath_jogi_obc__jogi",
+          "name": "Jogi",
+          "name_gu": "જોગી",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 16"
+    },
+    {
+      "id": "nhavi_nai_obc",
+      "name": "Nhavi, Nai",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "nhavi_nai_obc__nhavi",
+          "name": "Nhavi",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "nhavi_nai_obc__nai",
+          "name": "Nai",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 17"
+    },
+    {
+      "id": "sagar_obc",
+      "name": "Sagar",
+      "name_gu": "સાગર",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 18"
+    },
+    {
+      "id": "yadav_gavli_obc",
+      "name": "Yadav, Gavli",
+      "name_gu": "યાદવ, ગવળી",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "yadav_gavli_obc__yadav",
+          "name": "Yadav",
+          "name_gu": "યાદવ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "yadav_gavli_obc__gavli",
+          "name": "Gavli",
+          "name_gu": "ગવળી",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 19"
+    },
+    {
+      "id": "rana_obc",
+      "name": "Rana",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 20"
+    },
+    {
+      "id": "luhar_panchal_obc",
+      "name": "Luhar (Panchal)",
+      "name_gu": "લુહાર, પંચાલ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "luhar_panchal_obc__luhar",
+          "name": "Luhar",
+          "name_gu": "લુહાર",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "luhar_panchal_obc__panchal",
+          "name": "Panchal",
+          "name_gu": "પંચાલ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 21"
+    },
+    {
+      "id": "kansara_obc",
+      "name": "Kansara",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 22"
+    },
+    {
+      "id": "kumbhar_prajapati_obc",
+      "name": "Kumbhar (Prajapati)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "kumbhar_prajapati_obc__kumbhar",
+          "name": "Kumbhar",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "kumbhar_prajapati_obc__prajapati",
+          "name": "Prajapati",
+          "name_gu": "પ્રજાપતિ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 23"
+    },
+    {
+      "id": "kapdi_obc",
+      "name": "Kapdi",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 24",
+      "note": "Also in the Dadra and Nagar Haveli list as entry 6 (Kapadi)."
+    },
+    {
+      "id": "khatri_vankar_obc",
+      "name": "Khatri (Vankar)",
+      "name_gu": "ખત્રી, વણકર",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "khatri_vankar_obc__khatri",
+          "name": "Khatri",
+          "name_gu": "ખત્રી",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "khatri_vankar_obc__vankar",
+          "name": "Vankar",
+          "name_gu": "વણકર",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 25"
+    },
+    {
+      "id": "khatri_rangara_obc",
+      "name": "Khatri (Rangara)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "khatri_rangara_obc__khatri",
+          "name": "Khatri",
+          "name_gu": "ખત્રી",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "khatri_rangara_obc__rangara",
+          "name": "Rangara",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 26"
+    },
+    {
+      "id": "baria_obc",
+      "name": "Baria",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 27"
+    },
+    {
+      "id": "sorthi_obc",
+      "name": "Sorthi",
+      "name_gu": "સોરઠી",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 28"
+    },
+    {
+      "id": "soni_sonar_obc",
+      "name": "Soni, Sonar",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "soni_sonar_obc__soni",
+          "name": "Soni",
+          "name_gu": "સોની",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "soni_sonar_obc__sonar",
+          "name": "Sonar",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 29"
+    },
+    {
+      "id": "mali_obc",
+      "name": "Mali",
+      "name_gu": "માળી",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 30"
+    },
+    {
+      "id": "kasbati_muslim_obc",
+      "name": "Kasbati (Muslim)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 31"
+    },
+    {
+      "id": "mansuri_muslim_obc",
+      "name": "Mansuri (Muslim)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 32"
+    },
+    {
+      "id": "darji_obc",
+      "name": "Darji",
+      "name_gu": "દરજી",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 33"
+    },
+    {
+      "id": "bhoi_obc",
+      "name": "Bhoi",
+      "name_gu": "ભોઈ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 34"
+    },
+    {
+      "id": "vanza_obc",
+      "name": "Vanza",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 35"
+    },
+    {
+      "id": "kharva_obc",
+      "name": "Kharva",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 36"
+    },
+    {
+      "id": "khatki_butcher_obc",
+      "name": "Khatki (Butcher)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 37"
+    },
+    {
+      "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc",
+      "name": "Kureshi (Muzavar), Mogal, Thapania, Vadhel (Muslim)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc__kureshi_muzavar",
+          "name": "Kureshi (Muzavar)",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc__mogal",
+          "name": "Mogal",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc__thapania",
+          "name": "Thapania",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "kureshi_muzavar_mogal_thapania_vadhel_muslim_obc__vadhel_muslim",
+          "name": "Vadhel (Muslim)",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 38"
+    },
+    {
+      "id": "mir_obc",
+      "name": "Mir",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 39"
+    },
+    {
+      "id": "fakir_obc",
+      "name": "Fakir",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 40"
+    },
+    {
+      "id": "khalifa_nai_obc",
+      "name": "Khalifa (Nai)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 41"
+    },
+    {
+      "id": "mangela_obc",
+      "name": "Mangela",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 42"
+    },
+    {
+      "id": "koli_khania_obc",
+      "name": "Koli Khania",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 43"
+    },
+    {
+      "id": "salat_obc",
+      "name": "Salat",
+      "name_gu": "સલાટ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Daman and Diu (NCBC) - entry 44"
+    },
+    {
+      "id": "agri_obc",
+      "name": "Agri",
+      "name_gu": "આગરી",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 1",
+      "note": "Dadra and Nagar Haveli only."
+    },
+    {
+      "id": "ahir_bharvad_yadav_obc",
+      "name": "Ahir, Bharvad, Yadav",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "ahir_bharvad_yadav_obc__ahir",
+          "name": "Ahir",
+          "name_gu": "આહિર",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "ahir_bharvad_yadav_obc__bharvad",
+          "name": "Bharvad",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "ahir_bharvad_yadav_obc__yadav",
+          "name": "Yadav",
+          "name_gu": "યાદવ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 2",
+      "note": "Dadra and Nagar Haveli only."
+    },
+    {
+      "id": "bhrhmi_obc",
+      "name": "Bhrhmi",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 3",
+      "note": "Dadra and Nagar Haveli only."
+    },
+    {
+      "id": "kahari_kumbhar_obc",
+      "name": "Kahari, Kumbhar",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "kahari_kumbhar_obc__kahari",
+          "name": "Kahari",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "kahari_kumbhar_obc__kumbhar",
+          "name": "Kumbhar",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 5",
+      "note": "Dadra and Nagar Haveli only."
+    },
+    {
+      "id": "kolaga_misal_obc",
+      "name": "Kolaga (Misal)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 7",
+      "note": "Dadra and Nagar Haveli only."
+    },
+    {
+      "id": "makrana_muslim_obc",
+      "name": "Makrana (Muslim)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 9",
+      "note": "Dadra and Nagar Haveli only."
+    },
+    {
+      "id": "nai_valand_obc",
+      "name": "Nai (Valand)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "nai_valand_obc__nai",
+          "name": "Nai",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "nai_valand_obc__valand",
+          "name": "Valand",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - Dadra and Nagar Haveli (NCBC) - entry 10",
+      "note": "Dadra and Nagar Haveli only."
+    },
+    {
+      "id": "gujarati_vaniya_bania_gen",
+      "name": "Gujarati Vaniya (Bania)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "gujarati_vaniya_bania_gen__vaishnav_vania",
+          "name": "Vaishnav Vania",
+          "name_gu": "વૈષ્ણવ વણિયા"
+        },
+        {
+          "id": "gujarati_vaniya_bania_gen__jain",
+          "name": "Jain",
+          "name_gu": "જૈન"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "brahmin_gen",
+      "name": "Brahmin",
+      "name_gu": "બ્રાહ્મણ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_gen__audichya",
+          "name": "Audichya"
+        },
+        {
+          "id": "brahmin_gen__nagar",
+          "name": "Nagar"
+        },
+        {
+          "id": "brahmin_gen__anavil",
+          "name": "Anavil"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "patel_patidar_gen",
+      "name": "Patel (Patidar)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "patel_patidar_gen__leuva",
+          "name": "Leuva"
+        },
+        {
+          "id": "patel_patidar_gen__kadva",
+          "name": "Kadva"
+        },
+        {
+          "id": "patel_patidar_gen__desai",
+          "name": "Desai"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "muslim_general_gen",
+      "name": "Muslim (General)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_general_gen__memon",
+          "name": "Memon",
+          "name_gu": "મેમણ"
+        },
+        {
+          "id": "muslim_general_gen__bohra",
+          "name": "Bohra"
+        },
+        {
+          "id": "muslim_general_gen__sheikh",
+          "name": "Sheikh"
+        },
+        {
+          "id": "muslim_general_gen__syed",
+          "name": "Syed",
+          "name_gu": "સૈયદ"
+        },
+        {
+          "id": "muslim_general_gen__pathan",
+          "name": "Pathan",
+          "name_gu": "પઠાણ"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "parsi_gen",
+      "name": "Parsi",
+      "name_gu": "પારસી",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "portuguese_origin_christian_daman_and_diu_gen",
+      "name": "Portuguese-origin Christian (Daman and Diu)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "portuguese_origin_christian_daman_and_diu_gen__goan_catholic",
+          "name": "Goan Catholic"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "marwari_and_rajasthani_gen",
+      "name": "Marwari and Rajasthani",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "marwari_and_rajasthani_gen__agrawal",
+          "name": "Agrawal",
+          "name_gu": "અગ્રવાળ"
+        },
+        {
+          "id": "marwari_and_rajasthani_gen__oswal",
+          "name": "Oswal",
+          "name_gu": "ઓસવાળ"
+        },
+        {
+          "id": "marwari_and_rajasthani_gen__rajput",
+          "name": "Rajput"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "maratha_and_maharashtrian_settlers_gen",
+      "name": "Maratha and Maharashtrian settlers",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__maratha",
+          "name": "Maratha"
+        },
+        {
+          "id": "maratha_and_maharashtrian_settlers_gen__brahmin_deshastha",
+          "name": "Brahmin (Deshastha)"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "hindi_belt_migrant_workers_gen",
+      "name": "Hindi-belt migrant workers",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "subcastes": [
+        {
+          "id": "hindi_belt_migrant_workers_gen__bihari",
+          "name": "Bihari"
+        },
+        {
+          "id": "hindi_belt_migrant_workers_gen__uttar_pradeshi",
+          "name": "Uttar Pradeshi"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    }
+  ],
+  "source_notes": {
+    "summary": "ST: all 7 communities of the Dadra and Nagar Haveli ST Order, 1962, plus Siddi (Nayaka) from the Daman and Diu ST Order, 1967; Dhodia, Dubla, Naikda and Varli appear in both parts. SC: 4 communities of the Dadra and Nagar Haveli SC Order, 1962 merged with 5 of the Daman and Diu SC Order, 1968 into 5 entries. OBC: all 44 entries of the Central List of OBCs for Daman and Diu and the 10 entries for Dadra and Nagar Haveli, with duplicates (Dhobi, Koli, Kapdi/Kapadi, Nai) merged and cross-referenced in note. DNT/Nomadic: none notified. General: compiled, not an official list. The merged UT (formed 26 January 2020) has Hindi and English as official languages; Gujarati names are reused from the Gujarat file where the English name matches, others need native review.",
+    "needs_native_check": "name_gu was not reviewed by a native speaker."
+  }
+}

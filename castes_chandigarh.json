@@ -1,0 +1,2353 @@
+{
+  "version": "1.0",
+  "state": "Chandigarh",
+  "state_hi": "चंडीगढ़",
+  "languages": [
+    "en",
+    "pa"
+  ],
+  "local_language": {
+    "code": "pa",
+    "name": "Punjabi",
+    "field": "name_pa"
+  },
+  "local_name_coverage": "273/273",
+  "last_updated": "2026-12-20",
+  "total_root_castes": 106,
+  "total_entries": 273,
+  "categories": {
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)"
+  },
+  "castes": [
+    {
+      "id": "ad_dharmi_sc",
+      "name": "Ad Dharmi",
+      "name_pa": "ਆਦਿ ਧਰਮੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "bangali_sc",
+      "name": "Bangali",
+      "name_pa": "ਬੰਗਾਲੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "barar_burar_or_berar_sc",
+      "name": "Barar, Burar or Berar",
+      "name_pa": "ਬਰਾਰ, ਬੁਰਾਰ, ਬੇਰਾਰ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "barar_burar_or_berar_sc__barar",
+          "name": "Barar",
+          "name_pa": "ਬਰਾਰ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "barar_burar_or_berar_sc__burar",
+          "name": "Burar",
+          "name_pa": "ਬੁਰਾਰ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "barar_burar_or_berar_sc__berar",
+          "name": "Berar",
+          "name_pa": "ਬੇਰਾਰ",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "batwal_barwala_sc",
+      "name": "Batwal, Barwala",
+      "name_pa": "ਬਟਵਾਲ, ਬਰਵਾਲਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "batwal_barwala_sc__batwal",
+          "name": "Batwal",
+          "name_pa": "ਬਟਵਾਲ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "batwal_barwala_sc__barwala",
+          "name": "Barwala",
+          "name_pa": "ਬਰਵਾਲਾ",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "bauria_or_bawaria_sc",
+      "name": "Bauria or Bawaria",
+      "name_pa": "ਬਾਉਰੀਆ, ਬਾਵਰੀਆ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bauria_or_bawaria_sc__bauria",
+          "name": "Bauria",
+          "name_pa": "ਬਾਉਰੀਆ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "bauria_or_bawaria_sc__bawaria",
+          "name": "Bawaria",
+          "name_pa": "ਬਾਵਰੀਆ",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "bazigar_sc",
+      "name": "Bazigar",
+      "name_pa": "ਬਾਜ਼ੀਗਰ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "balmiki_chura_or_bhangi_sc",
+      "name": "Balmiki, Chura or Bhangi",
+      "name_pa": "ਬਾਲਮੀਕੀ, ਚੂਹੜਾ, ਭੰਗੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "balmiki_chura_or_bhangi_sc__balmiki",
+          "name": "Balmiki",
+          "name_pa": "ਬਾਲਮੀਕੀ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "balmiki_chura_or_bhangi_sc__chura",
+          "name": "Chura",
+          "name_pa": "ਚੂਹੜਾ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "balmiki_chura_or_bhangi_sc__bhangi",
+          "name": "Bhangi",
+          "name_pa": "ਭੰਗੀ",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "bhanjra_sc",
+      "name": "Bhanjra",
+      "name_pa": "ਭੰਜਰਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc",
+      "name": "Chamar, Jatia Chamar, Rehgar, Raigar, Ramdasi or Ravidasi",
+      "name_pa": "ਚਮਾਰ, ਜਤੀਆ ਚਮਾਰ, ਰਹਿਗਰ, ਰੈਗਰ, ਰਾਮਦਾਸੀ, ਰਵਿਦਾਸੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__chamar",
+          "name": "Chamar",
+          "name_pa": "ਚਮਾਰ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__jatia_chamar",
+          "name": "Jatia Chamar",
+          "name_pa": "ਜਤੀਆ ਚਮਾਰ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__rehgar",
+          "name": "Rehgar",
+          "name_pa": "ਰਹਿਗਰ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__raigar",
+          "name": "Raigar",
+          "name_pa": "ਰੈਗਰ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__ramdasi",
+          "name": "Ramdasi",
+          "name_pa": "ਰਾਮਦਾਸੀ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "chamar_jatia_chamar_rehgar_raigar_ramdasi_or_ravidasi_sc__ravidasi",
+          "name": "Ravidasi",
+          "name_pa": "ਰਵਿਦਾਸੀ",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "chanal_sc",
+      "name": "Chanal",
+      "name_pa": "ਚਨਾਲ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "dagi_sc",
+      "name": "Dagi",
+      "name_pa": "ਡਾਗੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "darain_sc",
+      "name": "Darain",
+      "name_pa": "ਦਰੈਣ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "dhanak_sc",
+      "name": "Dhanak",
+      "name_pa": "ਧਾਨਕ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "dhogri_dhangri_or_siggi_sc",
+      "name": "Dhogri, Dhangri or Siggi",
+      "name_pa": "ਢੋਗਰੀ, ਧੰਗੜੀ, ਸਿੱਗੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "dhogri_dhangri_or_siggi_sc__dhogri",
+          "name": "Dhogri",
+          "name_pa": "ਢੋਗਰੀ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "dhogri_dhangri_or_siggi_sc__dhangri",
+          "name": "Dhangri",
+          "name_pa": "ਧੰਗੜੀ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "dhogri_dhangri_or_siggi_sc__siggi",
+          "name": "Siggi",
+          "name_pa": "ਸਿੱਗੀ",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "dumna_mahasha_or_doom_sc",
+      "name": "Dumna, Mahasha or Doom",
+      "name_pa": "ਡੁਮਣਾ, ਮਹਾਸ਼ਾ, ਡੂਮ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "dumna_mahasha_or_doom_sc__dumna",
+          "name": "Dumna",
+          "name_pa": "ਡੁਮਣਾ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "dumna_mahasha_or_doom_sc__mahasha",
+          "name": "Mahasha",
+          "name_pa": "ਮਹਾਸ਼ਾ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "dumna_mahasha_or_doom_sc__doom",
+          "name": "Doom",
+          "name_pa": "ਡੂਮ",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "gagra_sc",
+      "name": "Gagra",
+      "name_pa": "ਗਾਗਰਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "gandhila_or_gandil_gondola_sc",
+      "name": "Gandhila or Gandil Gondola",
+      "name_pa": "ਗੰਧੀਲਾ, ਗੰਡੀਲ ਗੋਂਡੋਲਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "gandhila_or_gandil_gondola_sc__gandhila",
+          "name": "Gandhila",
+          "name_pa": "ਗੰਧੀਲਾ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "gandhila_or_gandil_gondola_sc__gandil_gondola",
+          "name": "Gandil Gondola",
+          "name_pa": "ਗੰਡੀਲ ਗੋਂਡੋਲਾ",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "kabirpanthi_or_julaha_sc",
+      "name": "Kabirpanthi or Julaha",
+      "name_pa": "ਕਬੀਰਪੰਥੀ, ਜੁਲਾਹਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kabirpanthi_or_julaha_sc__kabirpanthi",
+          "name": "Kabirpanthi",
+          "name_pa": "ਕਬੀਰਪੰਥੀ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "kabirpanthi_or_julaha_sc__julaha",
+          "name": "Julaha",
+          "name_pa": "ਜੁਲਾਹਾ",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "khatik_sc",
+      "name": "Khatik",
+      "name_pa": "ਖਟੀਕ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "kori_or_koli_sc",
+      "name": "Kori or Koli",
+      "name_pa": "ਕੋਰੀ, ਕੋਲੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kori_or_koli_sc__kori",
+          "name": "Kori",
+          "name_pa": "ਕੋਰੀ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "kori_or_koli_sc__koli",
+          "name": "Koli",
+          "name_pa": "ਕੋਲੀ",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "marija_or_marecha_sc",
+      "name": "Marija or Marecha",
+      "name_pa": "ਮਰੀਜਾ, ਮਰੇਚਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "marija_or_marecha_sc__marija",
+          "name": "Marija",
+          "name_pa": "ਮਰੀਜਾ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "marija_or_marecha_sc__marecha",
+          "name": "Marecha",
+          "name_pa": "ਮਰੇਚਾ",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "mazhabi_sc",
+      "name": "Mazhabi",
+      "name_pa": "ਮਜ਼੍ਹਬੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "megh_sc",
+      "name": "Megh",
+      "name_pa": "ਮੇਘ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "nat_sc",
+      "name": "Nat",
+      "name_pa": "ਨਟ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "od_sc",
+      "name": "Od",
+      "name_pa": "ਓਡ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "pasi_sc",
+      "name": "Pasi",
+      "name_pa": "ਪਾਸੀ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "perna_sc",
+      "name": "Perna",
+      "name_pa": "ਪੇਰਨਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "pherera_sc",
+      "name": "Pherera",
+      "name_pa": "ਫੇਰੇਰਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "sanhai_sc",
+      "name": "Sanhai",
+      "name_pa": "ਸਨਹਾਈ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "sanhal_sc",
+      "name": "Sanhal",
+      "name_pa": "ਸਨਹਾਲ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "sansoi_sc",
+      "name": "Sansoi",
+      "name_pa": "ਸਾਂਸੋਈ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "sansi_bhedkut_or_manesh_sc",
+      "name": "Sansi, Bhedkut or Manesh",
+      "name_pa": "ਸਾਂਸੀ, ਭੇਡਕੁਟ, ਮਾਣੇਸ਼",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "sansi_bhedkut_or_manesh_sc__sansi",
+          "name": "Sansi",
+          "name_pa": "ਸਾਂਸੀ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "sansi_bhedkut_or_manesh_sc__bhedkut",
+          "name": "Bhedkut",
+          "name_pa": "ਭੇਡਕੁਟ",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "sansi_bhedkut_or_manesh_sc__manesh",
+          "name": "Manesh",
+          "name_pa": "ਮਾਣੇਸ਼",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "sapela_sc",
+      "name": "Sapela",
+      "name_pa": "ਸਪੇਲਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "sarera_sc",
+      "name": "Sarera",
+      "name_pa": "ਸਰੇਰਾ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "sikligar_sc",
+      "name": "Sikligar",
+      "name_pa": "ਸਿਕਲੀਗਰ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "sirkiband_sc",
+      "name": "Sirkiband",
+      "name_pa": "ਸਿਰਕੀਬੰਦ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) (Union Territories) Order, 1951 - Part II Chandigarh (as amended by Act 61 of 2002)"
+    },
+    {
+      "id": "aheria_aheri_heri_naik_thori_or_turi_obc",
+      "name": "Aheria, Aheri, Heri, Naik, Thori or Turi",
+      "name_pa": "ਅਹੇੜੀਆ, ਅਹੇਰੀ, ਹੇਰੀ, ਨਾਇਕ, ਥੋਰੀ, ਤੁਰੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "aheria_aheri_heri_naik_thori_or_turi_obc__aheria",
+          "name": "Aheria",
+          "name_pa": "ਅਹੇੜੀਆ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "aheria_aheri_heri_naik_thori_or_turi_obc__aheri",
+          "name": "Aheri",
+          "name_pa": "ਅਹੇਰੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "aheria_aheri_heri_naik_thori_or_turi_obc__heri",
+          "name": "Heri",
+          "name_pa": "ਹੇਰੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "aheria_aheri_heri_naik_thori_or_turi_obc__naik",
+          "name": "Naik",
+          "name_pa": "ਨਾਇਕ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "aheria_aheri_heri_naik_thori_or_turi_obc__thori",
+          "name": "Thori",
+          "name_pa": "ਥੋਰੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "aheria_aheri_heri_naik_thori_or_turi_obc__turi",
+          "name": "Turi",
+          "name_pa": "ਤੁਰੀ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 1"
+    },
+    {
+      "id": "bagria_bagaria_obc",
+      "name": "Bagria, Bagaria",
+      "name_pa": "ਬਾਗੜੀਆ, ਬਗਾਰੀਆ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bagria_bagaria_obc__bagria",
+          "name": "Bagria",
+          "name_pa": "ਬਾਗੜੀਆ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bagria_bagaria_obc__bagaria",
+          "name": "Bagaria",
+          "name_pa": "ਬਗਾਰੀਆ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 2"
+    },
+    {
+      "id": "bairagi_baragi_baregi_obc",
+      "name": "Bairagi, Baragi, Baregi",
+      "name_pa": "ਬੈਰਾਗੀ, ਬੈਰਾਗੀ, ਬਰੇਗੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bairagi_baragi_baregi_obc__bairagi",
+          "name": "Bairagi",
+          "name_pa": "ਬੈਰਾਗੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bairagi_baragi_baregi_obc__baragi",
+          "name": "Baragi",
+          "name_pa": "ਬੈਰਾਗੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bairagi_baragi_baregi_obc__baregi",
+          "name": "Baregi",
+          "name_pa": "ਬਰੇਗੀ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 3"
+    },
+    {
+      "id": "barai_tamboli_tomboli_tarboli_obc",
+      "name": "Barai, Tamboli, Tomboli, Tarboli",
+      "name_pa": "ਬਰਾਈ, ਤੰਬੋਲੀ, ਤੋਂਬੋਲੀ, ਤਰਬੋਲੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "barai_tamboli_tomboli_tarboli_obc__barai",
+          "name": "Barai",
+          "name_pa": "ਬਰਾਈ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "barai_tamboli_tomboli_tarboli_obc__tamboli",
+          "name": "Tamboli",
+          "name_pa": "ਤੰਬੋਲੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "barai_tamboli_tomboli_tarboli_obc__tomboli",
+          "name": "Tomboli",
+          "name_pa": "ਤੋਂਬੋਲੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "barai_tamboli_tomboli_tarboli_obc__tarboli",
+          "name": "Tarboli",
+          "name_pa": "ਤਰਬੋਲੀ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 4"
+    },
+    {
+      "id": "barra_berrer_obc",
+      "name": "Barra, Berrer",
+      "name_pa": "ਬਾਰਾ, ਬੇਰਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "barra_berrer_obc__barra",
+          "name": "Barra",
+          "name_pa": "ਬਾਰਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "barra_berrer_obc__berrer",
+          "name": "Berrer",
+          "name_pa": "ਬੇਰਰ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 5"
+    },
+    {
+      "id": "barwar_obc",
+      "name": "Barwar",
+      "name_pa": "ਬਰਵਾਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 6"
+    },
+    {
+      "id": "batera_battera_obc",
+      "name": "Batera, Battera",
+      "name_pa": "ਬਟੇਰਾ, ਬੱਟੇਰਾ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "batera_battera_obc__batera",
+          "name": "Batera",
+          "name_pa": "ਬਟੇਰਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "batera_battera_obc__battera",
+          "name": "Battera",
+          "name_pa": "ਬੱਟੇਰਾ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 7"
+    },
+    {
+      "id": "beta_hensi_hansi_or_hasi_obc",
+      "name": "Beta, Hensi, Hansi or Hasi",
+      "name_pa": "ਬੇਟਾ, ਹੇਂਸੀ, ਹਾਂਸੀ, ਹਾਸੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "beta_hensi_hansi_or_hasi_obc__beta",
+          "name": "Beta",
+          "name_pa": "ਬੇਟਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "beta_hensi_hansi_or_hasi_obc__hensi",
+          "name": "Hensi",
+          "name_pa": "ਹੇਂਸੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "beta_hensi_hansi_or_hasi_obc__hansi",
+          "name": "Hansi",
+          "name_pa": "ਹਾਂਸੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "beta_hensi_hansi_or_hasi_obc__hasi",
+          "name": "Hasi",
+          "name_pa": "ਹਾਸੀ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 8"
+    },
+    {
+      "id": "bharbhunja_bharbhuja_bharbhuria_obc",
+      "name": "Bharbhunja, Bharbhuja, Bharbhuria",
+      "name_pa": "ਭੜਭੂੰਜਾ, ਭਰਭੂਜਾ, ਭਰਭੂਰੀਆ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bharbhunja_bharbhuja_bharbhuria_obc__bharbhunja",
+          "name": "Bharbhunja",
+          "name_pa": "ਭੜਭੂੰਜਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bharbhunja_bharbhuja_bharbhuria_obc__bharbhuja",
+          "name": "Bharbhuja",
+          "name_pa": "ਭਰਭੂਜਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bharbhunja_bharbhuja_bharbhuria_obc__bharbhuria",
+          "name": "Bharbhuria",
+          "name_pa": "ਭਰਭੂਰੀਆ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 9"
+    },
+    {
+      "id": "bhat_bhatra_darpi_ramiya_obc",
+      "name": "Bhat, Bhatra, Darpi, Ramiya",
+      "name_pa": "ਭੱਟ, ਭਾਟਰਾ, ਦਰਪੀ, ਰਾਮੀਆ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bhat_bhatra_darpi_ramiya_obc__bhat",
+          "name": "Bhat",
+          "name_pa": "ਭੱਟ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bhat_bhatra_darpi_ramiya_obc__bhatra",
+          "name": "Bhatra",
+          "name_pa": "ਭਾਟਰਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bhat_bhatra_darpi_ramiya_obc__darpi",
+          "name": "Darpi",
+          "name_pa": "ਦਰਪੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bhat_bhatra_darpi_ramiya_obc__ramiya",
+          "name": "Ramiya",
+          "name_pa": "ਰਾਮੀਆ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 10"
+    },
+    {
+      "id": "bhuhalia_lohar_bhubalia_lohar_obc",
+      "name": "Bhuhalia-Lohar, Bhubalia-Lohar",
+      "name_pa": "ਭੁਹਾਲੀਆ-ਲੋਹਾਰ, ਭੁਬਾਲੀਆ-ਲੋਹਾਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bhuhalia_lohar_bhubalia_lohar_obc__bhuhalia_lohar",
+          "name": "Bhuhalia-Lohar",
+          "name_pa": "ਭੁਹਾਲੀਆ-ਲੋਹਾਰ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bhuhalia_lohar_bhubalia_lohar_obc__bhubalia_lohar",
+          "name": "Bhubalia-Lohar",
+          "name_pa": "ਭੁਬਾਲੀਆ-ਲੋਹਾਰ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 11"
+    },
+    {
+      "id": "chang_chahang_obc",
+      "name": "Chang, Chahang",
+      "name_pa": "ਚੰਗ, ਚਾਹੰਗ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "chang_chahang_obc__chang",
+          "name": "Chang",
+          "name_pa": "ਚੰਗ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "chang_chahang_obc__chahang",
+          "name": "Chahang",
+          "name_pa": "ਚਾਹੰਗ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 12"
+    },
+    {
+      "id": "changar_obc",
+      "name": "Changar",
+      "name_pa": "ਚੰਗੜ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 13"
+    },
+    {
+      "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc",
+      "name": "Chhimba, Chimba, Chhippi, Chhipi, Chippi, Darji, Tank, Chimpa, Chiba",
+      "name_pa": "ਛੀਂਬਾ, ਛੀਂਬਾ, ਛੀਪੀ, ਛੀਪੀ, ਚਿੱਪੀ, ਦਰਜੀ, ਟਾਂਕ, ਚਿੰਪਾ, ਚੀਬਾ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__chhimba",
+          "name": "Chhimba",
+          "name_pa": "ਛੀਂਬਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__chimba",
+          "name": "Chimba",
+          "name_pa": "ਛੀਂਬਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__chhippi",
+          "name": "Chhippi",
+          "name_pa": "ਛੀਪੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__chhipi",
+          "name": "Chhipi",
+          "name_pa": "ਛੀਪੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__chippi",
+          "name": "Chippi",
+          "name_pa": "ਚਿੱਪੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__darji",
+          "name": "Darji",
+          "name_pa": "ਦਰਜੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__tank",
+          "name": "Tank",
+          "name_pa": "ਟਾਂਕ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__chimpa",
+          "name": "Chimpa",
+          "name_pa": "ਚਿੰਪਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "chhimba_chimba_chhippi_chhipi_chippi_darji_tank_chimpa_chiba_obc__chiba",
+          "name": "Chiba",
+          "name_pa": "ਚੀਬਾ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 14",
+      "note": "Entry extended by Res. 12015/05/2011-BC II dt 17/02/2014"
+    },
+    {
+      "id": "chirimar_chrimar_obc",
+      "name": "Chirimar, Chrimar",
+      "name_pa": "ਚਿੜੀਮਾਰ, ਚਿਰੀਮਾਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "chirimar_chrimar_obc__chirimar",
+          "name": "Chirimar",
+          "name_pa": "ਚਿੜੀਮਾਰ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "chirimar_chrimar_obc__chrimar",
+          "name": "Chrimar",
+          "name_pa": "ਚਿਰੀਮਾਰ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 15"
+    },
+    {
+      "id": "christian_converted_from_scheduled_castes_obc",
+      "name": "Christian converted from Scheduled Castes",
+      "name_pa": "ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਵਿੱਚੋਂ ਈਸਾਈ ਬਣੇ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 16"
+    },
+    {
+      "id": "daiya_obc",
+      "name": "Daiya",
+      "name_pa": "ਦਈਆ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 17"
+    },
+    {
+      "id": "dakaut_dahakaut_obc",
+      "name": "Dakaut, Dahakaut",
+      "name_pa": "ਡਕੌਤ, ਦਹਾਕੌਟ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "dakaut_dahakaut_obc__dakaut",
+          "name": "Dakaut",
+          "name_pa": "ਡਕੌਤ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "dakaut_dahakaut_obc__dahakaut",
+          "name": "Dahakaut",
+          "name_pa": "ਦਹਾਕੌਟ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 18"
+    },
+    {
+      "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc",
+      "name": "Dhimar, Dhinwar, Jhinwar, Kahar, Mallah, Kasye Rajputs",
+      "name_pa": "ਧੀਮਰ, ਧੀਂਵਰ, ਝੀਵਰ, ਕਹਾਰ, ਮੱਲਾਹ, ਕਸ਼ਯਪ ਰਾਜਪੂਤ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__dhimar",
+          "name": "Dhimar",
+          "name_pa": "ਧੀਮਰ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__dhinwar",
+          "name": "Dhinwar",
+          "name_pa": "ਧੀਂਵਰ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__jhinwar",
+          "name": "Jhinwar",
+          "name_pa": "ਝੀਵਰ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__kahar",
+          "name": "Kahar",
+          "name_pa": "ਕਹਾਰ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__mallah",
+          "name": "Mallah",
+          "name_pa": "ਮੱਲਾਹ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "dhimar_dhinwar_jhinwar_kahar_mallah_kasye_rajputs_obc__kasye_rajputs",
+          "name": "Kasye Rajputs",
+          "name_pa": "ਕਸ਼ਯਪ ਰਾਜਪੂਤ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 19",
+      "note": "Entry extended by Res. 12015/05/2011-BC II dt 17/02/2014"
+    },
+    {
+      "id": "dhobi_obc",
+      "name": "Dhobi",
+      "name_pa": "ਧੋਬੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 20"
+    },
+    {
+      "id": "dhosali_dosali_bhosali_obc",
+      "name": "Dhosali, Dosali, Bhosali",
+      "name_pa": "ਢੋਸਲੀ, ਦੋਸਾਲੀ, ਭੋਸਾਲੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "dhosali_dosali_bhosali_obc__dhosali",
+          "name": "Dhosali",
+          "name_pa": "ਢੋਸਲੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "dhosali_dosali_bhosali_obc__dosali",
+          "name": "Dosali",
+          "name_pa": "ਦੋਸਾਲੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "dhosali_dosali_bhosali_obc__bhosali",
+          "name": "Bhosali",
+          "name_pa": "ਭੋਸਾਲੀ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 21",
+      "note": "Entry extended by Res. 12015/05/2011-BC II dt 17/02/2014"
+    },
+    {
+      "id": "faquir_obc",
+      "name": "Faquir",
+      "name_pa": "ਫ਼ਕੀਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 22"
+    },
+    {
+      "id": "gadaria_gaddaria_obc",
+      "name": "Gadaria, Gaddaria",
+      "name_pa": "ਗਡਰੀਆ, ਗੱਡਰੀਆ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "gadaria_gaddaria_obc__gadaria",
+          "name": "Gadaria",
+          "name_pa": "ਗਡਰੀਆ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "gadaria_gaddaria_obc__gaddaria",
+          "name": "Gaddaria",
+          "name_pa": "ਗੱਡਰੀਆ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 23"
+    },
+    {
+      "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc",
+      "name": "Gawala, Gwala, Gowala, Gowale, Gawla, Yadav, Ahir",
+      "name_pa": "ਗਵਾਲਾ, ਗਵਾਲਾ, ਗੋਵਾਲਾ, ਗੋਵਾਲੇ, ਗਵਲਾ, ਯਾਦਵ, ਅਹੀਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__gawala",
+          "name": "Gawala",
+          "name_pa": "ਗਵਾਲਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__gwala",
+          "name": "Gwala",
+          "name_pa": "ਗਵਾਲਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__gowala",
+          "name": "Gowala",
+          "name_pa": "ਗੋਵਾਲਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__gowale",
+          "name": "Gowale",
+          "name_pa": "ਗੋਵਾਲੇ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__gawla",
+          "name": "Gawla",
+          "name_pa": "ਗਵਲਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__yadav",
+          "name": "Yadav",
+          "name_pa": "ਯਾਦਵ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "gawala_gwala_gowala_gowale_gawla_yadav_ahir_obc__ahir",
+          "name": "Ahir",
+          "name_pa": "ਅਹੀਰ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 24"
+    },
+    {
+      "id": "ghasiara_ghosi_ghani_ghazi_goasiara_ghosia_obc",
+      "name": "Ghasiara, Ghosi, Ghani, Ghazi, Goasiara, Ghosia",
+      "name_pa": "ਘਸਿਆਰਾ, ਘੋਸੀ, ਘਾਣੀ, ਗਾਜ਼ੀ, ਗੋਆਸਿਆਰਾ, ਘੋਸੀਆ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "ghasiara_ghosi_ghani_ghazi_goasiara_ghosia_obc__ghasiara",
+          "name": "Ghasiara",
+          "name_pa": "ਘਸਿਆਰਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "ghasiara_ghosi_ghani_ghazi_goasiara_ghosia_obc__ghosi",
+          "name": "Ghosi",
+          "name_pa": "ਘੋਸੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "ghasiara_ghosi_ghani_ghazi_goasiara_ghosia_obc__ghani",
+          "name": "Ghani",
+          "name_pa": "ਘਾਣੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "ghasiara_ghosi_ghani_ghazi_goasiara_ghosia_obc__ghazi",
+          "name": "Ghazi",
+          "name_pa": "ਗਾਜ਼ੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "ghasiara_ghosi_ghani_ghazi_goasiara_ghosia_obc__goasiara",
+          "name": "Goasiara",
+          "name_pa": "ਗੋਆਸਿਆਰਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "ghasiara_ghosi_ghani_ghazi_goasiara_ghosia_obc__ghosia",
+          "name": "Ghosia",
+          "name_pa": "ਘੋਸੀਆ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 25",
+      "note": "Entry extended by Res. 12015/05/2011-BC II dt 17/02/2014"
+    },
+    {
+      "id": "ghirath_including_chahng_and_bahti_obc",
+      "name": "Ghirath including Chahng and Bahti",
+      "name_pa": "ਘਿਰਥ, ਚਾਹੰਗ, ਬਾਹਤੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "ghirath_including_chahng_and_bahti_obc__ghirath",
+          "name": "Ghirath",
+          "name_pa": "ਘਿਰਥ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "ghirath_including_chahng_and_bahti_obc__chahng",
+          "name": "Chahng",
+          "name_pa": "ਚਾਹੰਗ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "ghirath_including_chahng_and_bahti_obc__bahti",
+          "name": "Bahti",
+          "name_pa": "ਬਾਹਤੀ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 26"
+    },
+    {
+      "id": "gwaria_gauria_or_gwar_obc",
+      "name": "Gwaria, Gauria or Gwar",
+      "name_pa": "ਗਵਾਰੀਆ, ਗੌਰੀਆ, ਗਵਾਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "gwaria_gauria_or_gwar_obc__gwaria",
+          "name": "Gwaria",
+          "name_pa": "ਗਵਾਰੀਆ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "gwaria_gauria_or_gwar_obc__gauria",
+          "name": "Gauria",
+          "name_pa": "ਗੌਰੀਆ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "gwaria_gauria_or_gwar_obc__gwar",
+          "name": "Gwar",
+          "name_pa": "ਗਵਾਰ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 27"
+    },
+    {
+      "id": "hajjam_hazam_nai_nais_obc",
+      "name": "Hajjam, Hazam, Nai, Nais",
+      "name_pa": "ਹੱਜਾਮ, ਹਜਾਮ, ਨਾਈ, ਨਾਈਸ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "hajjam_hazam_nai_nais_obc__hajjam",
+          "name": "Hajjam",
+          "name_pa": "ਹੱਜਾਮ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "hajjam_hazam_nai_nais_obc__hazam",
+          "name": "Hazam",
+          "name_pa": "ਹਜਾਮ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "hajjam_hazam_nai_nais_obc__nai",
+          "name": "Nai",
+          "name_pa": "ਨਾਈ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "hajjam_hazam_nai_nais_obc__nais",
+          "name": "Nais",
+          "name_pa": "ਨਾਈਸ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 28"
+    },
+    {
+      "id": "jhangra_brahman_jhangara_brahman_jangra_brahman_khati_obc",
+      "name": "Jhangra-Brahman, Jhangara-Brahman, Jangra-Brahman, Khati",
+      "name_pa": "ਝੰਗੜਾ-ਬ੍ਰਾਹਮਣ, ਝਾਂਗੜਾ-ਬ੍ਰਾਹਮਣ, ਜਾਂਗੜਾ-ਬ੍ਰਾਹਮਣ, ਖਾਤੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "jhangra_brahman_jhangara_brahman_jangra_brahman_khati_obc__jhangra_brahman",
+          "name": "Jhangra-Brahman",
+          "name_pa": "ਝੰਗੜਾ-ਬ੍ਰਾਹਮਣ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "jhangra_brahman_jhangara_brahman_jangra_brahman_khati_obc__jhangara_brahman",
+          "name": "Jhangara-Brahman",
+          "name_pa": "ਝਾਂਗੜਾ-ਬ੍ਰਾਹਮਣ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "jhangra_brahman_jhangara_brahman_jangra_brahman_khati_obc__jangra_brahman",
+          "name": "Jangra-Brahman",
+          "name_pa": "ਜਾਂਗੜਾ-ਬ੍ਰਾਹਮਣ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "jhangra_brahman_jhangara_brahman_jangra_brahman_khati_obc__khati",
+          "name": "Khati",
+          "name_pa": "ਖਾਤੀ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 29"
+    },
+    {
+      "id": "jogi_nath_obc",
+      "name": "Jogi, Nath",
+      "name_pa": "ਜੋਗੀ, ਨਾਥ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "jogi_nath_obc__jogi",
+          "name": "Jogi",
+          "name_pa": "ਜੋਗੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "jogi_nath_obc__nath",
+          "name": "Nath",
+          "name_pa": "ਨਾਥ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 30"
+    },
+    {
+      "id": "jullaha_julaha_weavers_obc",
+      "name": "Jullaha, Julaha (Weavers)",
+      "name_pa": "ਜੁਲਾਹਾ, ਜੁਲਾਹਾ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "jullaha_julaha_weavers_obc__jullaha",
+          "name": "Jullaha",
+          "name_pa": "ਜੁਲਾਹਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "jullaha_julaha_weavers_obc__julaha",
+          "name": "Julaha",
+          "name_pa": "ਜੁਲਾਹਾ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 31"
+    },
+    {
+      "id": "kamboj_obc",
+      "name": "Kamboj",
+      "name_pa": "ਕੰਬੋਜ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 32"
+    },
+    {
+      "id": "kanjar_kanchan_obc",
+      "name": "Kanjar, Kanchan",
+      "name_pa": "ਕੰਜਰ, ਕੰਚਨ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kanjar_kanchan_obc__kanjar",
+          "name": "Kanjar",
+          "name_pa": "ਕੰਜਰ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "kanjar_kanchan_obc__kanchan",
+          "name": "Kanchan",
+          "name_pa": "ਕੰਚਨ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 33"
+    },
+    {
+      "id": "kumhar_kumahar_obc",
+      "name": "Kumhar, Kumahar",
+      "name_pa": "ਕੁਮਹਾਰ, ਕੁਮਹਾਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "kumhar_kumahar_obc__kumhar",
+          "name": "Kumhar",
+          "name_pa": "ਕੁਮਹਾਰ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "kumhar_kumahar_obc__kumahar",
+          "name": "Kumahar",
+          "name_pa": "ਕੁਮਹਾਰ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 34"
+    },
+    {
+      "id": "kurmi_obc",
+      "name": "Kurmi",
+      "name_pa": "ਕੁਰਮੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 35"
+    },
+    {
+      "id": "khanghera_obc",
+      "name": "Khanghera",
+      "name_pa": "ਖੰਘੇੜਾ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 36"
+    },
+    {
+      "id": "kuchband_obc",
+      "name": "Kuchband",
+      "name_pa": "ਕੁੱਚਬੰਦ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 37"
+    },
+    {
+      "id": "labana_vanzara_obc",
+      "name": "Labana, Vanzara",
+      "name_pa": "ਲੁਬਾਣਾ, ਵਣਜਾਰਾ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "labana_vanzara_obc__labana",
+          "name": "Labana",
+          "name_pa": "ਲੁਬਾਣਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "labana_vanzara_obc__vanzara",
+          "name": "Vanzara",
+          "name_pa": "ਵਣਜਾਰਾ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 38"
+    },
+    {
+      "id": "lakhera_manihar_obc",
+      "name": "Lakhera, Manihar",
+      "name_pa": "ਲਖੇਰਾ, ਮਨਿਹਾਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "lakhera_manihar_obc__lakhera",
+          "name": "Lakhera",
+          "name_pa": "ਲਖੇਰਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "lakhera_manihar_obc__manihar",
+          "name": "Manihar",
+          "name_pa": "ਮਨਿਹਾਰ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 39"
+    },
+    {
+      "id": "madari_obc",
+      "name": "Madari",
+      "name_pa": "ਮਦਾਰੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 40"
+    },
+    {
+      "id": "mochi_excluding_those_in_scheduled_caste_obc",
+      "name": "Mochi (excluding those in Scheduled Caste)",
+      "name_pa": "ਮੋਚੀ (ਅਨੁਸੂਚਿਤ ਜਾਤੀ ਵਿੱਚ ਸ਼ਾਮਲ ਲੋਕਾਂ ਨੂੰ ਛੱਡ ਕੇ)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 41"
+    },
+    {
+      "id": "mirasi_obc",
+      "name": "Mirasi",
+      "name_pa": "ਮਿਰਾਸੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 42"
+    },
+    {
+      "id": "nalband_obc",
+      "name": "Nalband",
+      "name_pa": "ਨਾਲਬੰਦ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 43"
+    },
+    {
+      "id": "nar_obc",
+      "name": "Nar",
+      "name_pa": "ਨਾਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 44"
+    },
+    {
+      "id": "noongar_obc",
+      "name": "Noongar",
+      "name_pa": "ਨੂੰਗਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 45"
+    },
+    {
+      "id": "pinja_penja_obc",
+      "name": "Pinja, Penja",
+      "name_pa": "ਪਿੰਜਾ, ਪੇਂਜਾ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "pinja_penja_obc__pinja",
+          "name": "Pinja",
+          "name_pa": "ਪਿੰਜਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "pinja_penja_obc__penja",
+          "name": "Penja",
+          "name_pa": "ਪੇਂਜਾ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 46"
+    },
+    {
+      "id": "rai_sikh_obc",
+      "name": "Rai-Sikh",
+      "name_pa": "ਰਾਏ-ਸਿੱਖ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 47"
+    },
+    {
+      "id": "rechband_obc",
+      "name": "Rechband",
+      "name_pa": "ਰੇਚਬੰਦ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 48"
+    },
+    {
+      "id": "rehar_rehare_rehara_rer_re_obc",
+      "name": "Rehar, Rehare, Rehara, Rer, Re",
+      "name_pa": "ਰੇਹੜ, ਰੇਹਾਰੇ, ਰਹਾਰਾ, ਰੇਰ, ਰੇ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "rehar_rehare_rehara_rer_re_obc__rehar",
+          "name": "Rehar",
+          "name_pa": "ਰੇਹੜ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "rehar_rehare_rehara_rer_re_obc__rehare",
+          "name": "Rehare",
+          "name_pa": "ਰੇਹਾਰੇ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "rehar_rehare_rehara_rer_re_obc__rehara",
+          "name": "Rehara",
+          "name_pa": "ਰਹਾਰਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "rehar_rehare_rehara_rer_re_obc__rer",
+          "name": "Rer",
+          "name_pa": "ਰੇਰ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "rehar_rehare_rehara_rer_re_obc__re",
+          "name": "Re",
+          "name_pa": "ਰੇ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 49"
+    },
+    {
+      "id": "shorgir_obc",
+      "name": "Shorgir",
+      "name_pa": "ਸ਼ੋਰਗਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 50"
+    },
+    {
+      "id": "singhikant_singiwala_singhiwala_obc",
+      "name": "Singhikant, Singiwala, Singhiwala",
+      "name_pa": "ਸਿੰਘੀਕਾਂਤ, ਸਿੰਗੀਵਾਲਾ, ਸਿੰਘੀਵਾਲਾ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "singhikant_singiwala_singhiwala_obc__singhikant",
+          "name": "Singhikant",
+          "name_pa": "ਸਿੰਘੀਕਾਂਤ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "singhikant_singiwala_singhiwala_obc__singiwala",
+          "name": "Singiwala",
+          "name_pa": "ਸਿੰਗੀਵਾਲਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "singhikant_singiwala_singhiwala_obc__singhiwala",
+          "name": "Singhiwala",
+          "name_pa": "ਸਿੰਘੀਵਾਲਾ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 51"
+    },
+    {
+      "id": "soi_obc",
+      "name": "Soi",
+      "name_pa": "ਸੋਈ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 52"
+    },
+    {
+      "id": "teli_obc",
+      "name": "Teli",
+      "name_pa": "ਤੇਲੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 53"
+    },
+    {
+      "id": "thathera_thethera_obc",
+      "name": "Thathera, Thethera",
+      "name_pa": "ਠਠੇਰਾ, ਠੇਠੇਰਾ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "thathera_thethera_obc__thathera",
+          "name": "Thathera",
+          "name_pa": "ਠਠੇਰਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "thathera_thethera_obc__thethera",
+          "name": "Thethera",
+          "name_pa": "ਠੇਠੇਰਾ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 54"
+    },
+    {
+      "id": "bhar_rajbhar_obc",
+      "name": "Bhar, Rajbhar",
+      "name_pa": "ਭਰ, ਰਾਜਭਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bhar_rajbhar_obc__bhar",
+          "name": "Bhar",
+          "name_pa": "ਭਰ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "bhar_rajbhar_obc__rajbhar",
+          "name": "Rajbhar",
+          "name_pa": "ਰਾਜਭਰ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 55"
+    },
+    {
+      "id": "ramgarhia_obc",
+      "name": "Ramgarhia",
+      "name_pa": "ਰਾਮਗੜ੍ਹੀਆ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 56"
+    },
+    {
+      "id": "gujjar_obc",
+      "name": "Gujjar",
+      "name_pa": "ਗੁੱਜਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 57"
+    },
+    {
+      "id": "saini_obc",
+      "name": "Saini",
+      "name_pa": "ਸੈਣੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 58"
+    },
+    {
+      "id": "sunar_swarnakar_soni_daula_soni_barderi_obc",
+      "name": "Sunar, Swarnakar, Soni, Daula, Soni Barderi",
+      "name_pa": "ਸੁਨਾਰ, ਸਵਰਨਕਾਰ, ਸੋਨੀ, ਦੌਲਾ, ਸੋਨੀ ਬਰਡੇਰੀ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "sunar_swarnakar_soni_daula_soni_barderi_obc__sunar",
+          "name": "Sunar",
+          "name_pa": "ਸੁਨਾਰ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "sunar_swarnakar_soni_daula_soni_barderi_obc__swarnakar",
+          "name": "Swarnakar",
+          "name_pa": "ਸਵਰਨਕਾਰ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "sunar_swarnakar_soni_daula_soni_barderi_obc__soni",
+          "name": "Soni",
+          "name_pa": "ਸੋਨੀ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "sunar_swarnakar_soni_daula_soni_barderi_obc__daula",
+          "name": "Daula",
+          "name_pa": "ਦੌਲਾ",
+          "source": "Synonym in the Central OBC list entry"
+        },
+        {
+          "id": "sunar_swarnakar_soni_daula_soni_barderi_obc__soni_barderi",
+          "name": "Soni Barderi",
+          "name_pa": "ਸੋਨੀ ਬਰਡੇਰੀ",
+          "source": "Synonym in the Central OBC list entry"
+        }
+      ],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 59"
+    },
+    {
+      "id": "lohar_obc",
+      "name": "Lohar",
+      "name_pa": "ਲੋਹਾਰ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "source": "Central List of OBCs - UT of Chandigarh (NCBC) - entry 60",
+      "note": "Lohar (Hindu, Muslim, Sikh, Christian) - added by Res. 12015/05/2011-BC II dt 17/02/2014"
+    },
+    {
+      "id": "jat_sikh_gen",
+      "name": "Jat Sikh",
+      "name_pa": "ਜੱਟ ਸਿੱਖ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "jat_sikh_gen__sandhu",
+          "name": "Sandhu",
+          "name_pa": "ਸੰਧੂ"
+        },
+        {
+          "id": "jat_sikh_gen__sidhu",
+          "name": "Sidhu",
+          "name_pa": "ਸਿੱਧੂ"
+        },
+        {
+          "id": "jat_sikh_gen__gill",
+          "name": "Gill",
+          "name_pa": "ਗਿੱਲ"
+        },
+        {
+          "id": "jat_sikh_gen__dhillon",
+          "name": "Dhillon",
+          "name_pa": "ਢਿੱਲੋਂ"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "khatri_gen",
+      "name": "Khatri",
+      "name_pa": "ਖੱਤਰੀ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "khatri_gen__arora",
+          "name": "Arora",
+          "name_pa": "ਅਰੋੜਾ"
+        },
+        {
+          "id": "khatri_gen__sood",
+          "name": "Sood",
+          "name_pa": "ਸੂਦ"
+        },
+        {
+          "id": "khatri_gen__kapoor",
+          "name": "Kapoor",
+          "name_pa": "ਕਪੂਰ"
+        },
+        {
+          "id": "khatri_gen__mehra",
+          "name": "Mehra",
+          "name_pa": "ਮਹਿਰਾ"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "brahmin_gen",
+      "name": "Brahmin",
+      "name_pa": "ਬ੍ਰਾਹਮਣ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_gen__saraswat",
+          "name": "Saraswat",
+          "name_pa": "ਸਾਰਸਵਤ"
+        },
+        {
+          "id": "brahmin_gen__gaur",
+          "name": "Gaur",
+          "name_pa": "ਗੌੜ"
+        },
+        {
+          "id": "brahmin_gen__sharma",
+          "name": "Sharma",
+          "name_pa": "ਸ਼ਰਮਾ"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "bania_gen",
+      "name": "Bania",
+      "name_pa": "ਬਾਣੀਆ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "bania_gen__agarwal",
+          "name": "Agarwal",
+          "name_pa": "ਅਗਰਵਾਲ"
+        },
+        {
+          "id": "bania_gen__jain",
+          "name": "Jain",
+          "name_pa": "ਜੈਨ"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "rajput_gen",
+      "name": "Rajput",
+      "name_pa": "ਰਾਜਪੂਤ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "kayastha_gen",
+      "name": "Kayastha",
+      "name_pa": "ਕਾਇਸਥ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "muslim_general_gen",
+      "name": "Muslim (General)",
+      "name_pa": "ਮੁਸਲਮਾਨ (ਜਨਰਲ)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_general_gen__sheikh",
+          "name": "Sheikh",
+          "name_pa": "ਸ਼ੇਖ਼"
+        },
+        {
+          "id": "muslim_general_gen__syed",
+          "name": "Syed",
+          "name_pa": "ਸੱਯਦ"
+        },
+        {
+          "id": "muslim_general_gen__pathan",
+          "name": "Pathan",
+          "name_pa": "ਪਠਾਣ"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "haryanvi_jat_gen",
+      "name": "Haryanvi Jat",
+      "name_pa": "ਹਰਿਆਣਵੀ ਜੱਟ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "hindi_belt_settlers_gen",
+      "name": "Hindi-belt settlers",
+      "name_pa": "ਹਿੰਦੀ-ਭਾਸ਼ੀ ਪ੍ਰਵਾਸੀ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [
+        {
+          "id": "hindi_belt_settlers_gen__bihari",
+          "name": "Bihari",
+          "name_pa": "ਬਿਹਾਰੀ"
+        },
+        {
+          "id": "hindi_belt_settlers_gen__uttar_pradeshi",
+          "name": "Uttar Pradeshi",
+          "name_pa": "ਉੱਤਰ ਪ੍ਰਦੇਸ਼ੀ"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "christian_non_obc_gen",
+      "name": "Christian (non-OBC)",
+      "name_pa": "ਈਸਾਈ (ਗੈਰ-ਓਬੀਸੀ)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Chandigarh"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    }
+  ],
+  "source_notes": {
+    "summary": "SC: all 36 communities of Part II (Chandigarh) of the Constitution (Scheduled Castes) (Union Territories) Order, 1951 as amended. OBC: the Central List of OBCs for Chandigarh (59 entries plus entry 60, Lohar, added in 2014; synonym spellings follow the NCBC list). ST: none - no Scheduled Tribes are notified for Chandigarh (Census of India). DNT/Nomadic: none. General: compiled, not an official list. Punjabi names are reused from the Punjab file where the English name matches; others were written for this file and need native review.",
+    "needs_native_check": "name_pa was not reviewed by a native speaker."
+  }
+}

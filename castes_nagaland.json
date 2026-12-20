@@ -1,0 +1,356 @@
+{
+  "version": "1.0",
+  "state": "Nagaland",
+  "state_hi": "नागालैंड",
+  "languages": [
+    "en"
+  ],
+  "local_language": null,
+  "local_name_coverage": "0/51",
+  "last_updated": "2026-12-20",
+  "total_root_castes": 13,
+  "total_entries": 51,
+  "categories": {
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
+  },
+  "castes": [
+    {
+      "id": "naga_any_naga_tribes_st",
+      "name": "Naga (Any Naga tribes)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "naga_any_naga_tribes_st__angami",
+          "name": "Angami"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__ao",
+          "name": "Ao"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__chakhesang",
+          "name": "Chakhesang",
+          "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland - Backward Tribe (state reservation category)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__chang",
+          "name": "Chang",
+          "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland - Backward Tribe (state reservation category)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__khiamniungan",
+          "name": "Khiamniungan",
+          "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland - Backward Tribe (state reservation category)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__konyak",
+          "name": "Konyak",
+          "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland - Backward Tribe (state reservation category)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__lotha",
+          "name": "Lotha"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__phom",
+          "name": "Phom",
+          "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland - Backward Tribe (state reservation category)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__pochury",
+          "name": "Pochury",
+          "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland - Backward Tribe (state reservation category)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__rengma",
+          "name": "Rengma"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__sangtam",
+          "name": "Sangtam",
+          "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland - Backward Tribe (state reservation category)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__sumi_sema",
+          "name": "Sumi (Sema)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__tikhir",
+          "name": "Tikhir"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__yimkhiung_yimchunger",
+          "name": "Yimkhiung (Yimchunger)",
+          "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland - Backward Tribe (state reservation category)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__zeliang",
+          "name": "Zeliang",
+          "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland - Backward Tribe (state reservation category)"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__chokri",
+          "name": "Chokri",
+          "group": "Chakhesang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__khezha",
+          "name": "Khezha",
+          "group": "Chakhesang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__zeme",
+          "name": "Zeme",
+          "group": "Zeliang",
+          "source": "Compiled from public sources; verify"
+        },
+        {
+          "id": "naga_any_naga_tribes_st__liangmai",
+          "name": "Liangmai",
+          "group": "Zeliang",
+          "source": "Compiled from public sources; verify"
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland",
+      "note": "15 Naga tribes recognised by the Government of Nagaland (Tikhir added 2022). Nine are classed as Backward Tribes for reservation: Chakhesang, Chang, Khiamniungan, Konyak, Phom, Pochury, Sangtam, Yimkhiung and Zeliang (Sumi of Kiphire district also included)."
+    },
+    {
+      "id": "kuki_st",
+      "name": "Kuki",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland"
+    },
+    {
+      "id": "kachari_st",
+      "name": "Kachari",
+      "category": "ST",
+      "also_known_as": [
+        "Dimasa"
+      ],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland"
+    },
+    {
+      "id": "mikir_st",
+      "name": "Mikir",
+      "category": "ST",
+      "also_known_as": [
+        "Karbi"
+      ],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland"
+    },
+    {
+      "id": "garo_st",
+      "name": "Garo",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Nagaland: 'All tribes in the State' incl. Naga, Kuki, Kachari, Mikir, Garo; Naga tribe names per Govt of Nagaland"
+    },
+    {
+      "id": "assamese_gen",
+      "name": "Assamese",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "bengali_hindu_gen",
+      "name": "Bengali (Hindu)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_hindu_gen__brahmin_bengali",
+          "name": "Brahmin (Bengali)"
+        },
+        {
+          "id": "bengali_hindu_gen__kayastha_bengali",
+          "name": "Kayastha (Bengali)"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "bengali_muslim_gen",
+      "name": "Bengali (Muslim)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_muslim_gen__sheikh",
+          "name": "Sheikh"
+        },
+        {
+          "id": "bengali_muslim_gen__syed",
+          "name": "Syed"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "nepali_gorkha_gen",
+      "name": "Nepali (Gorkha)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "nepali_gorkha_gen__chhetri",
+          "name": "Chhetri"
+        },
+        {
+          "id": "nepali_gorkha_gen__bahun",
+          "name": "Bahun"
+        },
+        {
+          "id": "nepali_gorkha_gen__gurung",
+          "name": "Gurung"
+        },
+        {
+          "id": "nepali_gorkha_gen__rai",
+          "name": "Rai"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "marwari_gen",
+      "name": "Marwari",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "marwari_gen__agrawal",
+          "name": "Agrawal"
+        },
+        {
+          "id": "marwari_gen__maheshwari",
+          "name": "Maheshwari"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "bihari_and_hindi_belt_settlers_gen",
+      "name": "Bihari and Hindi-belt settlers",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__brahmin",
+          "name": "Brahmin"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__rajput",
+          "name": "Rajput"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__bania",
+          "name": "Bania"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__yadav",
+          "name": "Yadav"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "punjabi_and_sikh_gen",
+      "name": "Punjabi and Sikh",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "punjabi_and_sikh_gen__jat_sikh",
+          "name": "Jat Sikh"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__khatri",
+          "name": "Khatri"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "south_indian_settlers_gen",
+      "name": "South Indian settlers",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Nagaland"
+      ],
+      "subcastes": [
+        {
+          "id": "south_indian_settlers_gen__malayali",
+          "name": "Malayali"
+        },
+        {
+          "id": "south_indian_settlers_gen__tamil",
+          "name": "Tamil"
+        },
+        {
+          "id": "south_indian_settlers_gen__telugu",
+          "name": "Telugu"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    }
+  ],
+  "source_notes": {
+    "summary": "ST: the five notified Scheduled Tribe groups (Naga, Kuki, Kachari, Mikir, Garo); the 15 Naga tribes recognised by the Government of Nagaland are listed under Naga, with the nine Backward Tribes marked in each source field. SC: none - Nagaland has no Scheduled Castes list (Census of India). OBC: none - no entries in the Central List of OBCs. DNT/Nomadic: none. General: compiled non-notified settler communities. English-only: the state's languages (Naga languages, Nagamese) are not among the 13 app languages.",
+    "note_on_ids": "Sub-groups with a group field belong to the tribe named in group."
+  }
+}

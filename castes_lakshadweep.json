@@ -1,0 +1,136 @@
+{
+  "version": "1.0",
+  "state": "Lakshadweep",
+  "state_hi": "लक्षद्वीप",
+  "languages": [
+    "en",
+    "ml"
+  ],
+  "local_language": {
+    "code": "ml",
+    "name": "Malayalam",
+    "field": "name_ml"
+  },
+  "local_name_coverage": "5/16",
+  "last_updated": "2026-12-20",
+  "total_root_castes": 4,
+  "total_entries": 16,
+  "categories": {
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
+  },
+  "castes": [
+    {
+      "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st",
+      "name": "Inhabitants of the Laccadive, Minicoy and Amindivi Islands (both parents born in the islands)",
+      "name_ml": "ലക്കഡീവ്, മിനിക്കോയ്, അമിനിദീവി ദ്വീപുകളിലെ നിവാസികൾ (മാതാപിതാക്കൾ ഇരുവരും ദ്വീപുകളിൽ ജനിച്ചവർ)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__koya",
+          "name": "Koya",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__malmi",
+          "name": "Malmi",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__melacheri",
+          "name": "Melacheri",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "inhabitants_of_the_laccadive_minicoy_and_amindivi_islands_bo_st__mahl_minicoy",
+          "name": "Mahl (Minicoy)",
+          "source": "Compiled from census/anthropological sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) (Union Territories) Order, 1951 (C.O. 33) - Lakshadweep",
+      "note": "The ST Order names no tribe: all inhabitants of the islands who, and both of whose parents, were born there are treated as Scheduled Tribe. Koya, Malmi and Melacheri are the traditional social groups; Mahl is the Minicoy community."
+    },
+    {
+      "id": "mainland_muslim_non_islander_gen",
+      "name": "Mainland Muslim (non-islander)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "mainland_muslim_non_islander_gen__mappila",
+          "name": "Mappila",
+          "name_ml": "മാപ്പിള"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__sheikh",
+          "name": "Sheikh"
+        },
+        {
+          "id": "mainland_muslim_non_islander_gen__syed",
+          "name": "Syed"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "mainland_hindu_non_islander_gen",
+      "name": "Mainland Hindu (non-islander)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "mainland_hindu_non_islander_gen__nair",
+          "name": "Nair",
+          "name_ml": "നായർ"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__ezhava",
+          "name": "Ezhava",
+          "name_ml": "ഈഴവ"
+        },
+        {
+          "id": "mainland_hindu_non_islander_gen__namboodiri",
+          "name": "Namboodiri"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    },
+    {
+      "id": "mainland_christian_non_islander_gen",
+      "name": "Mainland Christian (non-islander)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Lakshadweep"
+      ],
+      "subcastes": [
+        {
+          "id": "mainland_christian_non_islander_gen__latin_catholic",
+          "name": "Latin Catholic",
+          "name_ml": "ലത്തീൻ കത്തോലിക്ക"
+        },
+        {
+          "id": "mainland_christian_non_islander_gen__syrian_christian",
+          "name": "Syrian Christian"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; verify locally"
+    }
+  ],
+  "source_notes": {
+    "summary": "ST: the single notified Scheduled Tribe - all islanders (both parents born in the Laccadive, Minicoy and Amindivi Islands). SC: none - no Scheduled Castes are notified for Lakshadweep (Census of India). OBC: none - no entries in the Central List of OBCs for Lakshadweep. DNT/Nomadic: none. General: compiled groups of non-islander residents; not an official list. Malayalam names are reused from the Kerala file where the English name matches; others need native review."
+  }
+}

@@ -1,0 +1,868 @@
+{
+  "version": "1.0",
+  "state": "Mizoram",
+  "state_hi": "मिज़ोरम",
+  "languages": [
+    "en"
+  ],
+  "local_language": null,
+  "local_name_coverage": "0/129",
+  "last_updated": "2026-12-20",
+  "total_root_castes": 38,
+  "total_entries": 129,
+  "categories": {
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)"
+  },
+  "castes": [
+    {
+      "id": "chakma_st",
+      "name": "Chakma",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
+    },
+    {
+      "id": "dimasa_kachari_st",
+      "name": "Dimasa (Kachari)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
+    },
+    {
+      "id": "garo_st",
+      "name": "Garo",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
+    },
+    {
+      "id": "hajong_st",
+      "name": "Hajong",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
+    },
+    {
+      "id": "hmar_st",
+      "name": "Hmar",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
+    },
+    {
+      "id": "khasi_and_jaintia_including_khasi_synteng_or_pnar_war_bhoi_o_st",
+      "name": "Khasi and Jaintia (including Khasi, Synteng or Pnar, War, Bhoi or Lyngngam)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "khasi_and_jaintia_including_khasi_synteng_or_pnar_war_bhoi_o_st__khasi",
+          "name": "Khasi"
+        },
+        {
+          "id": "khasi_and_jaintia_including_khasi_synteng_or_pnar_war_bhoi_o_st__synteng_or_pnar",
+          "name": "Synteng or Pnar"
+        },
+        {
+          "id": "khasi_and_jaintia_including_khasi_synteng_or_pnar_war_bhoi_o_st__war",
+          "name": "War"
+        },
+        {
+          "id": "khasi_and_jaintia_including_khasi_synteng_or_pnar_war_bhoi_o_st__bhoi_or_lyngngam",
+          "name": "Bhoi or Lyngngam"
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
+    },
+    {
+      "id": "any_kuki_tribes_st",
+      "name": "Any Kuki tribes",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "any_kuki_tribes_st__baite_or_biete",
+          "name": "Baite or Biete"
+        },
+        {
+          "id": "any_kuki_tribes_st__changsan",
+          "name": "Changsan"
+        },
+        {
+          "id": "any_kuki_tribes_st__chongloi",
+          "name": "Chongloi"
+        },
+        {
+          "id": "any_kuki_tribes_st__doungel",
+          "name": "Doungel"
+        },
+        {
+          "id": "any_kuki_tribes_st__gamalhou",
+          "name": "Gamalhou"
+        },
+        {
+          "id": "any_kuki_tribes_st__gangte",
+          "name": "Gangte"
+        },
+        {
+          "id": "any_kuki_tribes_st__guite",
+          "name": "Guite"
+        },
+        {
+          "id": "any_kuki_tribes_st__hanneng",
+          "name": "Hanneng"
+        },
+        {
+          "id": "any_kuki_tribes_st__haokip_or_haupit",
+          "name": "Haokip or Haupit"
+        },
+        {
+          "id": "any_kuki_tribes_st__haolai",
+          "name": "Haolai"
+        },
+        {
+          "id": "any_kuki_tribes_st__hengna",
+          "name": "Hengna"
+        },
+        {
+          "id": "any_kuki_tribes_st__hongsungh",
+          "name": "Hongsungh"
+        },
+        {
+          "id": "any_kuki_tribes_st__hrangkhwal_or_rangkhol",
+          "name": "Hrangkhwal or Rangkhol"
+        },
+        {
+          "id": "any_kuki_tribes_st__jongbe",
+          "name": "Jongbe"
+        },
+        {
+          "id": "any_kuki_tribes_st__khawchung",
+          "name": "Khawchung"
+        },
+        {
+          "id": "any_kuki_tribes_st__khawathlang_or_khothalong",
+          "name": "Khawathlang or Khothalong"
+        },
+        {
+          "id": "any_kuki_tribes_st__khelma",
+          "name": "Khelma"
+        },
+        {
+          "id": "any_kuki_tribes_st__kholhou",
+          "name": "Kholhou"
+        },
+        {
+          "id": "any_kuki_tribes_st__kipgen",
+          "name": "Kipgen"
+        },
+        {
+          "id": "any_kuki_tribes_st__kuki",
+          "name": "Kuki"
+        },
+        {
+          "id": "any_kuki_tribes_st__lengthang",
+          "name": "Lengthang"
+        },
+        {
+          "id": "any_kuki_tribes_st__lhangum",
+          "name": "Lhangum"
+        },
+        {
+          "id": "any_kuki_tribes_st__lhoujem",
+          "name": "Lhoujem"
+        },
+        {
+          "id": "any_kuki_tribes_st__lhouvun",
+          "name": "Lhouvun"
+        },
+        {
+          "id": "any_kuki_tribes_st__lupheng",
+          "name": "Lupheng"
+        },
+        {
+          "id": "any_kuki_tribes_st__mangjel",
+          "name": "Mangjel"
+        },
+        {
+          "id": "any_kuki_tribes_st__missao",
+          "name": "Missao"
+        },
+        {
+          "id": "any_kuki_tribes_st__riang",
+          "name": "Riang"
+        },
+        {
+          "id": "any_kuki_tribes_st__sairhem",
+          "name": "Sairhem"
+        },
+        {
+          "id": "any_kuki_tribes_st__selnam",
+          "name": "Selnam"
+        },
+        {
+          "id": "any_kuki_tribes_st__singson",
+          "name": "Singson"
+        },
+        {
+          "id": "any_kuki_tribes_st__sitlhou",
+          "name": "Sitlhou"
+        },
+        {
+          "id": "any_kuki_tribes_st__sukte",
+          "name": "Sukte"
+        },
+        {
+          "id": "any_kuki_tribes_st__thado",
+          "name": "Thado"
+        },
+        {
+          "id": "any_kuki_tribes_st__thangngeu",
+          "name": "Thangngeu"
+        },
+        {
+          "id": "any_kuki_tribes_st__uibuh",
+          "name": "Uibuh"
+        },
+        {
+          "id": "any_kuki_tribes_st__vaiphei",
+          "name": "Vaiphei"
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)",
+      "note": "The Order lists 37 named Kuki sub-tribes; any Kuki tribe qualifies."
+    },
+    {
+      "id": "lakher_st",
+      "name": "Lakher",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)",
+      "note": "Also spelt Mara."
+    },
+    {
+      "id": "man_tai_speaking_st",
+      "name": "Man (Tai-speaking)",
+      "category": "ST",
+      "also_known_as": [
+        "Tai-Phake"
+      ],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
+    },
+    {
+      "id": "any_mizo_lushai_tribes_st",
+      "name": "Any Mizo (Lushai) tribes",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "any_mizo_lushai_tribes_st__lusei",
+          "name": "Lusei",
+          "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__ralte",
+          "name": "Ralte",
+          "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__hualngo",
+          "name": "Hualngo",
+          "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__fanai",
+          "name": "Fanai",
+          "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__sailo",
+          "name": "Sailo",
+          "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__renthlei",
+          "name": "Renthlei",
+          "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__chawngthu",
+          "name": "Chawngthu",
+          "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__khiangte",
+          "name": "Khiangte",
+          "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__pachuau",
+          "name": "Pachuau",
+          "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__chhakchhuak",
+          "name": "Chhakchhuak",
+          "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__hrangchal",
+          "name": "Hrangchal",
+          "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__zadeng",
+          "name": "Zadeng",
+          "source": "Compiled from anthropological/census sources (not named in the ST Order); verify"
+        }
+      ],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)",
+      "note": "Mizo clans listed are common clan (hnam) names compiled from public sources; the Order lists only 'Any Mizo (Lushai) tribes'."
+    },
+    {
+      "id": "mikir_st",
+      "name": "Mikir",
+      "category": "ST",
+      "also_known_as": [
+        "Karbi"
+      ],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
+    },
+    {
+      "id": "any_naga_tribes_st",
+      "name": "Any Naga tribes",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
+    },
+    {
+      "id": "pawi_st",
+      "name": "Pawi",
+      "category": "ST",
+      "also_known_as": [
+        "Lai"
+      ],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
+    },
+    {
+      "id": "synteng_st",
+      "name": "Synteng",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
+    },
+    {
+      "id": "paite_st",
+      "name": "Paite",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part XVII Mizoram (tribal.nic.in; legitquest)"
+    },
+    {
+      "id": "bansphor_sc",
+      "name": "Bansphor",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "bhuinmali_or_mali_sc",
+      "name": "Bhuinmali or Mali",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "bhuinmali_or_mali_sc__bhuinmali",
+          "name": "Bhuinmali",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "bhuinmali_or_mali_sc__mali",
+          "name": "Mali",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "brittial_bania_or_bania_sc",
+      "name": "Brittial-Bania or Bania",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "brittial_bania_or_bania_sc__brittial_bania",
+          "name": "Brittial-Bania",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "brittial_bania_or_bania_sc__bania",
+          "name": "Bania",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "dhupi_or_dhobi_sc",
+      "name": "Dhupi or Dhobi",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "dhupi_or_dhobi_sc__dhupi",
+          "name": "Dhupi",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "dhupi_or_dhobi_sc__dhobi",
+          "name": "Dhobi",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "dugla_or_dholi_sc",
+      "name": "Dugla or Dholi",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "dugla_or_dholi_sc__dugla",
+          "name": "Dugla",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "dugla_or_dholi_sc__dholi",
+          "name": "Dholi",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "hira_sc",
+      "name": "Hira",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "jalkeot_sc",
+      "name": "Jalkeot",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "jhalo_malo_or_jhalo_malo_sc",
+      "name": "Jhalo, Malo or Jhalo-Malo",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "jhalo_malo_or_jhalo_malo_sc__jhalo",
+          "name": "Jhalo",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "jhalo_malo_or_jhalo_malo_sc__malo",
+          "name": "Malo",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "jhalo_malo_or_jhalo_malo_sc__jhalo_malo",
+          "name": "Jhalo-Malo",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "kaibartta_or_jaliya_sc",
+      "name": "Kaibartta or Jaliya",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "kaibartta_or_jaliya_sc__kaibartta",
+          "name": "Kaibartta",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "kaibartta_or_jaliya_sc__jaliya",
+          "name": "Jaliya",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "lalbegi_sc",
+      "name": "Lalbegi",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "mahara_sc",
+      "name": "Mahara",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "mehtar_or_bhangi_sc",
+      "name": "Mehtar or Bhangi",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "mehtar_or_bhangi_sc__mehtar",
+          "name": "Mehtar",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "mehtar_or_bhangi_sc__bhangi",
+          "name": "Bhangi",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "muchi_or_rishi_sc",
+      "name": "Muchi or Rishi",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "muchi_or_rishi_sc__muchi",
+          "name": "Muchi",
+          "source": "Synonym in the SC Order entry"
+        },
+        {
+          "id": "muchi_or_rishi_sc__rishi",
+          "name": "Rishi",
+          "source": "Synonym in the SC Order entry"
+        }
+      ],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "namasudra_sc",
+      "name": "Namasudra",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "patni_sc",
+      "name": "Patni",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "sutradhar_sc",
+      "name": "Sutradhar",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Part XX Mizoram"
+    },
+    {
+      "id": "bengali_hindu_gen",
+      "name": "Bengali (Hindu)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_hindu_gen__brahmin_bengali",
+          "name": "Brahmin (Bengali)"
+        },
+        {
+          "id": "bengali_hindu_gen__kayastha_bengali",
+          "name": "Kayastha (Bengali)"
+        },
+        {
+          "id": "bengali_hindu_gen__baidya",
+          "name": "Baidya"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "bengali_muslim_gen",
+      "name": "Bengali (Muslim)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "bengali_muslim_gen__sheikh",
+          "name": "Sheikh"
+        },
+        {
+          "id": "bengali_muslim_gen__syed",
+          "name": "Syed"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "nepali_gorkha_gen",
+      "name": "Nepali (Gorkha)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "nepali_gorkha_gen__chhetri",
+          "name": "Chhetri"
+        },
+        {
+          "id": "nepali_gorkha_gen__bahun",
+          "name": "Bahun"
+        },
+        {
+          "id": "nepali_gorkha_gen__gurung",
+          "name": "Gurung"
+        },
+        {
+          "id": "nepali_gorkha_gen__rai",
+          "name": "Rai"
+        },
+        {
+          "id": "nepali_gorkha_gen__limbu",
+          "name": "Limbu"
+        },
+        {
+          "id": "nepali_gorkha_gen__tamang",
+          "name": "Tamang"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "marwari_gen",
+      "name": "Marwari",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "marwari_gen__agrawal",
+          "name": "Agrawal"
+        },
+        {
+          "id": "marwari_gen__maheshwari",
+          "name": "Maheshwari"
+        },
+        {
+          "id": "marwari_gen__oswal",
+          "name": "Oswal"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "bihari_and_hindi_belt_settlers_gen",
+      "name": "Bihari and Hindi-belt settlers",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__brahmin",
+          "name": "Brahmin"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__rajput",
+          "name": "Rajput"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__bania",
+          "name": "Bania"
+        },
+        {
+          "id": "bihari_and_hindi_belt_settlers_gen__yadav",
+          "name": "Yadav"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "assamese_gen",
+      "name": "Assamese",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    },
+    {
+      "id": "punjabi_and_sikh_gen",
+      "name": "Punjabi and Sikh",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Mizoram"
+      ],
+      "subcastes": [
+        {
+          "id": "punjabi_and_sikh_gen__jat_sikh",
+          "name": "Jat Sikh"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__khatri",
+          "name": "Khatri"
+        },
+        {
+          "id": "punjabi_and_sikh_gen__arora",
+          "name": "Arora"
+        }
+      ],
+      "supplementary": true,
+      "source": "Compiled - no official General list exists; settler/non-notified communities; verify locally"
+    }
+  ],
+  "source_notes": {
+    "summary": "ST: all 15 entries of Part XVII (Mizoram) of the Constitution (Scheduled Tribes) Order, including the 37 named Kuki sub-tribes. SC: all 16 entries of Part XX (Mizoram) of the Constitution (Scheduled Castes) Order. OBC: none - Mizoram has no entries in the Central List of OBCs. DNT/Nomadic: none notified. General: compiled non-notified settler communities, not an official list. The state's own language (Mizo) is not one of the 13 app languages, so this file is English-only.",
+    "category_note": "Mizoram has no OBC list; ~94% of residents are ST."
+  }
+}
