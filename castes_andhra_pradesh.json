@@ -1,0 +1,6144 @@
+{
+  "version": "1.0",
+  "state": "Andhra Pradesh",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "languages": [
+    "en",
+    "te"
+  ],
+  "local_language": {
+    "code": "te",
+    "name": "Telugu",
+    "field": "name_te"
+  },
+  "local_name_coverage": "731/731",
+  "last_updated": "2026-12-22",
+  "total_root_castes": 232,
+  "total_entries": 731,
+  "categories": {
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950, Part I Andhra Pradesh) - 34 entries",
+    "SC": "Scheduled Caste (Andhra Pradesh) - 59 entries; sc_group A/B/C/D and sc_group_quota_pct follow the A.P. Scheduled Castes (Rationalisation of Reservations) Act, 2000",
+    "OBC": "Backward Classes of Andhra Pradesh (state list): ap_bc_group BC-A (aboriginal tribes, vimuktha jatis, nomadic), BC-B (vocational), BC-C (SC converts to Christianity), BC-D (other classes), BC-E (Muslims)",
+    "General": "Unreserved (OC) communities; no official list exists. Compiled from public sources, supplementary:true"
+  },
+  "castes": [
+    {
+      "id": "andh_st",
+      "name": "Andh",
+      "name_te": "అంధ్",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "andh_st__sadhu_andh",
+          "name": "Sadhu Andh",
+          "name_te": "సాధు ఆంధ్"
+        }
+      ],
+      "order_serial": 1,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "bagata_st",
+      "name": "Bagata",
+      "name_te": "బగత",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 2,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "bhil_st",
+      "name": "Bhil",
+      "name_te": "భిల్",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 3,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "chenchu_st",
+      "name": "Chenchu",
+      "name_te": "చెంచు",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "chenchu_st__chenchwar",
+          "name": "Chenchwar",
+          "sub_type": "synonym",
+          "source": "Constitution (Scheduled Tribes) Order, 1950 - Andhra Pradesh: Chenchu, Chenchwar",
+          "name_te": "చెంచ్వార్"
+        }
+      ],
+      "order_serial": 4,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "gadabas_st",
+      "name": "Gadabas",
+      "name_te": "గదబ",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "gadabas_st__bodo_gadaba",
+          "name": "Bodo Gadaba",
+          "name_te": "బోడో గదబ"
+        },
+        {
+          "id": "gadabas_st__gutob_gadaba",
+          "name": "Gutob Gadaba",
+          "name_te": "గుటోబ్ గదబ"
+        },
+        {
+          "id": "gadabas_st__kallayi_gadaba",
+          "name": "Kallayi Gadaba",
+          "name_te": "కల్లాయి గదబ"
+        },
+        {
+          "id": "gadabas_st__parangi_gadaba",
+          "name": "Parangi Gadaba",
+          "name_te": "పరంగి గదబ"
+        },
+        {
+          "id": "gadabas_st__kathera_gadaba",
+          "name": "Kathera Gadaba",
+          "name_te": "కత్తెర గదబ"
+        },
+        {
+          "id": "gadabas_st__kapu_gadaba",
+          "name": "Kapu Gadaba",
+          "name_te": "కాపు గదబ"
+        }
+      ],
+      "order_serial": 5,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "gond_st",
+      "name": "Gond",
+      "name_te": "గోండు",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "gond_st__naikpod",
+          "name": "Naikpod",
+          "name_te": "నాయక్‌పోడ్"
+        },
+        {
+          "id": "gond_st__rajgond",
+          "name": "Rajgond",
+          "name_te": "రాజ్‌గోండ్"
+        },
+        {
+          "id": "gond_st__koitur",
+          "name": "Koitur",
+          "name_te": "కోయతూర్"
+        }
+      ],
+      "order_serial": 6,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "goudu_st",
+      "name": "Goudu",
+      "name_te": "గౌడు",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 7,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)",
+      "note": "Only in the Agency tracts: Srikakulam, Vizianagaram, Visakhapatnam, East Godavari, West Godavari and Khammam districts"
+    },
+    {
+      "id": "hill_reddis_st",
+      "name": "Hill Reddis",
+      "name_te": "కొండ రెడ్డి (హిల్ రెడ్డిస్)",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 8,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "jatapus_st",
+      "name": "Jatapus",
+      "name_te": "జాతాపు",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 9,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "kammara_st",
+      "name": "Kammara",
+      "name_te": "కమ్మర",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 10,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "kattunayakan_st",
+      "name": "Kattunayakan",
+      "name_te": "కట్టునాయకన్",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 11,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "kolam_st",
+      "name": "Kolam",
+      "name_te": "కొలాం",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kolam_st__kolawar",
+          "name": "Kolawar",
+          "name_te": "కొలవార్"
+        },
+        {
+          "id": "kolam_st__mannervarlu",
+          "name": "Mannervarlu",
+          "name_te": "మన్నెవార్లు"
+        }
+      ],
+      "order_serial": 12,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "konda_dhoras_st",
+      "name": "Konda Dhoras",
+      "name_te": "కొండదొర",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "konda_dhoras_st__kubi",
+          "name": "Kubi",
+          "name_te": "కుబి"
+        }
+      ],
+      "order_serial": 13,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "konda_kapus_st",
+      "name": "Konda Kapus",
+      "name_te": "కొండ కాపులు",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 14,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "kondareddis_st",
+      "name": "Kondareddis",
+      "name_te": "కొండరెడ్లు",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 15,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "kondhs_st",
+      "name": "Kondhs",
+      "name_te": "కొండులు",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kondhs_st__kodi",
+          "name": "Kodi",
+          "name_te": "కోడి"
+        },
+        {
+          "id": "kondhs_st__kodhu",
+          "name": "Kodhu",
+          "name_te": "కోధు"
+        },
+        {
+          "id": "kondhs_st__desaya_kondhs",
+          "name": "Desaya Kondhs",
+          "name_te": "దేశయ కోంధ్"
+        },
+        {
+          "id": "kondhs_st__dongria_kondhs",
+          "name": "Dongria Kondhs",
+          "name_te": "డోంగ్రియా కోంధ్"
+        },
+        {
+          "id": "kondhs_st__kuttiya_kondhs",
+          "name": "Kuttiya Kondhs",
+          "name_te": "కుట్టియా కోంధ్"
+        },
+        {
+          "id": "kondhs_st__tikiria_kondhs",
+          "name": "Tikiria Kondhs",
+          "name_te": "తికిరియా కోంధ్"
+        },
+        {
+          "id": "kondhs_st__yenity_kondhs",
+          "name": "Yenity Kondhs",
+          "name_te": "ఏనిటి కోంధ్"
+        },
+        {
+          "id": "kondhs_st__kuvinga",
+          "name": "Kuvinga",
+          "name_te": "కువింగ"
+        }
+      ],
+      "order_serial": 16,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "kotia_st",
+      "name": "Kotia",
+      "name_te": "కోటియా",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kotia_st__bentho_oriya",
+          "name": "Bentho Oriya",
+          "name_te": "బెంథో ఒరియా"
+        },
+        {
+          "id": "kotia_st__bartika",
+          "name": "Bartika",
+          "name_te": "బర్తిక"
+        },
+        {
+          "id": "kotia_st__dulia",
+          "name": "Dulia",
+          "name_te": "దులియా"
+        },
+        {
+          "id": "kotia_st__holva",
+          "name": "Holva",
+          "name_te": "హోల్వా"
+        },
+        {
+          "id": "kotia_st__sanrona",
+          "name": "Sanrona",
+          "name_te": "సన్రోన"
+        },
+        {
+          "id": "kotia_st__sidhopaiko",
+          "name": "Sidhopaiko",
+          "name_te": "సిధోపైకో"
+        }
+      ],
+      "order_serial": 17,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "koya_st",
+      "name": "Koya",
+      "name_te": "కోయ",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "koya_st__doli_koya",
+          "name": "Doli Koya",
+          "name_te": "డోలి కోయ"
+        },
+        {
+          "id": "koya_st__gutta_koya",
+          "name": "Gutta Koya",
+          "name_te": "గుత్తి కోయ"
+        },
+        {
+          "id": "koya_st__kammara_koya",
+          "name": "Kammara Koya",
+          "name_te": "కమ్మర కోయ"
+        },
+        {
+          "id": "koya_st__musara_koya",
+          "name": "Musara Koya",
+          "name_te": "ముసర కోయ"
+        },
+        {
+          "id": "koya_st__oddi_koya",
+          "name": "Oddi Koya",
+          "name_te": "ఒడ్డి కోయ"
+        },
+        {
+          "id": "koya_st__pattidi_koya",
+          "name": "Pattidi Koya",
+          "name_te": "పట్టిడి కోయ"
+        },
+        {
+          "id": "koya_st__rajah",
+          "name": "Rajah",
+          "name_te": "రాజా"
+        },
+        {
+          "id": "koya_st__rasha_koya",
+          "name": "Rasha Koya",
+          "name_te": "రాష కోయ"
+        },
+        {
+          "id": "koya_st__lingadhari_koya",
+          "name": "Lingadhari Koya",
+          "name_te": "లింగధారి కోయ"
+        },
+        {
+          "id": "koya_st__kottu_koya",
+          "name": "Kottu Koya",
+          "name_te": "కొట్టు కోయ"
+        },
+        {
+          "id": "koya_st__bhine_koya",
+          "name": "Bhine Koya",
+          "name_te": "భినె కోయ"
+        },
+        {
+          "id": "koya_st__rajkoya",
+          "name": "Rajkoya",
+          "name_te": "రాజ్‌కోయ"
+        }
+      ],
+      "order_serial": 18,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "kulia_st",
+      "name": "Kulia",
+      "name_te": "కులియా",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 19,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "malis_st",
+      "name": "Malis",
+      "name_te": "మాలి",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 20,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)",
+      "note": "Excluding the Telangana districts (Adilabad, Hyderabad, Karimnagar, Khammam, Mahbubnagar, Medak, Nalgonda, Nizamabad, Warangal)"
+    },
+    {
+      "id": "manna_dhora_st",
+      "name": "Manna Dhora",
+      "name_te": "మన్నె దొర",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 21,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "mukha_dhora_st",
+      "name": "Mukha Dhora",
+      "name_te": "ముఖ దొర",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "mukha_dhora_st__nooka_dhora",
+          "name": "Nooka Dhora",
+          "name_te": "నూక దొర"
+        }
+      ],
+      "order_serial": 22,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "nayaks_st",
+      "name": "Nayaks",
+      "name_te": "నాయకులు",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 23,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)",
+      "note": "Only in the Agency tracts"
+    },
+    {
+      "id": "pardhan_st",
+      "name": "Pardhan",
+      "name_te": "పర్ధాన్",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 24,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "porja_st",
+      "name": "Porja",
+      "name_te": "పోర్జ",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "porja_st__parangiperja",
+          "name": "Parangiperja",
+          "name_te": "పరంగిపెర్జ"
+        },
+        {
+          "id": "porja_st__bondo_porja",
+          "name": "Bondo Porja",
+          "name_te": "బొండో పోర్జా"
+        },
+        {
+          "id": "porja_st__khond_porja",
+          "name": "Khond Porja",
+          "name_te": "ఖోండ్ పోర్జా"
+        }
+      ],
+      "order_serial": 25,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "reddi_dhoras_st",
+      "name": "Reddi Dhoras",
+      "name_te": "రెడ్డి దొరలు",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 26,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "rona_st",
+      "name": "Rona",
+      "name_te": "రోన",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "rona_st__rena",
+          "name": "Rena",
+          "name_te": "రేనా"
+        }
+      ],
+      "order_serial": 27,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "savaras_st",
+      "name": "Savaras",
+      "name_te": "సవరలు",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "savaras_st__kapu_savaras",
+          "name": "Kapu Savaras",
+          "name_te": "కాపు సవర"
+        },
+        {
+          "id": "savaras_st__maliya_savaras",
+          "name": "Maliya Savaras",
+          "name_te": "మాలియా సవర"
+        },
+        {
+          "id": "savaras_st__konda_savaras",
+          "name": "Konda Savaras",
+          "name_te": "కొండ సవరలు"
+        },
+        {
+          "id": "savaras_st__khutto_savaras",
+          "name": "Khutto Savaras",
+          "name_te": "ఖుట్టో సవర"
+        }
+      ],
+      "order_serial": 28,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "sugalis_st",
+      "name": "Sugalis",
+      "name_te": "సుగాలీలు",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "sugalis_st__lambadis",
+          "name": "Lambadis",
+          "name_te": "లంబాడీ"
+        },
+        {
+          "id": "sugalis_st__banjara",
+          "name": "Banjara",
+          "name_te": "బంజారా"
+        },
+        {
+          "id": "sugalis_st__banoth",
+          "name": "Banoth",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "బానోత్"
+        },
+        {
+          "id": "sugalis_st__bhukya",
+          "name": "Bhukya",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "భూక్యా"
+        },
+        {
+          "id": "sugalis_st__mudavath",
+          "name": "Mudavath",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "ముడావత్"
+        },
+        {
+          "id": "sugalis_st__jatoth",
+          "name": "Jatoth",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "జాటోత్"
+        },
+        {
+          "id": "sugalis_st__ramavath",
+          "name": "Ramavath",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "రామావత్"
+        },
+        {
+          "id": "sugalis_st__dharavath",
+          "name": "Dharavath",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "ధారావత్"
+        },
+        {
+          "id": "sugalis_st__ajmeera",
+          "name": "Ajmeera",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "అజ్మీరా"
+        },
+        {
+          "id": "sugalis_st__kethavath",
+          "name": "Kethavath",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "కేతావత్"
+        },
+        {
+          "id": "sugalis_st__nenavath",
+          "name": "Nenavath",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "నేనావత్"
+        },
+        {
+          "id": "sugalis_st__guguloth",
+          "name": "Guguloth",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "గుగులోత్"
+        },
+        {
+          "id": "sugalis_st__vadithya",
+          "name": "Vadithya",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "వడిత్య"
+        },
+        {
+          "id": "sugalis_st__lunavath",
+          "name": "Lunavath",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "లూనావత్"
+        },
+        {
+          "id": "sugalis_st__banavath",
+          "name": "Banavath",
+          "sub_type": "clan (gotra)",
+          "source": "Compiled: common Lambada/Banjara clans; verify",
+          "name_te": "బానావత్"
+        }
+      ],
+      "order_serial": 29,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "valmiki_st",
+      "name": "Valmiki",
+      "name_te": "వాల్మీకి",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 30,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)",
+      "note": "Only in the Scheduled Areas of Visakhapatnam, Srikakulam, Vizianagaram, East Godavari and West Godavari districts"
+    },
+    {
+      "id": "yenadis_st",
+      "name": "Yenadis",
+      "name_te": "యానాదులు",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "yenadis_st__chella_yenadi",
+          "name": "Chella Yenadi",
+          "name_te": "చెల్ల యానాది"
+        },
+        {
+          "id": "yenadis_st__kappala_yenadi",
+          "name": "Kappala Yenadi",
+          "name_te": "కప్పల యానాది"
+        },
+        {
+          "id": "yenadis_st__manchi_yenadi",
+          "name": "Manchi Yenadi",
+          "name_te": "మంచి యానాది"
+        },
+        {
+          "id": "yenadis_st__reddi_yenadi",
+          "name": "Reddi Yenadi",
+          "name_te": "రెడ్డి యానాది"
+        }
+      ],
+      "order_serial": 31,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "yerukulas_st",
+      "name": "Yerukulas",
+      "name_te": "ఎరుకల",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "yerukulas_st__koracha",
+          "name": "Koracha",
+          "name_te": "కొరచ"
+        },
+        {
+          "id": "yerukulas_st__dabba_yerukula",
+          "name": "Dabba Yerukula",
+          "name_te": "దబ్బ ఎరుకల"
+        },
+        {
+          "id": "yerukulas_st__kunchapuri_yerukula",
+          "name": "Kunchapuri Yerukula",
+          "name_te": "కుంచపురి ఎరుకల"
+        },
+        {
+          "id": "yerukulas_st__uppu_yerukula",
+          "name": "Uppu Yerukula",
+          "name_te": "ఉప్పు ఎరుకల"
+        }
+      ],
+      "order_serial": 32,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "nakkala_st",
+      "name": "Nakkala",
+      "name_te": "నక్కల",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "nakkala_st__kurvikaran",
+          "name": "Kurvikaran",
+          "name_te": "కురవికారన్"
+        }
+      ],
+      "order_serial": 33,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)"
+    },
+    {
+      "id": "dhulia_st",
+      "name": "Dhulia",
+      "name_te": "ధూలియా",
+      "category": "ST",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "dhulia_st__paiko",
+          "name": "Paiko",
+          "name_te": "పైకో"
+        },
+        {
+          "id": "dhulia_st__putiya",
+          "name": "Putiya",
+          "name_te": "పుటియా"
+        }
+      ],
+      "order_serial": 34,
+      "source": "Constitution (Scheduled Tribes) Order, 1950 - Part I Andhra Pradesh (34 entries, as amended; Thoti removed after 2014 bifurcation of the list, Lambada/Yerukala/Nakkala kept as STs)",
+      "note": "Only in Visakhapatnam and Vizianagaram districts"
+    },
+    {
+      "id": "adi_andhra_sc",
+      "name": "Adi Andhra",
+      "name_te": "ఆది ఆంధ్ర",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 1,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "D",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "adi_dravida_sc",
+      "name": "Adi Dravida",
+      "name_te": "ఆది ద్రావిడ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 2,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "anamuk_sc",
+      "name": "Anamuk",
+      "name_te": "అనాముక్",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 3,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "aray_mala_sc",
+      "name": "Aray Mala",
+      "name_te": "ఆరె మాల",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 4,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "arundhatiya_sc",
+      "name": "Arundhatiya",
+      "name_te": "అరుంధతీయ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 5,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "arwa_mala_sc",
+      "name": "Arwa Mala",
+      "name_te": "అర్వ మాల",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 6,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "bariki_sc",
+      "name": "Bariki",
+      "name_te": "బరికి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 7,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "bavuri_sc",
+      "name": "Bavuri",
+      "name_te": "బావురి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 8,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "A",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "bindla_sc",
+      "name": "Bindla",
+      "name_te": "బిందల",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 9,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "byagara_sc",
+      "name": "Byagara",
+      "name_te": "బ్యాగర",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "byagara_sc__byagari",
+          "name": "Byagari",
+          "name_te": "బ్యాగరి"
+        }
+      ],
+      "order_serial": 10,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "chachati_sc",
+      "name": "Chachati",
+      "name_te": "చచాటి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 11,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "A",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "chalavadi_sc",
+      "name": "Chalavadi",
+      "name_te": "చలవాది",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 12,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "chamar_sc",
+      "name": "Chamar",
+      "name_te": "చమార్",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "chamar_sc__mochi",
+          "name": "Mochi",
+          "name_te": "మోచి"
+        },
+        {
+          "id": "chamar_sc__muchi",
+          "name": "Muchi",
+          "name_te": "ముచ్చి"
+        },
+        {
+          "id": "chamar_sc__chamar_ravidas",
+          "name": "Chamar-Ravidas",
+          "name_te": "చమార్-రవిదాస్"
+        },
+        {
+          "id": "chamar_sc__chamar_rohidas",
+          "name": "Chamar-Rohidas",
+          "name_te": "చమార్-రోహిదాస్"
+        }
+      ],
+      "order_serial": 13,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "chambhar_sc",
+      "name": "Chambhar",
+      "name_te": "చాంభార్",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 14,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "chandala_sc",
+      "name": "Chandala",
+      "name_te": "చండాల",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 15,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "A",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "dakkal_sc",
+      "name": "Dakkal",
+      "name_te": "దక్కల",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "dakkal_sc__dokkalwar",
+          "name": "Dokkalwar",
+          "name_te": "డొక్కలవార్"
+        }
+      ],
+      "order_serial": 16,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "dandasi_sc",
+      "name": "Dandasi",
+      "name_te": "దండాసి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 17,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "A",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "dhor_sc",
+      "name": "Dhor",
+      "name_te": "ధోర్",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 18,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "dom_sc",
+      "name": "Dom",
+      "name_te": "డోమ్",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "dom_sc__dombara",
+          "name": "Dombara",
+          "name_te": "డొంబర"
+        },
+        {
+          "id": "dom_sc__paidi",
+          "name": "Paidi",
+          "name_te": "పైడి"
+        },
+        {
+          "id": "dom_sc__pano",
+          "name": "Pano",
+          "name_te": "పానో"
+        }
+      ],
+      "order_serial": 19,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "A",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "ellamalawar_sc",
+      "name": "Ellamalawar",
+      "name_te": "ఎల్లమ్మలవార్",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "ellamalawar_sc__yellammalawandlu",
+          "name": "Yellammalawandlu",
+          "name_te": "ఎల్లమ్మలవాండ్లు"
+        }
+      ],
+      "order_serial": 20,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "ghasi_sc",
+      "name": "Ghasi",
+      "name_te": "ఘాసి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "ghasi_sc__haddi",
+          "name": "Haddi",
+          "name_te": "హడ్డి"
+        },
+        {
+          "id": "ghasi_sc__relli",
+          "name": "Relli",
+          "name_te": "రెల్లి"
+        },
+        {
+          "id": "ghasi_sc__chachandi",
+          "name": "Chachandi",
+          "name_te": "చాచండి"
+        }
+      ],
+      "order_serial": 21,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "A",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "godagali_sc",
+      "name": "Godagali",
+      "name_te": "గోడగలి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "godagali_sc__godagula",
+          "name": "Godagula",
+          "name_te": "గొడగుల"
+        }
+      ],
+      "order_serial": 22,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "note": "Only in Srikakulam, Vizianagaram and Visakhapatnam districts",
+      "sc_group": "A",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "godari_sc",
+      "name": "Godari",
+      "name_te": "గోడారి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 23,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "gosangi_sc",
+      "name": "Gosangi",
+      "name_te": "గోసంగి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 24,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "holeya_sc",
+      "name": "Holeya",
+      "name_te": "హొలేయ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 25,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "holeya_dasari_sc",
+      "name": "Holeya Dasari",
+      "name_te": "హొలేయ దాసరి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 26,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "jaggali_sc",
+      "name": "Jaggali",
+      "name_te": "జగ్గలి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 27,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "jambuvulu_sc",
+      "name": "Jambuvulu",
+      "name_te": "జాంబవులు",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 28,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "kolupulavandlu_sc",
+      "name": "Kolupulavandlu",
+      "name_te": "కొలుపులవాండ్లు",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kolupulavandlu_sc__pambada",
+          "name": "Pambada",
+          "name_te": "పంబాడ"
+        },
+        {
+          "id": "kolupulavandlu_sc__pambanda",
+          "name": "Pambanda",
+          "name_te": "పంబండ"
+        },
+        {
+          "id": "kolupulavandlu_sc__pambala",
+          "name": "Pambala",
+          "name_te": "పంబాల"
+        }
+      ],
+      "order_serial": 29,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7,
+      "sc_group_note": "The 2000 Act lists Kolupulavandlu in Group B and its synonyms Pambada/Pambanda separately in Group C."
+    },
+    {
+      "id": "madasi_kuruva_sc",
+      "name": "Madasi Kuruva",
+      "name_te": "మాదాసి కురువ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "madasi_kuruva_sc__madari_kuruva",
+          "name": "Madari Kuruva",
+          "name_te": "మాదరి కురువ"
+        }
+      ],
+      "order_serial": 30,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "madiga_sc",
+      "name": "Madiga",
+      "name_te": "మాదిగ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "madiga_sc__dakkali",
+          "name": "Dakkali",
+          "sub_type": "associated group",
+          "source": "Compiled: groups traditionally attached to the Madiga; each is a separate SC entry or related group; verify",
+          "name_te": "డక్కలి"
+        },
+        {
+          "id": "madiga_sc__mashti",
+          "name": "Mashti",
+          "sub_type": "associated group",
+          "source": "Compiled: groups traditionally attached to the Madiga; each is a separate SC entry or related group; verify",
+          "name_te": "మాష్టి"
+        },
+        {
+          "id": "madiga_sc__chindu",
+          "name": "Chindu",
+          "sub_type": "associated group",
+          "source": "Compiled: groups traditionally attached to the Madiga; each is a separate SC entry or related group; verify",
+          "name_te": "చిందు"
+        },
+        {
+          "id": "madiga_sc__asadi",
+          "name": "Asadi",
+          "sub_type": "associated group",
+          "source": "Compiled: groups traditionally attached to the Madiga; each is a separate SC entry or related group; verify",
+          "name_te": "ఆసాది"
+        },
+        {
+          "id": "madiga_sc__bindla",
+          "name": "Bindla",
+          "sub_type": "associated group",
+          "source": "Compiled: groups traditionally attached to the Madiga; each is a separate SC entry or related group; verify",
+          "name_te": "బిందెల"
+        }
+      ],
+      "order_serial": 31,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "madiga_dasu_sc",
+      "name": "Madiga Dasu",
+      "name_te": "మాదిగ దాసు",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "madiga_dasu_sc__mashteen",
+          "name": "Mashteen",
+          "name_te": "మాష్టీన్"
+        }
+      ],
+      "order_serial": 32,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "mahar_sc",
+      "name": "Mahar",
+      "name_te": "మహార్",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 33,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "mala_dasari_sc",
+      "name": "Mala Dasari",
+      "name_te": "మాల దాసరి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 34,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "mala_dasu_sc",
+      "name": "Mala Dasu",
+      "name_te": "మాల దాసు",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 35,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "mala_hannai_sc",
+      "name": "Mala Hannai",
+      "name_te": "మాల హన్నై",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 36,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "mala_masti_sc",
+      "name": "Mala Masti",
+      "name_te": "మాల మస్తి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 37,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "mala_sale_sc",
+      "name": "Mala Sale",
+      "name_te": "మాల సాలె",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "mala_sale_sc__netkani",
+          "name": "Netkani",
+          "name_te": "నేతకాని"
+        }
+      ],
+      "order_serial": 38,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "mala_sanyasi_sc",
+      "name": "Mala Sanyasi",
+      "name_te": "మాల సన్యాసి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 39,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "mala_sc",
+      "name": "Mala",
+      "name_te": "మాల",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "mala_sc__mala_ayawaru",
+          "name": "Mala Ayawaru",
+          "name_te": "మాల అయ్యవారు"
+        }
+      ],
+      "order_serial": 40,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "malajangam_sc",
+      "name": "Malajangam",
+      "name_te": "మాలజంగం",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 41,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "mang_sc",
+      "name": "Mang",
+      "name_te": "మాంగ్",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 42,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "mang_garodi_sc",
+      "name": "Mang Garodi",
+      "name_te": "మాంగ్ గారోడి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 43,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "manne_sc",
+      "name": "Manne",
+      "name_te": "మన్నె",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 44,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "mashti_sc",
+      "name": "Mashti",
+      "name_te": "మష్టి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 45,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "D",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "matangi_sc",
+      "name": "Matangi",
+      "name_te": "మాతంగి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 46,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "mehtar_sc",
+      "name": "Mehtar",
+      "name_te": "మెహతర్",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 47,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "A",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "mitha_ayyalvar_sc",
+      "name": "Mitha Ayyalvar",
+      "name_te": "మిఠా అయ్యల్వార్",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 48,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "D",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "mundala_sc",
+      "name": "Mundala",
+      "name_te": "ముండల",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 49,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "paky_sc",
+      "name": "Paky",
+      "name_te": "పాకీ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "paky_sc__moti",
+          "name": "Moti",
+          "name_te": "మోటి"
+        },
+        {
+          "id": "paky_sc__thoti",
+          "name": "Thoti",
+          "name_te": "తోటి"
+        }
+      ],
+      "order_serial": 50,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "A",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "pamidi_sc",
+      "name": "Pamidi",
+      "name_te": "పామిడి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 51,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "A",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "panchama_sc",
+      "name": "Panchama",
+      "name_te": "పంచమ",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "panchama_sc__pariah",
+          "name": "Pariah",
+          "name_te": "పరయ"
+        }
+      ],
+      "order_serial": 52,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "D",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "relli_sc",
+      "name": "Relli",
+      "name_te": "రెల్లి",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 53,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "A",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "samagara_sc",
+      "name": "Samagara",
+      "name_te": "సమగార",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 54,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "samban_sc",
+      "name": "Samban",
+      "name_te": "సంబన్",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 55,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "C",
+      "sc_group_quota_pct": 6
+    },
+    {
+      "id": "sapru_sc",
+      "name": "Sapru",
+      "name_te": "సాప్రు",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 56,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "A",
+      "sc_group_quota_pct": 1
+    },
+    {
+      "id": "sindhollu_sc",
+      "name": "Sindhollu",
+      "name_te": "సిందోళ్లు",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "sindhollu_sc__chindollu",
+          "name": "Chindollu",
+          "name_te": "చిందోళ్లు"
+        }
+      ],
+      "order_serial": 57,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": "B",
+      "sc_group_quota_pct": 7
+    },
+    {
+      "id": "valluvan_sc",
+      "name": "Valluvan",
+      "name_te": "వల్లువన్",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 58,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": null,
+      "sc_group_note": "Not named in any of the groups A-D of the A.P. Scheduled Castes (Rationalisation of Reservations) Act, 2000; check the current sub-classification order."
+    },
+    {
+      "id": "yatala_sc",
+      "name": "Yatala",
+      "name_te": "యాతల",
+      "category": "SC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "order_serial": 59,
+      "source": "Constitution (Scheduled Castes) Order, 1950 - Andhra Pradesh (59 entries; Beda (Budga) Jangam is not an SC in AP after bifurcation)",
+      "sc_group": null,
+      "sc_group_note": "Not named in any of the groups A-D of the A.P. Scheduled Castes (Rationalisation of Reservations) Act, 2000; check the current sub-classification order."
+    },
+    {
+      "id": "agnikulakshatriya_bca",
+      "name": "Agnikulakshatriya",
+      "name_te": "అగ్నికుల క్షత్రియ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "agnikulakshatriya_bca__palli",
+          "name": "Palli",
+          "name_te": "పల్లి"
+        },
+        {
+          "id": "agnikulakshatriya_bca__vadabalija",
+          "name": "Vadabalija",
+          "name_te": "వాడబలిజ"
+        },
+        {
+          "id": "agnikulakshatriya_bca__bestha",
+          "name": "Bestha",
+          "name_te": "బెస్త"
+        },
+        {
+          "id": "agnikulakshatriya_bca__jalari",
+          "name": "Jalari",
+          "name_te": "జాలరి"
+        },
+        {
+          "id": "agnikulakshatriya_bca__gangavar",
+          "name": "Gangavar",
+          "name_te": "గంగవర్"
+        },
+        {
+          "id": "agnikulakshatriya_bca__gangaputra",
+          "name": "Gangaputra",
+          "name_te": "గంగపుత్ర"
+        },
+        {
+          "id": "agnikulakshatriya_bca__goondla",
+          "name": "Goondla",
+          "name_te": "గూండ్ల"
+        },
+        {
+          "id": "agnikulakshatriya_bca__vanyakulakshatriya",
+          "name": "Vanyakulakshatriya",
+          "name_te": "వన్యకులక్షత్రియ"
+        },
+        {
+          "id": "agnikulakshatriya_bca__vannekapu",
+          "name": "Vannekapu",
+          "name_te": "వన్నెకాపు"
+        },
+        {
+          "id": "agnikulakshatriya_bca__vannereddi",
+          "name": "Vannereddi",
+          "name_te": "వన్నెరెడ్డి"
+        },
+        {
+          "id": "agnikulakshatriya_bca__pallikapu",
+          "name": "Pallikapu",
+          "name_te": "పల్లికాపు"
+        },
+        {
+          "id": "agnikulakshatriya_bca__pallireddi",
+          "name": "Pallireddi",
+          "name_te": "పల్లిరెడ్డి"
+        },
+        {
+          "id": "agnikulakshatriya_bca__neyyala",
+          "name": "Neyyala",
+          "name_te": "నెయ్యల"
+        },
+        {
+          "id": "agnikulakshatriya_bca__pattapu",
+          "name": "Pattapu",
+          "name_te": "పట్టపు"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 1,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "balasanthu_bca",
+      "name": "Balasanthu",
+      "name_te": "బాలసంతు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "balasanthu_bca__bahurupi",
+          "name": "Bahurupi",
+          "name_te": "బహురూపి"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 2,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "bandara_bca",
+      "name": "Bandara",
+      "name_te": "బందర",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 3,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "budabukkala_bca",
+      "name": "Budabukkala",
+      "name_te": "బుడబుక్కల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 4,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "rajaka_bca",
+      "name": "Rajaka",
+      "name_te": "రజక",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "rajaka_bca__chakali",
+          "name": "Chakali",
+          "name_te": "చాకలి"
+        },
+        {
+          "id": "rajaka_bca__vannar",
+          "name": "Vannar",
+          "name_te": "వన్నార్"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 5,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "dasari_bca",
+      "name": "Dasari",
+      "name_te": "దాసరి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 6,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "dommara_bca",
+      "name": "Dommara",
+      "name_te": "దొమ్మర",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 7,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "gangireddlavaru_bca",
+      "name": "Gangireddlavaru",
+      "name_te": "గంగిరెద్దులవారు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 8,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "jangam_bca",
+      "name": "Jangam",
+      "name_te": "జంగం",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 9,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "jogi_bca",
+      "name": "Jogi",
+      "name_te": "జోగి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 10,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "katipapala_bca",
+      "name": "Katipapala",
+      "name_te": "కాటిపాపల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 11,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "korcha_bca",
+      "name": "Korcha",
+      "name_te": "కొర్చ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 12,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "medari_bca",
+      "name": "Medari",
+      "name_te": "మేదరి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "medari_bca__mahendra",
+          "name": "Mahendra",
+          "name_te": "మహేంద్ర"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 13,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "mondivaru_bca",
+      "name": "Mondivaru",
+      "name_te": "మోండివారు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "mondivaru_bca__mondibanda",
+          "name": "Mondibanda",
+          "name_te": "మొండిబండ"
+        },
+        {
+          "id": "mondivaru_bca__banda",
+          "name": "Banda",
+          "name_te": "బండ"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 14,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "nayee_brahmin_bca",
+      "name": "Nayee Brahmin",
+      "name_te": "నాయీ బ్రాహ్మణ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "nayee_brahmin_bca__mangali",
+          "name": "Mangali",
+          "name_te": "మంగలి"
+        },
+        {
+          "id": "nayee_brahmin_bca__mangala",
+          "name": "Mangala",
+          "name_te": "మంగళ"
+        },
+        {
+          "id": "nayee_brahmin_bca__bajantri",
+          "name": "Bajantri",
+          "name_te": "బజంత్రీ"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 15,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "vamsharaj_bca",
+      "name": "Vamsharaj",
+      "name_te": "వంశరాజ్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "vamsharaj_bca__pitchiguntla",
+          "name": "Pitchiguntla",
+          "name_te": "పిచ్చిగుంట్ల"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 16,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "pamula_bca",
+      "name": "Pamula",
+      "name_te": "పాముల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 17,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "pardhi_bca",
+      "name": "Pardhi",
+      "name_te": "పార్థి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "pardhi_bca__nirshikari",
+          "name": "Nirshikari",
+          "name_te": "నిర్షికారి"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 18,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "pambala_bca",
+      "name": "Pambala",
+      "name_te": "పాంబల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 19,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "dammali_bca",
+      "name": "Dammali",
+      "name_te": "దమ్మలి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "dammali_bca__dammala",
+          "name": "Dammala",
+          "name_te": "దమ్మల"
+        },
+        {
+          "id": "dammali_bca__dammula",
+          "name": "Dammula",
+          "name_te": "దమ్ములా"
+        },
+        {
+          "id": "dammali_bca__damala",
+          "name": "Damala",
+          "name_te": "దమల"
+        },
+        {
+          "id": "dammali_bca__peddammavandlu",
+          "name": "Peddammavandlu",
+          "name_te": "పెద్దమ్మవాండ్లు"
+        },
+        {
+          "id": "dammali_bca__devaravandlu",
+          "name": "Devaravandlu",
+          "name_te": "దేవరవాండ్లు"
+        },
+        {
+          "id": "dammali_bca__yellammavandlu",
+          "name": "Yellammavandlu",
+          "name_te": "ఎల్లమ్మవాండ్లు"
+        },
+        {
+          "id": "dammali_bca__mutyalammavandlu",
+          "name": "Mutyalammavandlu",
+          "name_te": "ముత్యాలమ్మవాండ్లు"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 20,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "veeramusthi_bca",
+      "name": "Veeramusthi",
+      "name_te": "వీరముష్టి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "veeramusthi_bca__nettikotala",
+          "name": "Nettikotala",
+          "name_te": "నెట్టికోటల"
+        },
+        {
+          "id": "veeramusthi_bca__veerabhadreeya",
+          "name": "Veerabhadreeya",
+          "name_te": "వీరభద్రీయ"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 21,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "valmiki_boya_bca",
+      "name": "Valmiki Boya",
+      "name_te": "వాల్మీకి బోయ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "valmiki_boya_bca__boya",
+          "name": "Boya",
+          "name_te": "బోయ"
+        },
+        {
+          "id": "valmiki_boya_bca__bedar",
+          "name": "Bedar",
+          "name_te": "బేదర్"
+        },
+        {
+          "id": "valmiki_boya_bca__kirataka",
+          "name": "Kirataka",
+          "name_te": "కిరాతక"
+        },
+        {
+          "id": "valmiki_boya_bca__nishadi",
+          "name": "Nishadi",
+          "name_te": "నిషాది"
+        },
+        {
+          "id": "valmiki_boya_bca__yellapi",
+          "name": "Yellapi",
+          "name_te": "ఎల్లపి"
+        },
+        {
+          "id": "valmiki_boya_bca__peddaboya",
+          "name": "Peddaboya",
+          "name_te": "పెద్దబోయ"
+        },
+        {
+          "id": "valmiki_boya_bca__talayari",
+          "name": "Talayari",
+          "name_te": "తలయారి"
+        },
+        {
+          "id": "valmiki_boya_bca__chunduvallu",
+          "name": "Chunduvallu",
+          "name_te": "చుండువాళ్ళు"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 22,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "gudala_bca",
+      "name": "Gudala",
+      "name_te": "గూడల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 23,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "kanjara_bhatta_bca",
+      "name": "Kanjara Bhatta",
+      "name_te": "కంజర భట్ట",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 24,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "kalinga_bca",
+      "name": "Kalinga",
+      "name_te": "కళింగ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 25,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "kepmare_bca",
+      "name": "Kepmare",
+      "name_te": "కేప్మారే",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kepmare_bca__reddika",
+          "name": "Reddika",
+          "name_te": "రెడ్డిక"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 26,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "mondipatta_bca",
+      "name": "Mondipatta",
+      "name_te": "మొండిపట్ట",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 27,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "nokkar_bca",
+      "name": "Nokkar",
+      "name_te": "నొక్కర్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 28,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "pariki_muggula_bca",
+      "name": "Pariki Muggula",
+      "name_te": "పారికి ముగ్గుల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 29,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "yata_bca",
+      "name": "Yata",
+      "name_te": "యాత",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 30,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "chopemari_bca",
+      "name": "Chopemari",
+      "name_te": "చోపెమారి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 31,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "kaikadi_bca",
+      "name": "Kaikadi",
+      "name_te": "కైకాడి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 32,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "joshinandiwalas_bca",
+      "name": "Joshinandiwalas",
+      "name_te": "జోషినందివాలాస్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 33,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "odde_bca",
+      "name": "Odde",
+      "name_te": "ఒడ్డె",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "odde_bca__oddilu",
+          "name": "Oddilu",
+          "name_te": "ఒడ్డీలు"
+        },
+        {
+          "id": "odde_bca__vaddi",
+          "name": "Vaddi",
+          "name_te": "వడ్డి"
+        },
+        {
+          "id": "odde_bca__vaddelu",
+          "name": "Vaddelu",
+          "name_te": "వడ్డెలు"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 34,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "mandula_bca",
+      "name": "Mandula",
+      "name_te": "మందుల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 35,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "mehtar_muslim_bca",
+      "name": "Mehtar (Muslim)",
+      "name_te": "మెహతర్ (ముస్లిం)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 36,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "kunapuli_bca",
+      "name": "Kunapuli",
+      "name_te": "కునపులి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 37,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "patra_bca",
+      "name": "Patra",
+      "name_te": "పాత్ర",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 38,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "kurakula_bca",
+      "name": "Kurakula",
+      "name_te": "కురకుల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 39,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Srikakulam, Vizianagaram and Visakhapatnam districts"
+    },
+    {
+      "id": "pondara_bca",
+      "name": "Pondara",
+      "name_te": "పొందర",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 40,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Srikakulam, Vizianagaram and Visakhapatnam districts"
+    },
+    {
+      "id": "samanthula_bca",
+      "name": "Samanthula",
+      "name_te": "సామంతుల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "samanthula_bca__samantha",
+          "name": "Samantha",
+          "name_te": "సామంత"
+        },
+        {
+          "id": "samanthula_bca__sountia",
+          "name": "Sountia",
+          "name_te": "సౌంతియా"
+        },
+        {
+          "id": "samanthula_bca__sauntia",
+          "name": "Sauntia",
+          "name_te": "సౌంటియా"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 41,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Srikakulam district"
+    },
+    {
+      "id": "pala_ekari_bca",
+      "name": "Pala Ekari",
+      "name_te": "పాలెకారి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "pala_ekari_bca__ekila",
+          "name": "Ekila",
+          "name_te": "ఏకిల"
+        },
+        {
+          "id": "pala_ekari_bca__vyakula",
+          "name": "Vyakula",
+          "name_te": "వ్యాకుల"
+        },
+        {
+          "id": "pala_ekari_bca__ekiri",
+          "name": "Ekiri",
+          "name_te": "ఏకిరి"
+        },
+        {
+          "id": "pala_ekari_bca__nayanivaru",
+          "name": "Nayanivaru",
+          "name_te": "నాయనివారు"
+        },
+        {
+          "id": "pala_ekari_bca__palegaru",
+          "name": "Palegaru",
+          "name_te": "పాలెగారు"
+        },
+        {
+          "id": "pala_ekari_bca__tolagari",
+          "name": "Tolagari",
+          "name_te": "తొలగరి"
+        },
+        {
+          "id": "pala_ekari_bca__kavali",
+          "name": "Kavali",
+          "name_te": "కావలి"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 42,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Chittoor, Kadapa, Kurnool, Ananthapur and Nellore districts (plus Hyderabad/Rangareddy in the old list)"
+    },
+    {
+      "id": "bukka_ayyavar_bca",
+      "name": "Bukka Ayyavar",
+      "name_te": "బుక్క అయ్యవార్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 43,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "sikligar_bca",
+      "name": "Sikligar",
+      "name_te": "సిక్లిగర్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "sikligar_bca__saikalgar",
+          "name": "Saikalgar",
+          "name_te": "సైకల్‌గర్"
+        }
+      ],
+      "ap_bc_group": "BC-A",
+      "order_serial": 44,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "poosala_bca",
+      "name": "Poosala",
+      "name_te": "పూసల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-A",
+      "order_serial": 45,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "achukatlavandlu_bcb",
+      "name": "Achukatlavandlu",
+      "name_te": "అచ్చుకట్ల వాండ్లు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-B",
+      "order_serial": 1,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Visakhapatnam and Guntur districts; Hindus only"
+    },
+    {
+      "id": "aryakshatriya_bcb",
+      "name": "Aryakshatriya",
+      "name_te": "ఆర్యక్షత్రియ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "aryakshatriya_bcb__chittari",
+          "name": "Chittari",
+          "name_te": "చిత్తారి"
+        },
+        {
+          "id": "aryakshatriya_bcb__giniyar",
+          "name": "Giniyar",
+          "name_te": "గినియార్"
+        },
+        {
+          "id": "aryakshatriya_bcb__chitrakara",
+          "name": "Chitrakara",
+          "name_te": "చిత్రకార"
+        },
+        {
+          "id": "aryakshatriya_bcb__nakhas",
+          "name": "Nakhas",
+          "name_te": "నఖాస్"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 2,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "devanga_bcb",
+      "name": "Devanga",
+      "name_te": "దేవాంగ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-B",
+      "order_serial": 3,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "goud_bcb",
+      "name": "Goud",
+      "name_te": "గౌడ్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "goud_bcb__ediga",
+          "name": "Ediga",
+          "name_te": "ఈడిగ"
+        },
+        {
+          "id": "goud_bcb__gouda_gamella",
+          "name": "Gouda (Gamella)",
+          "name_te": "గౌడ (గామెల్ల)"
+        },
+        {
+          "id": "goud_bcb__kalalee",
+          "name": "Kalalee",
+          "name_te": "కలాలీ"
+        },
+        {
+          "id": "goud_bcb__goundla",
+          "name": "Goundla",
+          "name_te": "గౌండ్ల"
+        },
+        {
+          "id": "goud_bcb__settibalija",
+          "name": "Settibalija",
+          "name_te": "శెట్టిబలిజ"
+        },
+        {
+          "id": "goud_bcb__srisayana",
+          "name": "Srisayana",
+          "name_te": "శ్రీశయన"
+        },
+        {
+          "id": "goud_bcb__segidi",
+          "name": "Segidi",
+          "name_te": "సెగిడి"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 4,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Settibalija only in Visakhapatnam, East Godavari, West Godavari and Krishna districts"
+    },
+    {
+      "id": "dudekula_bcb",
+      "name": "Dudekula",
+      "name_te": "దూదేకుల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "dudekula_bcb__laddaf",
+          "name": "Laddaf",
+          "name_te": "లద్దాఫ్"
+        },
+        {
+          "id": "dudekula_bcb__pinjari",
+          "name": "Pinjari",
+          "name_te": "పింజారి"
+        },
+        {
+          "id": "dudekula_bcb__noorbash",
+          "name": "Noorbash",
+          "name_te": "నూర్‌బాష"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 5,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "gandla_bcb",
+      "name": "Gandla",
+      "name_te": "గాండ్ల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "gandla_bcb__telikula",
+          "name": "Telikula",
+          "name_te": "తెలికుల"
+        },
+        {
+          "id": "gandla_bcb__devatilakula",
+          "name": "Devatilakula",
+          "name_te": "దేవతిలకుల"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 6,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "jandra_bcb",
+      "name": "Jandra",
+      "name_te": "జాండ్ర",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-B",
+      "order_serial": 7,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "kummara_bcb",
+      "name": "Kummara",
+      "name_te": "కుమ్మర",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kummara_bcb__kulala",
+          "name": "Kulala",
+          "name_te": "కులాల"
+        },
+        {
+          "id": "kummara_bcb__salivahana",
+          "name": "Salivahana",
+          "name_te": "శాలివాహన"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 8,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "karikalabhakthulu_bcb",
+      "name": "Karikalabhakthulu",
+      "name_te": "కరికాల భక్తులు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "karikalabhakthulu_bcb__kaikolan",
+          "name": "Kaikolan",
+          "name_te": "కైకోలన్"
+        },
+        {
+          "id": "karikalabhakthulu_bcb__kaikala",
+          "name": "Kaikala",
+          "name_te": "కైకాల"
+        },
+        {
+          "id": "karikalabhakthulu_bcb__sengundam",
+          "name": "Sengundam",
+          "name_te": "సెంగుందం"
+        },
+        {
+          "id": "karikalabhakthulu_bcb__sengunther",
+          "name": "Sengunther",
+          "name_te": "సెంగుంతర్"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 9,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "karnabhakthulu_bcb",
+      "name": "Karnabhakthulu",
+      "name_te": "కర్ణభక్తులు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-B",
+      "order_serial": 10,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "kuruba_bcb",
+      "name": "Kuruba",
+      "name_te": "కురుబ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kuruba_bcb__kuruma",
+          "name": "Kuruma",
+          "name_te": "కురుమ"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 11,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "nagavaddilu_bcb",
+      "name": "Nagavaddilu",
+      "name_te": "నాగవడ్డిలు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-B",
+      "order_serial": 12,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "neelakanthi_bcb",
+      "name": "Neelakanthi",
+      "name_te": "నీలకంఠి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-B",
+      "order_serial": 13,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "patkar_bcb",
+      "name": "Patkar",
+      "name_te": "పట్కర్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "patkar_bcb__khatri",
+          "name": "Khatri",
+          "name_te": "ఖత్రి"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 14,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "perika_bcb",
+      "name": "Perika",
+      "name_te": "పెరిక",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "perika_bcb__perika_balija",
+          "name": "Perika Balija",
+          "name_te": "పెరిక బలిజ"
+        },
+        {
+          "id": "perika_bcb__puragirikshatriya",
+          "name": "Puragirikshatriya",
+          "name_te": "పురగిరి క్షత్రియ"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 15,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "nessi_bcb",
+      "name": "Nessi",
+      "name_te": "నేసి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "nessi_bcb__kurni",
+          "name": "Kurni",
+          "name_te": "కుర్ని"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 16,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "padmasali_bcb",
+      "name": "Padmasali",
+      "name_te": "పద్మశాలి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "padmasali_bcb__sali",
+          "name": "Sali",
+          "name_te": "సాలి"
+        },
+        {
+          "id": "padmasali_bcb__salivan",
+          "name": "Salivan",
+          "name_te": "సాలివన్"
+        },
+        {
+          "id": "padmasali_bcb__pattusali",
+          "name": "Pattusali",
+          "name_te": "పట్టుసాలి"
+        },
+        {
+          "id": "padmasali_bcb__senapathulu",
+          "name": "Senapathulu",
+          "name_te": "సేనాపతులు"
+        },
+        {
+          "id": "padmasali_bcb__thogata_sali",
+          "name": "Thogata Sali",
+          "name_te": "తొగట సాలి"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 17,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "swakulasali_bcb",
+      "name": "Swakulasali",
+      "name_te": "స్వకులసాలి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-B",
+      "order_serial": 18,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "thogata_bcb",
+      "name": "Thogata",
+      "name_te": "తొగట",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "thogata_bcb__thogati",
+          "name": "Thogati",
+          "name_te": "తొగాటి"
+        },
+        {
+          "id": "thogata_bcb__thogataveerakshatriya",
+          "name": "Thogataveerakshatriya",
+          "name_te": "తొగటవీరక్షత్రియ"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 19,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "viswabrahmin_bcb",
+      "name": "Viswabrahmin",
+      "name_te": "విశ్వబ్రాహ్మణ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "viswabrahmin_bcb__viswakarma",
+          "name": "Viswakarma",
+          "name_te": "విశ్వకర్మ"
+        },
+        {
+          "id": "viswabrahmin_bcb__ausula",
+          "name": "Ausula",
+          "name_te": "ఔసుల"
+        },
+        {
+          "id": "viswabrahmin_bcb__kamsali",
+          "name": "Kamsali",
+          "name_te": "కంసాలి"
+        },
+        {
+          "id": "viswabrahmin_bcb__kammari",
+          "name": "Kammari",
+          "name_te": "కమ్మరి"
+        },
+        {
+          "id": "viswabrahmin_bcb__kanchari",
+          "name": "Kanchari",
+          "name_te": "కంచరి"
+        },
+        {
+          "id": "viswabrahmin_bcb__vadla",
+          "name": "Vadla",
+          "name_te": "వడ్ల"
+        },
+        {
+          "id": "viswabrahmin_bcb__vadra",
+          "name": "Vadra",
+          "name_te": "వడ్ర"
+        },
+        {
+          "id": "viswabrahmin_bcb__vadrangi",
+          "name": "Vadrangi",
+          "name_te": "వడ్రంగి"
+        },
+        {
+          "id": "viswabrahmin_bcb__silpis",
+          "name": "Silpis",
+          "name_te": "శిల్పి"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 20,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "kunchiti_vakkaliga_bcb",
+      "name": "Kunchiti Vakkaliga",
+      "name_te": "కుంచిటి వక్కలిగ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kunchiti_vakkaliga_bcb__vakkaligara",
+          "name": "Vakkaligara",
+          "name_te": "వక్కలిగర"
+        },
+        {
+          "id": "kunchiti_vakkaliga_bcb__kunchitiga",
+          "name": "Kunchitiga",
+          "name_te": "కుంచిటిగ"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 21,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Ananthapur district"
+    },
+    {
+      "id": "bondili_bcb",
+      "name": "Bondili",
+      "name_te": "బొందిలి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-B",
+      "order_serial": 22,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "are_marathi_bcb",
+      "name": "Are Marathi",
+      "name_te": "అరె మరాఠి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "are_marathi_bcb__maratha_non_brahmin",
+          "name": "Maratha (Non-Brahmin)",
+          "name_te": "మరాఠా (బ్రాహ్మణేతర)"
+        },
+        {
+          "id": "are_marathi_bcb__arakalies",
+          "name": "Arakalies",
+          "name_te": "అరకలీలు"
+        },
+        {
+          "id": "are_marathi_bcb__surabhi_natakalavallu",
+          "name": "Surabhi Natakalavallu",
+          "name_te": "సురభి నాటకాలవాళ్ళు"
+        }
+      ],
+      "ap_bc_group": "BC-B",
+      "order_serial": 23,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "neeli_bcb",
+      "name": "Neeli",
+      "name_te": "నీలి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-B",
+      "order_serial": 24,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "agaru_bcd",
+      "name": "Agaru",
+      "name_te": "అగరు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 1,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "arekatika_bcd",
+      "name": "Arekatika",
+      "name_te": "ఆరెకటిక",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "arekatika_bcd__katika",
+          "name": "Katika",
+          "name_te": "కటిక"
+        },
+        {
+          "id": "arekatika_bcd__are_suryavamshi",
+          "name": "Are-Suryavamshi",
+          "name_te": "ఆరె-సూర్యవంశి"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 2,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "atagara_bcd",
+      "name": "Atagara",
+      "name_te": "ఆటగర",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 3,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "bhatraju_bcd",
+      "name": "Bhatraju",
+      "name_te": "భట్రాజు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "bhatraju_bcd__aryakhathriya",
+          "name": "Aryakhathriya",
+          "name_te": "ఆర్యక్షత్రియ"
+        },
+        {
+          "id": "bhatraju_bcd__kavikhatriya",
+          "name": "Kavikhatriya",
+          "name_te": "కవిక్షత్రియ"
+        },
+        {
+          "id": "bhatraju_bcd__vedakhatriya",
+          "name": "Vedakhatriya",
+          "name_te": "వేదక్షత్రియ"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 4,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "chippolu_bcd",
+      "name": "Chippolu",
+      "name_te": "చిప్పోలు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "chippolu_bcd__mera",
+          "name": "Mera",
+          "name_te": "మేర"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 5,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "gavara_bcd",
+      "name": "Gavara",
+      "name_te": "గవర",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 6,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "godaba_bcd",
+      "name": "Godaba",
+      "name_te": "గొడబ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 7,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "hatkar_bcd",
+      "name": "Hatkar",
+      "name_te": "హట్కర్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 8,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "jakkala_bcd",
+      "name": "Jakkala",
+      "name_te": "జక్కల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 9,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "jingar_bcd",
+      "name": "Jingar",
+      "name_te": "జింగర్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 10,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "kandra_bcd",
+      "name": "Kandra",
+      "name_te": "కంద్ర",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 11,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "koshti_bcd",
+      "name": "Koshti",
+      "name_te": "కోష్టి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 12,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "kachi_bcd",
+      "name": "Kachi",
+      "name_te": "కాచి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 13,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "surya_balija_bcd",
+      "name": "Surya Balija",
+      "name_te": "సూర్య బలిజ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "surya_balija_bcd__kalavanthulu",
+          "name": "Kalavanthulu",
+          "name_te": "కళావంతులు"
+        },
+        {
+          "id": "surya_balija_bcd__ganika",
+          "name": "Ganika",
+          "name_te": "గణిక"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 14,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "krishnabalija_bcd",
+      "name": "Krishnabalija",
+      "name_te": "కృష్ణ బలిజ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "krishnabalija_bcd__dasari",
+          "name": "Dasari",
+          "name_te": "దాసరి"
+        },
+        {
+          "id": "krishnabalija_bcd__bukka",
+          "name": "Bukka",
+          "name_te": "బుక్క"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 15,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "koppulavelama_bcd",
+      "name": "Koppulavelama",
+      "name_te": "కొప్పుల వెలమ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 16,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "mathura_bcd",
+      "name": "Mathura",
+      "name_te": "మథుర",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 17,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "mali_bcd",
+      "name": "Mali",
+      "name_te": "మాలి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "mali_bcd__bare",
+          "name": "Bare",
+          "name_te": "బరె"
+        },
+        {
+          "id": "mali_bcd__barai",
+          "name": "Barai",
+          "name_te": "బరాయి"
+        },
+        {
+          "id": "mali_bcd__marar",
+          "name": "Marar",
+          "name_te": "మరార్"
+        },
+        {
+          "id": "mali_bcd__tamboli",
+          "name": "Tamboli",
+          "name_te": "తంబోలి"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 18,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Bare, Barai, Marar and Tamboli synonyms: all districts of the Telangana region (old list)"
+    },
+    {
+      "id": "mudiraj_bcd",
+      "name": "Mudiraj",
+      "name_te": "ముదిరాజ్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "mudiraj_bcd__mutrasi",
+          "name": "Mutrasi",
+          "name_te": "ముత్రాసి"
+        },
+        {
+          "id": "mudiraj_bcd__tenugollu",
+          "name": "Tenugollu",
+          "name_te": "తెనుగోళ్ళు"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 19,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "nagavamsam_bcd",
+      "name": "Nagavamsam",
+      "name_te": "నాగవంశం",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "nagavamsam_bcd__nagavamsa",
+          "name": "Nagavamsa",
+          "name_te": "నాగవంశ"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 20,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "polinati_velama_bcd",
+      "name": "Polinati Velama",
+      "name_te": "పొలినాటి వెలమ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 21,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Srikakulam and Visakhapatnam districts"
+    },
+    {
+      "id": "passi_bcd",
+      "name": "Passi",
+      "name_te": "పాస్సి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 22,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "rangrez_bcd",
+      "name": "Rangrez",
+      "name_te": "రంగ్రేజ్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "rangrez_bcd__bhavasara_kshatriya",
+          "name": "Bhavasara Kshatriya",
+          "name_te": "భావసార క్షత్రియ"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 23,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "sadhuchetty_bcd",
+      "name": "Sadhuchetty",
+      "name_te": "సాధుచెట్టి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 24,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "satani_bcd",
+      "name": "Satani",
+      "name_te": "సాతాని",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "satani_bcd__chattadasrivaishnava",
+          "name": "Chattadasrivaishnava",
+          "name_te": "చాత్తాద శ్రీవైష్ణవ"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 25,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "thurpukapu_bcd",
+      "name": "Thurpukapu",
+      "name_te": "తూర్పు కాపు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "thurpukapu_bcd__gajulakapu",
+          "name": "Gajulakapu",
+          "name_te": "గాజుల కాపు"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 26,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "uppara_bcd",
+      "name": "Uppara",
+      "name_te": "ఉప్పర",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "uppara_bcd__sagara",
+          "name": "Sagara",
+          "name_te": "సగర"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 27,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "vanjara_bcd",
+      "name": "Vanjara",
+      "name_te": "వంజార",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "vanjara_bcd__vanjari",
+          "name": "Vanjari",
+          "name_te": "వంజారి"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 28,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "yadava_bcd",
+      "name": "Yadava",
+      "name_te": "యాదవ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "yadava_bcd__golla",
+          "name": "Golla",
+          "name_te": "గొల్ల"
+        },
+        {
+          "id": "yadava_bcd__karne_golla",
+          "name": "Karne Golla",
+          "sub_type": "sub-division",
+          "source": "Compiled: Golla sub-divisions; verify",
+          "name_te": "కర్నె గొల్ల"
+        },
+        {
+          "id": "yadava_bcd__puja_golla",
+          "name": "Puja Golla",
+          "sub_type": "sub-division",
+          "source": "Compiled: Golla sub-divisions; verify",
+          "name_te": "పూజ గొల్ల"
+        },
+        {
+          "id": "yadava_bcd__pakanati_golla",
+          "name": "Pakanati Golla",
+          "sub_type": "sub-division",
+          "source": "Compiled: Golla sub-divisions; verify",
+          "name_te": "పాకనాటి గొల్ల"
+        },
+        {
+          "id": "yadava_bcd__pedda_golla",
+          "name": "Pedda Golla",
+          "sub_type": "sub-division",
+          "source": "Compiled: Golla sub-divisions; verify",
+          "name_te": "పెద్ద గొల్ల"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 29,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "sadara_bcd",
+      "name": "Sadara",
+      "name_te": "సదర",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "sadara_bcd__sadaru",
+          "name": "Sadaru",
+          "name_te": "సాదరు"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 30,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Ananthapur district"
+    },
+    {
+      "id": "arava_bcd",
+      "name": "Arava",
+      "name_te": "అరవ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 31,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Srikakulam district"
+    },
+    {
+      "id": "ayyaraka_bcd",
+      "name": "Ayyaraka",
+      "name_te": "అయ్యరక",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 32,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Srikakulam, Vizianagaram, Visakhapatnam, East Godavari, West Godavari, Krishna, Guntur districts (old list also Khammam and Warangal)"
+    },
+    {
+      "id": "nagaralu_bcd",
+      "name": "Nagaralu",
+      "name_te": "నగరాలు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 33,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Srikakulam, Vizianagaram, Visakhapatnam and Krishna districts (old list also Hyderabad and Rangareddy)"
+    },
+    {
+      "id": "aghamudian_bcd",
+      "name": "Aghamudian",
+      "name_te": "అగమూడియన్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "aghamudian_bcd__aghamudiar",
+          "name": "Aghamudiar",
+          "name_te": "అగమూడియార్"
+        },
+        {
+          "id": "aghamudian_bcd__agamudivellalar",
+          "name": "Agamudivellalar",
+          "name_te": "అగముడి వెల్లాలర్"
+        },
+        {
+          "id": "aghamudian_bcd__agamudimudaliar",
+          "name": "Agamudimudaliar",
+          "name_te": "అగముడి ముదలియార్"
+        },
+        {
+          "id": "aghamudian_bcd__thuluva_vellalas",
+          "name": "Thuluva Vellalas",
+          "name_te": "తుళువ వెల్లాల"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 34,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Chittoor, Nellore, Kurnool and Ananthapur districts (old list also Hyderabad and Rangareddy)"
+    },
+    {
+      "id": "beri_vysya_bcd",
+      "name": "Beri Vysya",
+      "name_te": "బేరి వైశ్య",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "beri_vysya_bcd__beri_chetty",
+          "name": "Beri Chetty",
+          "name_te": "బేరి చెట్టి"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 35,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Chittoor, Nellore and Krishna districts"
+    },
+    {
+      "id": "atirasa_bcd",
+      "name": "Atirasa",
+      "name_te": "అతిరాస",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 36,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in East and West Godavari districts"
+    },
+    {
+      "id": "sondi_bcd",
+      "name": "Sondi",
+      "name_te": "సొండి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "sondi_bcd__sundi",
+          "name": "Sundi",
+          "name_te": "సుండి"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 37,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "sistakaranam_bcd",
+      "name": "Sistakaranam",
+      "name_te": "శిష్టకరణం",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [],
+      "ap_bc_group": "BC-D",
+      "order_serial": 38,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "veerashaiva_lingayat_bcd",
+      "name": "Veerashaiva Lingayat",
+      "name_te": "వీరశైవ లింగాయత్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "veerashaiva_lingayat_bcd__lingabalija",
+          "name": "Lingabalija",
+          "name_te": "లింగబలిజ"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 39,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "kalinga_komati_bcd",
+      "name": "Kalinga Komati",
+      "name_te": "కళింగ కోమటి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kalinga_komati_bcd__kalinga_vysya",
+          "name": "Kalinga Vysya",
+          "name_te": "కళింగ వైశ్య"
+        }
+      ],
+      "ap_bc_group": "BC-D",
+      "order_serial": 40,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)",
+      "note": "Only in Srikakulam, Vizianagaram and Visakhapatnam districts"
+    },
+    {
+      "id": "achchukattalavandlu_muslim_bce",
+      "name": "Achchukattalavandlu (Muslim)",
+      "name_te": "అచ్చుకట్టలవాండ్లు (ముస్లిం)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "achchukattalavandlu_muslim_bce__singali",
+          "name": "Singali",
+          "name_te": "సింగలి"
+        },
+        {
+          "id": "achchukattalavandlu_muslim_bce__singamvallu",
+          "name": "Singamvallu",
+          "name_te": "సింగంవాళ్ళు"
+        },
+        {
+          "id": "achchukattalavandlu_muslim_bce__achchupanivallu",
+          "name": "Achchupanivallu",
+          "name_te": "అచ్చుపనివాళ్ళు"
+        },
+        {
+          "id": "achchukattalavandlu_muslim_bce__achchukattuvaru",
+          "name": "Achchukattuvaru",
+          "name_te": "అచ్చుకట్టువారు"
+        },
+        {
+          "id": "achchukattalavandlu_muslim_bce__achukatlavandlu",
+          "name": "Achukatlavandlu",
+          "name_te": "అచ్చుకట్ల వాండ్లు"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 1,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "attar_saibulu_bce",
+      "name": "Attar Saibulu",
+      "name_te": "అత్తర్ సాయిబులు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "attar_saibulu_bce__attarollu",
+          "name": "Attarollu",
+          "name_te": "అత్తరోళ్ళు"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 2,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "dhobi_muslim_bce",
+      "name": "Dhobi Muslim",
+      "name_te": "ధోబీ ముస్లిం",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "dhobi_muslim_bce__muslim_dhobi",
+          "name": "Muslim Dhobi",
+          "name_te": "ముస్లిం ధోబీ"
+        },
+        {
+          "id": "dhobi_muslim_bce__dhobi_musalman",
+          "name": "Dhobi Musalman",
+          "name_te": "ధోబీ ముసల్మాన్"
+        },
+        {
+          "id": "dhobi_muslim_bce__turka_chakla",
+          "name": "Turka Chakla",
+          "name_te": "తురక చాక్లా"
+        },
+        {
+          "id": "dhobi_muslim_bce__turka_sakala",
+          "name": "Turka Sakala",
+          "name_te": "తురక సాకల"
+        },
+        {
+          "id": "dhobi_muslim_bce__turaka_chakali",
+          "name": "Turaka Chakali",
+          "name_te": "తురక చాకలి"
+        },
+        {
+          "id": "dhobi_muslim_bce__tulukka_vannan",
+          "name": "Tulukka Vannan",
+          "name_te": "తులుక్క వన్నాన్"
+        },
+        {
+          "id": "dhobi_muslim_bce__tsakalas",
+          "name": "Tsakalas",
+          "name_te": "త్సకలాస్"
+        },
+        {
+          "id": "dhobi_muslim_bce__sakalas",
+          "name": "Sakalas",
+          "name_te": "సాకలాస్"
+        },
+        {
+          "id": "dhobi_muslim_bce__chakalas",
+          "name": "Chakalas",
+          "name_te": "చాకలాస్"
+        },
+        {
+          "id": "dhobi_muslim_bce__muslim_rajakas",
+          "name": "Muslim Rajakas",
+          "name_te": "ముస్లిం రజక"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 3,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "faqir_bce",
+      "name": "Faqir",
+      "name_te": "ఫకీర్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "faqir_bce__fhakir_budbudki",
+          "name": "Fhakir Budbudki",
+          "name_te": "ఫకీర్ బుడ్‌బుడ్కి"
+        },
+        {
+          "id": "faqir_bce__ghanti_fhakir",
+          "name": "Ghanti Fhakir",
+          "name_te": "ఘంటి ఫకీర్"
+        },
+        {
+          "id": "faqir_bce__ghanta_fhakirlu",
+          "name": "Ghanta Fhakirlu",
+          "name_te": "ఘంటా ఫకీర్లు"
+        },
+        {
+          "id": "faqir_bce__turaka_budbudki",
+          "name": "Turaka Budbudki",
+          "name_te": "తురక బుడ్‌బుడ్కి"
+        },
+        {
+          "id": "faqir_bce__darvesh",
+          "name": "Darvesh",
+          "name_te": "దర్వేష్"
+        },
+        {
+          "id": "faqir_bce__fakeer",
+          "name": "Fakeer",
+          "name_te": "ఫకీర్"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 4,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "garadi_muslim_bce",
+      "name": "Garadi Muslim",
+      "name_te": "గారడి ముస్లిం",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "garadi_muslim_bce__garadi_saibulu",
+          "name": "Garadi Saibulu",
+          "name_te": "గారడి సాయిబులు"
+        },
+        {
+          "id": "garadi_muslim_bce__pamulavallu",
+          "name": "Pamulavallu",
+          "name_te": "పాములవాళ్ళు"
+        },
+        {
+          "id": "garadi_muslim_bce__kani_kattuvallu",
+          "name": "Kani-Kattuvallu",
+          "name_te": "కనికట్టువాళ్ళు"
+        },
+        {
+          "id": "garadi_muslim_bce__garadollu",
+          "name": "Garadollu",
+          "name_te": "గారడోళ్ళు"
+        },
+        {
+          "id": "garadi_muslim_bce__garadiga",
+          "name": "Garadiga",
+          "name_te": "గారడిగ"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 5,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "gosangi_muslim_bce",
+      "name": "Gosangi Muslim",
+      "name_te": "గోసంగి ముస్లిం",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "gosangi_muslim_bce__phakeer_sayebulu",
+          "name": "Phakeer Sayebulu",
+          "name_te": "ఫకీర్ సాయెబులు"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 6,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "guddi_eluguvallu_bce",
+      "name": "Guddi Eluguvallu",
+      "name_te": "గుడ్డి ఎలుగువాళ్లు",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "guddi_eluguvallu_bce__elugu_bantuvallu",
+          "name": "Elugu Bantuvallu",
+          "name_te": "ఎలుగు బంటువాళ్ళు"
+        },
+        {
+          "id": "guddi_eluguvallu_bce__musalman_keelu_gurralavallu",
+          "name": "Musalman Keelu Gurralavallu",
+          "name_te": "ముసల్మాన్ కీలు గుర్రాలవాళ్ళు"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 7,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "hajam_muslim_bce",
+      "name": "Hajam (Muslim)",
+      "name_te": "హజాం (ముస్లిం)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "hajam_muslim_bce__nai",
+          "name": "Nai",
+          "name_te": "నాయి"
+        },
+        {
+          "id": "hajam_muslim_bce__nai_muslim",
+          "name": "Nai Muslim",
+          "name_te": "నాయి ముస్లిం"
+        },
+        {
+          "id": "hajam_muslim_bce__navid",
+          "name": "Navid",
+          "name_te": "నవీద్"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 8,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "labbi_bce",
+      "name": "Labbi",
+      "name_te": "లబ్బి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "labbi_bce__labbai",
+          "name": "Labbai",
+          "name_te": "లబ్బై"
+        },
+        {
+          "id": "labbi_bce__labbon",
+          "name": "Labbon",
+          "name_te": "లబ్బోన్"
+        },
+        {
+          "id": "labbi_bce__labba",
+          "name": "Labba",
+          "name_te": "లబ్బా"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 9,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "pakeerla_bce",
+      "name": "Pakeerla",
+      "name_te": "పకీర్ల",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "pakeerla_bce__borewale",
+          "name": "Borewale",
+          "name_te": "బోరేవాలె"
+        },
+        {
+          "id": "pakeerla_bce__deera_phakirlu",
+          "name": "Deera Phakirlu",
+          "name_te": "దీర ఫకీర్లు"
+        },
+        {
+          "id": "pakeerla_bce__bonthala",
+          "name": "Bonthala",
+          "name_te": "బొంతల"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 10,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "qureshi_bce",
+      "name": "Qureshi",
+      "name_te": "ఖురేషి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "qureshi_bce__kureshi",
+          "name": "Kureshi",
+          "name_te": "కురేషి"
+        },
+        {
+          "id": "qureshi_bce__khureshi",
+          "name": "Khureshi",
+          "name_te": "ఖురేషి"
+        },
+        {
+          "id": "qureshi_bce__khasab",
+          "name": "Khasab",
+          "name_te": "ఖసాబ్"
+        },
+        {
+          "id": "qureshi_bce__marati_khasab",
+          "name": "Marati Khasab",
+          "name_te": "మరాఠీ ఖసాబ్"
+        },
+        {
+          "id": "qureshi_bce__muslim_katika",
+          "name": "Muslim Katika",
+          "name_te": "ముస్లిం కటిక"
+        },
+        {
+          "id": "qureshi_bce__khatik_muslim",
+          "name": "Khatik Muslim",
+          "name_te": "ఖటిక్ ముస్లిం"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 11,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "shaik_bce",
+      "name": "Shaik",
+      "name_te": "షేక్",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "shaik_bce__sheikh",
+          "name": "Sheikh",
+          "name_te": "షేక్"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 12,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "siddi_bce",
+      "name": "Siddi",
+      "name_te": "సిద్ది",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "siddi_bce__yaba",
+          "name": "Yaba",
+          "name_te": "యాబా"
+        },
+        {
+          "id": "siddi_bce__habshi",
+          "name": "Habshi",
+          "name_te": "హబ్షీ"
+        },
+        {
+          "id": "siddi_bce__jasi",
+          "name": "Jasi",
+          "name_te": "జాసి"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 13,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "turaka_kasha_bce",
+      "name": "Turaka Kasha",
+      "name_te": "తురక కాశ",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "turaka_kasha_bce__kakkukotte_zinka_saibulu",
+          "name": "Kakkukotte Zinka Saibulu",
+          "name_te": "కక్కుకొట్టే జింకా సాయిబులు"
+        },
+        {
+          "id": "turaka_kasha_bce__chakkitakanevale",
+          "name": "Chakkitakanevale",
+          "name_te": "చక్కీటకనేవాలే"
+        },
+        {
+          "id": "turaka_kasha_bce__terugadu_gontalavaru",
+          "name": "Terugadu Gontalavaru",
+          "name_te": "తెరుగాడు గొంతలవారు"
+        },
+        {
+          "id": "turaka_kasha_bce__thirugatigantla",
+          "name": "Thirugatigantla",
+          "name_te": "తిరుగటిగంట్ల"
+        },
+        {
+          "id": "turaka_kasha_bce__rollaku_kakku_kottevaru",
+          "name": "Rollaku Kakku Kottevaru",
+          "name_te": "రోళ్ళకు కక్కు కొట్టేవారు"
+        },
+        {
+          "id": "turaka_kasha_bce__pattar_phodulu",
+          "name": "Pattar Phodulu",
+          "name_te": "పత్తర్ ఫోడులు"
+        },
+        {
+          "id": "turaka_kasha_bce__chakketakare",
+          "name": "Chakketakare",
+          "name_te": "చక్కెటకారె"
+        },
+        {
+          "id": "turaka_kasha_bce__thuraka_kasha",
+          "name": "Thuraka Kasha",
+          "name_te": "తురక కాశ"
+        }
+      ],
+      "ap_bc_group": "BC-E",
+      "order_serial": 14,
+      "source": "Andhra Pradesh List of Socially and Educationally Backward Classes (Anantaraman Commission, G.O.Ms.No.1793 Edn. 23.9.1970, amended up to 9.3.2009)"
+    },
+    {
+      "id": "brahmin_telugu_gen",
+      "name": "Brahmin (Telugu)",
+      "name_te": "తెలుగు బ్రాహ్మణులు",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_telugu_gen__vaidiki",
+          "name": "Vaidiki",
+          "name_te": "వైదిక"
+        },
+        {
+          "id": "brahmin_telugu_gen__niyogi",
+          "name": "Niyogi",
+          "name_te": "నియోగి"
+        },
+        {
+          "id": "brahmin_telugu_gen__aruvela_niyogi",
+          "name": "Aruvela Niyogi",
+          "name_te": "ఆరువేల నియోగి"
+        },
+        {
+          "id": "brahmin_telugu_gen__velanadu",
+          "name": "Velanadu",
+          "name_te": "వెలనాడు"
+        },
+        {
+          "id": "brahmin_telugu_gen__telaganya",
+          "name": "Telaganya",
+          "name_te": "తెలగాణ్య"
+        },
+        {
+          "id": "brahmin_telugu_gen__murikinadu",
+          "name": "Murikinadu",
+          "name_te": "మురికినాడు"
+        },
+        {
+          "id": "brahmin_telugu_gen__nandavarika",
+          "name": "Nandavarika",
+          "name_te": "నందవరీక"
+        },
+        {
+          "id": "brahmin_telugu_gen__kasalnadu",
+          "name": "Kasalnadu",
+          "name_te": "కాసలనాడు"
+        },
+        {
+          "id": "brahmin_telugu_gen__smartha",
+          "name": "Smartha",
+          "name_te": "స్మార్త"
+        },
+        {
+          "id": "brahmin_telugu_gen__sri_vaishnava",
+          "name": "Sri Vaishnava",
+          "name_te": "శ్రీ వైష్ణవ"
+        },
+        {
+          "id": "brahmin_telugu_gen__madhva",
+          "name": "Madhva",
+          "name_te": "మధ్వ"
+        },
+        {
+          "id": "brahmin_telugu_gen__dravida",
+          "name": "Dravida",
+          "name_te": "ద్రావిడ"
+        },
+        {
+          "id": "brahmin_telugu_gen__bharadwaja",
+          "name": "Bharadwaja",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "భరద్వాజ"
+        },
+        {
+          "id": "brahmin_telugu_gen__kashyapa",
+          "name": "Kashyapa",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "కశ్యప"
+        },
+        {
+          "id": "brahmin_telugu_gen__vasishtha",
+          "name": "Vasishtha",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "వశిష్ఠ"
+        },
+        {
+          "id": "brahmin_telugu_gen__atreya",
+          "name": "Atreya",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "ఆత్రేయ"
+        },
+        {
+          "id": "brahmin_telugu_gen__gautama",
+          "name": "Gautama",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "గౌతమ"
+        },
+        {
+          "id": "brahmin_telugu_gen__kaundinya",
+          "name": "Kaundinya",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "కౌండిన్య"
+        },
+        {
+          "id": "brahmin_telugu_gen__vishwamitra",
+          "name": "Vishwamitra",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "విశ్వామిత్ర"
+        },
+        {
+          "id": "brahmin_telugu_gen__jamadagni",
+          "name": "Jamadagni",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "జమదగ్ని"
+        },
+        {
+          "id": "brahmin_telugu_gen__agastya",
+          "name": "Agastya",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "అగస్త్య"
+        },
+        {
+          "id": "brahmin_telugu_gen__srivatsa",
+          "name": "Srivatsa",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "శ్రీవత్స"
+        },
+        {
+          "id": "brahmin_telugu_gen__haritasa",
+          "name": "Haritasa",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "హరితస"
+        },
+        {
+          "id": "brahmin_telugu_gen__koushika",
+          "name": "Koushika",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "కౌశిక"
+        },
+        {
+          "id": "brahmin_telugu_gen__maudgalya",
+          "name": "Maudgalya",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "మౌద్గల్య"
+        },
+        {
+          "id": "brahmin_telugu_gen__vatsa",
+          "name": "Vatsa",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "వత్స"
+        },
+        {
+          "id": "brahmin_telugu_gen__shandilya",
+          "name": "Shandilya",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "శాండిల్య"
+        },
+        {
+          "id": "brahmin_telugu_gen__parasara",
+          "name": "Parasara",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "పరాశర"
+        },
+        {
+          "id": "brahmin_telugu_gen__angirasa",
+          "name": "Angirasa",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "ఆంగీరస"
+        },
+        {
+          "id": "brahmin_telugu_gen__naidhruva",
+          "name": "Naidhruva",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "నైధ్రువ"
+        },
+        {
+          "id": "brahmin_telugu_gen__kutsa",
+          "name": "Kutsa",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "కుత్స"
+        },
+        {
+          "id": "brahmin_telugu_gen__lohita",
+          "name": "Lohita",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "లౌహిత"
+        },
+        {
+          "id": "brahmin_telugu_gen__vadhula",
+          "name": "Vadhula",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "వాధూల"
+        },
+        {
+          "id": "brahmin_telugu_gen__kapi",
+          "name": "Kapi",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "కపి"
+        },
+        {
+          "id": "brahmin_telugu_gen__harita",
+          "name": "Harita",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "హారిత"
+        },
+        {
+          "id": "brahmin_telugu_gen__garga",
+          "name": "Garga",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "గర్గ"
+        },
+        {
+          "id": "brahmin_telugu_gen__mudgala",
+          "name": "Mudgala",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "ముద్గల"
+        },
+        {
+          "id": "brahmin_telugu_gen__upamanyu",
+          "name": "Upamanyu",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "ఉపమన్యు"
+        },
+        {
+          "id": "brahmin_telugu_gen__bhargava",
+          "name": "Bhargava",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "భార్గవ"
+        },
+        {
+          "id": "brahmin_telugu_gen__kanva",
+          "name": "Kanva",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "కణ్వ"
+        },
+        {
+          "id": "brahmin_telugu_gen__sankriti",
+          "name": "Sankriti",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "శాంకృతి"
+        },
+        {
+          "id": "brahmin_telugu_gen__vyaghrapada",
+          "name": "Vyaghrapada",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "వ్యాఘ్రపాద"
+        },
+        {
+          "id": "brahmin_telugu_gen__vegi_nadu",
+          "name": "Vegi Nadu",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "వేగినాడు"
+        },
+        {
+          "id": "brahmin_telugu_gen__aaraama_dravida",
+          "name": "Aaraama Dravida",
+          "sub_type": "gotra",
+          "source": "Compiled: common Brahmin gotras; verify",
+          "name_te": "ఆరామ ద్రావిడ"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "kamma_gen",
+      "name": "Kamma",
+      "name_te": "కమ్మ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kamma_gen__kamma_chowdary",
+          "name": "Kamma Chowdary",
+          "name_te": "కమ్మ చౌదరి"
+        },
+        {
+          "id": "kamma_gen__pedakamma",
+          "name": "Pedakamma",
+          "name_te": "పెదకమ్మ"
+        },
+        {
+          "id": "kamma_gen__gampa_kamma",
+          "name": "Gampa Kamma",
+          "name_te": "గంపకమ్మ"
+        },
+        {
+          "id": "kamma_gen__kamma_naidu",
+          "name": "Kamma Naidu",
+          "name_te": "కమ్మ నాయుడు"
+        },
+        {
+          "id": "kamma_gen__illuvellani",
+          "name": "Illuvellani",
+          "name_te": "ఇల్లువెళ్లని"
+        },
+        {
+          "id": "kamma_gen__kamma_rao",
+          "name": "Kamma Rao",
+          "name_te": "కమ్మ రావు"
+        },
+        {
+          "id": "kamma_gen__nandamuri",
+          "name": "Nandamuri",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "నందమూరి"
+        },
+        {
+          "id": "kamma_gen__daggubati",
+          "name": "Daggubati",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "దగ్గుబాటి"
+        },
+        {
+          "id": "kamma_gen__yarlagadda",
+          "name": "Yarlagadda",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "యార్లగడ్డ"
+        },
+        {
+          "id": "kamma_gen__gadde",
+          "name": "Gadde",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "గద్దె"
+        },
+        {
+          "id": "kamma_gen__kodali",
+          "name": "Kodali",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "కోడాలి"
+        },
+        {
+          "id": "kamma_gen__devineni",
+          "name": "Devineni",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "దేవినేని"
+        },
+        {
+          "id": "kamma_gen__vallabhaneni",
+          "name": "Vallabhaneni",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "వల్లభనేని"
+        },
+        {
+          "id": "kamma_gen__kommineni",
+          "name": "Kommineni",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "కొమ్మినేని"
+        },
+        {
+          "id": "kamma_gen__vemuri",
+          "name": "Vemuri",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "వేమూరి"
+        },
+        {
+          "id": "kamma_gen__chadalavada",
+          "name": "Chadalavada",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "చదలవాడ"
+        },
+        {
+          "id": "kamma_gen__koneru",
+          "name": "Koneru",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "కోనేరు"
+        },
+        {
+          "id": "kamma_gen__maganti",
+          "name": "Maganti",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "మాగంటి"
+        },
+        {
+          "id": "kamma_gen__jasti",
+          "name": "Jasti",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "జాస్తి"
+        },
+        {
+          "id": "kamma_gen__tummala",
+          "name": "Tummala",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "తుమ్మల"
+        },
+        {
+          "id": "kamma_gen__nannapaneni",
+          "name": "Nannapaneni",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "నన్నపనేని"
+        },
+        {
+          "id": "kamma_gen__pinnamaneni",
+          "name": "Pinnamaneni",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "పిన్నమనేని"
+        },
+        {
+          "id": "kamma_gen__paruchuri",
+          "name": "Paruchuri",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "పరుచూరి"
+        },
+        {
+          "id": "kamma_gen__mandava",
+          "name": "Mandava",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "మండవ"
+        },
+        {
+          "id": "kamma_gen__garapati",
+          "name": "Garapati",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "గారపాటి"
+        },
+        {
+          "id": "kamma_gen__yalamanchili",
+          "name": "Yalamanchili",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "యలమంచిలి"
+        },
+        {
+          "id": "kamma_gen__kakarla",
+          "name": "Kakarla",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "కాకర్ల"
+        },
+        {
+          "id": "kamma_gen__kolla",
+          "name": "Kolla",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "కొల్లా"
+        },
+        {
+          "id": "kamma_gen__mylavarapu",
+          "name": "Mylavarapu",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "మైలవరపు"
+        },
+        {
+          "id": "kamma_gen__palaparthi",
+          "name": "Palaparthi",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "పాలపర్తి"
+        },
+        {
+          "id": "kamma_gen__tripuraneni",
+          "name": "Tripuraneni",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "త్రిపురనేని"
+        },
+        {
+          "id": "kamma_gen__kilaru",
+          "name": "Kilaru",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "కిలారు"
+        },
+        {
+          "id": "kamma_gen__katragadda",
+          "name": "Katragadda",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "కాట్రగడ్డ"
+        },
+        {
+          "id": "kamma_gen__velagapudi",
+          "name": "Velagapudi",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "వెలగపూడి"
+        },
+        {
+          "id": "kamma_gen__lavu",
+          "name": "Lavu",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "లావు"
+        },
+        {
+          "id": "kamma_gen__koganti",
+          "name": "Koganti",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "కోగంటి"
+        },
+        {
+          "id": "kamma_gen__kantamaneni",
+          "name": "Kantamaneni",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kamma house names (intiperlu); verify",
+          "name_te": "కంతమనేని"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true,
+      "note": "Unreserved (OC); EWS quota may apply if eligible"
+    },
+    {
+      "id": "kapu_telaga_balija_ontari_gen",
+      "name": "Kapu / Telaga / Balija / Ontari",
+      "name_te": "కాపు / తెలగ / బలిజ / ఒంటరి",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "kapu_telaga_balija_ontari_gen__kapu_naidu",
+          "name": "Kapu Naidu",
+          "name_te": "కాపు నాయుడు"
+        },
+        {
+          "id": "kapu_telaga_balija_ontari_gen__telaga",
+          "name": "Telaga",
+          "name_te": "తెలగ"
+        },
+        {
+          "id": "kapu_telaga_balija_ontari_gen__balija_naidu",
+          "name": "Balija Naidu",
+          "name_te": "బలిజ నాయుడు"
+        },
+        {
+          "id": "kapu_telaga_balija_ontari_gen__ontari",
+          "name": "Ontari",
+          "name_te": "ఒంటరి"
+        },
+        {
+          "id": "kapu_telaga_balija_ontari_gen__munnuru_kapu_see_bc_d",
+          "name": "Munnuru Kapu (see BC-D)",
+          "name_te": "మున్నూరు కాపు (తెలంగాణ BC-D)"
+        },
+        {
+          "id": "kapu_telaga_balija_ontari_gen__gajula_balija",
+          "name": "Gajula Balija",
+          "name_te": "గాజుల బలిజ"
+        },
+        {
+          "id": "kapu_telaga_balija_ontari_gen__racha_kapu",
+          "name": "Racha Kapu",
+          "name_te": "రాచ కాపు"
+        },
+        {
+          "id": "kapu_telaga_balija_ontari_gen__kapu_chowdary",
+          "name": "Kapu Chowdary",
+          "name_te": "కాపు చౌదరి"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true,
+      "note": "Kapu, Telaga, Balija and Ontari are unreserved (OC) in Andhra Pradesh; Kapus were given a separate reservation (5% under the EWS quota) in 2019 - verify the current status"
+    },
+    {
+      "id": "reddy_gen",
+      "name": "Reddy",
+      "name_te": "రెడ్డి",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "reddy_gen__pakanati_reddy",
+          "name": "Pakanati Reddy",
+          "name_te": "పాకనాటి రెడ్డి"
+        },
+        {
+          "id": "reddy_gen__panta_reddy",
+          "name": "Panta Reddy",
+          "name_te": "పంట రెడ్డి"
+        },
+        {
+          "id": "reddy_gen__motati_reddy",
+          "name": "Motati Reddy",
+          "name_te": "మోటాటి రెడ్డి"
+        },
+        {
+          "id": "reddy_gen__gone_reddy",
+          "name": "Gone Reddy",
+          "name_te": "గోనె రెడ్డి"
+        },
+        {
+          "id": "reddy_gen__kapu_reddy",
+          "name": "Kapu Reddy",
+          "name_te": "కాపు రెడ్డి"
+        },
+        {
+          "id": "reddy_gen__reddy_chowdary",
+          "name": "Reddy Chowdary",
+          "name_te": "రెడ్డి చౌదరి"
+        },
+        {
+          "id": "reddy_gen__nellore_reddy",
+          "name": "Nellore Reddy",
+          "name_te": "నెల్లూరు రెడ్డి"
+        },
+        {
+          "id": "reddy_gen__rayalaseema_reddy",
+          "name": "Rayalaseema Reddy",
+          "name_te": "రాయలసీమ రెడ్డి"
+        },
+        {
+          "id": "reddy_gen__reddy_rao",
+          "name": "Reddy Rao",
+          "name_te": "రెడ్డి రావు"
+        },
+        {
+          "id": "reddy_gen__reddy_naidu",
+          "name": "Reddy Naidu",
+          "name_te": "రెడ్డి నాయుడు"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true,
+      "note": "Unreserved (OC); EWS quota may apply if eligible"
+    },
+    {
+      "id": "velama_gen",
+      "name": "Velama",
+      "name_te": "వెలమ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "velama_gen__padmanayaka_velama",
+          "name": "Padmanayaka Velama",
+          "name_te": "పద్మనాయక వెలమ"
+        },
+        {
+          "id": "velama_gen__velanati_velama",
+          "name": "Velanati Velama",
+          "name_te": "వెలనాటి వెలమ"
+        },
+        {
+          "id": "velama_gen__racha_velama",
+          "name": "Racha Velama",
+          "name_te": "రాచ వెలమ"
+        },
+        {
+          "id": "velama_gen__velama_naidu",
+          "name": "Velama Naidu",
+          "name_te": "వెలమ నాయుడు"
+        },
+        {
+          "id": "velama_gen__velama_rao",
+          "name": "Velama Rao",
+          "name_te": "వెలమ రావు"
+        },
+        {
+          "id": "velama_gen__kapu_velama",
+          "name": "Kapu Velama",
+          "name_te": "కాపు వెలమ"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true,
+      "note": "Unreserved (OC); EWS quota may apply if eligible"
+    },
+    {
+      "id": "raju_kshatriya_raju_gen",
+      "name": "Raju (Kshatriya Raju)",
+      "name_te": "రాజు (క్షత్రియ రాజు)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "raju_kshatriya_raju_gen__kshatriya_raju",
+          "name": "Kshatriya Raju",
+          "name_te": "క్షత్రియ రాజు"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__raju_varu",
+          "name": "Raju Varu",
+          "name_te": "రాజువారు"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__rajapalayam_raju",
+          "name": "Rajapalayam Raju",
+          "name_te": "రాజపాళయం రాజు"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__bhimavaram_raju",
+          "name": "Bhimavaram Raju",
+          "name_te": "భీమవరం రాజు"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__raju_naidu",
+          "name": "Raju Naidu",
+          "name_te": "రాజు నాయుడు"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__chekuri",
+          "name": "Chekuri",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "చేకూరి"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__kalidindi",
+          "name": "Kalidindi",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "కాళిదిండి"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__penmetsa",
+          "name": "Penmetsa",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "పెన్మత్స"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__datla",
+          "name": "Datla",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "దాట్ల"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__gokaraju",
+          "name": "Gokaraju",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "గోకరాజు"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__mudunuri",
+          "name": "Mudunuri",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "ముదునూరి"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__alluri",
+          "name": "Alluri",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "అల్లూరి"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__indukuri",
+          "name": "Indukuri",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "ఇందుకూరి"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__kanumuri",
+          "name": "Kanumuri",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "కనుమూరి"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__vegesna",
+          "name": "Vegesna",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "వేగేశ్న"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__pericherla",
+          "name": "Pericherla",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "పెరిచెర్ల"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__bhupathiraju",
+          "name": "Bhupathiraju",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "భూపతిరాజు"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__uppalapati",
+          "name": "Uppalapati",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "ఉప్పలపాటి"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__gadiraju",
+          "name": "Gadiraju",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "గాదిరాజు"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__sagi",
+          "name": "Sagi",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "సాగి"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__vatsavai",
+          "name": "Vatsavai",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "వత్సవాయి"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__chintalapati",
+          "name": "Chintalapati",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "చింతలపాటి"
+        },
+        {
+          "id": "raju_kshatriya_raju_gen__pusapati",
+          "name": "Pusapati",
+          "sub_type": "house name (intiperu)",
+          "source": "Compiled: common Kshatriya Raju house names (intiperlu); verify",
+          "name_te": "పూసపాటి"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "arya_vysya_komati_gen",
+      "name": "Arya Vysya (Komati)",
+      "name_te": "ఆర్య వైశ్య (కోమటి)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "arya_vysya_komati_gen__vasavi_vysya",
+          "name": "Vasavi Vysya",
+          "name_te": "వాసవి వైశ్య"
+        },
+        {
+          "id": "arya_vysya_komati_gen__nagarathar_vysya",
+          "name": "Nagarathar Vysya",
+          "name_te": "నగరత్తార్ వైశ్య"
+        },
+        {
+          "id": "arya_vysya_komati_gen__telugu_vysya",
+          "name": "Telugu Vysya",
+          "name_te": "తెలుగు వైశ్య"
+        },
+        {
+          "id": "arya_vysya_komati_gen__komati_chetty",
+          "name": "Komati Chetty",
+          "name_te": "కోమటి చెట్టి"
+        },
+        {
+          "id": "arya_vysya_komati_gen__vysya_naidu",
+          "name": "Vysya Naidu",
+          "name_te": "వైశ్య నాయుడు"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "brahmin_kannada_marathi_tamil_gen",
+      "name": "Brahmin (Kannada / Marathi / Tamil)",
+      "name_te": "కన్నడ / మరాఠీ / తమిళ బ్రాహ్మణులు",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "brahmin_kannada_marathi_tamil_gen__kannada_madhva",
+          "name": "Kannada Madhva",
+          "name_te": "కన్నడ మధ్వ"
+        },
+        {
+          "id": "brahmin_kannada_marathi_tamil_gen__kannada_smartha",
+          "name": "Kannada Smartha",
+          "name_te": "కన్నడ స్మార్త"
+        },
+        {
+          "id": "brahmin_kannada_marathi_tamil_gen__deshastha",
+          "name": "Deshastha",
+          "name_te": "దేశస్థ"
+        },
+        {
+          "id": "brahmin_kannada_marathi_tamil_gen__karhade",
+          "name": "Karhade",
+          "name_te": "కర్హాడే"
+        },
+        {
+          "id": "brahmin_kannada_marathi_tamil_gen__chitpavan",
+          "name": "Chitpavan",
+          "name_te": "చిత్పావన్"
+        },
+        {
+          "id": "brahmin_kannada_marathi_tamil_gen__tamil_iyer",
+          "name": "Tamil Iyer",
+          "name_te": "తమిళ అయ్యర్"
+        },
+        {
+          "id": "brahmin_kannada_marathi_tamil_gen__tamil_iyengar",
+          "name": "Tamil Iyengar",
+          "name_te": "తమిళ అయ్యంగార్"
+        },
+        {
+          "id": "brahmin_kannada_marathi_tamil_gen__kerala_namboodiri",
+          "name": "Kerala Namboodiri",
+          "name_te": "కేరళ నంబూదిరి"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "muslim_other_communities_gen",
+      "name": "Muslim (other communities)",
+      "name_te": "ముస్లింలు (ఇతరులు)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "muslim_other_communities_gen__syed",
+          "name": "Syed",
+          "name_te": "సయ్యద్"
+        },
+        {
+          "id": "muslim_other_communities_gen__pathan",
+          "name": "Pathan",
+          "name_te": "పఠాన్"
+        },
+        {
+          "id": "muslim_other_communities_gen__mughal",
+          "name": "Mughal",
+          "name_te": "మొఘల్"
+        },
+        {
+          "id": "muslim_other_communities_gen__memon",
+          "name": "Memon",
+          "name_te": "మెమన్"
+        },
+        {
+          "id": "muslim_other_communities_gen__bohra",
+          "name": "Bohra",
+          "name_te": "బోహ్రా"
+        },
+        {
+          "id": "muslim_other_communities_gen__khoja",
+          "name": "Khoja",
+          "name_te": "ఖోజా"
+        },
+        {
+          "id": "muslim_other_communities_gen__nawayath",
+          "name": "Nawayath",
+          "name_te": "నవాయత్"
+        },
+        {
+          "id": "muslim_other_communities_gen__dakhni_muslim",
+          "name": "Dakhni Muslim",
+          "name_te": "దక్కనీ ముస్లిం"
+        },
+        {
+          "id": "muslim_other_communities_gen__urdu_speaking_muslim",
+          "name": "Urdu-speaking Muslim",
+          "name_te": "ఉర్దూ మాట్లాడే ముస్లిం"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "christian_protestant_roman_catholic_other_gen",
+      "name": "Christian (Protestant / Roman Catholic / other)",
+      "name_te": "క్రైస్తవులు (ప్రొటెస్టెంట్ / రోమన్ కాథలిక్ / ఇతరులు)",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "christian_protestant_roman_catholic_other_gen__baptist",
+          "name": "Baptist",
+          "name_te": "బాప్టిస్ట్"
+        },
+        {
+          "id": "christian_protestant_roman_catholic_other_gen__lutheran",
+          "name": "Lutheran",
+          "name_te": "లూథరన్"
+        },
+        {
+          "id": "christian_protestant_roman_catholic_other_gen__csi",
+          "name": "CSI",
+          "name_te": "సి.ఎస్.ఐ"
+        },
+        {
+          "id": "christian_protestant_roman_catholic_other_gen__methodist",
+          "name": "Methodist",
+          "name_te": "మెథడిస్ట్"
+        },
+        {
+          "id": "christian_protestant_roman_catholic_other_gen__roman_catholic",
+          "name": "Roman Catholic",
+          "name_te": "రోమన్ కాథలిక్"
+        },
+        {
+          "id": "christian_protestant_roman_catholic_other_gen__pentecostal",
+          "name": "Pentecostal",
+          "name_te": "పెంతెకోస్తు"
+        },
+        {
+          "id": "christian_protestant_roman_catholic_other_gen__evangelical",
+          "name": "Evangelical",
+          "name_te": "ఎవాంజెలికల్"
+        },
+        {
+          "id": "christian_protestant_roman_catholic_other_gen__anglo_indian",
+          "name": "Anglo-Indian",
+          "name_te": "ఆంగ్లో-ఇండియన్"
+        },
+        {
+          "id": "christian_protestant_roman_catholic_other_gen__telugu_christian_non_sc_origin",
+          "name": "Telugu Christian (non-SC origin)",
+          "name_te": "తెలుగు క్రైస్తవులు (ఎస్సీయేతర మూలం)"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "jain_gen",
+      "name": "Jain",
+      "name_te": "జైనులు",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "jain_gen__digambar",
+          "name": "Digambar",
+          "name_te": "దిగంబర"
+        },
+        {
+          "id": "jain_gen__shwetambar",
+          "name": "Shwetambar",
+          "name_te": "శ్వేతాంబర"
+        },
+        {
+          "id": "jain_gen__marwari_jain",
+          "name": "Marwari Jain",
+          "name_te": "మార్వాడీ జైన్"
+        },
+        {
+          "id": "jain_gen__gujarati_jain",
+          "name": "Gujarati Jain",
+          "name_te": "గుజరాతీ జైన్"
+        },
+        {
+          "id": "jain_gen__oswal",
+          "name": "Oswal",
+          "name_te": "ఓస్వాల్"
+        },
+        {
+          "id": "jain_gen__porwal",
+          "name": "Porwal",
+          "name_te": "పోర్వాల్"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "marwari_rajasthani_communities_gen",
+      "name": "Marwari / Rajasthani communities",
+      "name_te": "మార్వాడీ / రాజస్థానీ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "marwari_rajasthani_communities_gen__agarwal",
+          "name": "Agarwal",
+          "name_te": "అగర్వాల్"
+        },
+        {
+          "id": "marwari_rajasthani_communities_gen__maheshwari",
+          "name": "Maheshwari",
+          "name_te": "మహేశ్వరి"
+        },
+        {
+          "id": "marwari_rajasthani_communities_gen__oswal",
+          "name": "Oswal",
+          "name_te": "ఓస్వాల్"
+        },
+        {
+          "id": "marwari_rajasthani_communities_gen__porwal",
+          "name": "Porwal",
+          "name_te": "పోర్వాల్"
+        },
+        {
+          "id": "marwari_rajasthani_communities_gen__khandelwal",
+          "name": "Khandelwal",
+          "name_te": "ఖండేల్వాల్"
+        },
+        {
+          "id": "marwari_rajasthani_communities_gen__rajput_marwari",
+          "name": "Rajput Marwari",
+          "name_te": "రాజపుత్ మార్వాడీ"
+        },
+        {
+          "id": "marwari_rajasthani_communities_gen__brahmin_marwari",
+          "name": "Brahmin Marwari",
+          "name_te": "బ్రాహ్మణ మార్వాడీ"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "gujarati_sindhi_punjabi_sikh_gen",
+      "name": "Gujarati / Sindhi / Punjabi / Sikh",
+      "name_te": "గుజరాతీ / సింధీ / పంజాబీ / సిక్కు",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "gujarati_sindhi_punjabi_sikh_gen__patel",
+          "name": "Patel",
+          "name_te": "పటేల్"
+        },
+        {
+          "id": "gujarati_sindhi_punjabi_sikh_gen__lohana",
+          "name": "Lohana",
+          "name_te": "లోహానా"
+        },
+        {
+          "id": "gujarati_sindhi_punjabi_sikh_gen__vania",
+          "name": "Vania",
+          "name_te": "వనియా"
+        },
+        {
+          "id": "gujarati_sindhi_punjabi_sikh_gen__kutchi",
+          "name": "Kutchi",
+          "name_te": "కచ్చీ"
+        },
+        {
+          "id": "gujarati_sindhi_punjabi_sikh_gen__punjabi_khatri",
+          "name": "Punjabi Khatri",
+          "name_te": "పంజాబీ ఖత్రి"
+        },
+        {
+          "id": "gujarati_sindhi_punjabi_sikh_gen__arora",
+          "name": "Arora",
+          "name_te": "అరోరా"
+        },
+        {
+          "id": "gujarati_sindhi_punjabi_sikh_gen__jat_sikh",
+          "name": "Jat Sikh",
+          "name_te": "జాట్ సిక్కు"
+        },
+        {
+          "id": "gujarati_sindhi_punjabi_sikh_gen__ramgarhia_sikh",
+          "name": "Ramgarhia Sikh",
+          "name_te": "రామ్‌గఢియా సిక్కు"
+        },
+        {
+          "id": "gujarati_sindhi_punjabi_sikh_gen__sindhi_amil",
+          "name": "Sindhi (Amil)",
+          "name_te": "సింధీ (అమిల్)"
+        },
+        {
+          "id": "gujarati_sindhi_punjabi_sikh_gen__sindhi_bhaiband",
+          "name": "Sindhi (Bhaiband)",
+          "name_te": "సింధీ (భైబంద్)"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "parsi_irani_gen",
+      "name": "Parsi / Irani",
+      "name_te": "పార్శీ / ఇరానీ",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "parsi_irani_gen__parsi",
+          "name": "Parsi",
+          "name_te": "పార్శీ"
+        },
+        {
+          "id": "parsi_irani_gen__irani",
+          "name": "Irani",
+          "name_te": "ఇరానీ"
+        },
+        {
+          "id": "parsi_irani_gen__zoroastrian",
+          "name": "Zoroastrian",
+          "name_te": "జొరాష్ట్రియన్"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "other_indian_communities_in_andhra_pradesh_gen",
+      "name": "Other Indian communities in Andhra Pradesh",
+      "name_te": "ఆంధ్రప్రదేశ్‌లోని ఇతర భారతీయ సమూహాలు",
+      "category": "General",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "other_indian_communities_in_andhra_pradesh_gen__tamil",
+          "name": "Tamil",
+          "name_te": "తమిళులు"
+        },
+        {
+          "id": "other_indian_communities_in_andhra_pradesh_gen__kannada",
+          "name": "Kannada",
+          "name_te": "కన్నడిగులు"
+        },
+        {
+          "id": "other_indian_communities_in_andhra_pradesh_gen__odia",
+          "name": "Odia",
+          "name_te": "ఒడియా"
+        },
+        {
+          "id": "other_indian_communities_in_andhra_pradesh_gen__bengali",
+          "name": "Bengali",
+          "name_te": "బెంగాలీ"
+        },
+        {
+          "id": "other_indian_communities_in_andhra_pradesh_gen__marathi",
+          "name": "Marathi",
+          "name_te": "మరాఠీ"
+        },
+        {
+          "id": "other_indian_communities_in_andhra_pradesh_gen__hindi_speaking_north_indian",
+          "name": "Hindi-speaking (North Indian)",
+          "name_te": "హిందీ మాట్లాడే (ఉత్తర భారతీయులు)"
+        },
+        {
+          "id": "other_indian_communities_in_andhra_pradesh_gen__malayali",
+          "name": "Malayali",
+          "name_te": "మలయాళీ"
+        },
+        {
+          "id": "other_indian_communities_in_andhra_pradesh_gen__nepali_gorkha",
+          "name": "Nepali (Gorkha)",
+          "name_te": "నేపాలీ (గూర్ఖా)"
+        }
+      ],
+      "source": "Compiled - no official General (OC) list exists; verify locally",
+      "supplementary": true
+    },
+    {
+      "id": "sc_converts_to_christianity_bcc",
+      "name": "Scheduled Castes converts to Christianity and their progeny",
+      "name_te": "క్రైస్తవ మతంలోకి మారిన షెడ్యూల్డ్ కులాలవారు మరియు వారి సంతతి",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Andhra Pradesh"
+      ],
+      "subcastes": [
+        {
+          "id": "sc_converts_to_christianity_bcc__mala_christian",
+          "name": "Mala Christian",
+          "sub_type": "sc_origin",
+          "source": "Compiled: the converts belong to the SC communities of origin; verify",
+          "name_te": "మాల క్రైస్తవులు"
+        },
+        {
+          "id": "sc_converts_to_christianity_bcc__madiga_christian",
+          "name": "Madiga Christian",
+          "sub_type": "sc_origin",
+          "source": "Compiled: the converts belong to the SC communities of origin; verify",
+          "name_te": "మాదిగ క్రైస్తవులు"
+        },
+        {
+          "id": "sc_converts_to_christianity_bcc__adi_andhra_christian",
+          "name": "Adi Andhra Christian",
+          "sub_type": "sc_origin",
+          "source": "Compiled: the converts belong to the SC communities of origin; verify",
+          "name_te": "ఆది ఆంధ్ర క్రైస్తవులు"
+        }
+      ],
+      "order_serial": 1,
+      "source": "Andhra Pradesh State List of BCs - Group C (G.O.Ms.No.5, SW Dept., dt 24.01.1981); 1% reservation",
+      "note": "Group C is a single entry in the official list; it covers SC converts rather than a named caste.",
+      "ap_bc_group": "BC-C"
+    }
+  ],
+  "source_notes": {
+    "summary": "ST (34) and SC (59) from the Constitution Orders as amended. BC list from the Andhra Pradesh state list (Anantaraman Commission G.O.Ms.No.1793, amended up to 9 Mar 2009): group A 40 entries, B 24, D 39, E 14 (Muslims). Entries that apply only to the Telangana region (Gotrala, Siddula, Rajannala, Kasikapadi, Lodh, Budubunjala, Tammali, Varala, Lakkamarikapu, Munnurukapu, Are/Arevallu, Kurmi) are left out; Lambada, Yerukala and Nakkala are STs. Area restrictions are in the 'area-style' notes. AP reserves SC 15%, ST 6%, BC 29% (A 7, B 10, C 1, D 7, E 4). General roots are compiled, not official. Not re-checked for G.O.s issued after 2009 or for the 2023-24 AP BC list revisions; verify with the AP BC Welfare Department.",
+    "note_on_ids": "IDs end in _st/_sc/_bca/_bcb/_bcd/_bce/_gen; subcaste IDs are <caste_id>__<slug>.",
+    "expansion_2026_12_22": "Added: Telugu names for every entry (467 reused from the Telangana file or the existing file, the rest written for this file and needing native review); BC-C (SC converts to Christianity) as an OBC entry; sc_group (A/B/C/D) and quota on every SC entry from the 2000 Act (the Act was struck down in 2004 and sub-classification was allowed again by the Supreme Court in 2024, so check current status); ap_bc_group on every OBC entry; compiled sub-groups (Brahmin gotras, Kamma and Raju house names, Banjara clans, Golla sub-divisions, Madiga-associated groups) marked with sub_type and a source note. Compiled sub-groups are not official lists.",
+    "needs_native_check": "name_te for entries not reused from the Telangana file was written without a native-speaker review.",
+    "sub_type_values": "sub_type on a subcaste: gotra, house name (intiperu), clan (gotra), sub-division, associated group, synonym, sc_origin. No sub_type means an official synonym or sub-tribe from the Order/BC list."
+  }
+}

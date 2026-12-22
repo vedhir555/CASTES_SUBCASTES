@@ -15,15 +15,12 @@
   },
   "last_updated": "2026-12-20",
   "categories": {
-    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950, Part X Maharashtra) - 13%",
-    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950, Part IX Maharashtra) - 7%",
-    "OBC": "Other Backward Classes (state list) - 19%",
-    "SBC": "Special Backward Class - 2%",
-    "VJ": "Vimukta Jati / Denotified Tribes (VJ-A) - 3%",
-    "NT-B": "Nomadic Tribes B - 2.5%",
-    "NT-C": "Nomadic Tribes C (Dhangar) - 3.5%",
-    "NT-D": "Nomadic Tribes D (Vanjari) - 2%",
-    "General": "Unreserved communities; no official list exists. Compiled from public sources"
+    "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
+    "OBC": "Other Backward Classes (central list plus state-list additions; includes state SBC grouping)",
+    "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
+    "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
+    "DNT": "De-notified / Vimukt Jati communities",
+    "Nomadic": "Nomadic and semi-nomadic communities"
   },
   "castes": [
     {
@@ -7370,7 +7367,7 @@
       "id": "gowari_1_sbc",
       "name": "Gowari",
       "name_mr": "गोवारी",
-      "category": "SBC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7382,13 +7379,14 @@
         }
       ],
       "entry_no": 1,
-      "source": "Maharashtra Special Backward Class (SBC) list, 2%"
+      "source": "Maharashtra Special Backward Class (SBC) list, 2%",
+      "state_category": "SBC"
     },
     {
       "id": "koshti_2_sbc",
       "name": "Koshti",
       "name_mr": "कोष्टी",
-      "category": "SBC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7460,13 +7458,14 @@
         }
       ],
       "entry_no": 2,
-      "source": "Maharashtra Special Backward Class (SBC) list, 2%"
+      "source": "Maharashtra Special Backward Class (SBC) list, 2%",
+      "state_category": "SBC"
     },
     {
       "id": "koli_3_sbc",
       "name": "Koli",
       "name_mr": "कोळी",
-      "category": "SBC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7526,13 +7525,14 @@
         }
       ],
       "entry_no": 3,
-      "source": "Maharashtra Special Backward Class (SBC) list, 2%"
+      "source": "Maharashtra Special Backward Class (SBC) list, 2%",
+      "state_category": "SBC"
     },
     {
       "id": "munnerwar_4_sbc",
       "name": "Munnerwar",
       "name_mr": "मुन्नेरवार",
-      "category": "SBC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7568,13 +7568,14 @@
         }
       ],
       "entry_no": 4,
-      "source": "Maharashtra Special Backward Class (SBC) list, 2%"
+      "source": "Maharashtra Special Backward Class (SBC) list, 2%",
+      "state_category": "SBC"
     },
     {
       "id": "muslim_religious_bhangi_5_sbc",
       "name": "Muslim Religious Bhangi",
       "name_mr": "मुस्लिम धार्मिक भंगी",
-      "category": "SBC",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7598,13 +7599,14 @@
         }
       ],
       "entry_no": 5,
-      "source": "Maharashtra Special Backward Class (SBC) list, 2%"
+      "source": "Maharashtra Special Backward Class (SBC) list, 2%",
+      "state_category": "SBC"
     },
     {
       "id": "berad_1_vj",
       "name": "Berad",
       "name_mr": "बेरड",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7625,13 +7627,14 @@
       ],
       "entry_no": 1,
       "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
-      "note": "Vimukta Jati (Denotified Tribe), group VJ-A, 3% reservation"
+      "note": "Vimukta Jati (Denotified Tribe), group VJ-A, 3% reservation",
+      "state_category": "VJ"
     },
     {
       "id": "bestar_2_vj",
       "name": "Bestar",
       "name_mr": "बेस्तर",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7643,13 +7646,14 @@
         }
       ],
       "entry_no": 2,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "bhamata_3_vj",
       "name": "Bhamata",
       "name_mr": "भामटा",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7685,13 +7689,14 @@
         }
       ],
       "entry_no": 3,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "kaikadi_vj_4_vj",
       "name": "Kaikadi (VJ)",
       "name_mr": "कैकाडी",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7723,13 +7728,14 @@
         }
       ],
       "entry_no": 4,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "kanjarbhat_5_vj",
       "name": "Kanjarbhat",
       "name_mr": "कंजारभाट",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7749,26 +7755,28 @@
         }
       ],
       "entry_no": 5,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "katabu_6_vj",
       "name": "Katabu",
       "name_mr": "कटाबू",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
       ],
       "subcastes": [],
       "entry_no": 6,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "banjara_lamani_7_vj",
       "name": "Banjara (Lamani)",
       "name_mr": "बंजारा (लमाण)",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7852,13 +7860,14 @@
         }
       ],
       "entry_no": 7,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "phase_pardhi_8_vj",
       "name": "Phase Pardhi",
       "name_mr": "फासे पारधी",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7870,13 +7879,14 @@
         }
       ],
       "entry_no": 8,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "raj_pardhi_9_vj",
       "name": "Raj Pardhi",
       "name_mr": "राज पारधी",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7892,13 +7902,14 @@
         }
       ],
       "entry_no": 9,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "rajput_bhamta_10_vj",
       "name": "Rajput Bhamta",
       "name_mr": "राजपूत भामटा",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7914,26 +7925,28 @@
         }
       ],
       "entry_no": 10,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "ramoshi_11_vj",
       "name": "Ramoshi",
       "name_mr": "रामोशी",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
       ],
       "subcastes": [],
       "entry_no": 11,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "vadar_12_vj",
       "name": "Vadar",
       "name_mr": "वडार",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7969,13 +7982,14 @@
         }
       ],
       "entry_no": 12,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "waghari_13_vj",
       "name": "Waghari",
       "name_mr": "वाघरी",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -7991,26 +8005,28 @@
         }
       ],
       "entry_no": 13,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "chhapparband_14_vj",
       "name": "Chhapparband",
       "name_mr": "छप्परबंद",
-      "category": "VJ",
+      "category": "DNT",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
       ],
       "subcastes": [],
       "entry_no": 14,
-      "source": "Maharashtra Vimukta Jati (VJ-A), 3%"
+      "source": "Maharashtra Vimukta Jati (VJ-A), 3%",
+      "state_category": "VJ"
     },
     {
       "id": "gosavi_1_ntb",
       "name": "Gosavi",
       "name_mr": "गोसावी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8074,13 +8090,14 @@
         }
       ],
       "entry_no": 1,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "beldar_2_ntb",
       "name": "Beldar",
       "name_mr": "बेलदार",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8128,13 +8145,14 @@
         }
       ],
       "entry_no": 2,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "bharadi_3_ntb",
       "name": "Bharadi",
       "name_mr": "भराडी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8182,13 +8200,14 @@
         }
       ],
       "entry_no": 3,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "bhute_4_ntb",
       "name": "Bhute",
       "name_mr": "भुते",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8200,26 +8219,28 @@
         }
       ],
       "entry_no": 4,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "chitrakathi_nt_b_6_ntb",
       "name": "Chitrakathi (NT-B)",
       "name_mr": "चित्रकथी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
       ],
       "subcastes": [],
       "entry_no": 6,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "garudi_7_ntb",
       "name": "Garudi",
       "name_mr": "गारुडी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8231,13 +8252,14 @@
         }
       ],
       "entry_no": 7,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "lohar_ghisadi_8_ntb",
       "name": "Lohar (Ghisadi)",
       "name_mr": "लोहार (घिसाडी)",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8281,13 +8303,14 @@
         }
       ],
       "entry_no": 8,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "golla_9_ntb",
       "name": "Golla",
       "name_mr": "गोल्ला",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8307,26 +8330,28 @@
         }
       ],
       "entry_no": 9,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "gondhali_10_ntb",
       "name": "Gondhali",
       "name_mr": "गोंधळी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
       ],
       "subcastes": [],
       "entry_no": 10,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "gopal_11_ntb",
       "name": "Gopal",
       "name_mr": "गोपाळ",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8342,13 +8367,14 @@
         }
       ],
       "entry_no": 11,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "helave_12_ntb",
       "name": "Helave",
       "name_mr": "हेळवे",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8360,13 +8386,14 @@
         }
       ],
       "entry_no": 12,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "joshi_13_ntb",
       "name": "Joshi",
       "name_mr": "जोशी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8410,26 +8437,28 @@
         }
       ],
       "entry_no": 13,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "kashi_kapdi_14_ntb",
       "name": "Kashi Kapdi",
       "name_mr": "कासी कापडी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
       ],
       "subcastes": [],
       "entry_no": 14,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "kolhati_15_ntb",
       "name": "Kolhati",
       "name_mr": "कोल्हाटी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8441,13 +8470,14 @@
         }
       ],
       "entry_no": 15,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "mairal_16_ntb",
       "name": "Mairal",
       "name_mr": "मैराळ",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8463,13 +8493,14 @@
         }
       ],
       "entry_no": 16,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "masanjogi_17_ntb",
       "name": "Masanjogi",
       "name_mr": "मसणजोगी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8501,13 +8532,14 @@
         }
       ],
       "entry_no": 17,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "nandiwale_18_ntb",
       "name": "Nandiwale",
       "name_mr": "नंदीवाले",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8519,26 +8551,28 @@
         }
       ],
       "entry_no": 18,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "pangul_19_ntb",
       "name": "Pangul",
       "name_mr": "पांगुळ",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
       ],
       "subcastes": [],
       "entry_no": 19,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "rawal_20_ntb",
       "name": "Rawal",
       "name_mr": "रावळ",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8554,13 +8588,14 @@
         }
       ],
       "entry_no": 20,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "sikkalgar_21_ntb",
       "name": "Sikkalgar",
       "name_mr": "सिक्कलगार",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8584,13 +8619,14 @@
         }
       ],
       "entry_no": 21,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "thakar_22_ntb",
       "name": "Thakar",
       "name_mr": "ठाकर",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8598,39 +8634,42 @@
       "subcastes": [],
       "entry_no": 22,
       "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
-      "note": "Only in Ratnagiri and Sindhudurg districts"
+      "note": "Only in Ratnagiri and Sindhudurg districts",
+      "state_category": "NT-B"
     },
     {
       "id": "vaidu_23_ntb",
       "name": "Vaidu",
       "name_mr": "वैदू",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
       ],
       "subcastes": [],
       "entry_no": 23,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "vasudeo_24_ntb",
       "name": "Vasudeo",
       "name_mr": "वासुदेव",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
       ],
       "subcastes": [],
       "entry_no": 24,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "bhoi_25_ntb",
       "name": "Bhoi",
       "name_mr": "भोई",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8742,13 +8781,14 @@
         }
       ],
       "entry_no": 25,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "bahurupi_26_ntb",
       "name": "Bahurupi",
       "name_mr": "बहुरूपी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8780,13 +8820,14 @@
         }
       ],
       "entry_no": 26,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "thelari_27_ntb",
       "name": "Thelari",
       "name_mr": "ठेलारी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8794,13 +8835,14 @@
       "subcastes": [],
       "entry_no": 27,
       "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
-      "note": "Only in Dhule, Nasik, Jalgaon and Aurangabad districts"
+      "note": "Only in Dhule, Nasik, Jalgaon and Aurangabad districts",
+      "state_category": "NT-B"
     },
     {
       "id": "otari_28_ntb",
       "name": "Otari",
       "name_mr": "ओतारी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8848,13 +8890,14 @@
         }
       ],
       "entry_no": 28,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "mari_aaiwale_31_ntb",
       "name": "Mari Aaiwale",
       "name_mr": "मरीआईवाले",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8870,13 +8913,14 @@
         }
       ],
       "entry_no": 31,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "gihara_32_ntb",
       "name": "Gihara",
       "name_mr": "गिहारा",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8892,13 +8936,14 @@
         }
       ],
       "entry_no": 32,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "gusai_33_ntb",
       "name": "Gusai",
       "name_mr": "गुसाई",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8914,13 +8959,14 @@
         }
       ],
       "entry_no": 33,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "muslim_madari_34_ntb",
       "name": "Muslim Madari",
       "name_mr": "मुस्लिम मदारी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8940,26 +8986,28 @@
         }
       ],
       "entry_no": 34,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "indian_irani_35_ntb",
       "name": "Indian Irani",
       "name_mr": "इंडियन इराणी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
       ],
       "subcastes": [],
       "entry_no": 35,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "gavali_muslim_gavali_36_ntb",
       "name": "Gavali (Muslim Gavali)",
       "name_mr": "गवळी (मुस्लिम गवळी)",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -8975,13 +9023,14 @@
         }
       ],
       "entry_no": 36,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "darveshi_37_ntb",
       "name": "Darveshi",
       "name_mr": "दरवेशी",
-      "category": "NT-B",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -9001,13 +9050,14 @@
         }
       ],
       "entry_no": 37,
-      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%"
+      "source": "Maharashtra Nomadic Tribes - B (NT-B), 2.5%",
+      "state_category": "NT-B"
     },
     {
       "id": "dhangar_29_ntc",
       "name": "Dhangar",
       "name_mr": "धनगर",
-      "category": "NT-C",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -9127,13 +9177,14 @@
         }
       ],
       "entry_no": 29,
-      "source": "Maharashtra Nomadic Tribes - C (NT-C), 3.5%"
+      "source": "Maharashtra Nomadic Tribes - C (NT-C), 3.5%",
+      "state_category": "NT-C"
     },
     {
       "id": "vanjari_30_ntd",
       "name": "Vanjari",
       "name_mr": "वंजारी",
-      "category": "NT-D",
+      "category": "Nomadic",
       "also_known_as": [],
       "regions": [
         "Maharashtra"
@@ -9149,7 +9200,8 @@
         }
       ],
       "entry_no": 30,
-      "source": "Maharashtra Nomadic Tribes - D (NT-D), 2%"
+      "source": "Maharashtra Nomadic Tribes - D (NT-D), 2%",
+      "state_category": "NT-D"
     },
     {
       "id": "maratha_gen",
@@ -10536,6 +10588,18 @@
   "total_entries": 1492,
   "source_notes": {
     "summary": "SC 59, ST 47 (Constitution Orders as amended), OBC state list of 346 entries (status 31 Mar 2006, with June 2008 additions/deletions; entries marked Deleted are omitted), SBC, VJ-A (14), NT-B (37 entries), NT-C Dhangar, NT-D Vanjari from the Maharashtra Social Justice Dept lists as republished by public sources. Not re-checked against the newest GRs: later additions or deletions after 2008, and the Maratha SEBC quota, may not be reflected. General roots are compiled and not an official list.",
-    "note_on_ids": "IDs are <english-slug>_<official-entry-no>_<category>; subcaste IDs are <caste_id>__<slug>."
-  }
+    "note_on_ids": "IDs are <english-slug>_<official-entry-no>_<category>; subcaste IDs are <caste_id>__<slug>.",
+    "original_category_descriptions": {
+      "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950, Part X Maharashtra) - 13%",
+      "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950, Part IX Maharashtra) - 7%",
+      "OBC": "Other Backward Classes (state list) - 19%",
+      "SBC": "Special Backward Class - 2%",
+      "VJ": "Vimukta Jati / Denotified Tribes (VJ-A) - 3%",
+      "NT-B": "Nomadic Tribes B - 2.5%",
+      "NT-C": "Nomadic Tribes C (Dhangar) - 3.5%",
+      "NT-D": "Nomadic Tribes D (Vanjari) - 2%",
+      "General": "Unreserved communities; no official list exists. Compiled from public sources"
+    }
+  },
+  "local_name_coverage": "481/1492"
 }
