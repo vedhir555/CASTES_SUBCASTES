@@ -1,15 +1,15 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "state": "Sikkim",
   "state_hi": "सिक्किम",
   "languages": [
     "en"
   ],
   "local_language": null,
-  "local_name_coverage": "0/177",
-  "last_updated": "2026-12-20",
-  "total_root_castes": 24,
-  "total_entries": 177,
+  "local_name_coverage": "0/193",
+  "last_updated": "2026-12-22",
+  "total_root_castes": 25,
+  "total_entries": 193,
   "categories": {
     "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
     "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
@@ -116,6 +116,10 @@
           "name": "Salaka",
           "group": "Sherpa",
           "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
+        },
+        {
+          "id": "bhutia_st__other",
+          "name": "Bhutia (other / not listed)"
         }
       ],
       "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 1"
@@ -203,6 +207,10 @@
           "id": "lepcha_st__lingdamoo",
           "name": "Lingdamoo",
           "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
+        },
+        {
+          "id": "lepcha_st__other",
+          "name": "Lepcha (other / not listed)"
         }
       ],
       "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), Schedule entry 2"
@@ -340,6 +348,10 @@
           "id": "limboo_st__thebe",
           "name": "Thebe",
           "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
+        },
+        {
+          "id": "limboo_st__other",
+          "name": "Limboo (other / not listed)"
         }
       ],
       "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), as amended by SC/ST Orders (Amendment) Act 2002 (No. 10 of 2003)"
@@ -457,6 +469,10 @@
           "id": "tamang_st__lama_tamang_title",
           "name": "Lama (Tamang title)",
           "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
+        },
+        {
+          "id": "tamang_st__other",
+          "name": "Tamang (other / not listed)"
         }
       ],
       "source": "Constitution (Sikkim) Scheduled Tribes Order 1978 (C.O. 111), as amended by SC/ST Orders (Amendment) Act 2002 (No. 10 of 2003)"
@@ -479,6 +495,10 @@
           "id": "damai_sc__pariyar",
           "name": "Pariyar",
           "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
+        },
+        {
+          "id": "damai_sc__other",
+          "name": "Damai (other / not listed)"
         }
       ],
       "source": "Constitution (Sikkim) Scheduled Castes Order 1978 (C.O. 110), Schedule entry 1 (Damai (Nepali))"
@@ -506,6 +526,10 @@
           "id": "kami_sc__chunara",
           "name": "Chunara",
           "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
+        },
+        {
+          "id": "kami_sc__other",
+          "name": "Kami (other / not listed)"
         }
       ],
       "source": "Constitution (Sikkim) Scheduled Castes Order 1978 (C.O. 110), Schedule entry 2 (Kami (Nepali))"
@@ -534,6 +558,10 @@
           "id": "sarki_sc__mijar",
           "name": "Mijar",
           "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
+        },
+        {
+          "id": "sarki_sc__other",
+          "name": "Sarki (other / not listed)"
         }
       ],
       "source": "Constitution (Sikkim) Scheduled Castes Order 1978 (C.O. 110), Schedule entry 4 (Sarki (Nepali))"
@@ -551,6 +579,10 @@
           "id": "bhujel_obc__gharti_bhujel",
           "name": "Gharti (Bhujel)",
           "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
+        },
+        {
+          "id": "bhujel_obc__other",
+          "name": "Bhujel (other / not listed)"
         }
       ],
       "source": "Central List of OBCs for Sikkim (NCBC), entry 1"
@@ -593,6 +625,10 @@
           "id": "gurung_obc__paija",
           "name": "Paija",
           "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
+        },
+        {
+          "id": "gurung_obc__other",
+          "name": "Gurung (other / not listed)"
         }
       ],
       "source": "Central List of OBCs for Sikkim (NCBC), entry 2"
@@ -640,6 +676,10 @@
           "id": "mangar_manger_obc__budha",
           "name": "Budha",
           "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
+        },
+        {
+          "id": "mangar_manger_obc__other",
+          "name": "Mangar (Manger) (other / not listed)"
         }
       ],
       "source": "Central List of OBCs for Sikkim (NCBC), entry 4 (listed as 'Manger')"
@@ -757,6 +797,10 @@
           "id": "rai_obc__tilung",
           "name": "Tilung",
           "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
+        },
+        {
+          "id": "rai_obc__other",
+          "name": "Rai (other / not listed)"
         }
       ],
       "source": "Central List of OBCs for Sikkim (NCBC), entry 5"
@@ -779,6 +823,10 @@
           "id": "sunuwar_obc__mukhia",
           "name": "Mukhia",
           "source": "Central List of OBCs for Sikkim (NCBC), entry 6 (included under Sunuwar)"
+        },
+        {
+          "id": "sunuwar_obc__other",
+          "name": "Sunuwar (other / not listed)"
         }
       ],
       "source": "Central List of OBCs for Sikkim (NCBC), entry 6 (Sunuwar including Koincha/Mukhia)"
@@ -806,6 +854,10 @@
           "id": "sanyasi_obc__bharati",
           "name": "Bharati",
           "source": "Clan/sub-group/surname from academic or community sources - not gazetted, verify locally"
+        },
+        {
+          "id": "sanyasi_obc__other",
+          "name": "Sanyasi (other / not listed)"
         }
       ],
       "source": "Central List of OBCs for Sikkim (NCBC), entry 8"
@@ -833,178 +885,206 @@
       "source": "Central List of OBCs for Sikkim (NCBC), entry 10"
     },
     {
-      "id": "khas_gen",
-      "name": "Khas",
-      "category": "General",
-      "also_known_as": [],
+      "id": "bahun_obc",
+      "name": "Bahun",
+      "category": "OBC",
+      "also_known_as": [
+        "Brahmin",
+        "Khas"
+      ],
       "regions": [
         "Sikkim"
       ],
+      "source": "Sikkim State OBC list (Social Welfare Dept notification, 2001); verify against latest gazette",
+      "central_list": false,
       "subcastes": [
         {
-          "id": "khas_gen__chhetri",
-          "name": "Chhetri"
-        },
-        {
-          "id": "khas_gen__basnet",
-          "name": "Basnet",
-          "group": "Chhetri"
-        },
-        {
-          "id": "khas_gen__bhandari",
-          "name": "Bhandari",
-          "group": "Chhetri"
-        },
-        {
-          "id": "khas_gen__karki",
-          "name": "Karki",
-          "group": "Chhetri"
-        },
-        {
-          "id": "khas_gen__khadka",
-          "name": "Khadka",
-          "group": "Chhetri"
-        },
-        {
-          "id": "khas_gen__bista",
-          "name": "Bista",
-          "group": "Chhetri"
-        },
-        {
-          "id": "khas_gen__katwal",
-          "name": "Katwal",
-          "group": "Chhetri"
-        },
-        {
-          "id": "khas_gen__adhikari_chhetri",
-          "name": "Adhikari (Chhetri)",
-          "group": "Chhetri"
-        },
-        {
-          "id": "khas_gen__thakuri",
-          "name": "Thakuri"
-        },
-        {
-          "id": "khas_gen__bahun_brahmin",
-          "name": "Bahun (Brahmin)"
-        },
-        {
-          "id": "khas_gen__sharma",
+          "id": "bahun_obc__sharma",
           "name": "Sharma",
-          "group": "Bahun (Brahmin)"
+          "source": ""
         },
         {
-          "id": "khas_gen__subedi",
+          "id": "bahun_obc__subedi",
           "name": "Subedi",
-          "group": "Bahun (Brahmin)"
+          "source": ""
         },
         {
-          "id": "khas_gen__dahal",
+          "id": "bahun_obc__dahal",
           "name": "Dahal",
-          "group": "Bahun (Brahmin)"
+          "source": ""
         },
         {
-          "id": "khas_gen__bhattarai",
+          "id": "bahun_obc__bhattarai",
           "name": "Bhattarai",
-          "group": "Bahun (Brahmin)"
+          "source": ""
         },
         {
-          "id": "khas_gen__dhakal",
+          "id": "bahun_obc__dhakal",
           "name": "Dhakal",
-          "group": "Bahun (Brahmin)"
+          "source": ""
         },
         {
-          "id": "khas_gen__pokhrel",
+          "id": "bahun_obc__pokhrel",
           "name": "Pokhrel",
-          "group": "Bahun (Brahmin)"
+          "source": ""
         },
         {
-          "id": "khas_gen__gautam",
+          "id": "bahun_obc__gautam",
           "name": "Gautam",
-          "group": "Bahun (Brahmin)"
+          "source": ""
         },
         {
-          "id": "khas_gen__khanal",
+          "id": "bahun_obc__khanal",
           "name": "Khanal",
-          "group": "Bahun (Brahmin)"
+          "source": ""
         },
         {
-          "id": "khas_gen__upadhyay",
+          "id": "bahun_obc__upadhyay",
           "name": "Upadhyay",
-          "group": "Bahun (Brahmin)"
+          "source": ""
         },
         {
-          "id": "khas_gen__neupane",
+          "id": "bahun_obc__neupane",
           "name": "Neupane",
-          "group": "Bahun (Brahmin)"
+          "source": ""
         },
         {
-          "id": "khas_gen__rizal",
+          "id": "bahun_obc__rizal",
           "name": "Rizal",
-          "group": "Bahun (Brahmin)"
+          "source": ""
         },
         {
-          "id": "khas_gen__adhikari_bahun",
+          "id": "bahun_obc__adhikari_bahun",
           "name": "Adhikari (Bahun)",
-          "group": "Bahun (Brahmin)"
+          "source": ""
+        },
+        {
+          "id": "bahun_obc__other",
+          "name": "Bahun (other / not listed)"
         }
-      ],
-      "supplementary": true,
-      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+      ]
     },
     {
-      "id": "newar_gen",
+      "id": "chhetri_obc",
+      "name": "Chhetri",
+      "category": "OBC",
+      "also_known_as": [
+        "Kshetri",
+        "Khas"
+      ],
+      "regions": [
+        "Sikkim"
+      ],
+      "source": "Sikkim State OBC list (Social Welfare Dept notification, 2001); verify against latest gazette",
+      "central_list": false,
+      "subcastes": [
+        {
+          "id": "chhetri_obc__basnet",
+          "name": "Basnet",
+          "source": ""
+        },
+        {
+          "id": "chhetri_obc__bhandari",
+          "name": "Bhandari",
+          "source": ""
+        },
+        {
+          "id": "chhetri_obc__karki",
+          "name": "Karki",
+          "source": ""
+        },
+        {
+          "id": "chhetri_obc__khadka",
+          "name": "Khadka",
+          "source": ""
+        },
+        {
+          "id": "chhetri_obc__bista",
+          "name": "Bista",
+          "source": ""
+        },
+        {
+          "id": "chhetri_obc__katwal",
+          "name": "Katwal",
+          "source": ""
+        },
+        {
+          "id": "chhetri_obc__adhikari_chhetri",
+          "name": "Adhikari (Chhetri)",
+          "source": ""
+        },
+        {
+          "id": "chhetri_obc__thakuri",
+          "name": "Thakuri",
+          "source": ""
+        },
+        {
+          "id": "chhetri_obc__other",
+          "name": "Chhetri (other / not listed)"
+        }
+      ]
+    },
+    {
+      "id": "newar_obc",
       "name": "Newar",
-      "category": "General",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Sikkim"
       ],
       "subcastes": [
         {
-          "id": "newar_gen__pradhan",
+          "id": "newar_obc__pradhan",
           "name": "Pradhan"
         },
         {
-          "id": "newar_gen__shrestha",
+          "id": "newar_obc__shrestha",
           "name": "Shrestha"
         },
         {
-          "id": "newar_gen__maharjan",
+          "id": "newar_obc__maharjan",
           "name": "Maharjan"
         },
         {
-          "id": "newar_gen__rajbhandari",
+          "id": "newar_obc__rajbhandari",
           "name": "Rajbhandari"
         },
         {
-          "id": "newar_gen__joshi_newar",
+          "id": "newar_obc__joshi_newar",
           "name": "Joshi (Newar)"
+        },
+        {
+          "id": "newar_obc__other",
+          "name": "Newar (other / not listed)"
         }
       ],
-      "supplementary": true,
-      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+      "source": "Sikkim State OBC list (Social Welfare Dept notification, 2001); verify against latest gazette",
+      "central_list": false
     },
     {
-      "id": "yakha_dewan_gen",
+      "id": "yakha_dewan_obc",
       "name": "Yakha (Dewan)",
-      "category": "General",
+      "category": "OBC",
       "also_known_as": [],
       "regions": [
         "Sikkim"
       ],
       "subcastes": [
         {
-          "id": "yakha_dewan_gen__dewan",
+          "id": "yakha_dewan_obc__dewan",
           "name": "Dewan"
         },
         {
-          "id": "yakha_dewan_gen__yakha",
+          "id": "yakha_dewan_obc__yakha",
           "name": "Yakha"
+        },
+        {
+          "id": "yakha_dewan_obc__other",
+          "name": "Yakha (Dewan) (other / not listed)"
         }
       ],
-      "supplementary": true,
-      "source": "Compiled - General has no official list; community/surname groups, verify locally"
+      "source": "Sikkim State OBC list (Social Welfare Dept notification, 2001); verify against latest gazette",
+      "central_list": false
     },
     {
       "id": "majhi_gen",
@@ -1068,12 +1148,18 @@
     }
   ],
   "source_notes": {
-    "summary": "Rebuilt and extended. Gazetted (official) part: ST - Constitution (Sikkim) Scheduled Tribes Order 1978 (Bhutia with 8 included groups, Lepcha) plus Limboo and Tamang added by the SC/ST Orders (Amendment) Act 2002; SC - Constitution (Sikkim) Scheduled Castes Order 1978 (Damai, Kami, Lohar, Sarki; Majhi omitted by Act 34 of 2014); OBC - Central List of OBCs for Sikkim (8 active entries; entries 3 Limboo and 7 Tamang deleted after ST inclusion). Entries whose source says 'Clan/sub-group/surname' or 'Compiled' (Lepcha, Limboo, Tamang, Sherpa, Gurung, Mangar, Rai clans; Bhutia sub-groups; surname groups of Kami/Damai/Sarki, Chhetri, Bahun, Newar; General) are NOT gazetted - they come from academic and community sources and are less certain. The 12 left-out communities (Bhujel, Gurung, Jogi, Khas, Kirat Rai, Kirat Dewan/Yakha, Majhi, Mangar, Newar, Sanyasi, Sunuwar, Thami) are recommended for ST status but not yet notified. Sikkim's own state OBC list, if any, was not checked. No official DNT or Nomadic list. Verify against the latest gazette before use.",
+    "summary": "Rebuilt and extended. Gazetted (official) part: ST - Constitution (Sikkim) Scheduled Tribes Order 1978 (Bhutia with 8 included groups, Lepcha) plus Limboo and Tamang added by the SC/ST Orders (Amendment) Act 2002; SC - Constitution (Sikkim) Scheduled Castes Order 1978 (Damai, Kami, Lohar, Sarki; Majhi omitted by Act 34 of 2014); OBC - Central List of OBCs for Sikkim (8 active entries; entries 3 Limboo and 7 Tamang deleted after ST inclusion). Entries whose source says 'Clan/sub-group/surname' or 'Compiled' (Lepcha, Limboo, Tamang, Sherpa, Gurung, Mangar, Rai clans; Bhutia sub-groups; surname groups of Kami/Damai/Sarki, Chhetri, Bahun, Newar; General) are NOT gazetted - they come from academic and community sources and are less certain. The 12 left-out communities (Bhujel, Gurung, Jogi, Khas, Kirat Rai, Kirat Dewan/Yakha, Majhi, Mangar, Newar, Sanyasi, Sunuwar, Thami) are recommended for ST status but not yet notified. Bahun, Chhetri, Newar and Yakha (Dewan) are OBC on the State list (not the Central list). v1.1 added an 'other / not listed' option under every caste with sub-groups. No official DNT or Nomadic list. Verify against the latest gazette before use.",
     "original_category_descriptions": {
       "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
       "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
       "OBC": "Other Backward Classes (central list plus state-list additions)",
       "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
+    },
+    "counts": {
+      "ST": 4,
+      "SC": 4,
+      "OBC": 12,
+      "General": 5
     }
   }
 }
