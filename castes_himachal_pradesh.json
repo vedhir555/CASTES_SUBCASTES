@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "state": "Himachal Pradesh",
   "languages": [
     "en",
@@ -10,10 +10,10 @@
     "name": "Hindi",
     "field": "name_hi"
   },
-  "local_name_coverage": "125/268",
-  "last_updated": "2026-12-20",
-  "total_root_castes": 132,
-  "total_entries": 268,
+  "local_name_coverage": "125/292",
+  "last_updated": "2026-12-22",
+  "total_root_castes": 141,
+  "total_entries": 292,
   "categories": {
     "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
     "OBC": "Other Backward Classes (central list plus state-list additions; includes state BC/EBC/SEBC groupings)",
@@ -214,6 +214,10 @@
         {
           "id": "chamar_sc__mochi",
           "name": "Mochi"
+        },
+        {
+          "id": "chamar_sc__other",
+          "name": "Chamar (other / not listed)"
         }
       ],
       "name_hi": "चमार"
@@ -293,7 +297,10 @@
       "name": "Dhaki",
       "category": "SC",
       "also_known_as": [
-        "Toori"
+        "Toori",
+        "Turi",
+        "Dayal",
+        "Bajgir"
       ],
       "regions": [
         "Himachal Pradesh"
@@ -356,6 +363,10 @@
         {
           "id": "doom_sc__dumne",
           "name": "Dumne"
+        },
+        {
+          "id": "doom_sc__other",
+          "name": "Doom (other / not listed)"
         }
       ],
       "name_hi": "डूम"
@@ -397,6 +408,10 @@
         {
           "id": "hali_sc__sippi_converted_hali",
           "name": "Sippi-converted Hali"
+        },
+        {
+          "id": "hali_sc__other",
+          "name": "Hali (other / not listed)"
         }
       ],
       "name_hi": "हाली"
@@ -755,6 +770,10 @@
         {
           "id": "thathiar_sc__anand",
           "name": "Anand"
+        },
+        {
+          "id": "thathiar_sc__other",
+          "name": "Thathiar (other / not listed)"
         }
       ],
       "name_hi": "ठठियार"
@@ -844,6 +863,10 @@
         {
           "id": "gaddi_st__jurgu",
           "name": "Jurgu"
+        },
+        {
+          "id": "gaddi_st__other",
+          "name": "Gaddi (other / not listed)"
         }
       ],
       "name_hi": "गद्दी"
@@ -976,6 +999,10 @@
         {
           "id": "hattee_st__badhoi",
           "name": "Badhoi"
+        },
+        {
+          "id": "hattee_st__other",
+          "name": "Hattee (other / not listed)"
         }
       ],
       "name_hi": "हाटी"
@@ -1245,6 +1272,10 @@
         {
           "id": "ghirath_obc__chhora",
           "name": "Chhora"
+        },
+        {
+          "id": "ghirath_obc__other",
+          "name": "Ghirath (other / not listed)"
         }
       ],
       "note": "Listed as 'Ghirath including Chang and Bhati'",
@@ -1401,6 +1432,10 @@
         {
           "id": "kumhar_obc__bharapdariye",
           "name": "Bharapdariye"
+        },
+        {
+          "id": "kumhar_obc__other",
+          "name": "Kumhar (other / not listed)"
         }
       ],
       "name_hi": "कुम्हार"
@@ -1598,7 +1633,22 @@
       "regions": [
         "Himachal Pradesh"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "julaha_obc__muslim_julaha",
+          "name": "Muslim Julaha",
+          "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification"
+        },
+        {
+          "id": "julaha_obc__muslim_kabirpanthi",
+          "name": "Muslim Kabirpanthi",
+          "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification"
+        },
+        {
+          "id": "julaha_obc__other",
+          "name": "Julaha (other / not listed)"
+        }
+      ],
       "note": "Other than those included in the SC list",
       "name_hi": "जुलाहा"
     },
@@ -1788,6 +1838,10 @@
         {
           "id": "brahmin_gen__bhardwaj",
           "name": "Bhardwaj"
+        },
+        {
+          "id": "brahmin_gen__other",
+          "name": "Brahmin (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1893,6 +1947,10 @@
         {
           "id": "rajput_gen__parmar",
           "name": "Parmar"
+        },
+        {
+          "id": "rajput_gen__other",
+          "name": "Rajput (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1918,6 +1976,10 @@
         {
           "id": "kanet_gen__thohnu",
           "name": "Thohnu"
+        },
+        {
+          "id": "kanet_gen__other",
+          "name": "Kanet (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1951,6 +2013,10 @@
         {
           "id": "mahajan_gen__sahukar",
           "name": "Sahukar"
+        },
+        {
+          "id": "mahajan_gen__other",
+          "name": "Mahajan (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -2020,6 +2086,10 @@
         {
           "id": "sood_gen__augarh",
           "name": "Augarh"
+        },
+        {
+          "id": "sood_gen__other",
+          "name": "Sood (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -2057,30 +2127,40 @@
         {
           "id": "sunar_gen__zargar",
           "name": "Zargar"
+        },
+        {
+          "id": "sunar_gen__other",
+          "name": "Sunar (other / not listed)"
         }
       ],
       "supplementary": true,
       "name_hi": "सुनार"
     },
     {
-      "id": "acharaj_gen",
-      "name": "Acharaj",
-      "category": "General",
-      "also_known_as": [],
+      "id": "acharaj_obc",
+      "name": "Acharaj (Maha Brahman)",
+      "category": "OBC",
+      "also_known_as": [
+        "Maha Brahman",
+        "Acharj",
+        "Charj",
+        "Acharya"
+      ],
       "regions": [
         "Himachal Pradesh"
       ],
       "subcastes": [
         {
-          "id": "acharaj_gen__charaj",
+          "id": "acharaj_obc__charaj",
           "name": "Charaj"
         },
         {
-          "id": "acharaj_gen__sanyasi",
-          "name": "Sanyasi"
+          "id": "acharaj_obc__other",
+          "name": "Acharaj (Maha Brahman) (other / not listed)"
         }
       ],
-      "supplementary": true
+      "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification",
+      "central_list": false
     },
     {
       "id": "battarha_gen",
@@ -2106,30 +2186,10 @@
         {
           "id": "battarha_gen__sangatrash",
           "name": "Sangatrash"
-        }
-      ],
-      "supplementary": true
-    },
-    {
-      "id": "turi_gen",
-      "name": "Turi",
-      "category": "General",
-      "also_known_as": [],
-      "regions": [
-        "Himachal Pradesh"
-      ],
-      "subcastes": [
-        {
-          "id": "turi_gen__dayal",
-          "name": "Dayal"
         },
         {
-          "id": "turi_gen__dhakis",
-          "name": "Dhakis"
-        },
-        {
-          "id": "turi_gen__bajgir",
-          "name": "Bajgir"
+          "id": "battarha_gen__other",
+          "name": "Battarha (other / not listed)"
         }
       ],
       "supplementary": true
@@ -2177,6 +2237,138 @@
       ],
       "subcastes": [],
       "supplementary": true
+    },
+    {
+      "id": "vanzara_obc",
+      "name": "Vanzara",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification",
+      "central_list": false
+    },
+    {
+      "id": "bujhru_dakaut_obc",
+      "name": "Bujhru (Dakaut)",
+      "category": "OBC",
+      "also_known_as": [
+        "Dakaut",
+        "Bujhru"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification",
+      "central_list": false
+    },
+    {
+      "id": "sanyasi_obc",
+      "name": "Sanyasi",
+      "category": "OBC",
+      "also_known_as": [
+        "Gujarati",
+        "Vyas"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification",
+      "central_list": false
+    },
+    {
+      "id": "jat_obc",
+      "name": "Jat",
+      "category": "OBC",
+      "also_known_as": [
+        "Jaat"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification",
+      "central_list": false
+    },
+    {
+      "id": "nath_obc",
+      "name": "Nath",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification",
+      "central_list": false
+    },
+    {
+      "id": "malana_obc",
+      "name": "Malana residents",
+      "category": "OBC",
+      "also_known_as": [
+        "Malani"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification",
+      "central_list": false
+    },
+    {
+      "id": "gaddi_obc",
+      "name": "Gaddi (not in ST list)",
+      "category": "OBC",
+      "also_known_as": [
+        "Gaddi"
+      ],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification",
+      "central_list": false
+    },
+    {
+      "id": "teli_muslim_obc",
+      "name": "Teli (Muslim)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification",
+      "central_list": false
+    },
+    {
+      "id": "lohar_muslim_obc",
+      "name": "Lohar (Muslim)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification",
+      "central_list": false
+    },
+    {
+      "id": "jogi_muslim_obc",
+      "name": "Jogi (Muslim)",
+      "category": "OBC",
+      "also_known_as": [],
+      "regions": [
+        "Himachal Pradesh"
+      ],
+      "subcastes": [],
+      "source": "Himachal Pradesh State OBC list (HP Backward Classes Finance and Development Corporation copy); verify against latest notification",
+      "central_list": false
     }
   ],
   "source_notes": {
@@ -2195,6 +2387,13 @@
       "ST": "Scheduled Tribes of Himachal Pradesh (Constitution (Scheduled Tribes) Order, 1950, Part V): 10 numbered entries.",
       "OBC": "Other Backward Classes in Himachal Pradesh, from a copy of the central OBC list for HP (55 numbered entries, 3 marked deleted, leaving 52).",
       "General": "Unreserved / open category (no official list; supplementary:true)."
-    }
+    },
+    "counts": {
+      "SC": 56,
+      "ST": 11,
+      "OBC": 63,
+      "General": 11
+    },
+    "v1_1": "Added State OBC list communities missing from the central list; moved Acharaj to OBC; removed General 'Turi' (kept as search names under SC Dhaki); added an 'other / not listed' option under every caste with sub-groups."
   }
 }
