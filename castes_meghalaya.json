@@ -1,14 +1,14 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "state": "Meghalaya",
   "languages": [
     "en"
   ],
   "local_language": null,
-  "local_name_coverage": "0/285",
-  "last_updated": "2026-12-20",
+  "local_name_coverage": "0/617",
+  "last_updated": "2026-12-22",
   "total_root_castes": 57,
-  "total_entries": 285,
+  "total_entries": 617,
   "categories": {
     "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources",
     "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
@@ -38,6 +38,10 @@
         {
           "id": "bhuinmali_sc__mali",
           "name": "Mali"
+        },
+        {
+          "id": "bhuinmali_sc__other",
+          "name": "Bhuinmali (other / not listed)"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
@@ -54,6 +58,10 @@
         {
           "id": "brittial_bania_sc__bania",
           "name": "Bania"
+        },
+        {
+          "id": "brittial_bania_sc__other",
+          "name": "Brittial Bania (other / not listed)"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
@@ -70,6 +78,10 @@
         {
           "id": "dhupi_sc__dhobi",
           "name": "Dhobi"
+        },
+        {
+          "id": "dhupi_sc__other",
+          "name": "Dhupi (other / not listed)"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
@@ -86,6 +98,10 @@
         {
           "id": "dugla_sc__dholi",
           "name": "Dholi"
+        },
+        {
+          "id": "dugla_sc__other",
+          "name": "Dugla (other / not listed)"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
@@ -128,6 +144,10 @@
         {
           "id": "jhalo_sc__jhalo_malo",
           "name": "Jhalo-Malo"
+        },
+        {
+          "id": "jhalo_sc__other",
+          "name": "Jhalo (other / not listed)"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
@@ -144,6 +164,10 @@
         {
           "id": "kaibartta_sc__jaliya",
           "name": "Jaliya"
+        },
+        {
+          "id": "kaibartta_sc__other",
+          "name": "Kaibartta (other / not listed)"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
@@ -182,6 +206,10 @@
         {
           "id": "mehtar_sc__bhangi",
           "name": "Bhangi"
+        },
+        {
+          "id": "mehtar_sc__other",
+          "name": "Mehtar (other / not listed)"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
@@ -198,6 +226,10 @@
         {
           "id": "muchi_sc__rishi",
           "name": "Rishi"
+        },
+        {
+          "id": "muchi_sc__other",
+          "name": "Muchi (other / not listed)"
         }
       ],
       "source": "Constitution (Scheduled Castes) Order 1950, Part XII Meghalaya (16 entries)"
@@ -356,6 +388,10 @@
           "id": "garo_st__arengh",
           "name": "Arengh",
           "source": "Academic/community sub-group, not gazetted - verify"
+        },
+        {
+          "id": "garo_st__other",
+          "name": "Garo (other / not listed)"
         }
       ],
       "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
@@ -645,6 +681,1365 @@
           "id": "khasi_and_jaintia_st__lyngdoh_lyngkhoi",
           "name": "Lyngdoh Lyngkhoi",
           "source": "Khasi/Jaintia kur (clan) or common clan-surname - community sources, not gazetted; hundreds exist, this is the commonly used set"
+        },
+        {
+          "id": "khasi_and_jaintia_st__bareh",
+          "name": "Bareh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__basaiawmoit",
+          "name": "Basaiawmoit",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__biam",
+          "name": "Biam",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__binong",
+          "name": "Binong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__blah",
+          "name": "Blah",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__briet",
+          "name": "Briet",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__buam",
+          "name": "Buam",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__buhphang",
+          "name": "Buhphang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__byrsat",
+          "name": "Byrsat",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__cajee",
+          "name": "Cajee",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__challam",
+          "name": "Challam",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__chyne",
+          "name": "Chyne",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__chyrmang",
+          "name": "Chyrmang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__chympa",
+          "name": "Chympa",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__chyrngap",
+          "name": "Chyrngap",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__dhar",
+          "name": "Dhar",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__diengdoh",
+          "name": "Diengdoh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__diwah",
+          "name": "Diwah",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__dohling",
+          "name": "Dohling",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__dohtdong",
+          "name": "Dohtdong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__donshiew",
+          "name": "Donshiew",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__dorphang",
+          "name": "Dorphang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__dympep",
+          "name": "Dympep",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__gashnga",
+          "name": "Gashnga",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__gassah",
+          "name": "Gassah",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__gatphoh",
+          "name": "Gatphoh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__gympad",
+          "name": "Gympad",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__gyndiang",
+          "name": "Gyndiang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__hadem",
+          "name": "Hadem",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__hek",
+          "name": "Hek",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__hinge",
+          "name": "Hinge",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__hoojon",
+          "name": "Hoojon",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__hujon",
+          "name": "Hujon",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__hynniewta",
+          "name": "Hynniewta",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__hyrboh",
+          "name": "Hyrboh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__iangjuh",
+          "name": "Iangjuh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__iawphniaw",
+          "name": "Iawphniaw",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__iongwai",
+          "name": "Iongwai",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__iynthong",
+          "name": "Iynthong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__jala",
+          "name": "Jala",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__janong",
+          "name": "Janong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__jyndiang",
+          "name": "Jyndiang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__jyrwa",
+          "name": "Jyrwa",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharbamon",
+          "name": "Kharbamon",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharbani",
+          "name": "Kharbani",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharbangar",
+          "name": "Kharbangar",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharbih",
+          "name": "Kharbih",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharbithai",
+          "name": "Kharbithai",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharbudon",
+          "name": "Kharbudon",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharbuki",
+          "name": "Kharbuki",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharbyngar",
+          "name": "Kharbyngar",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharchandy",
+          "name": "Kharchandy",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khardewsaw",
+          "name": "Khardewsaw",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khardewsoh",
+          "name": "Khardewsoh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharhujon",
+          "name": "Kharhujon",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharkamni",
+          "name": "Kharkamni",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharkrang",
+          "name": "Kharkrang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharlukhi",
+          "name": "Kharlukhi",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharlyngdoh",
+          "name": "Kharlyngdoh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharmalki",
+          "name": "Kharmalki",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharmawphlang",
+          "name": "Kharmawphlang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharmih",
+          "name": "Kharmih",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharmujai",
+          "name": "Kharmujai",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharmuti",
+          "name": "Kharmuti",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharmyndai",
+          "name": "Kharmyndai",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharnaior",
+          "name": "Kharnaior",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharpan",
+          "name": "Kharpan",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharphuli",
+          "name": "Kharphuli",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharpor",
+          "name": "Kharpor",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharpran",
+          "name": "Kharpran",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharpuri",
+          "name": "Kharpuri",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharraswai",
+          "name": "Kharraswai",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharryngki",
+          "name": "Kharryngki",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharsahnoh",
+          "name": "Kharsahnoh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharshandi",
+          "name": "Kharshandi",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharshong",
+          "name": "Kharshong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharsohnoh",
+          "name": "Kharsohnoh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharsohtun",
+          "name": "Kharsohtun",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharsyad",
+          "name": "Kharsyad",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharsyiemlieh",
+          "name": "Kharsyiemlieh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharsynniang",
+          "name": "Kharsynniang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharsyntiew",
+          "name": "Kharsyntiew",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharumnuid",
+          "name": "Kharumnuid",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharwanlang",
+          "name": "Kharwanlang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kharwanniang",
+          "name": "Kharwanniang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongbri",
+          "name": "Khongbri",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongjee",
+          "name": "Khongjee",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongjoh",
+          "name": "Khongjoh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongkliam",
+          "name": "Khongkliam",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khonglah",
+          "name": "Khonglah",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongmawpat",
+          "name": "Khongmawpat",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongngain",
+          "name": "Khongngain",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongsdir",
+          "name": "Khongsdir",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongsni",
+          "name": "Khongsni",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongstia",
+          "name": "Khongstia",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongthaw",
+          "name": "Khongthaw",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongthohrem",
+          "name": "Khongthohrem",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongtim",
+          "name": "Khongtim",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongwar",
+          "name": "Khongwar",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khongwet",
+          "name": "Khongwet",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khriam",
+          "name": "Khriam",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khyllep",
+          "name": "Khyllep",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__khyndeit",
+          "name": "Khyndeit",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kma",
+          "name": "Kma",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kshiar",
+          "name": "Kshiar",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__ksih",
+          "name": "Ksih",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__ksoo",
+          "name": "Ksoo",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kurkalang",
+          "name": "Kurkalang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kyndiah",
+          "name": "Kyndiah",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kynshi",
+          "name": "Kynshi",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kynta",
+          "name": "Kynta",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__kyrsiew",
+          "name": "Kyrsiew",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__laitflang",
+          "name": "Laitflang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__laitmon",
+          "name": "Laitmon",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lakiang",
+          "name": "Lakiang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__laloo",
+          "name": "Laloo",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lamin",
+          "name": "Lamin",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__langstieh",
+          "name": "Langstieh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__langshiang",
+          "name": "Langshiang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__langstang",
+          "name": "Langstang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lanong",
+          "name": "Lanong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lapang",
+          "name": "Lapang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lapasam",
+          "name": "Lapasam",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lartang",
+          "name": "Lartang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lato",
+          "name": "Lato",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lawai",
+          "name": "Lawai",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lawrynniang",
+          "name": "Lawrynniang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lyndem",
+          "name": "Lyndem",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lyngwi",
+          "name": "Lyngwi",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lynrah",
+          "name": "Lynrah",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lytan",
+          "name": "Lytan",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__lywait",
+          "name": "Lywait",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__makdoh",
+          "name": "Makdoh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__malang",
+          "name": "Malang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__malngiang",
+          "name": "Malngiang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__manih",
+          "name": "Manih",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__manners",
+          "name": "Manners",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__marboh",
+          "name": "Marboh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__markhap",
+          "name": "Markhap",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__marpna",
+          "name": "Marpna",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__marwein",
+          "name": "Marwein",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__marthong",
+          "name": "Marthong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__masharing",
+          "name": "Masharing",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawa",
+          "name": "Mawa",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawblei",
+          "name": "Mawblei",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawiong",
+          "name": "Mawiong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawkhiew",
+          "name": "Mawkhiew",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawkhlieng",
+          "name": "Mawkhlieng",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawlot",
+          "name": "Mawlot",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawlieh",
+          "name": "Mawlieh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawnai",
+          "name": "Mawnai",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawnrih",
+          "name": "Mawnrih",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawpat",
+          "name": "Mawpat",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawphniang",
+          "name": "Mawphniang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawroh",
+          "name": "Mawroh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawsor",
+          "name": "Mawsor",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mawthoh",
+          "name": "Mawthoh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mohrmen",
+          "name": "Mohrmen",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__muktieh",
+          "name": "Muktieh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mylliem",
+          "name": "Mylliem",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__mynsong",
+          "name": "Mynsong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__myrboh",
+          "name": "Myrboh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__myrchiang",
+          "name": "Myrchiang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__myrthong",
+          "name": "Myrthong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nangte",
+          "name": "Nangte",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__najiar",
+          "name": "Najiar",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nartiang",
+          "name": "Nartiang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nengnong",
+          "name": "Nengnong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__niang",
+          "name": "Niang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__niangti",
+          "name": "Niangti",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongbah",
+          "name": "Nongbah",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongbet",
+          "name": "Nongbet",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongbsap",
+          "name": "Nongbsap",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongdhar",
+          "name": "Nongdhar",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nonghulo",
+          "name": "Nonghulo",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongkesh",
+          "name": "Nongkesh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongkhlew",
+          "name": "Nongkhlew",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nonglang",
+          "name": "Nonglang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nonglum",
+          "name": "Nonglum",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongneng",
+          "name": "Nongneng",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongphlang",
+          "name": "Nongphlang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongphud",
+          "name": "Nongphud",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongpiur",
+          "name": "Nongpiur",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongpluh",
+          "name": "Nongpluh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongrang",
+          "name": "Nongrang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongrem",
+          "name": "Nongrem",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongsiang",
+          "name": "Nongsiang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongspung",
+          "name": "Nongspung",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongsteng",
+          "name": "Nongsteng",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongtnger",
+          "name": "Nongtnger",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongtraw",
+          "name": "Nongtraw",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__nongtri",
+          "name": "Nongtri",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__paka",
+          "name": "Paka",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pakyntein",
+          "name": "Pakyntein",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pala",
+          "name": "Pala",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pale",
+          "name": "Pale",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pariat",
+          "name": "Pariat",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pariong",
+          "name": "Pariong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__paslein",
+          "name": "Paslein",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__phanbuh",
+          "name": "Phanbuh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__phawa",
+          "name": "Phawa",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pohlong",
+          "name": "Pohlong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pohrmen",
+          "name": "Pohrmen",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pohshna",
+          "name": "Pohshna",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pohsngap",
+          "name": "Pohsngap",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pohti",
+          "name": "Pohti",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__puwein",
+          "name": "Puwein",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pyngrope",
+          "name": "Pyngrope",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pyngrup",
+          "name": "Pyngrup",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__pyrbot",
+          "name": "Pyrbot",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__ranee",
+          "name": "Ranee",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__rani",
+          "name": "Rani",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__rapsang",
+          "name": "Rapsang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__rumnong",
+          "name": "Rumnong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__rymbui",
+          "name": "Rymbui",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__rynghang",
+          "name": "Rynghang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__ryngkhlem",
+          "name": "Ryngkhlem",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__ryngksai",
+          "name": "Ryngksai",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__rynthiang",
+          "name": "Rynthiang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__sangriang",
+          "name": "Sangriang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__sawian",
+          "name": "Sawian",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__shadap",
+          "name": "Shadap",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__shallam",
+          "name": "Shallam",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__shangpliang",
+          "name": "Shangpliang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__shangdiar",
+          "name": "Shangdiar",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__shylla",
+          "name": "Shylla",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__shyrmang",
+          "name": "Shyrmang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__siangbood",
+          "name": "Siangbood",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__siangshai",
+          "name": "Siangshai",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__snaitang",
+          "name": "Snaitang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__sohtun",
+          "name": "Sohtun",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__sohlang",
+          "name": "Sohlang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__suchen",
+          "name": "Suchen",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__sungoh",
+          "name": "Sungoh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__suting",
+          "name": "Suting",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__swer",
+          "name": "Swer",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__syiemlieh",
+          "name": "Syiemlieh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__syiemiong",
+          "name": "Syiemiong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__sylliang",
+          "name": "Sylliang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__sympli",
+          "name": "Sympli",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__synjri",
+          "name": "Synjri",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__synrem",
+          "name": "Synrem",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__syngkli",
+          "name": "Syngkli",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__syiemlong",
+          "name": "Syiemlong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__talang",
+          "name": "Talang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__tariang",
+          "name": "Tariang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__tham",
+          "name": "Tham",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__thabah",
+          "name": "Thabah",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__thangkhiew",
+          "name": "Thangkhiew",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__thongni",
+          "name": "Thongni",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__thubru",
+          "name": "Thubru",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__thyrniang",
+          "name": "Thyrniang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__tiewsoh",
+          "name": "Tiewsoh",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__toi",
+          "name": "Toi",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__tongper",
+          "name": "Tongper",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__tongwah",
+          "name": "Tongwah",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__tynsong",
+          "name": "Tynsong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__tyrsa",
+          "name": "Tyrsa",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__tyngkan",
+          "name": "Tyngkan",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__umdor",
+          "name": "Umdor",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__umlong",
+          "name": "Umlong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__umsong",
+          "name": "Umsong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__wallang",
+          "name": "Wallang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__wanniang",
+          "name": "Wanniang",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__wanshnong",
+          "name": "Wanshnong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__wankhar",
+          "name": "Wankhar",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__warbah",
+          "name": "Warbah",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__warlarpih",
+          "name": "Warlarpih",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__warshong",
+          "name": "Warshong",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__wanswett",
+          "name": "Wanswett",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__yoowan",
+          "name": "Yoowan",
+          "source": "Khasi-Jaintia jaid compilation (A. K. Biswas, NEHU, 2023 preprint; not peer-reviewed or gazetted); verify locally"
+        },
+        {
+          "id": "khasi_and_jaintia_st__other",
+          "name": "Khasi and Jaintia (other / not listed)"
         }
       ],
       "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
@@ -853,6 +2248,10 @@
           "id": "any_kuki_tribes_st__vaiphei",
           "name": "Vaiphei",
           "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list) (included tribe)"
+        },
+        {
+          "id": "any_kuki_tribes_st__other",
+          "name": "Any Kuki Tribes (other / not listed)"
         }
       ],
       "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
@@ -887,7 +2286,42 @@
       "regions": [
         "Meghalaya"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "any_mizo_lushai_tribes_st__lusei",
+          "name": "Lusei",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__ralte",
+          "name": "Ralte",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__hmar",
+          "name": "Hmar",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__paihte",
+          "name": "Paihte",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__lai",
+          "name": "Lai",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__mara",
+          "name": "Mara",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_mizo_lushai_tribes_st__other",
+          "name": "Any Mizo (Lushai) Tribes (other / not listed)"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
     },
     {
@@ -898,7 +2332,37 @@
       "regions": [
         "Meghalaya"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "mikir_karbi_st__terang",
+          "name": "Terang",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "mikir_karbi_st__teron",
+          "name": "Teron",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "mikir_karbi_st__enghee",
+          "name": "Enghee",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "mikir_karbi_st__ingti",
+          "name": "Ingti",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "mikir_karbi_st__timung",
+          "name": "Timung",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "mikir_karbi_st__other",
+          "name": "Mikir (Karbi) (other / not listed)"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
     },
     {
@@ -909,7 +2373,92 @@
       "regions": [
         "Meghalaya"
       ],
-      "subcastes": [],
+      "subcastes": [
+        {
+          "id": "any_naga_tribes_st__angami",
+          "name": "Angami",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__ao",
+          "name": "Ao",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__chakhesang",
+          "name": "Chakhesang",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__chang",
+          "name": "Chang",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__khiamniungan",
+          "name": "Khiamniungan",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__konyak",
+          "name": "Konyak",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__lotha",
+          "name": "Lotha",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__phom",
+          "name": "Phom",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__pochury",
+          "name": "Pochury",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__rengma",
+          "name": "Rengma",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__sangtam",
+          "name": "Sangtam",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__sumi",
+          "name": "Sumi",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__yimkhiung",
+          "name": "Yimkhiung",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__zeliang",
+          "name": "Zeliang",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__tangkhul",
+          "name": "Tangkhul",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__rongmei",
+          "name": "Rongmei",
+          "source": "Commonly known sub-groups, not gazetted; verify locally"
+        },
+        {
+          "id": "any_naga_tribes_st__other",
+          "name": "Any Naga Tribes (other / not listed)"
+        }
+      ],
       "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
     },
     {
@@ -971,6 +2520,10 @@
           "id": "raba_rava_rabha_st__hana",
           "name": "Hana",
           "source": "Clan/surname/sub-group from community and academic sources - not gazetted; verify locally"
+        },
+        {
+          "id": "raba_rava_rabha_st__other",
+          "name": "Raba, Rava (Rabha) (other / not listed)"
         }
       ],
       "source": "Constitution (Scheduled Tribes) Order 1950, Part XV Meghalaya (as amended; Census 2011 list)"
@@ -1022,6 +2575,10 @@
         {
           "id": "bengali_hindu_gen__baidya",
           "name": "Baidya"
+        },
+        {
+          "id": "bengali_hindu_gen__other",
+          "name": "Bengali (Hindu) (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1051,6 +2608,10 @@
         {
           "id": "assamese_hindu_gen__ahom",
           "name": "Ahom"
+        },
+        {
+          "id": "assamese_hindu_gen__other",
+          "name": "Assamese (Hindu) (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1092,6 +2653,10 @@
         {
           "id": "marwari_baniya_gen__rajasthani_rajput",
           "name": "Rajasthani Rajput"
+        },
+        {
+          "id": "marwari_baniya_gen__other",
+          "name": "Marwari (Baniya) (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1157,6 +2722,10 @@
         {
           "id": "nepali_gorkha_gen__sarki",
           "name": "Sarki"
+        },
+        {
+          "id": "nepali_gorkha_gen__other",
+          "name": "Nepali (Gorkha) (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1194,6 +2763,10 @@
         {
           "id": "punjabi_sikh_gen__punjabi_brahmin",
           "name": "Punjabi Brahmin"
+        },
+        {
+          "id": "punjabi_sikh_gen__other",
+          "name": "Punjabi / Sikh (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1227,6 +2800,10 @@
         {
           "id": "bihari_hindi_belt_hindu_gen__baniya",
           "name": "Baniya"
+        },
+        {
+          "id": "bihari_hindi_belt_hindu_gen__other",
+          "name": "Bihari / Hindi-belt Hindu (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1260,6 +2837,10 @@
         {
           "id": "muslim_bengali_deshi_other_gen__mondal",
           "name": "Mondal"
+        },
+        {
+          "id": "muslim_bengali_deshi_other_gen__other",
+          "name": "Muslim (Bengali / Deshi / Other) (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1285,6 +2866,10 @@
         {
           "id": "christian_non_tribal_gen__baptist",
           "name": "Baptist"
+        },
+        {
+          "id": "christian_non_tribal_gen__other",
+          "name": "Christian (non-tribal) (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1306,6 +2891,10 @@
         {
           "id": "tamil_gen__iyengar",
           "name": "Iyengar"
+        },
+        {
+          "id": "tamil_gen__other",
+          "name": "Tamil (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1327,6 +2916,10 @@
         {
           "id": "gujarati_gen__gujarati_baniya",
           "name": "Gujarati Baniya"
+        },
+        {
+          "id": "gujarati_gen__other",
+          "name": "Gujarati (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1348,6 +2941,10 @@
         {
           "id": "malayali_gen__namboodiri",
           "name": "Namboodiri"
+        },
+        {
+          "id": "malayali_gen__other",
+          "name": "Malayali (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1381,6 +2978,10 @@
         {
           "id": "jain_gen__shwetambar",
           "name": "Shwetambar"
+        },
+        {
+          "id": "jain_gen__other",
+          "name": "Jain (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1446,6 +3047,10 @@
         {
           "id": "brahmin_pan_indian_settled_gen__namboodiri",
           "name": "Namboodiri"
+        },
+        {
+          "id": "brahmin_pan_indian_settled_gen__other",
+          "name": "Brahmin (pan-Indian, settled) (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1491,6 +3096,10 @@
         {
           "id": "rajput_settled_gen__solanki",
           "name": "Solanki"
+        },
+        {
+          "id": "rajput_settled_gen__other",
+          "name": "Rajput (settled) (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1548,6 +3157,10 @@
         {
           "id": "kayastha_pan_indian_gen__asthana",
           "name": "Asthana"
+        },
+        {
+          "id": "kayastha_pan_indian_gen__other",
+          "name": "Kayastha (pan-Indian) (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1589,6 +3202,10 @@
         {
           "id": "baniya_vaishya_pan_indian_gen__umre",
           "name": "Umre"
+        },
+        {
+          "id": "baniya_vaishya_pan_indian_gen__other",
+          "name": "Baniya / Vaishya (pan-Indian) (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1626,6 +3243,10 @@
         {
           "id": "maratha_gen__more",
           "name": "More"
+        },
+        {
+          "id": "maratha_gen__other",
+          "name": "Maratha (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1655,6 +3276,10 @@
         {
           "id": "sindhi_gen__sahiti",
           "name": "Sahiti"
+        },
+        {
+          "id": "sindhi_gen__other",
+          "name": "Sindhi (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1680,6 +3305,10 @@
         {
           "id": "odia_non_tribal_gen__khandayat",
           "name": "Khandayat"
+        },
+        {
+          "id": "odia_non_tribal_gen__other",
+          "name": "Odia (non-tribal) (other / not listed)"
         }
       ],
       "supplementary": true,
@@ -1728,6 +3357,7 @@
       "SC": "Scheduled Caste (Constitution (Scheduled Castes) Order, 1950)",
       "ST": "Scheduled Tribe (Constitution (Scheduled Tribes) Order, 1950)",
       "General": "Unreserved communities; no official list exists. Roots marked supplementary:true are compiled from public sources"
-    }
+    },
+    "v1_1": "Added Khasi-Jaintia clans from a non-peer-reviewed compilation (spelling variants omitted), Naga, Karbi and Mizo sub-groups (not checked against a source), and an 'other / not listed' option."
   }
 }
